@@ -251,8 +251,8 @@ const lateUpdates = (window.dataLayer ?? []).filter(
 assert(
   "unavailable CMP does not write consent and a late message still wins",
   absent === "unavailable" &&
-    absentMs >= 7500 &&
-    absentMs < 9500 &&
+    absentMs >= 3200 &&
+    absentMs < 4500 &&
     shouldApplySavedConsent(absent, saved, false) === false &&
     lateProceeds === 1 &&
     lateUpdates.length === 0,

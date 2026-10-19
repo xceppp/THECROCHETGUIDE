@@ -1,7 +1,8 @@
 /**
  * Cookie / advertising consent for a static site.
- * EU/UK/EEA: opt-in before analytics or ads load.
- * US: notice + “do not sell or share” turns off personalized ads.
+ * Storage stays denied until a valid saved choice or a click.
+ * Language and timezone are not treated as a country.
+ * Google's CMP stays in charge when it claims the page.
  */
 
 export type ConsentRegion = "eu" | "us";
@@ -44,6 +45,12 @@ declare global {
     /** True after this page has pushed its own Consent Mode update. */
     __ceSiteConsentApplied?: boolean;
     __ceCmpPromise?: Promise<"google" | "site" | "unavailable">;
+    __ceAdsScriptFailed?: boolean;
+    __ceAdsScriptSettled?: boolean;
+    __ceOnAdsReady?: () => void;
+    /** Set when the ads script has settled and no CMP API has appeared. */
+    __ceSiteBannerRequested?: boolean;
+    __ceRequestSiteBanner?: () => void;
     __gpp?: (command: string, callback: (data: unknown, success: boolean) => void) => void;
     googlefc?: {
       callbackQueue?: Array<Record<string, () => void>>;
@@ -60,9 +67,19 @@ declare global {
   }
 }
 
-const CMP_ABSENT_MS = 8000;
+/**
+ * How long to wait when neither the TCF API nor a Google message appears.
+ * Long enough that a CMP answer at 3s still wins. Not the old 8s dead zone.
+ */
+const CMP_ABSENT_MS = 3500;
 const CMP_ANSWER_MS = 8000;
 const CMP_NEGATIVE_GRACE_MS = 1500;
+/**
+ * After the ads script settles, wait this long for a CMP API to register.
+ * The custom banner may show then. The CMP outcome itself still waits out
+ * CMP_ABSENT_MS, so a message that appears later can still take the page.
+ */
+const CMP_BANNER_GRACE_MS = 800;
 
 function allowGoogleMessage(message: { proceed?: (allow: boolean) => void } | (() => void)): void {
   window.__ceGoogleCmp = true;
@@ -261,12 +278,36 @@ function watchGoogleCmp(): Promise<CmpOutcome> {
       },
     });
 
+    const requestSiteBanner = () => {
+      if (settled && window.__ceCmpOutcome === "google") return;
+      if (googleCmpHasPriority() || typeof window.__tcfapi === "function" || usApplies === true) return;
+      window.__ceSiteBannerRequested = true;
+      window.__ceRequestSiteBanner?.();
+    };
+
+    const absentIfCmpCannotLoad = () => {
+      if (settled || googleCmpHasPriority()) return;
+      if (window.__ceAdsScriptFailed === true && typeof window.__tcfapi !== "function") {
+        finish("unavailable");
+        requestSiteBanner();
+        return;
+      }
+      if (window.__ceAdsScriptSettled === true) {
+        window.setTimeout(() => {
+          if (googleCmpHasPriority() || typeof window.__tcfapi === "function" || usApplies === true) return;
+          requestSiteBanner();
+        }, CMP_BANNER_GRACE_MS);
+      }
+    };
+    window.__ceOnAdsReady = absentIfCmpCannotLoad;
+
     if (googleCmpHasPriority()) {
       finish("google");
       return;
     }
     ping();
     readUsState();
+    absentIfCmpCannotLoad();
 
     window.setTimeout(() => {
       if (settled || googleCmpHasPriority()) return;
@@ -432,24 +473,15 @@ export function applyConsent(
   if (fullGrant) allConsentGranted();
   else if (fullDeny) allConsentDenied();
 
-  if (state.analytics && options.gaId) {
-    loadScript(
-      `https://www.googletagmanager.com/gtag/js?id=${options.gaId}`,
-    );
+  if (!fullGrant && !fullDeny) {
     ensureGtag();
-    window.gtag?.("js", new Date());
-    if (!fullGrant) {
-      window.gtag?.("consent", "update", {
-        ad_user_data: state.personalizedAds ? "granted" : "denied",
-        ad_personalization: state.personalizedAds ? "granted" : "denied",
-        ad_storage: state.ads ? "granted" : "denied",
-        analytics_storage: "granted",
-      });
-      noteSiteConsentWrite();
-    }
-    window.gtag?.("config", options.gaId, {
-      anonymize_ip: true,
+    window.gtag?.("consent", "update", {
+      ad_user_data: state.personalizedAds ? "granted" : "denied",
+      ad_personalization: state.personalizedAds ? "granted" : "denied",
+      ad_storage: state.ads ? "granted" : "denied",
+      analytics_storage: state.analytics ? "granted" : "denied",
     });
+    noteSiteConsentWrite();
   }
 
   if (state.ads && options.adsenseClient) {

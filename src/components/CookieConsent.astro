@@ -22,10 +22,6 @@ import { ADSENSE_CLIENT, GA_MEASUREMENT_ID, SITE } from "../config";
       <a id="ce-consent-policy" class="text-terracotta-deep underline" href="/privacy-policy/"
         >privacy policy</a
       >
-      ·
-      <button type="button" id="ce-consent-switch" class="text-terracotta-deep underline">
-        Switch region
-      </button>
     </p>
     <div id="ce-consent-actions" class="ce-consent__actions mt-4 flex flex-wrap gap-2"></div>
   </div>
@@ -34,21 +30,14 @@ import { ADSENSE_CLIENT, GA_MEASUREMENT_ID, SITE } from "../config";
 <script>
   import {
     acceptAll,
-    allConsentDenied,
-    allConsentGranted,
     applyConsent,
-    defaultState,
-    detectRegion,
     googleCmpHasPriority,
     onGoogleCmpClaimed,
     readConsent,
     rejectNonEssential,
     reopenGoogleConsent,
     shouldApplySavedConsent,
-    usOptOutSale,
     whenGoogleCmpKnown,
-    writeConsent,
-    type ConsentRegion,
     type ConsentState,
   } from "../scripts/consent";
 
@@ -57,16 +46,12 @@ import { ADSENSE_CLIENT, GA_MEASUREMENT_ID, SITE } from "../config";
     const root = rootEl;
     const adsenseClient = root.dataset.adsense || "";
     const gaId = root.dataset.ga || "";
-    const privacyEu = root.dataset.privacyEu || "/privacy-eu";
-    const privacyUs = root.dataset.privacyUs || "/privacy-us";
+    const privacyEu = root.dataset.privacyEu || "/privacy-policy";
     const copyEl = document.getElementById("ce-consent-copy");
     const actionsEl = document.getElementById("ce-consent-actions");
     const policyLink = document.getElementById(
       "ce-consent-policy",
     ) as HTMLAnchorElement | null;
-    const switchBtn = document.getElementById("ce-consent-switch");
-
-    let region: ConsentRegion = detectRegion();
     let forceOpen = false;
 
     function options() {
@@ -85,45 +70,20 @@ import { ADSENSE_CLIENT, GA_MEASUREMENT_ID, SITE } from "../config";
     function render() {
       if (!copyEl || !actionsEl || !policyLink) return;
 
-      if (region === "eu") {
-        policyLink.href = privacyEu;
-        policyLink.textContent = "EU / UK privacy & cookies";
-        copyEl.textContent =
-          "We use optional cookies for analytics and ads. In the EU, UK, and EEA these load only if you accept. Essential site features (like course progress on your device) always work.";
-        actionsEl.replaceChildren(
-          button("Accept all", "primary", () => {
-            allConsentGranted();
-            applyConsent(acceptAll("eu"), options());
-            hide();
-          }),
-          button("Reject non-essential", "secondary", () => {
-            allConsentDenied();
-            applyConsent(rejectNonEssential("eu"), options());
-            hide();
-          }),
-        );
-      } else {
-        policyLink.href = privacyUs;
-        policyLink.textContent = "US privacy & cookies";
-        copyEl.textContent =
-          "We use cookies for analytics and advertising (including Google). You can allow personalized ads or opt out of sale/sharing of personal information used for personalized advertising.";
-        actionsEl.replaceChildren(
-          button("Accept", "primary", () => {
-            allConsentGranted();
-            applyConsent(acceptAll("us"), options());
-            hide();
-          }),
-          button("Do not sell or share", "secondary", () => {
-            applyConsent(usOptOutSale("us"), options());
-            hide();
-          }),
-          button("Reject non-essential", "ghost", () => {
-            allConsentDenied();
-            applyConsent(rejectNonEssential("us"), options());
-            hide();
-          }),
-        );
-      }
+      policyLink.href = privacyEu;
+      policyLink.textContent = "Privacy and cookies";
+      copyEl.textContent =
+        "Optional cookies are for analytics and ads. They stay off until you accept. The tutorials stay readable either way. Where Google's own message applies, that choice is the one that counts.";
+      actionsEl.replaceChildren(
+        button("Accept all", "primary", () => {
+          applyConsent(acceptAll("eu"), options());
+          hide();
+        }),
+        button("Reject non-essential", "secondary", () => {
+          applyConsent(rejectNonEssential("eu"), options());
+          hide();
+        }),
+      );
     }
 
     function button(
@@ -146,28 +106,14 @@ import { ADSENSE_CLIENT, GA_MEASUREMENT_ID, SITE } from "../config";
 
     function boot(state: ConsentState | null) {
       if (state?.decided && !forceOpen) {
-        applyConsent(state, options());
         hide();
         return;
       }
-      region = state?.region ?? detectRegion();
       show();
     }
 
-    switchBtn?.addEventListener("click", () => {
-      region = region === "eu" ? "us" : "eu";
-      const next = defaultState(region);
-      writeConsent({ ...next, decided: false });
-      render();
-    });
-
-    window.allConsentGranted = allConsentGranted;
-    window.allConsentDenied = allConsentDenied;
-
     function openSiteBanner() {
       forceOpen = true;
-      const existing = readConsent();
-      region = existing?.region ?? detectRegion();
       show();
     }
 
@@ -187,6 +133,19 @@ import { ADSENSE_CLIENT, GA_MEASUREMENT_ID, SITE } from "../config";
       hide();
     });
 
+    function showFallbackIfStillOurs() {
+      if (googleCmpHasPriority()) return;
+      const saved = readConsent();
+      if (saved?.decided && !forceOpen) {
+        hide();
+        return;
+      }
+      show();
+    }
+
+    window.__ceRequestSiteBanner = showFallbackIfStillOurs;
+    if (window.__ceSiteBannerRequested) showFallbackIfStillOurs();
+
     void whenGoogleCmpKnown().then((outcome) => {
       const saved = readConsent();
       if (outcome === "google" || googleCmpHasPriority()) {
@@ -197,12 +156,10 @@ import { ADSENSE_CLIENT, GA_MEASUREMENT_ID, SITE } from "../config";
       // A saved choice stays dismissed. "unavailable" means Google did not
       // answer in time, not that the visitor has to choose again.
       if (saved?.decided && !forceOpen) {
-        applyConsent(saved, options());
         hide();
         return;
       }
       if (!shouldApplySavedConsent(outcome, saved, forceOpen)) {
-        region = saved?.region ?? detectRegion();
         show();
         return;
       }

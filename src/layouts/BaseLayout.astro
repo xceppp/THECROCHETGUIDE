@@ -244,22 +244,67 @@ const themeColor =
       )
     }
 
-    {/* Default denied until CookieConsent grants storage (EU opt-in / US choice). */}
-    <script is:inline>
+    {/*
+      One synchronous queue, before any Google script runs:
+      denied by default, a valid saved choice restored in the same turn,
+      then exactly one page_view. No choice stays denied. A later Google CMP
+      update can still override this. A localStorage key alone does not grant.
+    */}
+    <script is:inline define:vars={{ gaId: GA_MEASUREMENT_ID }}>
       window.dataLayer = window.dataLayer || [];
       function gtag() {
         window.dataLayer.push(arguments);
       }
       gtag("set", "url_passthrough", false);
       gtag("set", "ads_data_redaction", true);
-      gtag("consent", "default", {
+      var savedConsent = null;
+      try {
+        var rawConsent = localStorage.getItem("ce-consent");
+        var parsedConsent = rawConsent ? JSON.parse(rawConsent) : null;
+        if (
+          parsedConsent &&
+          parsedConsent.version === 1 &&
+          parsedConsent.decided === true &&
+          typeof parsedConsent.analytics === "boolean" &&
+          typeof parsedConsent.ads === "boolean" &&
+          typeof parsedConsent.personalizedAds === "boolean"
+        ) {
+          savedConsent = parsedConsent;
+        }
+      } catch (e) {}
+      var consentDefault = {
         ad_storage: "denied",
         ad_user_data: "denied",
         ad_personalization: "denied",
         analytics_storage: "denied",
-        wait_for_update: 500,
-      });
+      };
+      if (!savedConsent) consentDefault.wait_for_update = 500;
+      gtag("consent", "default", consentDefault);
+      if (savedConsent) {
+        gtag("consent", "update", {
+          analytics_storage: savedConsent.analytics ? "granted" : "denied",
+          ad_storage: savedConsent.ads ? "granted" : "denied",
+          ad_user_data: savedConsent.personalizedAds ? "granted" : "denied",
+          ad_personalization: savedConsent.personalizedAds ? "granted" : "denied",
+        });
+        window.__ceSiteConsentApplied = true;
+      }
+      if (gaId) {
+        gtag("js", new Date());
+        gtag("config", gaId, { send_page_view: false });
+        gtag("event", "page_view", {
+          page_location: location.href,
+          page_title: document.title,
+          page_referrer: document.referrer,
+        });
+      }
       window.__ceGoogleCmp = false;
+      window.__ceAdsScriptSettled = false;
+      window.__ceAdsReady = function (failed) {
+        window.__ceAdsScriptSettled = true;
+        window.__ceAdsScriptFailed = failed === true;
+        if (typeof window.__ceOnAdsReady === "function") window.__ceOnAdsReady();
+      };
       window.googlefc = window.googlefc || {};
       window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
       window.googlefc.controlledMessagingFunction = function (message) {
@@ -268,11 +313,10 @@ const themeColor =
       };
     </script>
     {
-      ADSENSE_CLIENT && (
+      GA_MEASUREMENT_ID && (
         <script
           async
-          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
-          crossorigin="anonymous"
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
         />
       )
     }
@@ -289,21 +333,14 @@ const themeColor =
       })(window, document, "script", "dataLayer", gtmId);
     </script>
     {
-      GA_MEASUREMENT_ID && (
-        <>
-          <script
-            async
-            src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
-          />
-          <script is:inline define:vars={{ gaId: GA_MEASUREMENT_ID }}>
-            window.dataLayer = window.dataLayer || [];
-            function gtag() {
-              window.dataLayer.push(arguments);
-            }
-            gtag("js", new Date());
-            gtag("config", gaId);
-          </script>
-        </>
+      ADSENSE_CLIENT && (
+        <script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
+          crossorigin="anonymous"
+          onload="window.__ceAdsReady && window.__ceAdsReady(false)"
+          onerror="window.__ceAdsReady && window.__ceAdsReady(true)"
+        />
       )
     }
   </head>
