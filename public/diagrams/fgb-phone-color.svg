@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="640" viewBox="0 0 480 640" role="img" aria-labelledby="fgbColorTitle fgbColorDesc">
+  <title id="fgbColorTitle">Where the colors change</title>
+  <desc id="fgbColorDesc">Round 1 is the oval. Rounds 2 to 12 are green. Rounds 13 to 17 are burgundy. Rounds 18 to 40 are green. Every round has 42 single crochet.</desc>
+  <rect width="480" height="640" fill="#fdfaf6"/>
+  <text x="24" y="40" font-family="Georgia, serif" font-size="22" fill="#2f2a26">42 sc on every round</text>
+  <rect x="36" y="70" width="150" height="520" rx="24" fill="#1f4d3a"/>
+  <rect x="36" y="430" width="150" height="70" fill="#7a2e3a"/>
+  <g font-family="Georgia, serif" font-size="20" fill="#2f2a26">
+    <text x="210" y="160">Rounds 1840</text>
+    <text x="210" y="190">Green, 23 rounds</text>
+    <text x="210" y="455">Rounds 1317</text>
+    <text x="210" y="485">Burgundy, 5 rounds</text>
+    <text x="210" y="560">Rounds 212 green</text>
+  </g>
+  <text x="111" y="610" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#6d635a">Round 1 is the base</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="360" viewBox="0 0 480 360" role="img" aria-labelledby="fgbTabTitle fgbTabDesc">
+  <title id="fgbTabTitle">Fold each tab around a D-ring</title>
+  <desc id="fgbTabDesc">A tab is 6 single crochet wide and 10 rows long. Fold it so five rows sit on each side of a 20 mm D-ring, then sew the layers.</desc>
+  <rect width="480" height="360" fill="#fdfaf6"/>
+  <text x="24" y="40" font-family="Georgia, serif" font-size="22" fill="#2f2a26">10 rows, folded in half</text>
+  <rect x="40" y="80" width="70" height="200" rx="8" fill="#1f4d3a"/>
+  <path d="M150 90 h70 v36 h-46 v28 h46 v-28" fill="none" stroke="#b99b51" stroke-width="8"/>
+  <rect x="210" y="120" width="70" height="100" rx="8" fill="#1f4d3a"/>
+  <rect x="210" y="150" width="70" height="70" rx="8" fill="#16382b"/>
+  <path d="M300 130 h55 v28 h-36 v24 h36" fill="none" stroke="#b99b51" stroke-width="8"/>
+  <g font-family="Georgia, serif" font-size="20" fill="#2f2a26">
+    <text x="40" y="310">6 sc wide</text>
+    <text x="250" y="310">Sew both layers</text>
+  </g>
+</svg>

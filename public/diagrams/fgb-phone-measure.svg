@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="520" viewBox="0 0 480 520" role="img" aria-labelledby="fgbMeasureTitle fgbMeasureDesc">
+  <title id="fgbMeasureTitle">Measure the phone in its case</title>
+  <desc id="fgbMeasureDesc">Height H, width W, and depth D, taken with the everyday case on. A trial flat width is W plus D plus about 0.5 to 1 cm.</desc>
+  <rect width="480" height="520" fill="#fdfaf6"/>
+  <text x="24" y="40" font-family="Georgia, serif" font-size="22" fill="#2f2a26">Measure with the case on</text>
+  <rect x="150" y="70" width="160" height="280" rx="16" fill="#2f2a26"/>
+  <rect x="164" y="90" width="132" height="230" rx="8" fill="#f6efe6"/>
+  <path d="M150 370 H310 M150 358 v24 M310 358 v24" stroke="#7a2e3a" stroke-width="3" fill="none"/>
+  <text x="230" y="410" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#2f2a26">W width</text>
+  <path d="M130 70 V350 M118 70 h24 M118 350 h24" stroke="#7a2e3a" stroke-width="3" fill="none"/>
+  <text x="70" y="210" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#2f2a26">H</text>
+  <text x="360" y="180" font-family="Georgia, serif" font-size="20" fill="#2f2a26">D depth</text>
+  <text x="24" y="470" font-family="Georgia, serif" font-size="20" fill="#2f2a26">Trial width H W + D + 0.51 cm</text>
+</svg>
