@@ -1,0 +1,55 @@
+---
+import { SITE } from "../../config";
+import type { Offer } from "../../data/offers";
+
+interface Props {
+  offer: Offer;
+}
+
+const { offer } = Astro.props;
+const locker = offer.access.kind === "locker";
+---
+
+<section class="mx-auto max-w-5xl px-5 py-12 sm:px-8 sm:py-16" aria-labelledby="offer-trust">
+  <h2 id="offer-trust" class="font-serif text-2xl tracking-tight text-ink">
+    Who publishes this, and what is free
+  </h2>
+  <div class="mt-4 max-w-2xl space-y-4 leading-relaxed text-ink-soft">
+    <p>
+      {SITE.author.name} publishes and edits {SITE.name}. The pictures on this
+      page are illustrations of the intended holder, not photographs of a
+      finished sample made for the site.
+    </p>
+    {
+      locker ? (
+        <>
+          <p>
+            The written tutorial stays free. The button above opens a
+            third-party promotional offer from a separate provider. Completing
+            that offer is optional. Availability and requirements vary, and this
+            site does not confirm that an offer was completed.
+          </p>
+          <p>
+            After the provider accepts a completion, the bonus they configured
+            is "{offer.access.kind === "locker" ? offer.access.bonusTitle : ""}".
+            This page does not unlock it itself.
+          </p>
+        </>
+      ) : (
+        <p>
+          No third-party offer runs on this page. The tutorial is free, and the
+          button takes you to that article. Plastic grocery bags are a
+          suffocation hazard; the tutorial explains where this holder should
+          and should not be used.
+        </p>
+      )
+    }
+    <p>
+      <a href="/privacy-policy/" class="text-terracotta-deep underline underline-offset-2">Privacy policy</a>
+      <span aria-hidden="true"> · </span>
+      <a href="/contact/" class="text-terracotta-deep underline underline-offset-2">Contact</a>
+      <span aria-hidden="true"> · </span>
+      <a href="/how-to-crochet-a-plastic-bag-holder/" class="text-terracotta-deep underline underline-offset-2">Free bag-holder tutorial</a>
+    </p>
+  </div>
+</section>

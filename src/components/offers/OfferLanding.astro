@@ -1,0 +1,30 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { SITE } from "../../config";
+import type { Offer } from "../../data/offers";
+import OfferHero from "./OfferHero.astro";
+import OfferGallery from "./OfferGallery.astro";
+import OfferCTA from "./OfferCTA.astro";
+import OfferDisclosure from "./OfferDisclosure.astro";
+
+interface Props {
+  offer: Offer;
+}
+
+const { offer } = Astro.props;
+const description = offer.lede;
+---
+
+<BaseLayout
+  title={offer.headline}
+  description={description}
+  noindex
+  hreflang={false}
+  chrome="campaign"
+  image={new URL("/og-default.png", SITE.url).href}
+>
+  <OfferHero offer={offer} />
+  <OfferGallery offer={offer} />
+  <OfferCTA offer={offer} />
+  <OfferDisclosure offer={offer} />
+</BaseLayout>

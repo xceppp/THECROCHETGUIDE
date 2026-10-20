@@ -1,0 +1,142 @@
+---
+import type { Offer } from "../../data/offers";
+import { LOCKER_CATALOG } from "../../data/offers";
+
+interface Props {
+  offer: Offer;
+}
+
+const { offer } = Astro.props;
+const access = offer.access;
+const locker =
+  access.kind === "locker" ? LOCKER_CATALOG[access.lockerId] : undefined;
+---
+
+<section class="border-y border-rule bg-paper-deep" aria-labelledby="offer-next">
+  <div class="mx-auto max-w-5xl px-5 py-12 sm:px-8">
+    <h2 id="offer-next" class="font-serif text-2xl tracking-tight text-ink">
+      What you can open
+    </h2>
+    <ul class="mt-4 max-w-2xl space-y-2 text-ink-soft">
+      {offer.included.map((item) => <li>{item}</li>)}
+    </ul>
+
+    {
+      access.kind === "free-article" ? (
+        <a
+          id="offer-cta"
+          href={access.href}
+          data-campaign={offer.id}
+          data-access="free-article"
+          class="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-terracotta px-6 py-3 text-base font-medium text-paper no-underline transition-colors hover:bg-terracotta-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta-deep"
+        >
+          {access.ctaLabel}
+        </a>
+      ) : (
+        <button
+          id="offer-cta"
+          type="button"
+          disabled
+          data-campaign={offer.id}
+          data-access="locker"
+          data-locker-id={access.lockerId}
+          data-script-url={locker?.scriptUrl}
+          aria-describedby="offer-cta-status"
+          class="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-terracotta px-6 py-3 text-base font-medium text-paper transition-colors hover:bg-terracotta-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta-deep disabled:cursor-wait disabled:opacity-70"
+        >
+          {access.ctaLabel}
+        </button>
+      )
+    }
+
+    <p id="offer-cta-note" class="mt-4 max-w-2xl text-sm leading-relaxed text-ink-soft">
+      {access.note}
+    </p>
+    <p id="offer-cta-status" class="mt-2 max-w-2xl text-sm text-ink-soft" role="status"></p>
+  </div>
+</section>
+
+<script is:inline>
+  (function () {
+    var button = document.getElementById("offer-cta");
+    var status = document.getElementById("offer-cta-status");
+    if (!button || button.dataset.bound === "1") return;
+    button.dataset.bound = "1";
+    var campaignId = button.dataset.campaign || "";
+    var access = button.dataset.access || "";
+
+    function track(name, extra) {
+      if (typeof window.gtag !== "function") return;
+      var payload = { campaign_id: campaignId };
+      if (extra) {
+        Object.keys(extra).forEach(function (key) {
+          payload[key] = extra[key];
+        });
+      }
+      window.gtag("event", name, payload);
+    }
+
+    if (access !== "locker") {
+      button.addEventListener("click", function () {
+        track("offer_cta_click", { destination: "free-article" });
+      });
+      return;
+    }
+
+    var lockerId = button.dataset.lockerId || "";
+    var scriptUrl = button.dataset.scriptUrl || "";
+    var opened = false;
+
+    function say(message) {
+      if (status) status.textContent = message;
+    }
+
+    function loadScript() {
+      if (!scriptUrl) return Promise.reject();
+      var existing = document.getElementById("ogjs");
+      if (existing && existing.getAttribute("data-ready") === "1") return Promise.resolve();
+      if (existing && existing.getAttribute("data-failed") === "1") return Promise.reject();
+      return new Promise(function (resolve, reject) {
+        var script = existing || document.createElement("script");
+        script.id = "ogjs";
+        script.async = true;
+        script.src = scriptUrl;
+        script.onload = function () {
+          script.setAttribute("data-ready", "1");
+          resolve();
+        };
+        script.onerror = function () {
+          script.setAttribute("data-failed", "1");
+          reject();
+        };
+        if (!existing) document.body.appendChild(script);
+      });
+    }
+
+    loadScript()
+      .then(function () {
+        if (typeof window.og_load !== "function") throw new Error("missing");
+        button.disabled = false;
+        say("");
+      })
+      .catch(function () {
+        button.disabled = true;
+        button.textContent = "Bonus unavailable";
+        say("The promotional offer could not be loaded. The free tutorial on this site is still available.");
+        track("offer_locker_error", { locker_id: lockerId });
+      });
+
+    button.addEventListener("click", function () {
+      if (button.disabled || opened) return;
+      if (typeof window.og_load !== "function") {
+        say("The promotional offer is not ready. Nothing has been completed.");
+        track("offer_locker_error", { locker_id: lockerId });
+        return;
+      }
+      opened = true;
+      track("offer_cta_click", { locker_id: lockerId });
+      track("offer_locker_open", { locker_id: lockerId });
+      window.og_load();
+    });
+  })();
+</script>

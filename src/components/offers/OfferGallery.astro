@@ -1,0 +1,72 @@
+---
+import { Image } from "astro:assets";
+import type { Offer } from "../../data/offers";
+
+interface Props {
+  offer: Offer;
+}
+
+const { offer } = Astro.props;
+const [lead, ...rest] = offer.images;
+---
+
+<section class="mx-auto max-w-5xl px-5 py-12 sm:px-8 sm:py-16" aria-labelledby="offer-project">
+  <h2 id="offer-project" class="font-serif text-2xl tracking-tight text-ink sm:text-3xl">
+    {offer.title}
+  </h2>
+  <dl class="mt-4 grid gap-3 text-sm sm:grid-cols-2">
+    <div class="rounded-2xl border border-rule bg-paper-deep px-4 py-3">
+      <dt class="text-ink-faint">Difficulty</dt>
+      <dd class="mt-1 text-ink">{offer.level}</dd>
+    </div>
+    <div class="rounded-2xl border border-rule bg-paper-deep px-4 py-3">
+      <dt class="text-ink-faint">Materials, from the tutorial</dt>
+      <dd class="mt-1 text-ink">
+        <ul class="space-y-1">
+          {offer.materials.map((item) => <li>{item}</li>)}
+        </ul>
+      </dd>
+    </div>
+  </dl>
+
+  {
+    lead && (
+      <figure class="mt-8 overflow-hidden rounded-2xl border border-rule bg-paper-deep shadow-sm">
+        <Image
+          src={lead.src}
+          alt={lead.alt}
+          widths={[480, 768, 1200]}
+          sizes="(min-width: 1024px) 960px, 100vw"
+          class="h-auto w-full"
+          loading="eager"
+          fetchpriority="high"
+        />
+        <figcaption class="px-4 py-3 text-sm leading-relaxed text-ink-soft">
+          {lead.caption}
+        </figcaption>
+      </figure>
+    )
+  }
+
+  {
+    rest.length > 0 && (
+      <div class="mt-4 grid gap-4 sm:grid-cols-2">
+        {rest.map((image) => (
+          <figure class="overflow-hidden rounded-2xl border border-rule bg-paper-deep shadow-sm">
+            <Image
+              src={image.src}
+              alt={image.alt}
+              widths={[360, 640]}
+              sizes="(min-width: 640px) 50vw, 100vw"
+              class="h-auto w-full"
+              loading="lazy"
+            />
+            <figcaption class="px-4 py-3 text-sm leading-relaxed text-ink-soft">
+              {image.caption}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    )
+  }
+</section>

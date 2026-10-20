@@ -274,10 +274,13 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      filter: (page) =>
-        !["/tools/", "/cookie-settings/", "/privacy-eu/", "/privacy-us/"].some(
-          (path) => page.includes(path),
-        ),
+      filter: (page) => {
+        const path = new URL(page).pathname;
+        if (/^\/offer\d+\/$/.test(path)) return false;
+        return !["/tools/", "/cookie-settings/", "/privacy-eu/", "/privacy-us/"].some(
+          (blocked) => page.includes(blocked),
+        );
+      },
       serialize(item) {
         const slug = new URL(item.url).pathname.replace(/^\/|\/$/g, "");
         const day = articleLastmod[slug];
