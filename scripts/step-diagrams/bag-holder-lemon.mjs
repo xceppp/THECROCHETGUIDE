@@ -1,15 +1,13 @@
 /**
- * Diagrams for the pale-yellow lemon mesh plastic bag holder.
- * Counts match the article: 42-st circumference, oval front opening, mesh body, dual straps, lemons.
+ * Diagrams for ONE model: pale-yellow mesh bag holder,
+ * bottom pull opening, single hanging loop, two lemons.
  *   node scripts/step-diagrams/bag-holder-lemon.mjs
  */
 import { writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
-const __dir = dirname(fileURLToPath(import.meta.url));
-const outDir = join(__dir, "../../public/diagrams");
-
+const outDir = join(dirname(fileURLToPath(import.meta.url)), "../../public/diagrams");
 const W = 480;
 const C = {
   paper: "#fdfaf6",
@@ -20,17 +18,13 @@ const C = {
   yellow: "#e8d59a",
   yellowDeep: "#d4bc6a",
   lemon: "#f0c83a",
-  leaf: "#7d8b72",
+  leaf: "#3d5c3a",
   rule: "#e6ddd1",
   terra: "#b0604a",
 };
 
 const esc = (s) =>
-  String(s)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
+  String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 function wrap(text, size, width) {
   const max = Math.max(8, Math.floor(width / (size * 0.5)));
@@ -83,28 +77,30 @@ function write(file, svg) {
   console.log(file);
 }
 
-/** Side schematic with labeled heights from the article arithmetic. */
 function fullConstruction() {
-  const h = heading(null, "Finished holder dimensions");
+  const h = heading(null, "This model");
   let y = h.y + 8;
   const body = `
 ${h.svg}
-<rect x="150" y="${y}" width="180" height="280" rx="20" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
-<rect x="150" y="${y}" width="180" height="28" fill="${C.yellowDeep}" stroke="${C.ink}" stroke-width="2"/>
-<path d="M210 ${y} L210 ${y - 55} L270 ${y - 55} L270 ${y}" fill="none" stroke="${C.ink}" stroke-width="6" stroke-linecap="round"/>
-<ellipse cx="240" cy="${y + 230}" rx="38" ry="18" fill="${C.paper}" stroke="${C.ink}" stroke-width="3"/>
-<ellipse cx="210" cy="${y + 100}" rx="14" ry="18" fill="${C.lemon}" stroke="${C.ink}" stroke-width="1.5"/>
-<ellipse cx="265" cy="${y + 145}" rx="12" ry="16" fill="${C.lemon}" stroke="${C.ink}" stroke-width="1.5"/>
-<ellipse cx="285" cy="${y + 160}" rx="12" ry="16" fill="${C.lemon}" stroke="${C.ink}" stroke-width="1.5"/>
-<path d="M210 ${y + 84} q-8 -10 -2 -18" fill="none" stroke="${C.leaf}" stroke-width="3"/>
-<path d="M270 ${y + 128} q-6 -8 0 -14" fill="none" stroke="${C.leaf}" stroke-width="3"/>
-<line x1="340" y1="${y}" x2="380" y2="${y}" stroke="${C.terra}" stroke-width="2"/>
-<line x1="340" y1="${y + 280}" x2="380" y2="${y + 280}" stroke="${C.terra}" stroke-width="2"/>
-<line x1="370" y1="${y}" x2="370" y2="${y + 280}" stroke="${C.terra}" stroke-width="2"/>
-${text(390, y + 140, "About 35 to 38 cm body height", { size: 20, width: 80 }).svg}
-${text(20, y + 310, "Flat width about 15 cm at 42 stitches. Oval opening near the lower front.", { size: 20, width: 440 }).svg}
+<path d="M210 ${y} C180 ${y + 40} 160 ${y + 100} 160 ${y + 160} C160 ${y + 230} 190 ${y + 270} 240 ${y + 280} C290 ${y + 270} 320 ${y + 230} 320 ${y + 160} C320 ${y + 100} 300 ${y + 40} 270 ${y} Z" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
+<path d="M220 ${y} V${y - 50} H260 V${y}" fill="none" stroke="${C.ink}" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="240" cy="${y + 275}" rx="28" ry="14" fill="${C.paper}" stroke="${C.ink}" stroke-width="3"/>
+<ellipse cx="200" cy="${y + 180}" rx="16" ry="22" fill="${C.lemon}" stroke="${C.ink}" stroke-width="1.5"/>
+<ellipse cx="280" cy="${y + 180}" rx="16" ry="22" fill="${C.lemon}" stroke="${C.ink}" stroke-width="1.5"/>
+<path d="M200 ${y + 160} q-10 -12 -2 -20" fill="none" stroke="${C.leaf}" stroke-width="3"/>
+<path d="M280 ${y + 160} q10 -12 2 -20" fill="none" stroke="${C.leaf}" stroke-width="3"/>
+${text(40, y + 310, "One loop. Two lemons. Bags pull from the bottom opening.", { size: 20, width: 400 }).svg}
+${text(40, y + 350, "Body about 25 to 30 cm tall at the sample gauge.", { size: 20, width: 400 }).svg}
 `;
-  write("bag-holder-full-construction.svg", frame("Finished holder dimensions", "Side view of the pale yellow mesh bag holder with dual straps, front oval opening, and lemon appliques. Heights are from the stated gauge, not a weighed sample.", body, y + 360));
+  write(
+    "bag-holder-full-construction.svg",
+    frame(
+      "This model",
+      "Pale yellow mesh bag holder with one hanging loop, two lemon appliques, and a bottom pull opening.",
+      body,
+      y + 400,
+    ),
+  );
 }
 
 function gauge() {
@@ -113,21 +109,11 @@ function gauge() {
   let grid = "";
   for (let r = 0; r < 8; r++) {
     for (let c = 0; c < 14; c++) {
-      const x = 40 + c * 28;
-      const yy = y + r * 24;
-      grid += `<rect x="${x}" y="${yy}" width="26" height="22" rx="3" fill="${r % 2 === c % 2 ? C.yellow : C.yellowDeep}" stroke="${C.ink}" stroke-width="1"/>`;
+      grid += `<rect x="${40 + c * 28}" y="${y + r * 24}" width="26" height="22" rx="3" fill="${r % 2 === c % 2 ? C.yellow : C.yellowDeep}" stroke="${C.ink}" stroke-width="1"/>`;
     }
   }
   const cap = text(40, y + 220, "14 single crochet stitches and 16 rows for about 10 by 10 centimeters.", { size: 20, width: 400 });
-  write(
-    "bag-holder-step-01.svg",
-    frame(
-      "Gauge for solid fabric",
-      "Gauge reminder: fourteen single crochet stitches and sixteen rows for about 10 by 10 centimeters in pale yellow cotton.",
-      `${h.svg}${grid}${cap.svg}`,
-      y + 260,
-    ),
-  );
+  write("bag-holder-step-01.svg", frame("Gauge for solid fabric", "Fourteen single crochet stitches and sixteen rows for about 10 by 10 centimeters.", `${h.svg}${grid}${cap.svg}`, y + 260));
 }
 
 function meshChart() {
@@ -139,164 +125,94 @@ function meshChart() {
       const x = 50 + c * 54;
       const yy = y + r * 40;
       mesh += `<line x1="${x}" y1="${yy}" x2="${x}" y2="${yy + 28}" stroke="${C.ink}" stroke-width="3"/>`;
-      mesh += `<line x1="${x}" y1="${yy + 28}" x2="${x + 40}" y2="${yy + 28}" stroke="${C.faint}" stroke-width="2" stroke-dasharray="4 4"/>`;
       mesh += `<text x="${x + 6}" y="${yy + 20}" font-size="20" fill="${C.soft}">dc</text>`;
       mesh += `<text x="${x + 24}" y="${yy + 10}" font-size="20" fill="${C.faint}">ch</text>`;
     }
   }
-  const cap = text(40, y + 230, "Repeat: double crochet, chain 1, skip 1. Twenty-one mesh spaces around.", { size: 20, width: 400 });
-  write(
-    "bag-holder-step-02.svg",
-    frame(
-      "Square mesh stitch",
-      "Square mesh chart: double crochet, chain one, skip one, repeated around forty-two stitches for twenty-one mesh spaces.",
-      `${h.svg}${mesh}${cap.svg}`,
-      y + 280,
-    ),
-  );
+  const cap = text(40, y + 230, "Repeat: double crochet, chain 1, skip 1. Twenty-four mesh spaces around.", { size: 20, width: 400 });
+  write("bag-holder-step-02.svg", frame("Square mesh stitch", "Square mesh: double crochet, chain one, skip one, twenty-four spaces around.", `${h.svg}${mesh}${cap.svg}`, y + 280));
 }
 
-function bottomIncreases() {
-  const h = heading("3", "Bottom bowl increases");
+function bottomRing() {
+  const h = heading("3", "Bottom exit ring");
+  let y = h.y + 10;
+  const body = `
+${h.svg}
+<circle cx="240" cy="${y + 110}" r="70" fill="none" stroke="${C.yellowDeep}" stroke-width="18"/>
+<circle cx="240" cy="${y + 110}" r="70" fill="none" stroke="${C.ink}" stroke-width="2"/>
+${text(40, y + 210, "Chain 24 and join. Work four solid single-crochet rounds.", { size: 20, width: 400 }).svg}
+${text(40, y + 250, "This is the only exit. Bags pull down through this opening.", { size: 20, width: 400 }).svg}
+`;
+  write("bag-holder-step-03.svg", frame("Bottom exit ring", "Twenty-four stitch bottom exit ring with a solid single-crochet band.", body, y + 300));
+}
+
+function increases() {
+  const h = heading("4", "Increase to 48");
   let y = h.y + 4;
-  const rings = [
-    { r: 18, n: 6 },
-    { r: 36, n: 12 },
-    { r: 54, n: 18 },
-    { r: 72, n: 24 },
-    { r: 90, n: 30 },
-    { r: 108, n: 36 },
-    { r: 126, n: 42 },
-  ];
-  let dots = `<circle cx="240" cy="${y + 150}" r="8" fill="${C.yellowDeep}"/>`;
-  for (const ring of rings) {
-    for (let i = 0; i < Math.min(ring.n, 24); i++) {
-      const a = (i / Math.min(ring.n, 24)) * Math.PI * 2 - Math.PI / 2;
-      const x = 240 + Math.cos(a) * ring.r;
-      const yy = y + 150 + Math.sin(a) * ring.r * 0.72;
-      dots += `<circle cx="${x.toFixed(1)}" cy="${yy.toFixed(1)}" r="4" fill="${C.yellow}" stroke="${C.ink}" stroke-width="1"/>`;
+  const rings = [24, 30, 36, 42, 48];
+  let dots = "";
+  rings.forEach((n, i) => {
+    const r = 30 + i * 22;
+    for (let k = 0; k < Math.min(n, 20); k++) {
+      const a = (k / Math.min(n, 20)) * Math.PI * 2 - Math.PI / 2;
+      dots += `<circle cx="${(240 + Math.cos(a) * r).toFixed(1)}" cy="${(y + 140 + Math.sin(a) * r * 0.7).toFixed(1)}" r="4" fill="${C.yellow}" stroke="${C.ink}" stroke-width="1"/>`;
     }
-  }
-  const cap = text(40, y + 300, "Rounds 1 to 7: 6, 12, 18, 24, 30, 36, then 42 stitches.", { size: 20, width: 400 });
-  write(
-    "bag-holder-step-03.svg",
-    frame(
-      "Bottom bowl increases",
-      "Increase path from a six-stitch ring to forty-two stitches over seven rounds for the solid bottom bowl.",
-      `${h.svg}${dots}${cap.svg}`,
-      y + 340,
-    ),
-  );
+    dots += `<text x="360" y="${y + 50 + i * 28}" font-size="20" fill="${C.ink}">${n}</text>`;
+  });
+  const cap = text(40, y + 280, "Rounds 5 to 8: 30, 36, 42, then 48 stitches.", { size: 20, width: 400 });
+  write("bag-holder-step-04.svg", frame("Increase to 48", "Increase path from 24 stitches to 48 stitches for the wide mesh body.", `${h.svg}${dots}${cap.svg}`, y + 320));
 }
 
-function ovalOpening() {
-  const h = heading("4", "Front oval opening");
+function reinforce() {
+  // unused oval removed — keep file as bottom band reminder
+  const h = heading("5", "Solid band under mesh");
   let y = h.y + 10;
   const body = `
 ${h.svg}
-<rect x="90" y="${y}" width="300" height="160" rx="16" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
-<ellipse cx="240" cy="${y + 100}" rx="70" ry="28" fill="${C.paper}" stroke="${C.ink}" stroke-width="4"/>
-<line x1="170" y1="${y + 100}" x2="310" y2="${y + 100}" stroke="${C.terra}" stroke-width="2" stroke-dasharray="6 4"/>
-${text(40, y + 190, "Skip 12 stitches at the front and chain 12 across for 8 rounds.", { size: 20, width: 400 }).svg}
-${text(40, y + 230, "Opening about 8.5 cm wide and 5 cm tall at the sample gauge.", { size: 20, width: 400 }).svg}
+<rect x="100" y="${y}" width="280" height="50" rx="8" fill="${C.yellowDeep}" stroke="${C.ink}" stroke-width="2"/>
+<rect x="100" y="${y + 50}" width="280" height="90" rx="4" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
+${text(40, y + 170, "Two even single-crochet rounds at 48 stitches before the mesh.", { size: 20, width: 400 }).svg}
 `;
-  write(
-    "bag-holder-step-04.svg",
-    frame(
-      "Front oval opening",
-      "Lower front oval: skip twelve stitches and chain twelve across for eight rounds, about 8.5 by 5 centimeters at the sample gauge.",
-      body,
-      y + 280,
-    ),
-  );
-}
-
-function reinforceOval() {
-  const h = heading("5", "Reinforce the oval");
-  let y = h.y + 10;
-  const body = `
-${h.svg}
-<ellipse cx="240" cy="${y + 90}" rx="90" ry="40" fill="none" stroke="${C.yellowDeep}" stroke-width="14"/>
-<ellipse cx="240" cy="${y + 90}" rx="90" ry="40" fill="none" stroke="${C.ink}" stroke-width="2"/>
-${text(60, y + 170, "Work one round of single crochet evenly around the oval edge.", { size: 20, width: 360 }).svg}
-${text(60, y + 210, "About 40 stitches around keeps the rim from stretching.", { size: 20, width: 360 }).svg}
-`;
-  write(
-    "bag-holder-step-05.svg",
-    frame(
-      "Reinforce the oval",
-      "Single crochet reinforcement around the oval dispensing opening, about forty stitches.",
-      body,
-      y + 260,
-    ),
-  );
+  write("bag-holder-step-05.svg", frame("Solid band under mesh", "Two even single crochet rounds at forty-eight stitches before the mesh.", body, y + 220));
 }
 
 function meshBody() {
-  const h = heading("6", "Mesh body height");
+  const h = heading("6", "Mesh body");
   let y = h.y + 8;
   let rows = "";
-  for (let r = 0; r < 8; r++) {
+  for (let r = 0; r < 7; r++) {
     for (let c = 0; c < 10; c++) {
-      const x = 60 + c * 36;
-      const yy = y + r * 28;
-      rows += `<rect x="${x}" y="${yy}" width="20" height="22" fill="none" stroke="${C.ink}" stroke-width="2"/>`;
+      rows += `<rect x="${60 + c * 36}" y="${y + r * 28}" width="20" height="22" fill="none" stroke="${C.ink}" stroke-width="2"/>`;
     }
   }
-  const cap = text(40, y + 250, "Sixteen mesh rounds at 21 spaces. About 20 cm of open body.", { size: 20, width: 400 });
-  write(
-    "bag-holder-step-06.svg",
-    frame(
-      "Mesh body height",
-      "Sixteen square-mesh rounds with twenty-one spaces each for about twenty centimeters of body height.",
-      `${h.svg}${rows}${cap.svg}`,
-      y + 290,
-    ),
-  );
+  const cap = text(40, y + 220, "Fourteen mesh rounds at 24 spaces. About 17 cm of open body.", { size: 20, width: 400 });
+  write("bag-holder-step-06.svg", frame("Mesh body", "Fourteen mesh rounds with twenty-four spaces for the body height.", `${h.svg}${rows}${cap.svg}`, y + 270));
 }
 
 function topRim() {
-  const h = heading("7", "Solid top rim");
+  const h = heading("7", "Decrease and rim");
   let y = h.y + 10;
   const body = `
 ${h.svg}
-<rect x="80" y="${y + 40}" width="320" height="70" rx="8" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
-<rect x="80" y="${y}" width="320" height="48" rx="6" fill="${C.yellowDeep}" stroke="${C.ink}" stroke-width="2"/>
-${text(40, y + 140, "Five single-crochet rounds on all 42 stitches after the mesh.", { size: 20, width: 400 }).svg}
+<rect x="90" y="${y + 50}" width="300" height="70" rx="8" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
+<rect x="120" y="${y}" width="240" height="55" rx="6" fill="${C.yellowDeep}" stroke="${C.ink}" stroke-width="2"/>
+${text(40, y + 150, "Decrease 48 to 36, then three solid rim rounds.", { size: 20, width: 400 }).svg}
 `;
-  write(
-    "bag-holder-step-07.svg",
-    frame(
-      "Solid top rim",
-      "Five single crochet rounds on forty-two stitches form the firm top rim above the mesh.",
-      body,
-      y + 190,
-    ),
-  );
+  write("bag-holder-step-07.svg", frame("Decrease and rim", "Decrease to thirty-six stitches and work three solid rim rounds.", body, y + 200));
 }
 
-function straps() {
-  const h = heading("8", "Two integrated straps");
+function loop() {
+  const h = heading("8", "One hanging loop");
   let y = h.y + 10;
   const body = `
 ${h.svg}
-<rect x="100" y="${y + 80}" width="280" height="40" rx="6" fill="${C.yellowDeep}" stroke="${C.ink}" stroke-width="2"/>
-<path d="M140 ${y + 80} V${y + 10} H200 V${y + 80}" fill="${C.yellow}" stroke="${C.ink}" stroke-width="3"/>
-<path d="M280 ${y + 80} V${y + 10} H340 V${y + 80}" fill="${C.yellow}" stroke="${C.ink}" stroke-width="3"/>
-<path d="M200 ${y + 10} Q240 ${y - 20} 280 ${y + 10}" fill="none" stroke="${C.ink}" stroke-width="4"/>
-<circle cx="240" cy="${y - 8}" r="10" fill="#b08a4a" stroke="${C.ink}" stroke-width="1"/>
-${text(40, y + 150, "Each strap: 6 single crochet across for about 22 rows.", { size: 20, width: 400 }).svg}
-${text(40, y + 190, "Sew the strap tips together. Hang both over one cabinet knob.", { size: 20, width: 400 }).svg}
+<rect x="120" y="${y + 70}" width="240" height="36" rx="6" fill="${C.yellowDeep}" stroke="${C.ink}" stroke-width="2"/>
+<path d="M190 ${y + 70} V${y + 15} H290 V${y + 70}" fill="none" stroke="${C.ink}" stroke-width="6" stroke-linecap="round"/>
+<circle cx="240" cy="${y + 8}" r="10" fill="#c4a574" stroke="${C.ink}"/>
+${text(40, y + 140, "Five single crochet across for about 18 rows. Join opposite.", { size: 20, width: 400 }).svg}
+${text(40, y + 180, "One loop only. No second strap on this model.", { size: 20, width: 400 }).svg}
 `;
-  write(
-    "bag-holder-step-08.svg",
-    frame(
-      "Two integrated straps",
-      "Two six-stitch straps worked from opposite sides of the rim, tips sewn together to hang on one knob.",
-      body,
-      y + 240,
-    ),
-  );
+  write("bag-holder-step-08.svg", frame("One hanging loop", "One five-stitch hanging loop worked from the rim and joined opposite.", body, y + 230));
 }
 
 function lemon() {
@@ -305,20 +221,11 @@ function lemon() {
   const counts = [6, 12, 18, 18, 18, 12, 6];
   let rings = "";
   counts.forEach((n, i) => {
-    const r = 16 + i * 14;
-    rings += `<circle cx="180" cy="${y + 140}" r="${r}" fill="none" stroke="${C.lemon}" stroke-width="3"/>`;
+    rings += `<circle cx="180" cy="${y + 140}" r="${16 + i * 14}" fill="none" stroke="${C.lemon}" stroke-width="3"/>`;
     rings += `<text x="300" y="${y + 40 + i * 28}" font-size="20" fill="${C.ink}">R${i + 1}: ${n} sc</text>`;
   });
-  const cap = text(40, y + 280, "Stuff lightly before the last decrease rounds. Make three lemons.", { size: 20, width: 400 });
-  write(
-    "bag-holder-step-09.svg",
-    frame(
-      "Dimensional lemon",
-      "Amigurumi lemon: six to eighteen stitches, even rounds, then decrease and stuff. Make three.",
-      `${h.svg}${rings}${cap.svg}`,
-      y + 320,
-    ),
-  );
+  const cap = text(40, y + 280, "Stuff before the last decreases. Make exactly two lemons.", { size: 20, width: 400 });
+  write("bag-holder-step-09.svg", frame("Dimensional lemon", "Amigurumi lemon: increase to eighteen, stuff, decrease. Make two.", `${h.svg}${rings}${cap.svg}`, y + 320));
 }
 
 function leaf() {
@@ -327,19 +234,10 @@ function leaf() {
   const body = `
 ${h.svg}
 <path d="M120 ${y + 80} C160 ${y + 20} 220 ${y + 20} 260 ${y + 80} C220 ${y + 100} 160 ${y + 100} 120 ${y + 80} Z" fill="${C.leaf}" stroke="${C.ink}" stroke-width="2"/>
-<line x1="120" y1="${y + 80}" x2="260" y2="${y + 80}" stroke="${C.ink}" stroke-width="2"/>
 ${text(40, y + 140, "Chain 8. Slip stitch, single, half double, double, half double, single, slip stitch.", { size: 20, width: 400 }).svg}
-${text(40, y + 180, "Make five or six leaves. Sew to the lemon tops with green yarn.", { size: 20, width: 400 }).svg}
+${text(40, y + 180, "Make four leaves: two for each lemon.", { size: 20, width: 400 }).svg}
 `;
-  write(
-    "bag-holder-step-10.svg",
-    frame(
-      "Leaf",
-      "Leaf worked on a chain of eight with slip stitch, single, half double, and double crochet.",
-      body,
-      y + 230,
-    ),
-  );
+  write("bag-holder-step-10.svg", frame("Leaf", "Leaf on a chain of eight. Make four leaves.", body, y + 230));
 }
 
 function placement() {
@@ -347,22 +245,13 @@ function placement() {
   let y = h.y + 10;
   const body = `
 ${h.svg}
-<rect x="160" y="${y}" width="160" height="240" rx="18" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
-<ellipse cx="220" cy="${y + 70}" rx="16" ry="22" fill="${C.lemon}" stroke="${C.ink}" stroke-width="1.5"/>
-<ellipse cx="250" cy="${y + 140}" rx="14" ry="20" fill="${C.lemon}" stroke="${C.ink}" stroke-width="1.5"/>
-<ellipse cx="275" cy="${y + 155}" rx="14" ry="20" fill="${C.lemon}" stroke="${C.ink}" stroke-width="1.5"/>
-<ellipse cx="240" cy="${y + 200}" rx="36" ry="16" fill="${C.paper}" stroke="${C.ink}" stroke-width="2"/>
-${text(40, y + 270, "One lemon upper front. Pair lower on the right above the oval.", { size: 20, width: 400 }).svg}
+<path d="M200 ${y} C175 ${y + 50} 165 ${y + 120} 165 ${y + 170} C165 ${y + 220} 190 ${y + 250} 240 ${y + 255} C290 ${y + 250} 315 ${y + 220} 315 ${y + 170} C315 ${y + 120} 305 ${y + 50} 280 ${y} Z" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
+<ellipse cx="200" cy="${y + 175}" rx="16" ry="22" fill="${C.lemon}" stroke="${C.ink}" stroke-width="1.5"/>
+<ellipse cx="280" cy="${y + 175}" rx="16" ry="22" fill="${C.lemon}" stroke="${C.ink}" stroke-width="1.5"/>
+<ellipse cx="240" cy="${y + 250}" rx="24" ry="12" fill="${C.paper}" stroke="${C.ink}" stroke-width="2"/>
+${text(40, y + 290, "Two lemons only: lower front, left and right, above the exit.", { size: 20, width: 400 }).svg}
 `;
-  write(
-    "bag-holder-step-11.svg",
-    frame(
-      "Lemon placement",
-      "Front placement: one lemon high, a pair lower on the right, above the oval opening.",
-      body,
-      y + 310,
-    ),
-  );
+  write("bag-holder-step-11.svg", frame("Lemon placement", "Two lemons on the lower front, left and right, above the bottom exit.", body, y + 340));
 }
 
 function bagFlow() {
@@ -370,35 +259,26 @@ function bagFlow() {
   let y = h.y + 10;
   const body = `
 ${h.svg}
-<rect x="160" y="${y + 30}" width="160" height="200" rx="18" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
-<path d="M200 ${y + 20} L240 ${y} L280 ${y + 20}" fill="none" stroke="${C.terra}" stroke-width="3" marker-end="url(#ah)"/>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="${C.terra}"/></marker></defs>
-<ellipse cx="240" cy="${y + 180}" rx="40" ry="16" fill="${C.paper}" stroke="${C.ink}" stroke-width="2"/>
-<path d="M280 ${y + 180} L330 ${y + 200}" fill="none" stroke="${C.terra}" stroke-width="3"/>
-${text(40, y + 260, "Bags enter at the open top. Pull one bag through the front oval.", { size: 20, width: 400 }).svg}
+<path d="M200 ${y + 40} C175 ${y + 80} 165 ${y + 140} 165 ${y + 180} C165 ${y + 220} 200 ${y + 250} 240 ${y + 255} C280 ${y + 250} 315 ${y + 220} 315 ${y + 180} C315 ${y + 140} 305 ${y + 80} 280 ${y + 40} Z" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
+<path d="M220 ${y + 20} L240 ${y} L260 ${y + 20}" fill="none" stroke="${C.terra}" stroke-width="3"/>
+<ellipse cx="240" cy="${y + 250}" rx="24" ry="12" fill="${C.paper}" stroke="${C.ink}" stroke-width="2"/>
+<path d="M240 ${y + 255} L240 ${y + 300}" fill="none" stroke="${C.terra}" stroke-width="3"/>
+${text(40, y + 330, "Bags enter at the top. Pull one bag down through the bottom.", { size: 20, width: 400 }).svg}
 `;
-  write(
-    "bag-holder-step-12.svg",
-    frame(
-      "Load and dispense",
-      "Bags load through the top opening and leave through the lower front oval opening.",
-      body,
-      y + 310,
-    ),
-  );
+  write("bag-holder-step-12.svg", frame("Load and dispense", "Bags enter at the top and leave through the bottom opening.", body, y + 380));
 }
 
 function roundMap() {
   const h = heading(null, "Round map");
   let y = h.y + 6;
   const rows = [
-    ["1 to 7", "Solid increases to 42"],
-    ["8 to 11", "Solid wall, 42 sc"],
-    ["12 to 19", "Oval opening rounds"],
-    ["20 to 22", "Solid above opening"],
-    ["23 to 38", "Mesh body, 16 rounds"],
-    ["39 to 43", "Solid top rim"],
-    ["Straps", "6 sc by 22 rows each"],
+    ["1 to 4", "Bottom exit, 24 sc"],
+    ["5 to 8", "Increase to 48"],
+    ["9 to 10", "Solid band"],
+    ["11 to 24", "Mesh body"],
+    ["25 to 30", "Decrease and rim"],
+    ["Loop", "One 5-st strap"],
+    ["Appliques", "2 lemons, 4 leaves"],
   ];
   let table = "";
   rows.forEach((row, i) => {
@@ -407,15 +287,18 @@ function roundMap() {
     table += `<text x="52" y="${yy + 22}" font-size="20" fill="${C.ink}">${esc(row[0])}</text>`;
     table += `<text x="180" y="${yy + 22}" font-size="20" fill="${C.soft}">${esc(row[1])}</text>`;
   });
-  write(
-    "bag-holder-step-13.svg",
-    frame(
-      "Round map",
-      "Round map from bottom increases through oval, mesh, rim, and straps.",
-      `${h.svg}${table}`,
-      y + rows.length * 36 + 30,
-    ),
-  );
+  write("bag-holder-step-13.svg", frame("Round map", "Round map from bottom exit through mesh, rim, one loop, and two lemons.", `${h.svg}${table}`, y + rows.length * 36 + 30));
+}
+
+function finalCheck() {
+  const h = heading("14", "Final check");
+  let y = h.y + 10;
+  const body = `
+${h.svg}
+${text(40, y + 20, "Bottom exit reinforced. Mesh even. One loop. Two lemons.", { size: 20, width: 400 }).svg}
+${text(40, y + 60, "No front oval. No second strap. No third lemon.", { size: 20, width: 400 }).svg}
+`;
+  write("bag-holder-step-14.svg", frame("Final check", "Final check: bottom exit, mesh body, one loop, two lemons.", body, y + 120));
 }
 
 function install() {
@@ -424,20 +307,12 @@ function install() {
   const body = `
 ${h.svg}
 <rect x="80" y="${y}" width="320" height="40" fill="${C.deep}" stroke="${C.ink}"/>
-<circle cx="240" cy="${y + 50}" r="12" fill="#b08a4a"/>
-<path d="M200 ${y + 70} V${y + 110} H280 V${y + 70}" fill="${C.yellow}" stroke="${C.ink}" stroke-width="3"/>
-<rect x="160" y="${y + 110}" width="160" height="140" rx="16" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
-${text(40, y + 280, "Use a fixed cabinet knob. Keep plastic bags away from children and pets.", { size: 20, width: 400 }).svg}
+<circle cx="240" cy="${y + 55}" r="12" fill="#c4a574"/>
+<path d="M210 ${y + 70} V${y + 110} H270 V${y + 70}" fill="none" stroke="${C.ink}" stroke-width="5"/>
+<path d="M190 ${y + 110} C170 ${y + 150} 165 ${y + 200} 190 ${y + 240} C210 ${y + 260} 270 ${y + 260} 290 ${y + 240} C315 ${y + 200} 310 ${y + 150} 290 ${y + 110} Z" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
+${text(40, y + 290, "Use a fixed cabinet knob. Keep plastic bags away from children.", { size: 20, width: 400 }).svg}
 `;
-  write(
-    "bag-holder-install.svg",
-    frame(
-      "Safe hang",
-      "Hang the joined straps on a fixed cabinet knob with room to load at the top and pull at the oval.",
-      body,
-      y + 330,
-    ),
-  );
+  write("bag-holder-install.svg", frame("Safe hang", "Hang the single loop on a fixed knob with room to load and pull.", body, y + 340));
 }
 
 function tension() {
@@ -446,59 +321,26 @@ function tension() {
   const body = `
 ${h.svg}
 <rect x="100" y="${y}" width="280" height="120" rx="12" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
-<line x1="100" y1="${y + 140}" x2="380" y2="${y + 140}" stroke="${C.terra}" stroke-width="2"/>
-${text(140, y + 170, "About 15 cm flat", { size: 22, width: 220 }).svg}
-${text(40, y + 210, "Measure the same flat width after the solid wall and after the mesh.", { size: 20, width: 400 }).svg}
+${text(120, y + 160, "About 14 to 15 cm flat on the mesh", { size: 20, width: 280 }).svg}
 `;
-  write(
-    "bag-holder-tension.svg",
-    frame(
-      "Check flat width",
-      "Measure flat width near fifteen centimeters after the solid wall and again after the mesh.",
-      body,
-      y + 260,
-    ),
-  );
+  write("bag-holder-tension.svg", frame("Check flat width", "Check flat width of the mesh tube near fourteen to fifteen centimeters.", body, y + 210));
 }
 
 fullConstruction();
 gauge();
 meshChart();
-bottomIncreases();
-ovalOpening();
-reinforceOval();
+bottomRing();
+increases();
+reinforce();
 meshBody();
 topRim();
-straps();
+loop();
 lemon();
 leaf();
 placement();
 bagFlow();
 roundMap();
+finalCheck();
 install();
 tension();
-
-// Final assembly checklist diagram (replaces legacy 900-wide step-14).
-{
-  const h = heading("14", "Final assembly check");
-  let y = h.y + 10;
-  const body = `
-${h.svg}
-<rect x="160" y="${y}" width="160" height="220" rx="18" fill="${C.yellow}" stroke="${C.ink}" stroke-width="2"/>
-<path d="M200 ${y} V${y - 40} H280 V${y}" fill="none" stroke="${C.ink}" stroke-width="5"/>
-<ellipse cx="240" cy="${y + 180}" rx="36" ry="14" fill="${C.paper}" stroke="${C.ink}" stroke-width="2"/>
-<ellipse cx="220" cy="${y + 70}" rx="14" ry="18" fill="${C.lemon}" stroke="${C.ink}" stroke-width="1.5"/>
-${text(40, y + 250, "Bowl closed. Oval reinforced. Mesh even. Rim firm. Straps joined. Lemons sewn.", { size: 20, width: 400 }).svg}
-`;
-  write(
-    "bag-holder-step-14.svg",
-    frame(
-      "Final assembly check",
-      "Final check: closed bowl, reinforced oval, even mesh, firm rim, joined straps, and sewn lemons.",
-      body,
-      y + 300,
-    ),
-  );
-}
-
-console.log("bag-holder lemon diagrams written");
+console.log("single-model bag-holder diagrams written");

@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 410" role="img">
 <title>Safe hang</title>
-<desc>Hang the joined straps on a fixed cabinet knob with room to load at the top and pull at the oval.</desc>
-<rect width="480" height="400" fill="#fdfaf6"/>
+<desc>Hang the single loop on a fixed knob with room to load and pull.</desc>
+<rect width="480" height="410" fill="#fdfaf6"/>
 <style>text{font-family:Georgia,"Times New Roman",serif}</style>
 
 <text x="20" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Safe hang</text>
 <rect x="80" y="70" width="320" height="40" fill="#f6efe6" stroke="#2f2a26"/>
-<circle cx="240" cy="120" r="12" fill="#b08a4a"/>
-<path d="M200 140 V180 H280 V140" fill="#e8d59a" stroke="#2f2a26" stroke-width="3"/>
-<rect x="160" y="180" width="160" height="140" rx="16" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
-<text x="40" y="350" font-size="20" fill="#2f2a26" text-anchor="start">Use a fixed cabinet knob. Keep plastic</text><text x="40" y="375" font-size="20" fill="#2f2a26" text-anchor="start">bags away from children and pets.</text>
+<circle cx="240" cy="125" r="12" fill="#c4a574"/>
+<path d="M210 140 V180 H270 V140" fill="none" stroke="#2f2a26" stroke-width="5"/>
+<path d="M190 180 C170 220 165 270 190 310 C210 330 270 330 290 310 C315 270 310 220 290 180 Z" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
+<text x="40" y="360" font-size="20" fill="#2f2a26" text-anchor="start">Use a fixed cabinet knob. Keep plastic</text><text x="40" y="385" font-size="20" fill="#2f2a26" text-anchor="start">bags away from children.</text>
 
 </svg>

@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 260" role="img">
-<title>Solid top rim</title>
-<desc>Five single crochet rounds on forty-two stitches form the firm top rim above the mesh.</desc>
-<rect width="480" height="260" fill="#fdfaf6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img">
+<title>Decrease and rim</title>
+<desc>Decrease to thirty-six stitches and work three solid rim rounds.</desc>
+<rect width="480" height="270" fill="#fdfaf6"/>
 <style>text{font-family:Georgia,"Times New Roman",serif}</style>
 
-<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">7</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Solid top rim</text>
-<rect x="80" y="110" width="320" height="70" rx="8" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
-<rect x="80" y="70" width="320" height="48" rx="6" fill="#d4bc6a" stroke="#2f2a26" stroke-width="2"/>
-<text x="40" y="210" font-size="20" fill="#2f2a26" text-anchor="start">Five single-crochet rounds on all 42</text><text x="40" y="235" font-size="20" fill="#2f2a26" text-anchor="start">stitches after the mesh.</text>
+<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">7</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Decrease and rim</text>
+<rect x="90" y="120" width="300" height="70" rx="8" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
+<rect x="120" y="70" width="240" height="55" rx="6" fill="#d4bc6a" stroke="#2f2a26" stroke-width="2"/>
+<text x="40" y="220" font-size="20" fill="#2f2a26" text-anchor="start">Decrease 48 to 36, then three solid</text><text x="40" y="245" font-size="20" fill="#2f2a26" text-anchor="start">rim rounds.</text>
 
 </svg>

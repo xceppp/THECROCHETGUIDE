@@ -1,15 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 370" role="img">
-<title>Final assembly check</title>
-<desc>Final check: closed bowl, reinforced oval, even mesh, firm rim, joined straps, and sewn lemons.</desc>
-<rect width="480" height="370" fill="#fdfaf6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" role="img">
+<title>Final check</title>
+<desc>Final check: bottom exit, mesh body, one loop, two lemons.</desc>
+<rect width="480" height="190" fill="#fdfaf6"/>
 <style>text{font-family:Georgia,"Times New Roman",serif}</style>
 
-<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">14</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Final assembly check</text>
-<rect x="160" y="70" width="160" height="220" rx="18" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
-<path d="M200 70 V30 H280 V70" fill="none" stroke="#2f2a26" stroke-width="5"/>
-<ellipse cx="240" cy="250" rx="36" ry="14" fill="#fdfaf6" stroke="#2f2a26" stroke-width="2"/>
-<ellipse cx="220" cy="140" rx="14" ry="18" fill="#f0c83a" stroke="#2f2a26" stroke-width="1.5"/>
-<text x="40" y="320" font-size="20" fill="#2f2a26" text-anchor="start">Bowl closed. Oval reinforced. Mesh</text><text x="40" y="345" font-size="20" fill="#2f2a26" text-anchor="start">even. Rim firm. Straps joined. Lemons</text><text x="40" y="370" font-size="20" fill="#2f2a26" text-anchor="start">sewn.</text>
+<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">14</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Final check</text>
+<text x="40" y="90" font-size="20" fill="#2f2a26" text-anchor="start">Bottom exit reinforced. Mesh even. One</text><text x="40" y="115" font-size="20" fill="#2f2a26" text-anchor="start">loop. Two lemons.</text>
+<text x="40" y="130" font-size="20" fill="#2f2a26" text-anchor="start">No front oval. No second strap. No</text><text x="40" y="155" font-size="20" fill="#2f2a26" text-anchor="start">third lemon.</text>
 
 </svg>

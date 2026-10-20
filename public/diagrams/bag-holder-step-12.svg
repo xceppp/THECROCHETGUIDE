@@ -1,16 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 450" role="img">
 <title>Load and dispense</title>
-<desc>Bags load through the top opening and leave through the lower front oval opening.</desc>
-<rect width="480" height="380" fill="#fdfaf6"/>
+<desc>Bags enter at the top and leave through the bottom opening.</desc>
+<rect width="480" height="450" fill="#fdfaf6"/>
 <style>text{font-family:Georgia,"Times New Roman",serif}</style>
 
 <circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">12</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Load and dispense</text>
-<rect x="160" y="100" width="160" height="200" rx="18" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
-<path d="M200 90 L240 70 L280 90" fill="none" stroke="#b0604a" stroke-width="3" marker-end="url(#ah)"/>
-<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
-<ellipse cx="240" cy="250" rx="40" ry="16" fill="#fdfaf6" stroke="#2f2a26" stroke-width="2"/>
-<path d="M280 250 L330 270" fill="none" stroke="#b0604a" stroke-width="3"/>
-<text x="40" y="330" font-size="20" fill="#2f2a26" text-anchor="start">Bags enter at the open top. Pull one</text><text x="40" y="355" font-size="20" fill="#2f2a26" text-anchor="start">bag through the front oval.</text>
+<path d="M200 110 C175 150 165 210 165 250 C165 290 200 320 240 325 C280 320 315 290 315 250 C315 210 305 150 280 110 Z" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
+<path d="M220 90 L240 70 L260 90" fill="none" stroke="#b0604a" stroke-width="3"/>
+<ellipse cx="240" cy="320" rx="24" ry="12" fill="#fdfaf6" stroke="#2f2a26" stroke-width="2"/>
+<path d="M240 325 L240 370" fill="none" stroke="#b0604a" stroke-width="3"/>
+<text x="40" y="400" font-size="20" fill="#2f2a26" text-anchor="start">Bags enter at the top. Pull one bag</text><text x="40" y="425" font-size="20" fill="#2f2a26" text-anchor="start">down through the bottom.</text>
 
 </svg>

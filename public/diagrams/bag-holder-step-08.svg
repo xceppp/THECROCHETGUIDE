@@ -1,17 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 310" role="img">
-<title>Two integrated straps</title>
-<desc>Two six-stitch straps worked from opposite sides of the rim, tips sewn together to hang on one knob.</desc>
-<rect width="480" height="310" fill="#fdfaf6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img">
+<title>One hanging loop</title>
+<desc>One five-stitch hanging loop worked from the rim and joined opposite.</desc>
+<rect width="480" height="300" fill="#fdfaf6"/>
 <style>text{font-family:Georgia,"Times New Roman",serif}</style>
 
-<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">8</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Two integrated straps</text>
-<rect x="100" y="150" width="280" height="40" rx="6" fill="#d4bc6a" stroke="#2f2a26" stroke-width="2"/>
-<path d="M140 150 V80 H200 V150" fill="#e8d59a" stroke="#2f2a26" stroke-width="3"/>
-<path d="M280 150 V80 H340 V150" fill="#e8d59a" stroke="#2f2a26" stroke-width="3"/>
-<path d="M200 80 Q240 50 280 80" fill="none" stroke="#2f2a26" stroke-width="4"/>
-<circle cx="240" cy="62" r="10" fill="#b08a4a" stroke="#2f2a26" stroke-width="1"/>
-<text x="40" y="220" font-size="20" fill="#2f2a26" text-anchor="start">Each strap: 6 single crochet across</text><text x="40" y="245" font-size="20" fill="#2f2a26" text-anchor="start">for about 22 rows.</text>
-<text x="40" y="260" font-size="20" fill="#2f2a26" text-anchor="start">Sew the strap tips together. Hang both</text><text x="40" y="285" font-size="20" fill="#2f2a26" text-anchor="start">over one cabinet knob.</text>
+<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">8</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">One hanging loop</text>
+<rect x="120" y="140" width="240" height="36" rx="6" fill="#d4bc6a" stroke="#2f2a26" stroke-width="2"/>
+<path d="M190 140 V85 H290 V140" fill="none" stroke="#2f2a26" stroke-width="6" stroke-linecap="round"/>
+<circle cx="240" cy="78" r="10" fill="#c4a574" stroke="#2f2a26"/>
+<text x="40" y="210" font-size="20" fill="#2f2a26" text-anchor="start">Five single crochet across for about</text><text x="40" y="235" font-size="20" fill="#2f2a26" text-anchor="start">18 rows. Join opposite.</text>
+<text x="40" y="250" font-size="20" fill="#2f2a26" text-anchor="start">One loop only. No second strap on this</text><text x="40" y="275" font-size="20" fill="#2f2a26" text-anchor="start">model.</text>
 
 </svg>

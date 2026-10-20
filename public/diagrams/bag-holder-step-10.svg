@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img">
 <title>Leaf</title>
-<desc>Leaf worked on a chain of eight with slip stitch, single, half double, and double crochet.</desc>
+<desc>Leaf on a chain of eight. Make four leaves.</desc>
 <rect width="480" height="300" fill="#fdfaf6"/>
 <style>text{font-family:Georgia,"Times New Roman",serif}</style>
 
 <circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">10</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Leaf</text>
-<path d="M120 150 C160 90 220 90 260 150 C220 170 160 170 120 150 Z" fill="#7d8b72" stroke="#2f2a26" stroke-width="2"/>
-<line x1="120" y1="150" x2="260" y2="150" stroke="#2f2a26" stroke-width="2"/>
+<path d="M120 150 C160 90 220 90 260 150 C220 170 160 170 120 150 Z" fill="#3d5c3a" stroke="#2f2a26" stroke-width="2"/>
 <text x="40" y="210" font-size="20" fill="#2f2a26" text-anchor="start">Chain 8. Slip stitch, single, half</text><text x="40" y="235" font-size="20" fill="#2f2a26" text-anchor="start">double, double, half double, single,</text><text x="40" y="260" font-size="20" fill="#2f2a26" text-anchor="start">slip stitch.</text>
-<text x="40" y="250" font-size="20" fill="#2f2a26" text-anchor="start">Make five or six leaves. Sew to the</text><text x="40" y="275" font-size="20" fill="#2f2a26" text-anchor="start">lemon tops with green yarn.</text>
+<text x="40" y="250" font-size="20" fill="#2f2a26" text-anchor="start">Make four leaves: two for each lemon.</text>
 
 </svg>
