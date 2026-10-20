@@ -12,7 +12,6 @@ import {
 import { getThemeClass, getThemeId } from "../lib/seasonalTheme";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-import CampaignChrome from "../components/offers/CampaignChrome.astro";
 import CookieConsent from "../components/CookieConsent.astro";
 import {
   DEFAULT_LOCALE,
@@ -47,11 +46,6 @@ interface Props {
    * Default true.
    */
   hreflang?: boolean;
-  /**
-   * "campaign" swaps the full masthead and footer for a short set of trust
-   * links. Used only by promotional landing pages.
-   */
-  chrome?: "site" | "campaign";
 }
 
 const {
@@ -66,7 +60,6 @@ const {
   image,
   locale: localeProp,
   hreflang = true,
-  chrome = "site",
 } = Astro.props;
 
 const locale = localeProp ?? localeFromPath(Astro.url.pathname);
@@ -415,23 +408,11 @@ const themeColor =
     >
       Skip to content
     </a>
-    {
-      chrome === "campaign" ? (
-        <CampaignChrome part="header" />
-      ) : (
-        <Header halloween={halloween} locale={locale} />
-      )
-    }
+    <Header halloween={halloween} locale={locale} />
     <main id="main" class="flex-1">
       <slot />
     </main>
-    {
-      chrome === "campaign" ? (
-        <CampaignChrome part="footer" />
-      ) : (
-        <Footer halloween={halloween} locale={locale} />
-      )
-    }
+    <Footer halloween={halloween} locale={locale} />
     <CookieConsent />
   </body>
 </html>
