@@ -6,6 +6,8 @@ category: patterns
 level: beginner
 printable: true
 howTo: false
+featured: true
+pinned: true
 draft: false
 tags: ["crochet plastic bag holder", "kitchen crochet", "grocery bag dispenser", "hanging crochet organizer"]
 quickAnswer: "Work bottom-up from a 24-stitch single-crochet ring, increase to 48, then crochet a cream-and-sage half-double-crochet tube. Bags load at the top and pull from the narrower bottom. The sizes below come from the stitch gauge, so measure your own swatch and your usual bags before you call it finished."
@@ -86,7 +88,9 @@ If your swatch shows 17 stitches in 10 cm, forty-eight stitches give about 28 cm
 
 ![A cream half-double-crochet swatch with a ruler and sage yarn nearby](../../assets/articles/how-to-crochet-a-plastic-bag-holder-2.jpg "Illustration. Measure an interior 10 cm square on your own swatch.")
 
+<figure class="diagram">
 <img src="/diagrams/bag-holder-step-01.svg" alt="Gauge reminder: fifteen half double crochet stitches and sixteen rounds for about 10 by 10 centimeters." width="900" height="550" loading="lazy" decoding="async" />
+</figure>
 
 ## Abbreviations (U.S.)
 

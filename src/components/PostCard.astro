@@ -44,6 +44,7 @@ const searchText = [
   ]}
   data-slug={post.id}
   data-published={post.data.pubDate.getTime()}
+  data-pinned={post.data.pinned ? "true" : undefined}
   data-search={searchText}
 >
   <a

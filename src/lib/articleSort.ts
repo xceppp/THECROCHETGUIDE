@@ -5,6 +5,8 @@ export type ArticleSortMode = "newest" | "oldest" | "read";
 export type SortableArticle = {
   slug: string;
   published: number;
+  /** Homepage / listing pin; newest mode keeps a pinned article first. */
+  pinned?: boolean;
 };
 
 export function parseArticleSort(value: string | null | undefined): ArticleSortMode {
@@ -34,6 +36,8 @@ export function sortArticles<T extends SortableArticle>(
       const byReads = (reads[b.slug] ?? 0) - (reads[a.slug] ?? 0);
       if (byReads !== 0) return byReads;
     }
+    const pin = Number(Boolean(b.pinned)) - Number(Boolean(a.pinned));
+    if (pin !== 0) return pin;
     return b.published - a.published || a.slug.localeCompare(b.slug);
   });
   return copy;

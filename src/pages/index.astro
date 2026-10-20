@@ -19,12 +19,18 @@ const withThumb = (slug: string) => {
   return post && getPostThumbnail(post.id) ? post : undefined;
 };
 
+/** One live article can sit above the curated grids. */
+const pinned =
+  posts.find((post) => post.data.pinned && getPostThumbnail(post.id)) ?? null;
+const pinnedId = pinned?.id;
+
 const stages = await getPathStages();
 const totalSteps = stages.reduce((sum, stage) => sum + stage.steps.length, 0);
 
 /**
  * Fixed homepage cards. These are the projects that were on the home page
  * before the theme change. Do not swap them for the date or for newer posts.
+ * The pinned lead above this grid is separate.
  */
 const featured = [
   "striped-crochet-phone-crossbody-bag",
@@ -37,7 +43,8 @@ const featured = [
   "witch-hat-crochet-wallet",
 ]
   .map(withThumb)
-  .filter((post) => post != null);
+  .filter((post) => post != null)
+  .filter((post) => post.id !== pinnedId);
 
 const latest = [
   "how-to-crochet-a-lipstick-holder",
@@ -48,7 +55,8 @@ const latest = [
   "crochet-christmas-gift-ideas",
 ]
   .map(withThumb)
-  .filter((post) => post != null);
+  .filter((post) => post != null)
+  .filter((post) => post.id !== pinnedId);
 
 /** Interactive helpers plus the printable reference charts, in one place. */
 const tools = [
@@ -111,6 +119,21 @@ const tools = [
   </section>
 
   <ResumeCard />
+
+  {
+    pinned && (
+      <section class="border-b border-rule">
+        <div class="mx-auto max-w-5xl px-6 py-12 sm:px-8 sm:py-16">
+          <h2 class="text-xs font-semibold tracking-wider text-ink-faint uppercase">
+            Pinned
+          </h2>
+          <div class="mt-5">
+            <PostCard post={pinned} lead eager />
+          </div>
+        </div>
+      </section>
+    )
+  }
 
   {/* Featured projects */}
   {

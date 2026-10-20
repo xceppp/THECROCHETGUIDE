@@ -9,6 +9,7 @@ import { getArticleReads } from "./articleReads";
 type Card = {
   slug: string;
   published: number;
+  pinned?: boolean;
   search: string;
   element: HTMLElement;
 };
@@ -23,6 +24,7 @@ function cardsIn(list: HTMLElement): Card[] {
   return [...list.querySelectorAll<HTMLElement>("[data-slug]")].map((element) => ({
     slug: element.dataset.slug ?? "",
     published: Number(element.dataset.published ?? 0),
+    pinned: element.dataset.pinned === "true",
     search: element.dataset.search ?? "",
     element,
   }));

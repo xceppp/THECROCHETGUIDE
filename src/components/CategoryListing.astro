@@ -15,7 +15,11 @@ const meta = CATEGORIES[category];
 
 const posts = (
   await getCollection("posts", ({ data }) => !data.draft && data.category === category)
-).sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
+).sort((a, b) => {
+  const pin = Number(b.data.pinned) - Number(a.data.pinned);
+  if (pin !== 0) return pin;
+  return b.data.pubDate.getTime() - a.data.pubDate.getTime();
+});
 ---
 
 <BaseLayout title={meta.label} description={meta.blurb}>

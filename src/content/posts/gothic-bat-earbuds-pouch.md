@@ -8,7 +8,7 @@ level: beginner
 howTo: true
 printable: true
 featured: false
-pinned: true
+pinned: false
 draft: false
 tags:
   [
