@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" role="img">
-<title>Solid band under mesh</title>
-<desc>Two even single crochet rounds at forty-eight stitches before the mesh.</desc>
+<title>Reinforce oval</title>
+<desc>Single crochet reinforcement around the front oval opening.</desc>
 <rect width="480" height="290" fill="#fdfaf6"/>
 <style>text{font-family:Georgia,"Times New Roman",serif}</style>
 
-<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">5</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Solid band under mesh</text>
-<rect x="100" y="70" width="280" height="50" rx="8" fill="#d4bc6a" stroke="#2f2a26" stroke-width="2"/>
-<rect x="100" y="120" width="280" height="90" rx="4" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
-<text x="40" y="240" font-size="20" fill="#2f2a26" text-anchor="start">Two even single-crochet rounds at 48</text><text x="40" y="265" font-size="20" fill="#2f2a26" text-anchor="start">stitches before the mesh.</text>
+<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">5</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Reinforce oval</text>
+<ellipse cx="240" cy="160" rx="90" ry="40" fill="none" stroke="#E6D097" stroke-width="14"/>
+<ellipse cx="240" cy="160" rx="90" ry="40" fill="none" stroke="#2f2a26" stroke-width="2"/>
+<text x="40" y="240" font-size="20" fill="#2f2a26" text-anchor="start">One round of single crochet around the</text><text x="40" y="265" font-size="20" fill="#2f2a26" text-anchor="start">oval edge.</text>
 
 </svg>

@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 370" role="img">
-<title>Bottom exit ring</title>
-<desc>Twenty-four stitch bottom exit ring with a solid single-crochet band.</desc>
-<rect width="480" height="370" fill="#fdfaf6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" role="img">
+<title>Solid bottom band</title>
+<desc>Solid single crochet band that will hold the front oval opening.</desc>
+<rect width="480" height="290" fill="#fdfaf6"/>
 <style>text{font-family:Georgia,"Times New Roman",serif}</style>
 
-<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">3</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Bottom exit ring</text>
-<circle cx="240" cy="180" r="70" fill="none" stroke="#d4bc6a" stroke-width="18"/>
-<circle cx="240" cy="180" r="70" fill="none" stroke="#2f2a26" stroke-width="2"/>
-<text x="40" y="280" font-size="20" fill="#2f2a26" text-anchor="start">Chain 24 and join. Work four solid</text><text x="40" y="305" font-size="20" fill="#2f2a26" text-anchor="start">single-crochet rounds.</text>
-<text x="40" y="320" font-size="20" fill="#2f2a26" text-anchor="start">This is the only exit. Bags pull down</text><text x="40" y="345" font-size="20" fill="#2f2a26" text-anchor="start">through this opening.</text>
+<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">3</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Solid bottom band</text>
+<rect x="120" y="70" width="240" height="100" rx="12" fill="#E8D49A" stroke="#2f2a26" stroke-width="2"/>
+<text x="40" y="200" font-size="20" fill="#2f2a26" text-anchor="start">Start with a 48-stitch solid</text><text x="40" y="225" font-size="20" fill="#2f2a26" text-anchor="start">single-crochet band (bottom of the</text><text x="40" y="250" font-size="20" fill="#2f2a26" text-anchor="start">tube).</text>
+<text x="40" y="240" font-size="20" fill="#2f2a26" text-anchor="start">The oval opening is cut into this</text><text x="40" y="265" font-size="20" fill="#2f2a26" text-anchor="start">lower solid zone later.</text>
 
 </svg>

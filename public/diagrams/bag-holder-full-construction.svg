@@ -1,19 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 468" role="img">
-<title>This model</title>
-<desc>Pale yellow mesh bag holder with one hanging loop, two lemon appliques, and a bottom pull opening.</desc>
-<rect width="480" height="468" fill="#fdfaf6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 460" role="img">
+<title>Locked product outline</title>
+<desc>Canonical pale yellow mesh bag holder with dual straps, front oval opening, and three lemon appliques.</desc>
+<rect width="480" height="460" fill="#fdfaf6"/>
 <style>text{font-family:Georgia,"Times New Roman",serif}</style>
 
-<text x="20" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">This model</text>
-<path d="M210 68 C180 108 160 168 160 228 C160 298 190 338 240 348 C290 338 320 298 320 228 C320 168 300 108 270 68 Z" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
-<path d="M220 68 V18 H260 V68" fill="none" stroke="#2f2a26" stroke-width="6" stroke-linecap="round"/>
-<ellipse cx="240" cy="343" rx="28" ry="14" fill="#fdfaf6" stroke="#2f2a26" stroke-width="3"/>
-<ellipse cx="200" cy="248" rx="16" ry="22" fill="#f0c83a" stroke="#2f2a26" stroke-width="1.5"/>
-<ellipse cx="280" cy="248" rx="16" ry="22" fill="#f0c83a" stroke="#2f2a26" stroke-width="1.5"/>
-<path d="M200 228 q-10 -12 -2 -20" fill="none" stroke="#3d5c3a" stroke-width="3"/>
-<path d="M280 228 q10 -12 2 -20" fill="none" stroke="#3d5c3a" stroke-width="3"/>
-<text x="40" y="378" font-size="20" fill="#2f2a26" text-anchor="start">One loop. Two lemons. Bags pull from</text><text x="40" y="403" font-size="20" fill="#2f2a26" text-anchor="start">the bottom opening.</text>
-<text x="40" y="418" font-size="20" fill="#2f2a26" text-anchor="start">Body about 25 to 30 cm tall at the</text><text x="40" y="443" font-size="20" fill="#2f2a26" text-anchor="start">sample gauge.</text>
+<text x="20" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Locked product outline</text>
+<rect x="170" y="80" width="140" height="260" rx="18" fill="#E8D49A" stroke="#2f2a26" stroke-width="2"/>
+<rect x="170" y="80" width="140" height="28" fill="#E6D097" stroke="#2f2a26" stroke-width="2"/>
+<rect x="170" y="300" width="140" height="40" fill="#E6D097" stroke="#2f2a26" stroke-width="2"/>
+<path d="M200 80 V25 H280 V80" fill="none" stroke="#E6D097" stroke-width="7" stroke-linecap="round"/>
+<circle cx="240" cy="32" r="10" fill="#B8996B" stroke="#2f2a26"/>
+<ellipse cx="240" cy="315" rx="40" ry="16" fill="#fdfaf6" stroke="#2f2a26" stroke-width="3"/>
+<ellipse cx="210" cy="170" rx="12.6" ry="18" fill="#D8BA59" stroke="#2f2a26" stroke-width="1.5"/>
+<path d="M210 153.8 q-9 -10.8 -1.8 -16.2" fill="none" stroke="#78894B" stroke-width="3"/>
+<path d="M210 153.8 q9 -10.8 1.8 -16.2" fill="none" stroke="#586B36" stroke-width="3"/>
+<ellipse cx="255" cy="225" rx="11.9" ry="17" fill="#D8BA59" stroke="#2f2a26" stroke-width="1.5"/>
+<path d="M255 209.7 q-8.5 -10.2 -1.7 -15.299999999999999" fill="none" stroke="#78894B" stroke-width="3"/>
+<path d="M255 209.7 q8.5 -10.2 1.7 -15.299999999999999" fill="none" stroke="#586B36" stroke-width="3"/>
+<ellipse cx="280" cy="240" rx="11.9" ry="17" fill="#D8BA59" stroke="#2f2a26" stroke-width="1.5"/>
+<path d="M280 224.7 q-8.5 -10.2 -1.7 -15.299999999999999" fill="none" stroke="#78894B" stroke-width="3"/>
+<path d="M280 224.7 q8.5 -10.2 1.7 -15.299999999999999" fill="none" stroke="#586B36" stroke-width="3"/>
+<text x="40" y="370" font-size="20" fill="#2f2a26" text-anchor="start">Dual straps. Front oval. Three lemons.</text><text x="40" y="395" font-size="20" fill="#2f2a26" text-anchor="start">Pale yellow mesh.</text>
+<text x="40" y="410" font-size="20" fill="#2f2a26" text-anchor="start">Body about 32 to 36 cm tall at the</text><text x="40" y="435" font-size="20" fill="#2f2a26" text-anchor="start">sample gauge.</text>
 
 </svg>

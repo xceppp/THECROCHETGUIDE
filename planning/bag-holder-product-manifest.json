@@ -1,0 +1,55 @@
+{
+  "id": "pale-yellow-lemon-mesh-bag-holder",
+  "articleSlug": "how-to-crochet-a-plastic-bag-holder",
+  "status": "pending-visual-approval",
+  "canonicalReference": {
+    "file": "src/assets/articles/bag-holder-canonical-master.png",
+    "heroJpeg": "src/assets/articles/how-to-crochet-a-plastic-bag-holder-result.jpg",
+    "thumbJpeg": "src/assets/articles/how-to-crochet-a-plastic-bag-holder-thumb.jpg",
+    "notes": "Generated finished product (Cursor image tool, not user screenshot, not Higgsfield). Design locked to dual straps, front oval, three lemons, pale yellow mesh."
+  },
+  "lockedDesign": {
+    "bodyColor": "#E8D49A",
+    "strapColor": "#E6D097",
+    "lemonColor": "#D8BA59",
+    "lemonHighlight": "#F0D67B",
+    "leafColor": "#78894B",
+    "leafShadow": "#586B36",
+    "kitchenBackground": "#E9D9C7",
+    "woodenKnob": "#B8996B",
+    "shape": "elongated cylindrical open-square mesh with solid top and bottom bands",
+    "hangingSystem": "two integrated pale-yellow straps meeting over one cabinet knob",
+    "dispensingOpening": "one reinforced horizontal oval near the lower front",
+    "decorations": "three-dimensional lemon appliqués with sage-olive leaves (one upper lemon, paired lower lemons)",
+    "yarnLook": "realistic cotton yarn, visible stitch texture",
+    "forbidden": [
+      "bottom-only pull hole as the primary exit",
+      "single hanging loop without twin straps",
+      "cream-and-sage striped body",
+      "alternate mesh or strap systems",
+      "Higgsfield-generated product variants"
+    ]
+  },
+  "constructionSpec": {
+    "terms": "US",
+    "hookStartMm": 5.0,
+    "gaugeSolid": "14 sc and 16 sc rows = 10 cm x 10 cm",
+    "circumferenceStitches": 48,
+    "flatWidthCmApprox": 15,
+    "bodyHeightCmApprox": "32-36 excluding straps",
+    "oval": "12 stitches wide by 8 rounds tall, sc reinforcement ~40 stitches",
+    "straps": "two straps, each 6 sc wide by ~20 rows, tips joined",
+    "lemons": 3,
+    "leaves": "5 or 6 (two per cluster / lemon tops)",
+    "assumptions": [
+      "Exact unseen join method for straps is sewn tip join over the knob.",
+      "Oval is formed by chaining across skipped front stitches for eight rounds.",
+      "Sizes are from stated gauge, not a yarn-tested sample on this site."
+    ]
+  },
+  "imagePolicy": {
+    "finishedViews": "reuse canonical photograph with crop/framing only",
+    "constructionStages": "prefer SVG diagrams derived from stitch counts; avoid inventing alternate products",
+    "forbiddenTools": ["higgsfield", "higgsfield MCP", "soul_2 via higgsfield"]
+  }
+}

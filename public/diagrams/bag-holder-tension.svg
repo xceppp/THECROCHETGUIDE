@@ -1,12 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" role="img">
-<title>Check flat width</title>
-<desc>Check flat width of the mesh tube near fourteen to fifteen centimeters.</desc>
-<rect width="480" height="280" fill="#fdfaf6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img">
+<title>Flat width check</title>
+<desc>Measure flat width near fifteen centimeters after the solid wall and after the mesh.</desc>
+<rect width="480" height="270" fill="#fdfaf6"/>
 <style>text{font-family:Georgia,"Times New Roman",serif}</style>
-
-<text x="20" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Check flat width</text>
-<rect x="100" y="70" width="280" height="120" rx="12" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
-<text x="120" y="230" font-size="20" fill="#2f2a26" text-anchor="start">About 14 to 15 cm flat on</text><text x="120" y="255" font-size="20" fill="#2f2a26" text-anchor="start">the mesh</text>
-
+<text x="20" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Flat width check</text><rect x="100" y="70" width="280" height="110" rx="12" fill="#E8D49A" stroke="#2f2a26" stroke-width="2"/><text x="120" y="220" font-size="20" fill="#2f2a26" text-anchor="start">About 15 cm flat at 48</text><text x="120" y="245" font-size="20" fill="#2f2a26" text-anchor="start">stitches</text>
 </svg>

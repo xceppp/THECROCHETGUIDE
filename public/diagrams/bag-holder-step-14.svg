@@ -1,12 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 190" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 200" role="img">
 <title>Final check</title>
-<desc>Final check: bottom exit, mesh body, one loop, two lemons.</desc>
-<rect width="480" height="190" fill="#fdfaf6"/>
+<desc>Confirm dual straps, front oval, three lemons, and pale yellow mesh match the master photo.</desc>
+<rect width="480" height="200" fill="#fdfaf6"/>
 <style>text{font-family:Georgia,"Times New Roman",serif}</style>
-
-<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">14</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Final check</text>
-<text x="40" y="90" font-size="20" fill="#2f2a26" text-anchor="start">Bottom exit reinforced. Mesh even. One</text><text x="40" y="115" font-size="20" fill="#2f2a26" text-anchor="start">loop. Two lemons.</text>
-<text x="40" y="130" font-size="20" fill="#2f2a26" text-anchor="start">No front oval. No second strap. No</text><text x="40" y="155" font-size="20" fill="#2f2a26" text-anchor="start">third lemon.</text>
-
+<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">14</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Final check</text><text x="40" y="80" font-size="20" fill="#2f2a26" text-anchor="start">Dual straps. Front oval. Three lemons.</text><text x="40" y="105" font-size="20" fill="#2f2a26" text-anchor="start">Same mesh as the master photo.</text><text x="40" y="130" font-size="20" fill="#2f2a26" text-anchor="start">Reject any image that shows a</text><text x="40" y="155" font-size="20" fill="#2f2a26" text-anchor="start">different dispenser.</text>
 </svg>
