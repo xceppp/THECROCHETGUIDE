@@ -1,0 +1,53 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { SITE } from "../../config";
+import {
+  DEFAULT_LOCALE,
+  isLocale,
+  LOCALES,
+  t,
+  type Locale,
+} from "../../i18n";
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l !== DEFAULT_LOCALE).map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang as string;
+if (!isLocale(langParam) || langParam === DEFAULT_LOCALE) {
+  return Astro.redirect("/privacy-policy/");
+}
+const locale = langParam as Locale;
+---
+
+<BaseLayout
+  title={t(locale, "footer.privacy")}
+  description={t(locale, "footer.privacy")}
+  locale={locale}
+>
+  <div class="mx-auto max-w-3xl px-6 sm:px-8 py-10 sm:py-14">
+    <h1 class="font-serif text-3xl tracking-tight sm:text-4xl">
+      {t(locale, "footer.privacy")}
+    </h1>
+    <p class="mt-4 text-lg leading-relaxed text-ink-soft">
+      {SITE.name} publishes regional privacy notices in English. Choose the page
+      that matches where you are.
+    </p>
+    <div class="mt-8 grid gap-4 sm:grid-cols-2">
+      <a
+        href="/privacy-eu/"
+        class="rounded-lg border border-rule bg-paper-deep px-5 py-5 no-underline transition-colors hover:border-terracotta"
+      >
+        <span class="block font-serif text-xl text-ink">EU / UK / EEA</span>
+      </a>
+      <a
+        href="/privacy-us/"
+        class="rounded-lg border border-rule bg-paper-deep px-5 py-5 no-underline transition-colors hover:border-terracotta"
+      >
+        <span class="block font-serif text-xl text-ink">United States</span>
+      </a>
+    </div>
+  </div>
+</BaseLayout>

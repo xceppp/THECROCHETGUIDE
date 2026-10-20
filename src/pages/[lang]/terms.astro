@@ -1,0 +1,46 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { SITE } from "../../config";
+import {
+  DEFAULT_LOCALE,
+  isLocale,
+  LOCALES,
+  localizePath,
+  t,
+  type Locale,
+} from "../../i18n";
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l !== DEFAULT_LOCALE).map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang as string;
+if (!isLocale(langParam) || langParam === DEFAULT_LOCALE) {
+  return Astro.redirect("/terms/");
+}
+const locale = langParam as Locale;
+---
+
+<BaseLayout
+  title={t(locale, "footer.terms")}
+  description={t(locale, "footer.terms")}
+  locale={locale}
+>
+  <div class="mx-auto max-w-3xl px-6 sm:px-8 py-10 sm:py-14">
+    <h1 class="font-serif text-3xl tracking-tight sm:text-4xl">
+      {t(locale, "footer.terms")}
+    </h1>
+    <div class="prose mt-8">
+      <p>
+        By using {SITE.name} you agree to the site terms. The full English text
+        is at <a href="/terms/">/terms/</a>. Patterns remain their authors'
+        work. See also
+        <a href={localizePath("/disclosures/", locale)}>
+          {t(locale, "footer.disclosures")}
+        </a>.
+      </p>
+    </div>
+  </div>
+</BaseLayout>

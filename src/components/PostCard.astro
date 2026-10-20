@@ -3,30 +3,53 @@ import { Image } from "astro:assets";
 import { CATEGORIES } from "../config";
 import { getPostThumbnail } from "../lib/postThumbnails";
 import type { CollectionEntry } from "astro:content";
+import {
+  DEFAULT_LOCALE,
+  localizePath,
+  type Locale,
+} from "../i18n";
+import { postSlug } from "../lib/i18nContent";
 
 interface Props {
-  post: CollectionEntry<"posts">;
+  post: CollectionEntry<"posts"> | CollectionEntry<"postsI18n">;
   /** Larger treatment for the lead item on the home page. */
   lead?: boolean;
   /** Small image-and-title card for the mobile homepage grid. */
   compact?: boolean;
   /** Load this card's image immediately. */
   eager?: boolean;
+  /** Locale for links and category labels. Defaults to English. */
+  locale?: Locale;
 }
 
-const { post, lead = false, compact = false, eager = false } = Astro.props;
+const {
+  post,
+  lead = false,
+  compact = false,
+  eager = false,
+  locale = DEFAULT_LOCALE,
+} = Astro.props;
+const slug = postSlug(post, locale);
+const isTranslated =
+  locale === DEFAULT_LOCALE || post.id.startsWith(`${locale}/`);
 const category = CATEGORIES[post.data.category];
-const date = post.data.pubDate.toLocaleDateString("en-US", {
-  month: "long",
-  day: "numeric",
-  year: "numeric",
-  timeZone: "UTC",
-});
+const date = post.data.pubDate.toLocaleDateString(
+  locale === "en" ? "en-US" : locale,
+  {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  },
+);
 const isHalloween = post.data.tags.some(
   (tag) => tag.toLowerCase() === "halloween",
 );
-const thumb = getPostThumbnail(post.id);
-const href = `/${post.id}/`;
+const thumb = getPostThumbnail(slug);
+/** Prefer the locale URL when a translation exists; otherwise open English. */
+const href = isTranslated
+  ? localizePath(`/${slug}/`, locale)
+  : `/${slug}/`;
 const searchText = [
   post.data.title,
   post.data.description,
@@ -42,7 +65,7 @@ const searchText = [
     compact && "h-full min-w-0",
     lead && !compact ? "border-b border-rule pb-8" : "",
   ]}
-  data-slug={post.id}
+  data-slug={slug}
   data-published={post.data.pubDate.getTime()}
   data-pinned={post.data.pinned ? "true" : undefined}
   data-search={searchText}

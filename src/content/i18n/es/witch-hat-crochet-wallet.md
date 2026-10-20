@@ -1,6 +1,6 @@
 ---
-title: "Witch Hat Crochet Wallet: Free Two-Pocket Card Wallet Pattern"
-description: "A purple card wallet with two pockets, a worked buttonhole flap, and a black and orange witch hat appliqué. Row-by-row counts in US terms."
+title: "Cartera de crochet con sombrero de bruja: patrón gratuito de cartera para tarjetas con dos bolsillos"
+description: "Tarjetero morado con dos bolsillos, solapa con ojal trabajada y aplicación de sombrero de bruja en negro y naranja. Conteos fila por fila en términos estadounidenses."
 pubDate: 2026-10-06
 updatedDate: 2026-10-14
 category: patterns
@@ -8,44 +8,45 @@ level: intermediate
 howTo: true
 printable: true
 tags: ["halloween", "wallet", "witch hat", "card holder", "buttonhole", "free pattern"]
-quickAnswer: "Work one 17-stitch rectangle of 33 rows: 12 rows of front, 12 of back, and a 9-row flap with a 3-stitch buttonhole in row 31. Make an 11-row divider, a small cone and brim for the hat, sew the hat to the flap, fold, and seam the sides through all layers. Sew a 5/8 inch button to the front."
+quickAnswer: "Teje un rectángulo de 17 puntos de 33 filas: 12 filas del frente, 12 de la espalda y una solapa de 9 filas con un ojal de 3 puntos en la fila 31. Haz un divisor de 11 filas, un cono pequeño y un ala para el sombrero, cose el sombrero a la solapa, dobla y cose los lados a través de todas las capas. Cose un botón de 5/8 de pulgada al frente."
 glance:
   time: "One 33-row rectangle, an 11-row divider, a small hat, two seams"
   size: "About 4.25 x 2.4 in closed. Two pockets about 3.9 x 2.3 in on paper."
   yarn: "Worsted (CYC 4) in purple, scraps of black and orange"
   hook: "US G/6 (4.0 mm), or the size that gives the gauge"
   yardage: "About 39 sq in of fabric, 2.4 times a 4 in swatch. Weigh to estimate."
+translationOf: "witch-hat-crochet-wallet"
 ---
 
-A wallet with one pocket fills up fast, and the card you want is always at the back. This witch hat wallet has an inner divider, so there are two pockets the same size: cards in one, folded cash or a transit pass in the other. The flap closes with a buttonhole you crochet into a row, and the hat sits right above it.
+Una billetera con un bolsillo se llena rápidamente y la tarjeta que deseas siempre está en la parte posterior. Esta billetera con sombrero de bruja tiene un divisor interior, por lo que hay dos bolsillos del mismo tamaño: tarjetas en uno, dinero en efectivo doblado o un pase de tránsito en el otro. La solapa se cierra con un ojal que se teje en fila y el gorro queda justo encima.
 
-It is one of five patterns in the [Halloween crochet wallet collection](/halloween-crochet-wallets/). The new skills here are a worked buttonhole and seaming through three layers.
+Es uno de los cinco patrones del [Halloween crochet wallet collection](/halloween-crochet-wallets/). Las nuevas habilidades aquí son un ojal trabajado y costuras a través de tres capas.
 
-The pocket sizes and the 5/8 inch button fit here are worked out from the example gauge rather than measured from a finished wallet, so swatch first and test with a real bank card and your button before you sew up. A standard US bank card is 3.370 by 2.125 inches, the ISO/IEC 7810 ID-1 size.
+Los tamaños de bolsillo y el ajuste del botón de 5/8 de pulgada aquí se calculan a partir del calibre de ejemplo en lugar de medirse a partir de una billetera terminada, así que primero tome una muestra y pruebe con una tarjeta bancaria real y su botón antes de coser. Una tarjeta bancaria estándar de EE. UU. mide 3,370 por 2,125 pulgadas, el tamaño ISO/IEC 7810 ID-1.
 
-## Materials
+##Materiales
 
-- **Worsted weight (CYC 4) yarn** in purple. A cotton or cotton blend keeps the buttonhole from stretching. [Yarn weight chart](/yarn-weight-chart/).
-- **Scraps** of black and orange for the hat.
-- **US G/6 (4.0 mm) hook**, or the size that gives the gauge. [Hook size chart](/crochet-hook-size-conversion-chart/).
-- **One button**, 5/8 in (15 mm), flat, with holes rather than a tall shank. A shank button pushes into the cards.
-- Purple thread or yarn for the button, a tapestry needle, stitch markers, one card.
+- **Hilo de estambre (CYC 4)** en morado. Un algodón o una mezcla de algodón evita que el ojal se estire. [Yarn weight chart](/yarn-weight-chart/).
+- **Retales** de negro y naranja para el sombrero.
+- Gancho **US G/6 (4.0 mm)**, o el tamaño que da el calibre. [Hook size chart](/crochet-hook-size-conversion-chart/).
+- **Un botón**, 5/8 pulg. (15 mm), plano, con agujeros en lugar de un vástago alto. Un botón de vástago presiona las tarjetas.
+- Hilo o estambre morado para el botón, una aguja lanera, marcapuntos, una cartulina.
 
-#### Weigh the swatch, then scale it
+#### Pese la muestra y luego escale
 
-1. No sample has been weighed.
-2. The rectangle and divider together are about 39 square inches, which is 2.4 four-inch squares.
-3. Weigh your swatch, scale it up, and keep a fifth extra for seams.
+1. No se ha pesado ninguna muestra.
+2. El rectángulo y el divisor juntos miden aproximadamente 39 pulgadas cuadradas, que son 2,4 cuadrados de cuatro pulgadas.
+3. Pesa tu muestra, aumenta la escala y guarda una quinta parte extra para las costuras.
 
 <div class="tip">
 
-Black and orange are scraps: a 5-stitch cone over 5 rows, and an 8-stitch brim one row tall. Cotton or a cotton blend is named here because the buttonhole stretches less than a soft acrylic.
+El negro y el naranja son retales: un cono de 5 puntos en 5 filas y un ala de 8 puntos en una fila de alto. El algodón o una mezcla de algodón recibe su nombre aquí porque el ojal se estira menos que un acrílico suave.
 
 </div>
 
-## Abbreviations and stitches
+## Abreviaturas y puntos
 
-US terms. See the [abbreviations chart](/crochet-abbreviations-chart/).
+Términos estadounidenses. Vea el [abbreviations chart](/crochet-abbreviations-chart/).
 
 | Abbreviation | Meaning |
 | --- | --- |
@@ -57,35 +58,35 @@ US terms. See the [abbreviations chart](/crochet-abbreviations-chart/).
 | sc3tog | single crochet three together: the same with 3 stitches |
 | st(s) | stitch(es) |
 
-#### Turning
+#### Torneo
 
-1. Each row opens with ch 1 and a turn.
-2. Do not count that chain.
-3. The first single crochet goes into the first stitch.
+1. Cada fila se abre con ch 1 y una vuelta.
+2. No cuentes esa cadena.
+3. El primer punto bajo va en el primer punto.
 
-#### Color change
+#### cambio de color
 
-1. Work the last stitch of the old color until two loops remain on the hook.
-2. Pull the new color through those two loops.
-3. [Changing yarn color](/changing-yarn-color-crochet/) shows it step by step.
+1. Teje el último punto del color anterior hasta que queden dos bucles en el ganchillo.
+2. Pasa el nuevo color a través de esos dos bucles.
+3. [Changing yarn color](/changing-yarn-color-crochet/) lo muestra paso a paso.
 
 <div class="tip">
 
-The [abbreviations chart](/crochet-abbreviations-chart/) is the list to check when ch, sk, and sc start to look like the same instruction. Skipping is a buttonhole action. It does not belong on rows 1 through 30.
+[abbreviations chart](/crochet-abbreviations-chart/) es la lista para verificar cuando ch, sk y sc comienzan a parecerse a la misma instrucción. Saltar es una acción de ojal. No pertenece a las filas 1 a 30.
 
 </div>
 
-## Size and gauge
+## Tamaño y calibre
 
-**Gauge:** 16 sc and 20 rows = 4 in. Measure a swatch first, as in the [gauge guide](/crochet-gauge/).
+**Calibre:** 16 sc y 20 filas = 4 pulgadas. Primero mida una muestra, como en [guía de tensión](/crochet-gauge/).
 
-#### Apply the gauge to the counts
+#### Aplique el medidor a los conteos.
 
-1. Seventeen stitches make 4.25 inches.
-2. After the side seams, each pocket is about 3.9 inches wide against a 3.37 inch card.
-3. The front and back are 12 rows each, 2.4 inches, so each pocket is about 2.3 inches deep inside, enough for a 2.125 inch card.
-4. The flap is 9 rows, about 1.8 inches.
-5. The buttonhole is 3 stitches, about 0.75 inch, which is the usual starting point for a 5/8 inch button, since crochet holes stretch.
+1. Diecisiete puntos suman 4,25 pulgadas.
+2. Después de las costuras laterales, cada bolsillo mide aproximadamente 3,9 pulgadas de ancho frente a una tarjeta de 3,37 pulgadas.
+3. El frente y la parte posterior tienen 12 filas cada una, 2,4 pulgadas, por lo que cada bolsillo tiene aproximadamente 2,3 pulgadas de profundidad en el interior, suficiente para una tarjeta de 2,125 pulgadas.
+4. La solapa tiene 9 filas, aproximadamente 1,8 pulgadas.
+5. El ojal tiene 3 puntos, aproximadamente 0,75 pulgadas, que es el punto de partida habitual para un botón de 5/8 de pulgada, ya que los agujeros de crochet se estiran.
 
 | Piece | Count at the example gauge | Figured size |
 | --- | --- | --- |
@@ -97,63 +98,62 @@ The [abbreviations chart](/crochet-abbreviations-chart/) is the list to check wh
 | Buttonhole | 3 stitches | about 0.75 in |
 | Divider | 11 rows | about 2.2 in |
 
-## How to read the rectangle and the divider
+## Cómo leer el rectángulo y el divisor.
 
-The witch hat wallet is one purple rectangle, a shorter purple rectangle inside it, and a small hat sewn to the flap.
+La billetera del sombrero de bruja es un rectángulo morado, un rectángulo morado más corto en su interior y un pequeño sombrero cosido a la solapa.
 
 <figure class="diagram">
-<img src="/diagrams/witch-wallet-guide-counts.svg" alt="The witch hat wallet rectangle divided into rows 1 to 12 as the front, rows 13 to 24 as the back, and rows 25 to 33 as the flap with the buttonhole on row 31. A separate divider is 17 stitches and 11 rows." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. Front and back are 12 rows each. The divider stops at 11.</figcaption>
+<img src="/diagrams/witch-wallet-guide-counts.svg" alt="El rectángulo de la billetera con sombrero de bruja se divide en las filas 1 a 12 como el frente, las filas 13 a 24 como la parte posterior y las filas 25 a 33 como la solapa con el ojal en la fila 31. Un divisor separado tiene 17 puntos y 11 filas." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagrama. El frente y la espalda son 12 filas cada uno. El divisor se detiene en 11.</figcaption>
 </figure>
 
-#### Two pockets come from one divider, fully attached
+#### Dos bolsillos provienen de un divisor, completamente adjuntos.
 
-1. The two pockets are the same size on paper because the divider is caught in the bottom fold and in the side seams, not because you crochet two separate pouches.
-2. If the divider is tacked in three places instead of along all 17 chains, a card will pass under it and the two pockets become one.
+1. Los dos bolsillos son del mismo tamaño en papel porque el divisor queda atrapado en el pliegue inferior y en las costuras laterales, no porque hayas tejido dos bolsillos separados.
+2. Si el divisor está clavado en tres lugares en lugar de a lo largo de las 17 cadenas, pasará una tarjeta por debajo y los dos bolsillos se convertirán en uno.
 
-#### Width from the example gauge
+#### Ancho del indicador de ejemplo
 
-1. At the example gauge, 16 single crochet equal 4 inches, so 17 stitches are 4.25 inches across.
-2. That is the outside width of the rectangle and of the divider.
-3. After the side seams, each pocket is about 3.9 inches wide inside.
-4. The 0.35 inch difference is the paper allowance for the two side seams.
-5. On this wallet the seams pass through three layers for most of their height, so they can take up at least as much as a two-layer seam.
-6. A US bank card is 3.370 inches wide. Against 3.9 inches, the paper clearance is a little over half an inch.
-7. That clearance is arithmetic from the example gauge, not a measurement from a finished wallet.
-8. Test with a real card in each pocket before you call the seams done.
+1. En el calibre del ejemplo, 16 puntos bajos equivalen a 4 pulgadas, por lo que 17 puntos miden 4,25 pulgadas de ancho.
+2. Ese es el ancho exterior del rectángulo y del divisor.
+3. Después de las costuras laterales, cada bolsillo tiene aproximadamente 3,9 pulgadas de ancho por dentro.
+4. La diferencia de 0,35 pulgadas es el margen de papel para las dos costuras laterales.
+5. En esta billetera las costuras pasan a través de tres capas en la mayor parte de su altura, por lo que pueden ocupar al menos tanto como una costura de dos capas.
+6. Una tarjeta bancaria estadounidense mide 3,370 pulgadas de ancho. Frente a 3,9 pulgadas, el espacio libre para el papel es de poco más de media pulgada.7. Esa separación es aritmética del indicador de ejemplo, no una medida de una billetera terminada.
+8. Pruebe con una tarjeta real en cada bolsillo antes de terminar las costuras.
 
-#### Depth, and why the divider stops at 11
+#### Profundidad y por qué el divisor termina en 11
 
-1. Depth is rows. Twenty rows equal 4 inches in the example, so one row is 0.2 inch.
-2. Twelve rows are 2.4 inches, the outside height of the front and of the back.
-3. Each pocket is about 2.3 inches deep inside, a tenth of an inch for the fold.
-4. The card's short side is 2.125 inches, so the paper room for a fingertip is under a fifth of an inch.
-5. That is tighter than the spiderweb wallet's 13-row pocket, and it is why this pattern does not add a twelfth row to the divider.
-6. Eleven rows are 2.2 inches at the same gauge, one row shorter than the front, so the divider hides under the rim instead of standing up past it.
+1. La profundidad son filas. Veinte filas equivalen a 4 pulgadas en el ejemplo, por lo que una fila mide 0,2 pulgadas.
+2. Doce filas miden 2,4 pulgadas, la altura exterior del frente y de la espalda.
+3. Cada bolsillo tiene aproximadamente 2,3 pulgadas de profundidad en el interior, una décima de pulgada para el pliegue.
+4. El lado corto de la tarjeta mide 2,125 pulgadas, por lo que el espacio del papel para la yema del dedo es inferior a un quinto de pulgada.
+5. Eso es más ajustado que el bolsillo de 13 filas de la billetera de telaraña, y es por eso que este patrón no agrega una duodécima fila al divisor.
+6. Once filas miden 2,2 pulgadas del mismo calibre, una fila más corta que la delantera, por lo que el divisor se esconde debajo del borde en lugar de sobrepasarlo.
 
 <div class="warning">
 
-If you work 12 rows on the divider because the front is 12, the extra row shows as a second rim inside the opening. Pull that row out. The pattern says to stop at row 11.
+Si trabajas 12 filas en el divisor porque el frente es 12, la fila adicional se muestra como un segundo borde dentro de la abertura. Saca esa fila. El patrón dice que nos detengamos en la fila 11.
 
 </div>
 
-#### The flap is nine rows, and the button mark is not a fixed row
+#### La solapa tiene nueve filas y la marca del botón no es una fila fija.
 
-1. The flap is rows 25 through 33, nine rows, about 1.8 inches.
-2. Row 31, the buttonhole, sits inside that flap, not on the pocket.
-3. Nine times 0.2 is 1.8, which matches the size section.
-4. The button, once marked, lands on the front, near row 7 at stitch 9 in the example, about 1.3 inches below the fold.
-5. Use the mark the buttonhole actually makes when cards are inside.
-6. The 1.3 inch figure is where the example gauge puts a 5/8 inch button under a 1.8 inch flap.
-7. A taller row gauge moves that mark.
-8. Do not sew the button on row 7 just because the sentence names row 7.
+1. La solapa tiene las filas 25 a 33, nueve filas, aproximadamente 1,8 pulgadas.
+2. La fila 31, el ojal, queda dentro de esa solapa, no en el bolsillo.
+3. Nueve veces 0,2 es 1,8, que coincide con la sección de tallas.
+4. El botón, una vez marcado, queda en el frente, cerca de la fila 7 en el punto 9 en el ejemplo, aproximadamente 1,3 pulgadas por debajo del pliegue.
+5. Utilice la marca que realmente hace el ojal cuando las tarjetas están dentro.
+6. La cifra de 1,3 pulgadas es donde el medidor de ejemplo coloca un botón de 5/8 de pulgada debajo de una solapa de 1,8 pulgadas.
+7. Un calibre de hilera más alto mueve esa marca.
+8. No cosa el botón en la fila 7 solo porque la oración nombra la fila 7.
 
-#### Count 17 on row 1 of each piece
+#### Cuenta 17 en la fila 1 de cada pieza.
 
-1. Chain 18 and single crochet across for 17.
-2. The same start builds the divider later.
-3. Count 17 on row 1 of each piece before you turn.
-4. Every plain row after that is chain 1, which does not count, then 17 single crochet.
+1. Cadena 18 y puntos bajos para 17.
+2. El mismo comienzo construye el divisor más tarde.
+3. Cuente 17 en la fila 1 de cada pieza antes de girar.
+4. Cada fila simple posterior es 1 cadena, que no cuenta, luego 17 puntos bajos.
 
 | Count on row 1 | What happened |
 | --- | --- |
@@ -161,48 +161,48 @@ If you work 12 rows on the divider because the front is 12, the extra row shows 
 | 17 | Second chain through the last chain. This is the row. |
 | 16 | A chain was skipped |
 
-#### The two markers split front, back, and flap
+#### Los dos marcadores se dividen en el frente, la espalda y la solapa.
 
-1. Marker one goes in the last stitch of row 12. That is the bottom fold.
-2. Marker two goes in the last stitch of row 24. That is the top fold, where the flap begins.
-3. Rows 25 through 30 are still plain 17s. They are flap, not pocket.
-4. The side seam instruction, 11 three-layer stitches plus one two-layer stitch, assumes front and back are both 12 rows.
-
-<div class="warning">
-
-If the second marker goes in at row 26 because you were counting the flap from 1 again, the back becomes 14 rows and the front stays 12. Unequal panels make position 12 land in the middle of a layer instead of at the opening.
-
-</div>
-
-#### After the fold, the chain edge is the front rim
-
-1. After the fold, the chain edge of the main rectangle is the front rim.
-2. Row 1 is at the opening.
-3. Row 12 is at the bottom fold, meeting row 13.
-4. The divider's chain edge also goes into that bottom fold, on the inside.
-5. All 17 of its chain stitches are whipstitched there in a continuous line.
+1. El marcador uno va en el último punto de la fila 12. Ese es el pliegue inferior.
+2. El marcador dos va en el último punto de la fila 24. Ese es el pliegue superior, donde comienza la solapa.
+3. Las filas 25 a 30 siguen siendo 17 simples. Son de solapa, no de bolsillo.
+4. La instrucción de costura lateral, 11 puntos de tres capas más un punto de dos capas, supone que el frente y la espalda son 12 filas.
 
 <div class="warning">
 
-A few tacks leave a gap. A card slips through the gap into the other pocket, which feels like the divider failed when the seam was simply unfinished.
+Si el segundo marcador entra en la fila 26 porque estabas contando la solapa desde 1 nuevamente, la parte posterior se convierte en 14 filas y el frente permanece en 12. Los paneles desiguales hacen que la posición 12 aterrice en el medio de una capa en lugar de en la abertura.
 
 </div>
 
-## What the buttonhole row should count
+#### Después del pliegue, el borde de la cadena es el borde delantero.
+
+1. Después del pliegue, el borde de la cadena del rectángulo principal es el borde delantero.
+2. La fila 1 está en la apertura.
+3. La fila 12 está en el pliegue inferior, uniéndose a la fila 13.
+4. El borde de la cadena del divisor también entra en ese pliegue inferior, en el interior.
+5. Los 17 puntos de cadena están cosidos allí en una línea continua.
+
+<div class="warning">
+
+Unas cuantas tachuelas dejan un hueco. Una tarjeta se desliza a través del espacio hacia el otro bolsillo, lo que se siente como si el divisor fallara cuando la costura simplemente no estaba terminada.
+
+</div>
+
+## Lo que debe contar la fila de ojales
 
 <figure class="diagram">
-<img src="/diagrams/witch-wallet-guide-hole.svg" alt="Row 31 is 7 single crochet, chain 3, skip 3, and 7 single crochet, so the hole covers stitches 8, 9, and 10. Row 32 is 7 single crochet, 3 single crochet in the space, and 7 single crochet, returning to 17. Row 33 decreases at both ends and ends at 15." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. Test the button after row 32, before the decrease row.</figcaption>
+<img src="/diagrams/witch-wallet-guide-hole.svg" alt="La fila 31 tiene 7 puntos bajos, 3 cadenas, salta 3 y 7 puntos bajos, por lo que el agujero cubre los puntos 8, 9 y 10. La fila 32 tiene 7 puntos bajos, 3 puntos bajos en el espacio y 7 puntos bajos, volviendo a 17. La fila 33 disminuye en ambos extremos y termina en 15." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagrama. Pruebe el botón después de la fila 32, antes de la fila de disminución.</figcaption>
 </figure>
 
-#### Say 7 before you chain
+#### Di 7 antes de encadenar
 
-1. Row 31 is the first row that is not 17 single crochet.
-2. Chain 1, turn, single crochet in the first 7 stitches, chain 3, skip the next 3 stitches, single crochet in the last 7.
-3. Say the 7 out loud before you chain.
-4. The skipped stitches are numbers 8, 9, and 10 of the row you are looking at.
-5. The hole sits over those three.
-6. You should have 14 single crochet and one chain-3 space.
+1. La fila 31 es la primera fila que no tiene 17 puntos bajos.
+2. 1 cadena, girar, punto bajo en los primeros 7 puntos, 3 cadenas, saltar los siguientes 3 puntos, punto bajo en los últimos 7.
+3. Di el 7 en voz alta antes de encadenar.
+4. Los puntos saltados son los números 8, 9 y 10 de la vuelta que estás mirando.
+5. El hoyo se encuentra sobre esos tres.
+6. Debes tener 14 puntos bajos y un espacio de 3 cadenas.
 
 | Single crochet on row 31 | What the skip did |
 | --- | --- |
@@ -212,18 +212,18 @@ A few tacks leave a gap. A card slips through the gap into the other pocket, whi
 
 <div class="warning">
 
-Do not even it up on row 32. Pull row 31 out.
+No lo niveles en la fila 32. Saca la fila 31.
 
 </div>
 
-#### Row 32 puts the 3 stitches back
+#### La hilera 32 devuelve los 3 puntos.
 
-1. Single crochet in the first 7.
-2. Then 3 single crochet into the chain-3 space, all three in that same hole.
-3. Then single crochet in the last 7.
-4. Count 17.
-5. The 3 in the space replace the 3 you skipped, one for one, so the fabric on either side of the hole does not shift.
-6. The hole remains in the middle, over what were stitches 8, 9, and 10.
+1. Puntos bajos en los primeros 7.
+2. Luego, 3 puntos bajos en el espacio de 3 cadenas, los tres en el mismo agujero.
+3. Luego, haz un punto bajo en los últimos 7.
+4. Cuente 17.
+5. Los 3 en el espacio reemplazan los 3 que omitiste, uno por uno, para que la tela a ambos lados del agujero no se mueva.
+6. El agujero queda en el medio, sobre lo que estaban pegados.Tiene 8, 9 y 10.
 
 | Count after row 32 | What the space received |
 | --- | --- |
@@ -231,11 +231,11 @@ Do not even it up on row 32. Pull row 31 out.
 | 17 | The space got 3. This is the return row. |
 | 18 | The space got 4 |
 
-#### Test the 5/8 inch button before row 33
+#### Pruebe el botón de 5/8 de pulgada antes de la fila 33
 
-1. Push the 5/8 inch button through the hole after row 32 and before row 33.
-2. It should pass with a small push.
-3. Three stitches at a quarter inch each are about 0.75 inch, which is the usual starting hole for a 5/8 inch button because the chain stretches.
+1. Empuje el botón de 5/8 de pulgada a través del orificio después de la fila 32 y antes de la fila 33.
+2. Debe pasar con un pequeño empujón.
+3. Tres puntadas de un cuarto de pulgada cada una miden aproximadamente 0,75 pulgadas, que es el orificio inicial habitual para un botón de 5/8 de pulgada porque la cadena se estira.
 
 | What the button does | Row 31 | Row 32 |
 | --- | --- | --- |
@@ -243,34 +243,34 @@ Do not even it up on row 32. Pull row 31 out.
 | Falls through | 7 sc, chain 2, skip 2, 8 sc | 7 sc, 2 sc in the space, 8 sc |
 | Will not pass | 6 sc, chain 4, skip 4, 7 sc | 7 sc, 4 sc in the space, 6 sc |
 
-4. On the larger hole, row 31 has 6 on the leading side and 7 on the far side, and row 32 has 7 and then 6.
-5. That reversal puts the extra stitches back on the side that had fewer, so the hole does not walk toward one edge.
+4. En el agujero más grande, la fila 31 tiene 6 en el lado delantero y 7 en el lado opuesto, y la fila 32 tiene 7 y luego 6.
+5. Esa inversión coloca los puntos adicionales nuevamente en el lado que tenía menos, para que el agujero no camine hacia un borde.
 
 <div class="warning">
 
-Inventing your own pair, such as 6 and 7 on both rows, shifts the hole and the hat, which is centered on stitch 9, will no longer sit above it.
+Inventar su propio par, como 6 y 7 en ambas filas, desplaza el agujero y el sombrero, que está centrado en el punto 9, ya no quedará encima de él.
 
 </div>
 
-#### Row 33 narrows the corners
+#### La fila 33 estrecha las esquinas.
 
-1. Decrease over the first 2 stitches.
-2. Single crochet in the next 13.
-3. Decrease over the last 2.
-4. Count 15.
-5. Fasten off.
-6. A row 33 that is still 17 leaves the corners square, and the flap lifts at the sides when the button is closed.
-7. Do not decrease on row 30. The buttonhole needs a full 17-stitch row under it and a full return to 17 above it before the corners come in.
+1. Disminuir sobre los primeros 2 puntos.
+2. Punto bajo en los siguientes 13.
+3. Disminución en los últimos 2.
+4. Cuente 15.
+5. Rematar.
+6. Una fila 33 que todavía es 17 deja las esquinas cuadradas y la solapa se levanta a los lados cuando se cierra el botón.
+7. No disminuyas en la fila 30. El ojal necesita una fila completa de 17 puntos debajo y un retorno completo a 17 arriba antes de que lleguen las esquinas.
 
-#### Keep the hat off row 31
+#### Mantén el sombrero fuera de la fila 31
 
-1. The hat stays off row 31.
-2. The brim is an 8-stitch black strip: chain 9, single crochet across, count 8.
-3. Pin it on row 30 with stitch 9 of the flap in the middle of those 8 stitches.
-4. The strip stays on row 30, above the hole, not across it.
-5. The cone's orange row sits on top of the brim.
-6. The black tip should reach row 25, at the top fold.
-7. Row 25 is the first flap row.
+1. El sombrero queda fuera de la fila 31.
+2. El ala es una tira negra de 8 puntos: 9 cadenetas, puntos bajos a lo ancho, cuenta 8.
+3. Sujétalo con alfileres en la fila 30 con el punto 9 de la solapa en medio de esos 8 puntos.
+4. La tira permanece en la fila 30, encima del agujero, no a través de él.
+5. La fila naranja del cono se encuentra encima del ala.
+6. La punta negra debe llegar a la fila 25, en el pliegue superior.
+7. La fila 25 es la primera fila de solapa.
 
 | Where the hat sits | What it does |
 | --- | --- |
@@ -279,231 +279,231 @@ Inventing your own pair, such as 6 and 7 on both rows, shifts the hole and the h
 | Tip stops at row 28 | Sitting too low, crowded against the brim, and it will be pushed onto the hole when you sew |
 | Tip passes row 25 onto row 24 | On the back of the wallet, past the fold, and it will be caught in the pocket when you close the flap |
 
-#### The cone is five rows and one color change
+#### El cono tiene cinco filas y un cambio de color.
 
-1. With orange, chain 6.
-2. Single crochet in the second chain from the hook and in the next 3 chains: that is 4 orange stitches.
-3. The last chain starts in orange and finishes in black when 2 loops remain on the hook. Count 5.
-4. Cut the orange.
-5. Row 2 is black, 5 single crochet.
-6. Row 3 is a decrease, 1 single crochet in the middle, a decrease, count 3.
-7. Row 4 is 3 single crochet.
-8. Row 5 pulls up a loop in each of those 3, yarn over, and pulls through all four loops. One stitch remains.
-9. That one stitch is the tip that should reach row 25.
-10. At the example gauge the hat is about 1.25 inches wide at the band and about 1.2 inches tall with the brim.
-11. Those are paper sizes from 5 stitches and the row gauge, not measurements from a sewn sample.
+1. Con naranja, hacer 6 cadenas.
+2. Punto bajo en la segunda cadena desde el gancho y en las siguientes 3 cadenas: es decir, 4 puntos naranjas.
+3. La última cadena comienza en naranja y termina en negro cuando quedan 2 bucles en el ganchillo. Cuenta 5.
+4. Cortar la naranja.
+5. La fila 2 es negra, 5 puntos bajos.
+6. La fila 3 es una disminución, 1 punto bajo en el medio, una disminución, cuenta 3.
+7. La fila 4 son 3 puntos bajos.
+8. La fila 5 levanta un bucle en cada uno de esos 3, hace una lazada y pasa a través de los cuatro bucles. Queda una puntada.
+9. Ese punto es la punta que debería llegar a la fila 25.
+10. En el ejemplo de calibre, el sombrero mide aproximadamente 1,25 pulgadas de ancho en la banda y aproximadamente 1,2 pulgadas de alto con el ala.
+11. Esos son tamaños de papel a partir de 5 puntadas y el calibre de hilera, no medidas de una muestra cosida.
 
-#### Sew the hat while the flap is one layer
+#### Coser el sombrero mientras la solapa es una capa.
 
-1. Sew the hat while the flap is still one layer, before any side seam.
-2. Whipstitch around the brim and the cone through the flap only.
-3. Then look at row 31 again.
-4. The hole is completely clear, or you move the brim.
+1. Cose el sombrero mientras la solapa todavía es una capa, antes de cualquier costura lateral.
+2. Haz un pespunte alrededor del ala y el cono a través de la solapa únicamente.
+3. Luego mira la fila 31 nuevamente.
+4. El agujero está completamente limpio o mueves el borde.
 
-## The pattern
+## el patrón
 
-### Step 1: plain rows up to the buttonhole
+### Paso 1: vueltas simples hasta el ojal
 
 <figure class="diagram">
-<img src="/diagrams/witch-wallet-zones.svg" alt="One rectangle, 17 stitches wide. Rows 1 to 12 are the front, 13 to 24 the back, 25 to 33 the flap. Row 31 holds the buttonhole. Keep the hat clear of that hole." width="480" height="780" loading="lazy" decoding="async" />
-<figcaption>Diagram. Three zones in one piece. The chain edge becomes the front rim.</figcaption>
+<img src="/diagrams/witch-wallet-zones.svg" alt="Un rectángulo de 17 puntos de ancho. Las filas 1 a 12 son el frente, 13 a 24 la espalda, 25 a 33 la solapa. La fila 31 sujeta el ojal. Mantén el sombrero alejado de ese agujero." width="480" height="780" loading="lazy" decoding="async" />
+<figcaption>Diagrama. Tres zonas en una sola pieza. El borde de la cadena se convierte en el borde delantero.</figcaption>
 </figure>
 
-![The purple rectangle before it is folded, with the buttonhole worked into the row](../../../assets/articles/witch-hat-crochet-wallet-rectangle.jpg "Illustration. In the pattern the hole is centered.")
+![The purple rectangle before it is folded, with the buttonhole worked into the row](../../../assets/articles/witch-hat-crochet-wallet-rectangle.jpg "Ilustración. In the pattern the hole is centered.")
 
-Use purple.
+Usa morado.
 
-1. Chain 18. Single crochet in the second chain from the hook and in each chain across. Count 17.
-2. For every following row until you reach row 30: chain 1, turn, single crochet in each stitch, count 17.
-3. After row 12, put a marker in the last stitch. That is the bottom fold.
-4. After row 24, put a marker in the last stitch. That is the top fold.
-5. Finish rows 25 through 30 the same plain way. Count 17 at the end of row 30.
+1. Cadena 18. Punto bajo en la segunda cadena desde el gancho y en cada cadena a lo ancho. Cuenta 17.
+2. Para cada fila siguiente hasta llegar a la fila 30: 1 cadena, girar, punto bajo en cada punto, contar 17.
+3. Después de la fila 12, coloca un marcador en el último punto. Ese es el pliegue inferior.
+4. Después de la fila 24, coloca un marcador en el último punto. Ese es el pliegue superior.
+5. Termine las filas 25 a 30 de la misma manera. Cuente 17 al final de la fila 30.
 
-#### Name the three zones before the hole
+#### Nombra las tres zonas antes del hoyo.
 
-1. Rows 1 to 12 are the front. The marker is the bottom fold.
-2. Rows 13 to 24 are the back. The marker is the top fold.
-3. Rows 25 to 30 are already flap, and they are still 17 single crochet.
-4. Do not skip a stitch until row 31.
+1. Las filas 1 a 12 son el frente. El marcador es el pliegue inferior.
+2. Las filas 13 a 24 son la espalda. El marcador es el pliegue superior.
+3. Las filas 25 a 30 ya son solapas y todavía son 17 puntos bajos.
+4. No te saltes ningún punto hasta la hilera 31.
 
-### Step 2: the buttonhole, then count back to 17
+### Paso 2: el ojal, luego cuenta atrás hasta 17
 
-![The buttonhole is a chain-3 space in the middle of the row.](../../../assets/articles/witch-step-2.jpg "Illustration. The buttonhole is a chain-3 space in the middle of the row.")
+![The buttonhole is a chain-3 space in the middle of the row.](../../../assets/articles/witch-step-2.jpg "Ilustración. The buttonhole is a chain-3 space in the middle of the row.")
 
 **Row 31**
 
-1. Chain 1 and turn.
-2. Single crochet in the first stitch. Then the next, until you have made 7. Say the numbers out loud.
-3. Chain 3. Skip the next 3 stitches. Do not put the hook in them.
-4. Single crochet in each of the last 7 stitches.
-5. You should have 14 single crochet and one chain-3 space. The hole sits over stitches 8, 9, and 10.
+1. Encadenar 1 y girar.
+2. Punto bajo en el primer punto. Luego el siguiente, hasta que hayasHe formado 7. Di los números en voz alta.
+3. Cadena 3. Salta los siguientes 3 puntos. No les metas el anzuelo.
+4. Punto bajo en cada uno de los últimos 7 puntos.
+5. Debes tener 14 puntos bajos y un espacio de 3 cadenas. El agujero se encuentra sobre los puntos 8, 9 y 10.
 
 **Row 32**
 
-1. Chain 1 and turn.
-2. Single crochet in the first 7 stitches.
-3. Make 3 single crochet into the chain-3 space, all three in that same hole. One for each stitch you skipped.
-4. Single crochet in the last 7 stitches.
-5. Count across. You need 17 again. Sixteen means the space got 2 stitches. Eighteen means it got 4.
+1. Encadenar 1 y girar.
+2. Punto bajo en los primeros 7 puntos.
+3. Haz 3 puntos bajos en el espacio de 3 cadenas, los tres en el mismo agujero. Uno por cada punto que te saltaste.
+4. Punto bajo en los últimos 7 puntos.
+5. Cuente transversalmente. Necesitas 17 nuevamente. Dieciséis significa que el espacio tiene 2 puntos. Dieciocho significa que obtuvo 4.
 
-#### Redo only if the button test fails
+#### Rehacer solo si falla la prueba del botón
 
-1. Push the button through the hole now, before row 33. It should pass with a small push.
-2. If it falls through, pull out rows 31 and 32 and redo them as: row 31 is 7 single crochet, chain 2, skip 2, 8 single crochet; row 32 is 7 single crochet, 2 single crochet in the space, 8 single crochet.
-3. If the button will not pass, redo row 31 as 6 single crochet, chain 4, skip 4, 7 single crochet, and row 32 as 7 single crochet, 4 single crochet in the space, 6 single crochet.
-4. On that larger hole, the return row reverses the side counts so the hole stays near the middle.
+1. Empuja el botón a través del agujero ahora, antes de la fila 33. Debe pasar con un pequeño empujón.
+2. Si se cae, saque las filas 31 y 32 y rehágalas como: la fila 31 tiene 7 puntos bajos, 2 cadenas, salte 2, 8 puntos bajos; la fila 32 tiene 7 puntos bajos, 2 puntos bajos en el espacio, 8 puntos bajos.
+3. Si el botón no pasa, rehaga la fila 31 con 6 puntos bajos, 4 cadenas, salte 4, 7 puntos bajos y la fila 32 con 7 puntos bajos, 4 puntos bajos en el espacio, 6 puntos bajos.
+4. En ese hoyo más grande, la fila de retorno invierte los conteos laterales para que el hoyo permanezca cerca del medio.
 
-**Row 33.** Chain 1, turn. Decrease over the first 2 stitches, single crochet in the next 13, decrease over the last 2. Count 15. Fasten off and weave the tail in. The decrease lets the flap corners lie down.
-
-<figure class="diagram">
-<img src="/diagrams/witch-wallet-buttonhole.svg" alt="Row 31 is 7 single crochet, chain 3, skip 3, 7 single crochet. Row 32 works 3 single crochet into the chain and returns to 17. Mark the button through the hole and sew it through the front wall only." width="480" height="716" loading="lazy" decoding="async" />
-<figcaption>Diagram. Count 17 after row 32. The hole sits over stitches 8 to 10.</figcaption>
-</figure>
-
-### Step 3: the divider, one row shorter than the front
-
-![The divider is a shorter purple rectangle so it hides under the rim.](../../../assets/articles/witch-step-3.jpg "Illustration. The divider is a shorter purple rectangle so it hides under the rim.")
+**Row 33.** Cadena 1, girar. Disminuir sobre los primeros 2 puntos, punto bajo en los siguientes 13, disminuir sobre los últimos 2. Cuente 15. Rematar y tejer la cola hacia adentro. La disminución deja que las esquinas de la solapa queden hacia abajo.
 
 <figure class="diagram">
-<img src="/diagrams/witch-step-divider.svg" alt="The divider is 17 stitches and 11 rows, one row shorter than the 12-row front, so it hides under the rim." width="480" height="244" loading="lazy" decoding="async" />
-<figcaption>Diagram. Eleven rows, so the divider stays under the rim.</figcaption>
+<img src="/diagrams/witch-wallet-buttonhole.svg" alt="La fila 31 tiene 7 puntos bajos, 3 cadenas, salta 3, 7 puntos bajos. La fila 32 trabaja 3 puntos bajos en la cadena y regresa a 17. Marca el botón a través del agujero y cóselo solo a través de la pared frontal." width="480" height="716" loading="lazy" decoding="async" />
+<figcaption>Diagrama. Cuente 17 después de la fila 32. El agujero se encuentra sobre los puntos 8 a 10.</figcaption>
 </figure>
 
-1. With purple, chain 18. Single crochet in the second chain from the hook and across. Count 17.
-2. Rows 2 through 11: chain 1, turn, single crochet in each stitch, count 17.
-3. Stop at row 11. Do not add a twelfth row. Fasten off.
+### Paso 3: el divisor, una fila más corta que el frente
 
-#### Hold it against the front before you sew
-
-1. Eleven rows is about 2.2 inches at the example gauge, one row shorter than the 12-row front.
-2. The shortfall is what keeps the divider hidden under the rim.
-3. If the edges match the rim, you have 12 rows. Pull the last one out before it is inside the wallet, where it is harder to see.
-
-### Step 4: the hat cone, then the brim strip
+![The divider is a shorter purple rectangle so it hides under the rim.](../../../assets/articles/witch-step-3.jpg "Ilustración. The divider is a shorter purple rectangle so it hides under the rim.")
 
 <figure class="diagram">
-<img src="/diagrams/witch-hat-applique.svg" alt="Diagram. The cone in 5 rows: row 1 in orange, 5 stitches, then black, 5, 3, 3, and 1. A separate black brim strip of 8 stitches. On the closed flap, the brim lies on row 30 centered on stitch 9, the tip reaches row 25 at the top fold, and the buttonhole on row 31 sits just below the brim." width="480" height="748" loading="lazy" decoding="async" />
-<figcaption>Diagram. Hat band in orange, the rest in black. Keep row 31 clear.</figcaption>
+<img src="/diagrams/witch-step-divider.svg" alt="El divisor tiene 17 puntos y 11 filas, una fila más corta que el frente de 12 filas, por lo que se esconde debajo del borde." width="480" height="244" loading="lazy" decoding="async" />
+<figcaption>Diagrama. Once filas, para que el divisor quede debajo del borde.</figcaption>
 </figure>
 
-![The small black hat with an orange band, beside a ball of purple yarn](../../../assets/articles/witch-hat-crochet-wallet-hat.jpg "Illustration.")
+1. Con morado, cadena 18. Punto bajo en la segunda cadena desde el gancho y a lo ancho. Cuenta 17.
+2. Filas 2 a 11: 1 cadena, girar, punto bajo en cada punto, contar 17.
+3. Deténgase en la fila 11. No agregue una duodécima fila. Rematar.
 
-**Cone**
+#### Sosténgalo contra el frente antes de coser.
 
-1. With orange, chain 6. Single crochet in the second chain from the hook and in the next 3 chains. That is 4 stitches so far.
-2. On the last chain, start the single crochet with orange. When 2 loops are left on the hook, drop orange and pull black through those 2 loops. Count 5.
-3. Cut the orange and leave a short tail.
-4. Row 2, black: chain 1, turn, single crochet in each of the 5 stitches. Count 5.
-5. Row 3: chain 1, turn, decrease, 1 single crochet in the middle stitch, decrease. Count 3.
-6. Row 4: chain 1, turn, single crochet in each of the 3 stitches. Count 3.
-7. Row 5: chain 1, turn, pull up a loop in each of the 3 stitches, yarn over, pull through all four loops. One stitch remains.
-8. Fasten off with a tail about 12 inches long.
+1. Once filas son aproximadamente 2,2 pulgadas en el calibre del ejemplo, una fila más corta que el frente de 12 filas.
+2. El déficit es lo que mantiene el divisor oculto debajo del borde.
+3. Si los bordes coinciden con el borde, tienes 12 filas. Saca el último antes de que esté dentro de la billetera, donde es más difícil de ver.
 
-#### Check the color change before row 2
-
-1. The first four stitches of row 1 are fully orange.
-2. The fifth stitch is the color change: orange until two loops remain, then black.
-3. If the orange runs out on the first stitch of the cone, finish that stitch with the black you were about to change to anyway, and the band disappears.
-4. Keep enough orange for four full stitches and the start of the fifth.
-
-**Brim**
-
-1. With black, chain 9.
-2. Single crochet in the second chain from the hook and in each chain across. Count 8.
-3. Fasten off with a tail about 10 inches long.
-
-At the example gauge the hat is about 1.25 inches wide at the band and about 1.2 inches tall with the brim.
-
-**Sew the hat on before any side seam**, while the flap is one layer.
-
-1. Fold the flap down over the front so you can see where it will land.
-2. Pin the brim on row 30, with stitch 9 in the middle of the 8-stitch strip.
-3. Pin the cone's orange row on top of the brim. The black tip should reach row 25, at the fold.
-4. Whipstitch around the brim and the cone, through the flap only.
-5. Look at row 31. The hole must be completely clear. If a stitch covers it, unpick and move the brim up.
-
-### Step 5: fold, sew the divider to the bottom, then seam the sides
-
-![Three purple layers with a needle through the side](../../../assets/articles/witch-layers-illustration.jpg "Illustration. The seam goes through the front, the divider, and the back.")
+### Paso 4: el cono del sombrero, luego la tira del ala
 
 <figure class="diagram">
-<img src="/diagrams/witch-wallet-divider.svg" alt="Count the side seam upward from the bottom fold. Positions 1 to 11 pass through front, divider, and back. Position 12 is at the top pocket opening and passes through front and back only. The flap stays free." width="480" height="1320" loading="lazy" decoding="async" />
-<figcaption>Diagram. Stitch 1 is at the fold. Stitch 12 is at the opening.</figcaption>
+<img src="/diagrams/witch-hat-applique.svg" alt="Diagrama. El cono en 5 filas: fila 1 en naranja, 5 puntos, luego negro, 5, 3, 3 y 1. Una tira de ala negra separada de 8 puntos. En la solapa cerrada, el ala queda en la fila 30 centrada en el punto 9, la punta llega a la fila 25 en el pliegue superior y el ojal en la fila 31 queda justo debajo del ala." width="480" height="748" loading="lazy" decoding="async" />
+<figcaption>Diagrama. Banda del sombrero en naranja, el resto en negro. Mantenga la fila 31 despejada.</figcaption>
 </figure>
 
-1. Fold rows 1 to 12 up against rows 13 to 24, right side out. The chain edge is the front rim.
-2. Slide the divider between the front and the back. Its chain edge goes into the bottom fold.
-3. Whipstitch all 17 chain stitches of the divider to the inside of that fold. Use shallow stitches so they do not show on the outside. The line has to be continuous. A few tacks leave a gap, and a card will slip under the divider into the other pocket.
-4. Clip the three layers at both sides. Divider row ends 1 through 11 line up with the first 11 row ends of the front and back. The front and back have one extra row end at the top. That extra one is position 12.
-5. Join purple at the bottom fold on one side. Chain 1.
-6. Make single crochet 1 through 11 through all three layers, one in each row end.
-7. Make stitch 12 through the front and the back only. The divider has already ended.
-8. Count 12. Fasten off. Repeat on the other side.
-9. Put one card in each pocket. Neither card should pass under the divider. If one does, the bottom seam has a gap. Open that side and close the gap before you continue.
-10. Close the flap. Mark the front through the buttonhole. At the example gauge that mark is near row 7, stitch 9, about 1.3 inches below the fold. Use the mark the buttonhole actually makes.
-11. Sew the button there, through the front layer only.
-12. Weave the tails along the seams, as in [weaving in ends](/weaving-in-ends-and-blocking/).
+![The small black hat with an orange band, beside a ball of purple yarn](../../../assets/articles/witch-hat-crochet-wallet-hat.jpg "Ilustración.")
 
-#### Position 12 is the opening
+**Cono**
 
-1. Positions 1 through 11 go through front, divider, and back.
-2. Position 12 goes through front and back only.
-3. Count 12 on each side before you fasten off.
+1. Con naranja, hacer 6 cadenas. Punto bajo en la segunda cadena desde el ganchillo y en las siguientes 3 cadenas. Son 4 puntos hasta ahora.
+2. En la última cadena, comienza el punto bajo con naranja. Cuando queden 2 bucles en el gancho, deje caer el naranja y pase el negro a través de esos 2 bucles. Cuenta 5.
+3. Cortar la naranja y dejar un rabito corto.
+4. Hilera 2, negro: 1 cadena, girar, punto bajo en cada uno de los 5 puntos. Cuenta 5.
+5. Hilera 3: 1 cadena, girar, disminuir, 1 punto bajo en el punto central, disminuir. Cuenta 3.
+6. Hilera 4: 1 cadena, girar, punto bajo en cada uno de los 3 puntos. Cuenta 3.
+7. Fila 5: 1 cadena, girar, levantar un bucle en cada uno de los 3 puntos, tejer la lazada y pasar los cuatro bucles. Queda una puntada.
+8. Rematar con una cola de unas 12 pulgadas de largo.
 
-## Order that keeps the hole clear and the pockets separate
+#### Comprueba el cambio de color antes de la fila 2.
 
-The hat, the divider, and the side seams overlap in space. The hat wants row 30. The buttonhole is row 31. The divider wants the bottom fold and the first 11 side stitches. Doing those in the wrong order covers the hole or opens a tunnel between the pockets.
+1. Los primeros cuatro puntos de la fila 1 son completamente naranjas.
+2. El quinto punto es el cambio de color: naranja hasta que queden dos bucles, luego negro.
+3. Si el naranja se acaba en el primer punto del cono, termina ese punto con el negro al que estabas a punto de cambiar de todos modos y la banda desaparecerá.
+4. Mantenga suficiente naranja para cuatro puntos completos y el inicio del quinto.
+
+**Ala**
+
+1. Con negro, cadena 9.
+2. Punto bajo en la segunda cadena desde el gancho y en cada cadena a lo ancho. Cuenta 8.
+3. Rematar con una cola de unas 10 pulgadas de largo.
+
+en el examenPor ejemplo, el sombrero mide aproximadamente 1,25 pulgadas de ancho en la banda y aproximadamente 1,2 pulgadas de alto con el ala.
+
+**Cose el sombrero antes de cualquier costura lateral**, mientras que la solapa es una capa.
+
+1. Doble la solapa hacia abajo sobre el frente para que pueda ver dónde aterrizará.
+2. Sujeta con alfileres el ala en la fila 30, con el punto 9 en el medio de la tira de 8 puntos.
+3. Sujeta con alfileres la fila naranja del cono encima del ala. La punta negra debe llegar a la fila 25, en el pliegue.
+4. Haga un pespunte alrededor del ala y el cono, solo a través de la solapa.
+5. Mira la fila 31. El agujero debe quedar completamente despejado. Si una puntada lo cubre, desarma y mueve el ala hacia arriba.
+
+### Paso 5: doblar, coser el divisor hasta la parte inferior y luego coser los lados
+
+![Three purple layers with a needle through the side](../../../assets/articles/witch-layers-illustration.jpg "Ilustración. The seam goes through the front, the divider, and the back.")
 
 <figure class="diagram">
-<img src="/diagrams/witch-wallet-guide-stack.svg" alt="Finishing order: sew the hat on the open flap with the brim on row 30 and the tip at row 25, whipstitch all 17 divider chains into the bottom fold, seam positions 1 to 11 through three layers and position 12 through front and back, then sew the button through the front layer only." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. The hat is on before the sides. Position 12 does not catch the divider.</figcaption>
+<img src="/diagrams/witch-wallet-divider.svg" alt="Cuente la costura lateral hacia arriba desde el pliegue inferior. Las posiciones 1 a 11 pasan por el frente, el divisor y la espalda. La posición 12 está en la abertura del bolsillo superior y pasa solo por delante y por detrás. La trampilla permanece libre." width="480" height="1320" loading="lazy" decoding="async" />
+<figcaption>Diagrama. El punto 1 está en el doblez. El punto 12 está en la apertura.</figcaption>
 </figure>
 
-#### Hole first, decrease last
+1. Doble las filas 1 a 12 contra las filas 13 a 24, con el derecho hacia afuera. El borde de la cadena es el borde delantero.
+2. Deslice el divisor entre el frente y la parte posterior. Su borde de cadena entra en el pliegue inferior.
+3. Cose los 17 puntos de cadena del divisor en el interior de ese pliegue. Utilice puntadas poco profundas para que no se vean por fuera. La línea tiene que ser continua. Unas cuantas tachuelas dejan un espacio y una tarjeta se deslizará debajo del divisor hacia el otro bolsillo.
+4. Recorta las tres capas en ambos lados. Los extremos de la fila divisoria del 1 al 11 se alinean con los primeros 11 extremos de la fila del frente y la espalda. El frente y la espalda tienen un extremo de fila adicional en la parte superior. Ese extra es la posición 12.
+5. Une el morado en el pliegue inferior de un lado. Cadena 1.
+6. Haga puntos bajos del 1 al 11 en las tres capas, una en cada extremo de la fila.
+7. Haga el punto 12 solo por el frente y la espalda. La división ya terminó.
+8. Contar 12. Rematar. Repita del otro lado.
+9. Pon una tarjeta en cada bolsillo. Ninguna tarjeta debe pasar por debajo del divisor. Si lo hace, la costura inferior tiene un espacio. Abre ese lado y cierra el espacio antes de continuar.
+10. Cerrar la trampilla. Marca el frente a través del ojal. En el ejemplo de calibre, esa marca está cerca de la fila 7, puntada 9, aproximadamente 1,3 pulgadas por debajo del pliegue. Utilice la marca que realmente hace el ojal.
+11. Cose el botón allí, a través de la capa frontal únicamente.
+12. Teje las colas a lo largo de las costuras, como en [weaving in ends](/weaving-in-ends-and-blocking/).
 
-1. Work the purple rectangle through row 30 as plain rows of 17, with the marker in row 12 and the marker in row 24, before you make the hole.
-2. Then work row 31 as 7 single crochet, chain 3, skip 3, 7 single crochet.
-3. Work row 32 as 7 single crochet, 3 single crochet in the chain space, 7 single crochet.
-4. Count 17. Test the 5/8 inch button.
-5. Only if that test fails do you rip back and use the chain-2 or chain-4 pair written in the pattern.
-6. Then work row 33: decrease, 13 single crochet, decrease, count 15, and fasten off.
-7. The decrease is last so you are not trying to center a hole inside a row that is already 15 stitches wide.
+#### La posición 12 es la apertura.
 
-#### Divider before the fold is sewn
+1. Las posiciones 1 a 11 pasan por el frente, el divisor y la espalda.
+2. La posición 12 pasa únicamente por delante y por detrás.
+3. Cuente 12 en cada lado antes de rematar.
 
-1. Make the divider next, or whenever you like, as long as it is finished before the fold is sewn.
-2. Seventeen stitches, 11 rows, then stop.
-3. Hold it against the front. It should end one row below the front rim.
-4. If the edges match the rim, you have 12 rows.
-5. Pull the last one out before it is inside the wallet, where it is harder to see.
+## Orden que mantiene el agujero despejado y los bolsillos separados
 
-#### Hat while the flap is still one layer
+El gorro, el divisor y las costuras laterales se superponen en el espacio. El sombrero quiere la fila 30. El ojal es la fila 31. El divisor quiere el pliegue inferior y los primeros 11 puntos laterales. Hacerlos en el orden incorrecto tapa el agujero o abre un túnel entre los bolsillos.
 
-1. Make the cone and the brim before any side stitch.
-2. Fold the flap down over the front so you can see the closed position.
-3. Pin the brim on row 30 centered on stitch 9.
-4. Pin the orange band of the cone on that brim.
-5. Check that the black tip reaches row 25 and that row 31 is still a clean hole.
-6. Whipstitch through the flap only.
-7. This is the last moment the flap is a single layer you can lift and look under.
-8. Once the sides are seamed you can still unpick the hat, but you will be sewing above a pocket and it is easier to catch the front by mistake.
+<figure class="diagram">
+<img src="/diagrams/witch-wallet-guide-stack.svg" alt="Orden de acabado: coser el sombrero en la solapa abierta con el ala en la fila 30 y la punta en la fila 25, coser las 17 cadenas divisorias en el pliegue inferior, coser las posiciones 1 a 11 a través de tres capas y la posición 12 en el frente y la espalda, luego coser el botón solo a través de la capa frontal." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagrama. El sombrero se coloca delante de los lados. La posición 12 no atrapa el divisor.</figcaption>
+</figure>
 
-#### Seventeen chains, then twelve side stitches
+#### Agujero primero, disminuye al final
 
-1. Fold rows 1 to 12 up against rows 13 to 24, right side out. The chain edge is the front rim.
-2. Slide the divider between them with its chain edge in the bottom fold.
-3. Whipstitch all 17 chain stitches to the inside of that fold.
-4. Shallow stitches, so they do not show on the outside, and a continuous line.
-5. Count the whipstitches if you cannot see them: 17, one per chain.
-6. Then clip the three layers at the sides.
-7. Divider row ends 1 through 11 line up with the first 11 row ends of the front and of the back.
-8. The front and the back have one more row end at the top. That extra one is position 12.
-9. Join at the bottom fold.
-10. Single crochet 1 through 11 through all three layers.
-11. Single crochet 12 through the front and the back only.
-12. Count 12. Fasten off. Repeat on the other side.
-13. Position 12 is the opening.
-14. Twelve is the whole seam. Eleven of them include the divider. One does not.
+1. Trabaje el rectángulo morado hasta la fila 30 como filas simples de 17, con el marcador en la fila 12 y el marcador en la fila 24, antes de hacer el agujero.
+2. Luego trabaje la fila 31 como 7 puntos bajos, 3 cadenas, salte 3, 7 puntos bajos.
+3. Trabaja la fila 32 como 7 puntos bajos, 3 puntos bajos en el espacio de la cadena, 7 puntos bajos.
+4. Cuente 17. Pruebe el botón de 5/8 de pulgada.
+5. Solo si esa prueba falla, retrocede y usa el par de cadena 2 o cadena 4 escrito en el patrón.
+6. Luego tejer la hilera 33: disminuir, 13 puntos bajos, disminuir, contar 15 y rematar.
+7. La disminución es la última, por lo que no intentas centrar un agujero dentro de una fila que ya tiene 15 puntos de ancho.
+
+#### Divisor antes de coser el pliegue.
+
+1. Haz el divisor a continuación, o cuando quieras, siempre y cuando esté terminado antes de coser el doblez.
+2. Diecisiete puntos, 11 filas, luego parar.
+3. Sosténgalo contra el frente. Debe terminar una fila debajo del borde delantero.
+4. Si los bordes coinciden con el borde, tienes 12 filas.
+5. Saque el último antes de que esté dentro de la billetera, donde es más difícil de ver.
+
+#### Sombrero mientras la solapa todavía tiene una capa.
+
+1. Haz el cono y el ala antes de cualquier costura lateral.
+2. Doble la solapa hacia abajo sobre el frente para que pueda ver la posición cerrada.
+3. Sujeta con alfileres el ala en la fila 30 centrada en el punto 9.
+4. Sujeta con alfileres la banda naranja del cono en ese ala.
+5. Comprueba que la punta negra llega a la fila 25 y que la fila 31 sigue siendo un agujero limpio.
+6. Haga un pespunte únicamente a través de la solapa.
+7. Este es el último momento en el que la solapa es de una sola capa y puedes levantarla y mirar debajo.
+8. Una vez que los lados estén cosidos, aún puedes deshacer el sombrero, pero coserás encima de un bolsillo y es más fácil atrapar el frente por error.
+
+#### Diecisiete cadenas, luego doce puntos laterales.
+
+1. Doble las filas 1 a 12 contra las filas 13 a 24, con el derecho hacia afuera. El borde de la cadena es el borde delantero.
+2. Deslice el divisor entre ellos con el borde de la cadena en el pliegue inferior.
+3. Cose los 17 puntos de cadena en el interior de ese doblez.
+4. Puntadas poco profundas, para que no se vean por fuera, y una línea continua.
+5. Cuente los puntos de látigo si no puede verlos: 17, uno por cadena.
+6. Luego recorta las tres capas a los lados.
+7. Los extremos de la fila divisoria del 1 al 11 se alinean con los primeros 11 extremos de la fila del frente y de la espalda.
+8. El frente y la espalda tienen un extremo de fila más en la parte superior. Ese extra es la posición 12.
+9. Unir por el pliegue inferior.
+10. Teje puntos bajos del 1 al 11 en las tres capas.
+11. Teje 12 puntos bajos solo por el frente y la espalda.
+12. Contar 12. Rematar. Repita del otro lado.
+13. La posición 12 es la apertura.
+14. Doce es toda la costura. Once de ellos incluyen el divisor. Uno no.
 
 | Position | Layers | If you change it |
 | --- | --- | --- |
@@ -511,158 +511,158 @@ The hat, the divider, and the side seams overlap in space. The hat wants row 30.
 | 12 | Front and back only | Sending it through the divider sews the divider to the rim, and the one-row-shorter planning is undone |
 | Stop at 11 | The corner is open | A card catches at the top of the pocket |
 
-#### One card in each pocket
+#### Una tarjeta en cada bolsillo
 
-1. Put one card in each pocket.
-2. The front pocket is the space between the front and the divider.
-3. The back pocket is the space between the divider and the back.
-4. Neither card should pass under the divider into the other space.
-5. If one does, the bottom seam has a gap between two of the 17 chains.
-6. Open that side enough to reach the gap, close it, and test again.
-7. Do not add a second divider to catch the card. The pattern's two pockets come from one 11-row piece, fully attached.
+1. Pon una tarjeta en cada bolsillo.
+2. El bolsillo frontal es el espacio entre el frente y el divisor.
+3. El bolsillo trasero es el espacio entre el divisor y la espalda.
+4. Ninguna tarjeta debe pasar por debajo del divisor hacia el otro espacio.
+5. Si es así, la costura inferior tiene un espacio entre dos de las 17 cadenas.
+6. Abra ese lado lo suficiente para alcanzar el espacio, ciérrelo y vuelva a probar.
+7. No agregue un segundo divisor para atrapar la tarjeta. Los dos bolsillos del patrón provienen de una pieza de 11 hileras, completamente adheridas.
 
-#### Mark with cards in, sew through the front only
+#### Marcar con las tarjetas adentro, coser solo por el frente
 
-1. Close the flap with the cards still in.
-2. Mark the front through the buttonhole.
-3. At the example gauge that mark is near row 7, stitch 9, about 1.3 inches below the fold.
-4. Sew the button there, through the front layer only.
-5. A stitch that also catches the divider pins one pocket shut.
-6. You will notice when the front card will not go in past the button.
-7. Take the cards out before you sew, so you are not stitching through plastic, but mark while they are in, so the flap is sitting where it will sit in use.
+1. Cierra la solapa con las tarjetas todavía dentro.
+2. Marcar el frente a través del ojal.
+3. En el calibre del ejemplo, esa marca está cerca de la fila 7, puntada 9, aproximadamente 1,3 pulgadas por debajo del pliegue.
+4. Cose el botón allí, a través de la capa frontal únicamente.
+5. Una puntada que también atrapa el divisor cierra un bolsillo.
+6. Notarás cuando la tarjeta frontal no pasa del botón.
+7. Saque las tarjetas antes de coser, de modo que no esté cosiendo el plástico, pero márquelas mientras están adentro, de modo que la solapa quede donde quedará cuando se use.
 
-#### The last look
+#### la última mirada
 
-1. Row 32 was 17 before row 33 became 15.
-2. The hole is over the middle, clear of the brim.
-3. The brim is on row 30, the tip on row 25.
-4. The divider is 11 rows and 17 chains, all 17 chains sewn into the fold.
-5. Each side seam is 12 stitches, the twelfth through two layers.
-6. The button is on the front only, at the mark the hole made.
-7. The stem of a pumpkin, or a loop at a point, does not belong on this flap.
-8. This closure is the worked hole and the 5/8 inch button.
+1. La fila 32 era 17 antes de que la fila 33 se convirtiera en 15.
+2. El agujero está en el medio, sin llegar al borde.
+3. El ala está en la fila 30 y la punta en la fila 25.
+4. El divisor tiene 11 filas y 17 cadenas, las 17 cadenas cosidas en el pliegue.
+5. Cada costura lateral tiene 12 puntos, el duodécimo a través de dos capas.
+6. El botón está solo en el frente, en la marca hecha del agujero.
+7. El tallo de una calabaza, o un lazo en un punto, no pertenece a esta solapa.
+8. Este cierre es el agujero trabajado y el botón de 5/8 de pulgada.
 
-#### Yardage, and the orange for the band
+#### Yardage y la naranja para la banda.
 
-1. Yardage stays the estimate in the materials list.
-2. The rectangle and the divider together are about 39 square inches, 2.4 four-inch squares, plus a fifth for seams.
-3. Weigh the swatch. No finished wallet has been weighed for this page.
-4. Black and orange are scraps: a 5-stitch cone over 5 rows, and an 8-stitch brim one row tall.
-5. If the orange runs out on the first stitch of the cone, finish that stitch with the black you were about to change to anyway, and the band disappears.
-6. The color change is the last stitch of row 1, the fifth stitch, so keep enough orange for four full stitches and the start of the fifth.
+1. Yardage mantiene la estimación en la lista de materiales.
+2. El rectángulo y el divisor juntos miden aproximadamente 39 pulgadas cuadradas, 2,4 cuadrados de cuatro pulgadas, más una quinta parte para las costuras.
+3. Pese la muestra. No se ha pesado ninguna cartera terminada para esta página.
+4. El negro y el naranja son retales: un cono de 5 puntos en 5 filas y un ala de 8 puntos en una fila de alto.
+5. Si el naranja se acaba en el primer punto del cono, termina ese punto con el negro al que estabas a punto de cambiar de todos modos y la banda desaparecerá.
+6. El cambio de color es el último punto de la fila 1, el quinto punto, así que mantén suficiente naranja para cuatro puntos completos y el inicio del quinto.
 
-#### A loose hole is the chain-2 redo, not a sewn bar
+#### Un agujero suelto es la rehecha de la cadena 2, no una barra cosida.
 
-1. Cotton or a cotton blend is named in the materials because the buttonhole stretches less than a soft acrylic.
-2. The same counts in a drapey yarn still make a hole of 3 chains, and that hole will grow past the 0.75 inch paper size the first time the button is forced through.
-3. If your test after row 32 already feels loose, use the chain-2 redo written above before you continue to row 33.
-4. Do not tighten the hole by sewing across it. A sewn-across hole is no longer the buttonhole in row 31.
+1. En los materiales se nombra algodón o una mezcla de algodón porque el ojal se estira menos que un acrílico suave.
+2. Los mismos hilos en un hilo drapeado todavía hacen un agujero de 3 cadenas, y ese agujero crecerá más allá del tamaño del papel de 0,75 pulgadas la primera vez que se fuerza el botón.
+3. Si su prueba después de la fila 32 ya se siente floja, use la cadena 2 rehacer escrita arriba antes de continuar con la fila 33.
+4. No apriete el agujero cosiéndolo. Un agujero cosido ya no es el ojal de la fila 31.
 
-#### Wash without stretching the hole
+#### Lavar sin estirar el agujero.
 
-1. Wash by hand, cool, and dry flat.
-2. Blot wet scraps of orange and black on a paper towel before they touch the purple.
-3. Orange that runs will stripe the flap under the hat, which is the part everyone looks at.
-4. Wash the wallet on its own. The button can scratch other fabric, and a wet three-layer seam takes longer to dry than the flap.
-5. Shape the opening while it is damp so position 12 stays at the rim and the divider stays a row below it.
-6. Do not stretch the buttonhole around a larger button while the yarn is wet. Wet cotton holds whatever size you force it to.
+1. Lavar a mano, enfriar y secar en plano.
+2. Seque los trozos húmedos de naranja y negro en una toalla de papel antes de que toquen el morado.
+3. El naranja que corre rayará la solapa debajo del sombrero, que es la parte que todos miran.
+4. Lave la billetera sola. El botón puede rayar otras telas y una costura húmeda de tres capas tarda más en secarse que la solapa.
+5. Dale forma a la abertura mientras está húmeda de modo que la posición 12 permanezca en el borde y el divisor quede una fila debajo.
+6. No estires el ojal alrededor de un botón más grande mientras el hilo esté mojado. El algodón mojado aguanta cualquier tamaño al que lo fuerces.
 
-## A count of the layers at the side
+## Un recuento de las capas laterales.
 
-#### Read the stack from the outside
+#### Leer la pila desde fuera
 
-1. Stand the wallet on the bottom fold and look at one side edge as a stack.
-2. From the outside you see the front, then the divider, then the back.
-3. Positions 1 through 11 of the seam go through that whole stack.
-4. You can check by opening the pocket and finding the seam stitch from the inside: it should pass through the divider's row end, not skip over it.
-5. Position 12, the one nearest the rim, is absent from the divider.
-6. From the inside of the front pocket, that top stitch holds the front and the back together at the corner while the divider has already ended.
-7. You should be able to see the top of the divider as a raw row sitting just below that stitch, not pierced by it.
+1. Coloque la billetera en el pliegue inferior y mire un borde lateral como una pila.
+2. Desde afuera se ve el frente, luego el divisor y luego la parte trasera.
+3. Las posiciones 1 a 11 de la costura atraviesan toda esa pila.
+4. Puedes comprobarlo abriendo el bolsillo y buscando el punto de costura desde el interior: debe pasar por el final de la fila divisoria, no saltarlo.
+5. La posición 12, la más cercana al borde, está ausente del divisor.
+6. Desde el interior del bolsillo delantero, esa puntada superior mantiene el frente y la espalda juntos en la esquina mientras el divisor ya ha terminado.
+7. Deberías poder ver la parte superior del divisor como una fila sin rematar justo debajo de esa puntada, no perforada por ella.
 
-#### The bottom seam is not the side seam
+#### La costura inferior no es la costura lateral.
 
-1. The bottom is a different seam. It is whipstitch, not the single crochet side seam.
-2. It only has to catch the divider's chain edge and the inside of the fold.
-3. It should not stitch the front to the back along the bottom in a way that replaces the side seams.
-4. The sides are what close the pockets at the left and right.
-5. The bottom whipstitch is what stops a card from changing pockets.
-6. Both have to exist.
+1. La parte inferior es una costura diferente. Es un punto de látigo, no la costura lateral de crochet simple.
+2. Sólo tiene que coger el borde de la cadena del divisor y el interior del pliegue.
+3. No se debe coser del frente hacia atrás a lo largo de la parte inferior de manera que reemplace las costuras laterales.
+4. Los laterales son los que cierran los bolsillos a izquierda y derecha.
+5. El pespunte inferior es lo que impide que una tarjeta cambie de bolsillo.
+6. Ambos tienen que existir.
 
 <div class="warning">
 
-A wallet with beautiful side seams and three tacks along the bottom still fails the two-card test.
+Una billetera con hermosas costuras laterales y tres tachuelas en la parte inferior aún no pasa la prueba de las dos tarjetas.
 
 </div>
 
-#### Count bumps, not the flap
+#### Cuente los golpes, no la solapa
 
-1. Row ends are what you sew through on the sides, one bump per row.
-2. Twelve bumps on the front, twelve on the back, eleven on the divider.
-3. If you count fourteen bumps on the front, the marker was not at row 12, and the flap has been partly included.
-4. Stop and find row 24's marker. Everything above it is flap and stays out of the seam.
-5. The flap's own edges can take a round of slip stitch later, as a firmer outline, and that round is not the side seam.
-6. It does not pass through the divider.
+1. Los extremos de la fila son lo que se cose a los lados, un golpe por fila.
+2. Doce protuberancias en el frente, doce en la espalda, once en el divisor.
+3. Si cuentas catorce protuberancias en el frente, el marcador no estaba en la fila 12 y la solapa se ha incluido parcialmente.
+4. Deténgase y busque el marcador de la fila 24. Todo lo que está encima es solapa y queda fuera de la costura.
+5. Los propios bordes de la solapa pueden tomar una vuelta de punto raso.Pica después, como un contorno más firme, y esa ronda no es la costura lateral.
+6. No pasa por el divisor.
 
-#### The hat thread is a fourth path
+#### El hilo del sombrero es un cuarto camino.
 
-1. The hat's sewing thread is a fourth yarn path, and it should never join this stack.
-2. Lift the flap while you check.
-3. The underside of the flap shows the whipstitch around the brim and the cone, and the pocket underneath is unmarked.
-4. A purple stitch on the front wall in the shape of the brim means you sewed through two layers.
-5. Unpick it from the pocket side so the hat stitches on the flap can stay.
+1. El hilo de coser del sombrero es un cuarto hilo y nunca debe unirse a esta pila.
+2. Levante la solapa mientras comprueba.
+3. La parte inferior de la solapa muestra el punto de látigo alrededor del ala y el cono, y el bolsillo de debajo no está marcado.
+4. Una puntada morada en la pared frontal con la forma del ala significa que cosiste dos capas.
+5. Quítelo del lado del bolsillo para que queden los puntos del sombrero en la solapa.
 
-#### Button thread is the fifth path
+#### El hilo del botón es el quinto camino.
 
-1. Button thread goes through the front wall at the mark.
-2. Optionally add a small flat button on the inside as a backer if the fabric is soft.
-3. The backer sits in the front pocket, against the front, not through the divider.
-4. If the backer is large, it competes with the card. Keep it smaller than the 5/8 inch button on the outside.
-5. The pattern's button is flat, with holes, not a tall shank.
-6. A shank pushes into the cards because the pocket is only about 2.3 inches deep on paper and the card already fills most of that.
+1. El hilo del botón pasa a través de la pared frontal en la marca.
+2. Opcionalmente, agregue un pequeño botón plano en el interior como respaldo si la tela es suave.
+3. El respaldo se coloca en el bolsillo delantero, contra el frente, no a través del divisor.
+4. Si el patrocinador es grande, compite con la tarjeta. Manténgalo más pequeño que el botón de 5/8 de pulgada en el exterior.
+5. El botón del patrón es plano, con agujeros, no un vástago alto.
+6. Un vástago empuja las tarjetas porque el bolsillo tiene solo aproximadamente 2,3 pulgadas de profundidad en el papel y la tarjeta ya llena la mayor parte.
 
-#### Change the hook, not the stitch count
+#### Cambie el ganchillo, no el número de puntadas
 
-1. Use the [gauge guide](/crochet-gauge/) if the 17 stitches are not close to 4.25 inches.
-2. A wider gauge makes the 0.75 inch hole larger too, since the hole is three stitches of that same gauge, and the button test after row 32 becomes more important than the paper 0.75 inch.
-3. A tighter gauge makes 17 stitches narrower than the card's 3.370 inches plus seam allowance, and the card will not fit no matter how loosely you seam.
-4. Change the hook and re-swatch.
-5. Do not drop the rectangle to 15 stitches. The buttonhole math, 7 plus a skip of 3 plus 7, is written for 17.
+1. Utilice el [guía de tensión](/crochet-gauge/) si los 17 puntos no están cerca de 4,25 pulgadas.
+2. Un calibre más ancho también hace que el agujero de 0,75 pulgadas sea más grande, ya que el agujero tiene tres puntadas de ese mismo calibre, y la prueba del botón después de la fila 32 se vuelve más importante que la del papel de 0,75 pulgadas.
+3. Un calibre más ajustado hace 17 puntadas más estrechas que las 3,370 pulgadas de la tarjeta más el margen de costura, y la tarjeta no encajará sin importar cuán floja sea la costura.
+4. Cambie el anzuelo y vuelva a tomar muestras.
+5. No dejes caer el rectángulo a 15 puntos. La matemática del ojal, 7 más un salto de 3 más 7, está escrita para 17.
 
 <div class="tip">
 
-Check the continuous divider-bottom seam before closing the sides. Sparse tacks can leave openings between the compartments.
+Verifique la costura continua del fondo divisor antes de cerrar los lados. Las tachuelas escasas pueden dejar aberturas entre los compartimentos.
 
 </div>
 
-## Make it yours
+##Hazlo tuyo
 
-- **One pocket.** Skip the divider. The seams stay the same.
-- **Snap instead of button.** Skip the buttonhole: work rows 31 and 32 as plain sc. Sew a 3/8 inch snap under row 31 at the center and on the front at the mark.
-- **Edged flap.** Work one round of slip stitch around the flap edges for a firmer outline.
-- **Other hat colors.** A green or purple band, or a black hat with a silver band. Keep the band a color that shows against the flap.
-- **Lining.** Line the back only, so the divider still fits. Cut fabric 4.25 by 2.4 inches plus a 1/4 inch fold.
+- **Un bolsillo.** Salta el divisor. Las costuras siguen igual.
+- **Abrochar en lugar de botón.** Saltar el ojal: tejer las hileras 31 y 32 como punto simple. Cose un broche de 3/8 de pulgada debajo de la fila 31 en el centro y en el frente en la marca.
+- **Solapa con borde.** Teje una vuelta de punto deslizado alrededor de los bordes de la solapa para obtener un contorno más firme.
+- **Otros colores de sombrero.** Una banda verde o morada, o un sombrero negro con una banda plateada. Mantenga la banda de un color que se vea contra la solapa.
+- **Forro.** Forre solo la parte posterior, para que el divisor aún encaje. Corte la tela de 4,25 por 2,4 pulgadas más un pliegue de 1/4 de pulgada.
 
-## Keep the hat above the buttonhole and the divider below the rim
+## Mantenga el sombrero por encima del ojal y el divisor debajo del borde.
 
-#### Fold, pin, then seam
+#### Doblar, fijar con alfileres y luego coser
 
-1. The rectangle divides into front rows 1–12, back rows 13–24 and flap rows 25–33.
-2. Fold first to see the closed flap orientation, then pin the hat on the flap only, leaving row 31's hole clear.
-3. For a resized buttonhole, use the specified reversed left and right counts on its return row so the extra stitches do not shift the hole.
-4. Anchor the divider's entire lower edge inside the fold before seaming the eleven three-layer positions and final two-layer position.
-5. Test one card in each compartment separately. Neither should pass underneath the divider.
+1. El rectángulo se divide en las filas delanteras 1 a 12, las filas traseras 13 a 24 y las filas de solapas 25 a 33.
+2. Doble primero para ver la orientación de la solapa cerrada, luego fije el sombrero con alfileres solo en la solapa, dejando libre el orificio de la fila 31.
+3. Para un ojal redimensionado, use los recuentos izquierdo y derecho invertidos especificados en su fila de retorno para que las puntadas adicionales no desplacen el agujero.
+4. Ancle todo el borde inferior del divisor dentro del pliegue antes de unir las once posiciones de tres capas y la posición final de dos capas.
+5. Pruebe una tarjeta en cada compartimento por separado. Ninguno de los dos debe pasar por debajo del divisor.
 
-## What the hat and the two pockets should look like
+## Cómo deben verse el sombrero y los dos bolsillos
 
-#### The hat is a flat appliqué
+#### El sombrero es un aplique plano.
 
-1. The hat is a flat appliqué, not a stuffed cone and not a hat you could wear.
-2. Laid on the open flap, before it is sewn, it has a wide black brim of 8 stitches and a cone that starts at 5 stitches, holds 3, and ends at 1.
-3. The orange is one row, the starting row, and only the first four stitches of that row are fully orange.
-4. The fifth stitch is the color change, orange until two loops remain, then black.
-5. If the whole first row is orange, you changed color on row 2 instead of inside the last stitch, and the band is a row taller than the pattern.
-6. If no orange shows, the change happened on stitch 1 and the band is gone.
-7. Both are visible before you sew. Fix the cone while it is still a separate piece.
+1. El sombrero es un adorno plano, no un cono relleno ni un sombrero que puedas usar.
+2. Colocado sobre la solapa abierta, antes de coserlo, tiene un ala ancha negra de 8 puntos y un cono que comienza en 5 puntos, sostiene 3 y termina en 1.
+3. El naranja es una fila, la fila inicial, y solo los primeros cuatro puntos de esa fila son completamente naranjas.
+4. El quinto punto es el color cambiar, naranja hasta que queden dos bucles, luego negro.
+5. Si toda la primera fila es naranja, cambiaste de color en la fila 2 en lugar de dentro del último punto, y la banda es una fila más alta que el patrón.
+6. Si no se ve naranja, el cambio ocurrió en el punto 1 y la banda desapareció.
+7. Ambos son visibles antes de coser. Fija el cono mientras todavía es una pieza separada.
 
 | What you see on row 1 | What the band became |
 | --- | --- |
@@ -670,194 +670,194 @@ Check the continuous divider-bottom seam before closing the sides. Sparse tacks 
 | The whole first row orange | You changed color on row 2. The band is a row taller. |
 | No orange | The change happened on stitch 1. The band is gone. |
 
-#### The silhouette steps outward
+#### La silueta da un paso hacia afuera
 
-1. The silhouette from the tip down should step outward: one stitch, then a row of 3, then a row of 3, then a row of 5, then the brim sticking out past that row of 5 on both ends.
-2. The brim is 8 and the cone's base is 5, so the brim extends past the cone.
-3. That overhang is the brim.
-4. If the brim is the same width as the orange row, it was chained to 6 stitches instead of 8, and it will not read as a hat brim when it sits on row 30.
-5. Count 8 before you pin.
+1. La silueta desde la punta hacia abajo debe salir hacia afuera: un punto, luego una fila de 3, luego una fila de 3, luego una fila de 5, luego el ala que sobresale de esa fila de 5 en ambos extremos.
+2. El ala es 8 y la base del cono es 5, por lo que el ala se extiende más allá del cono.
+3. Ese saliente es el ala.
+4. Si el ala tiene el mismo ancho que la fila naranja, se encadenó a 6 puntos en lugar de 8 y no se leerá como el ala de un sombrero cuando se asiente en la fila 30.
+5. Cuente 8 antes de fijar.
 
-#### On the closed flap
+#### En la solapa cerrada
 
-1. The brim lies on row 30, stitch 9 in the middle of the strip.
-2. The tip reaches row 25, which is the first row of the flap and the row just after the top fold at row 24.
-3. The hole is not a gap you cut. It is the chain-3 space, with 3 single crochet worked into it on the following row, so the top of the hole is a solid row of stitches and the bottom is the chain.
-4. The button passes between them.
+1. El ala se encuentra en la fila 30, punto 9 en el medio de la tira.
+2. La punta llega a la fila 25, que es la primera fila de la solapa y la fila justo después del pliegue superior en la fila 24.
+3. El agujero no es un espacio que cortas. Es el espacio de 3 cadenas, con 3 puntos bajos trabajados en él en la siguiente fila, por lo que la parte superior del agujero es una fila sólida de puntos y la parte inferior es la cadena.
+4. El botón pasa entre ellos.
 
-#### Look down into the two pockets
+#### Mira hacia abajo en los dos bolsillos.
 
-1. The two pockets are easier to see before the button is on.
-2. Open the wallet and look down.
-3. The divider's top edge sits one row below the front rim.
-4. You should see purple, then a step down to the divider, then the back wall behind it.
-5. If the divider comes up flush with the rim, it has 12 rows.
-6. If you cannot see it at all, it was sewn too far down, or the 17-chain whipstitch pulled it into a roll at the bottom.
-7. Smooth it upward until the top edge is just under the rim and the chain edge is still in the fold.
-8. Those two conditions can be true at once only when the piece is 11 rows.
+1. Los dos bolsillos son más fáciles de ver antes de poner el botón.
+2. Abre la billetera y mira hacia abajo.
+3. El borde superior del divisor se encuentra una fila debajo del borde delantero.
+4. Deberías ver color morado, luego un escalón hacia el divisor y luego la pared trasera detrás de él.
+5. Si el divisor queda al ras del borde, tiene 12 filas.
+6. Si no puedes verlo en absoluto, se cosió demasiado hacia abajo o el pespunte de 17 cadenas lo hizo enrollarse en la parte inferior.
+7. Alíselo hacia arriba hasta que el borde superior quede justo debajo del borde y el borde de la cadena todavía esté en el pliegue.
+8. Esas dos condiciones pueden cumplirse a la vez solo cuando la pieza tiene 11 filas.
 
-#### Count the side from the fold
+#### Cuente el lado del pliegue
 
-1. Count the side from the fold, not from the rim, so position 1 stays at the bottom.
-2. Position 1 joins front row 12 to back row 13, through the divider.
-3. Position 2 joins front row 11 to back row 14.
-4. Continue that way: each step moves one row up the front and one row up the back.
-5. Position 11 joins front row 2 to back row 23, still through the divider.
-6. Position 12 joins front row 1 to back row 24, and the divider is not in that stitch.
-7. Row 1 is the chain edge, the front rim.
+1. Cuente el lado desde el pliegue, no desde el borde, de modo que la posición 1 permanezca en la parte inferior.
+2. La posición 1 une la fila delantera 12 con la fila trasera 13, a través del divisor.
+3. La posición 2 une la fila delantera 11 con la fila trasera 14.
+4. Continúe de esa manera: cada paso mueve una fila hacia adelante y una fila hacia atrás.
+5. La posición 11 une la fila delantera 2 con la fila trasera 23, todavía a través del divisor.
+6. La posición 12 une la fila delantera 1 con la fila trasera 24, y el divisor no está en ese punto.
+7. La fila 1 es el borde de la cadena, el borde delantero.
 
 <div class="warning">
 
-If your position 12 is joining row 3 to row 22, you started the count in the middle of the side and the divider is either missed at the fold or caught at the rim. Pull the side out and start again at the marker in row 12.
+Si su posición 12 es unir la fila 3 con la fila 22, comenzó a contar en el medio del lado y el divisor se pasa por alto en el pliegue o se queda atrapado en el borde. Saca el lado y comienza de nuevo en el marcador de la fila 12.
 
 </div>
 
-#### The two-card test
+#### La prueba de las dos cartas
 
-1. A card in the front pocket should slide in until it stops at the bottom whipstitch, and the same for a card in the back pocket.
-2. Pull gently on each card toward the side seams.
-3. Neither card should pop into the other pocket.
-4. That pop is a missed chain among the 17.
-5. The fix is more whipstitch at the gap, not a tighter side seam.
-6. The side seam cannot close a hole that is in the middle of the bottom edge.
+1. Una tarjeta en el bolsillo delantero debe deslizarse hacia adentro hasta que se detenga en el punto inferior, y lo mismo para una tarjeta en el bolsillo trasero.
+2. Tire suavemente de cada tarjeta hacia las costuras laterales.
+3. Ninguna tarjeta debe entrar en el otro bolsillo.
+4. Ese pop es una cadena perdida entre los 17.
+5. La solución es hacer más puntadas en el espacio, no una costura lateral más apretada.
+6. La costura lateral no puede cerrar un agujero que se encuentra en el medio del borde inferior.
 
-#### Closed flap, 15 stitches across the top
+#### Solapa cerrada, 15 puntos en la parte superior.
 
-1. When the flap is closed, the button sits on the front, under the hole, and the flap corners, which are the decreases of row 33, lie down instead of standing off the front wall.
-2. If the corners stick up, row 33 was skipped or it still has 17 stitches.
-3. Count the top edge of the flap: 15 stitches, one decrease's worth of narrowing at each end.
-4. The hole is below that edge, in from the decreases, still in the middle of the flap.
+1. Cuando la solapa está cerrada, el botón queda en el frente, debajo del agujero, y las esquinas de la solapa, que son las disminuciones de la fila 33, quedan hacia abajo en lugar de sobresalir de la pared frontal.
+2. Si las esquinas sobresalen, se saltó la fila 33 o todavía le quedan 17 puntos.
+3. Cuente el borde superior de la solapa: 15 puntos, una disminución de estrechamiento en cada extremo.
+4. El agujero está debajo de ese borde, desde las disminuciones, todavía en el medio de la solapa.
 
-#### Skip is not a slip stitch
+#### Saltar no es un punto deslizado
 
-1. Keep the [gauge guide](/crochet-gauge/) next to the swatch until 17 stitches and the row gauge are settled.
-2. Keep the [abbreviations chart](/crochet-abbreviations-chart/) next to row 31 so skip is not read as slip stitch.
-3. A slip stitch into those three stitches would close the hole you meant to leave.
-4. The hook leaves stitches 8, 9, and 10 unworked, the chain 3 bridges them, and row 32 puts three single crochet into the bridge.
-5. That is the whole buttonhole.
+1. Mantenerel [guía de tensión](/crochet-gauge/) al lado de la muestra hasta que se asienten 17 puntos y el calibre de hilera.
+2. Mantenga el [abbreviations chart](/crochet-abbreviations-chart/) junto a la fila 31 para que el salto no se lea como punto raso.
+3. Un punto raso en esos tres puntos cerraría el agujero que querías dejar.
+4. El ganchillo deja los puntos 8, 9 y 10 sin tejer, la cadena 3 los une y la fila 32 coloca tres puntos bajos en el puente.
+5. Ese es todo el ojal.
 
-## Common mistakes and fixes
+## Errores comunes y correcciones
 
-#### Row 32 has 16 or 18 stitches
+#### La fila 32 tiene 16 o 18 puntos.
 
-1. The ch-3 space got 2 or 4 sc.
-2. It takes 3, one for each skipped stitch.
-3. Pull row 32 back and put 3 single crochet in the space.
+1. El espacio ch-3 obtuvo 2 o 4 sc.
+2. Se necesitan 3, uno por cada punto saltado.
+3. Tire de la fila 32 hacia atrás y coloque 3 puntos bajos en el espacio.
 
-#### The buttonhole is off center
+#### El ojal está descendido
 
-1. Count 7 before the chain.
-2. The hole should be over stitches 8 to 10.
-3. If the sides are not 7 and 7, pull row 31 out.
+1. Cuente 7 antes de la cadena.
+2. El agujero debe estar sobre los puntos 8 a 10.
+3. Si los lados no son 7 y 7, saque la fila 31.
 
-#### The flap lifts at the corners
+#### La solapa se levanta en las esquinas.
 
-1. The decrease row is what lets it lie flat.
-2. Make sure row 33 has 15.
-3. A row that is still 17 leaves the corners square.
+1. La fila de disminución es lo que le permite quedar plano.
+2. Asegúrate de que la fila 33 tenga 15.
+3. Una fila que todavía tiene 17 deja las esquinas cuadradas.
 
-#### The hat covers the buttonhole
+#### El sombrero cubre el ojal.
 
-1. The brim drifted below row 30.
-2. Unpick and move it up a row.
-3. Look at row 31 again. The hole has to be completely clear.
+1. El ala se deslizó por debajo de la fila 30.
+2. Descójalo y muévalo hacia arriba una fila.
+3. Mira la fila 31 nuevamente. El agujero tiene que estar completamente despejado.
 
-#### The divider shows above the rim
+#### El divisor se muestra encima del borde.
 
-1. It has 12 rows instead of 11.
-2. Pull out the last row.
-3. Eleven rows are about 2.2 inches, one row shorter than the 12-row front.
+1. Tiene 12 filas en lugar de 11.
+2. Saque la última fila.
+3. Once filas miden aproximadamente 2,2 pulgadas, una fila más corta que el frente de 12 filas.
 
-#### The button pulls the front out of shape
+#### El botón deforma el frente
 
-1. It was sewn without cards inside.
-2. Mark with cards in place.
-3. Add a small flat button on the inside as a backer if the fabric is soft.
-4. Keep that backer smaller than the 5/8 inch button, and keep it out of the divider.
+1. Fue cosido sin tarjetas en el interior.
+2. Marque con las tarjetas colocadas.
+3. Añade un pequeño botón plano en el interior como respaldo si la tela es suave.
+4. Mantenga ese respaldo más pequeño que el botón de 5/8 de pulgada y manténgalo fuera del divisor.
 
-## Care
+##Cuidado
 
-1. Wash by hand, cool, and dry it flat.
-2. Orange and black scraps sometimes bleed onto purple, so blot a wet scrap of each on paper towel first.
-3. Wash it on its own. The button can scratch.
-4. Shape the opening while it is damp so position 12 stays at the rim and the divider stays a row below it.
-5. Do not stretch the buttonhole around a larger button while the yarn is wet.
+1. Lavar a mano, enfriar y secar en plano.
+2. Los restos de color naranja y negro a veces sangran sobre el morado, así que primero seca un trozo húmedo de cada uno en una toalla de papel.
+3. Lávelo solo. El botón puede rayarse.
+4. Dale forma a la abertura mientras está húmeda de modo que la posición 12 permanezca en el borde y el divisor quede una fila debajo.
+5. No estires el ojal alrededor de un botón más grande mientras el hilo esté mojado.
 
-## Frequently asked
+## Preguntas frecuentes
 
-### Will cards fit both pockets?
+### ¿Las tarjetas caben en ambos bolsillos?
 
-1. On paper, each pocket is about 3.9 by 2.3 inches inside, against a 3.37 by 2.125 inch card, so test both pockets with a real card before you sew up.
-2. The width is 17 stitches at 16 single crochet to 4 inches, after the seams.
-3. The depth is 12 rows at 20 rows to 4 inches, after the fold, which the size section calls about 2.3 inches inside.
-4. The divider does not change that paper size. It splits one pocket into two of the same plan.
-5. A card that fits the front and not the back usually means the back was caught in the button stitches or the divider was sewn to the rim at position 12.
-6. Fix that stitch. Do not add a row to the back only.
-7. Front and back are both 12 so the pairs stay even.
+1. En papel, cada bolsillo mide aproximadamente 3,9 por 2,3 pulgadas por dentro, frente a una tarjeta de 3,37 por 2,125 pulgadas, así que pruebe ambos bolsillos con una tarjeta real antes de coser.
+2. El ancho es de 17 puntos a 16 puntos bajos a 4 pulgadas, después de las costuras.
+3. La profundidad es de 12 filas en 20 filas a 4 pulgadas, después del pliegue, que la sección de tamaño llama aproximadamente 2,3 pulgadas hacia adentro.
+4. El divisor no cambia ese tamaño de papel. Divide un bolsillo en dos del mismo plan.
+5. Una tarjeta que se ajusta al frente y no al reverso generalmente significa que el reverso quedó atrapado en las puntadas del botón o que el divisor fue cosido al borde en la posición 12.
+6. Arregla esa puntada. No agregue una fila solo en la parte de atrás.
+7. Tanto el frente como la espalda son 12, por lo que los pares permanecen iguales.
 
-### Why 3 stitches for a 5/8 inch button?
+### ¿Por qué 3 puntos para un botón de 5/8 de pulgada?
 
-1. Three stitches measure about 0.75 inch at the gauge, and crochet stretches around a button.
-2. The test after row 32 is the real check.
-3. If the button falls through, use the written chain-2 version: 7 single crochet, chain 2, skip 2, 8 single crochet, then 7 single crochet, 2 in the space, 8 single crochet.
-4. If it will not pass, use the chain-4 version: 6, chain 4, skip 4, 7, then 7, 4 in the space, 6.
-5. Keep those reversed side counts on the return row so the hole stays near the middle, under the hat centered on stitch 9.
+1. Tres puntos miden aproximadamente 0,75 pulgadas en el calibre y el crochet se extiende alrededor de un botón.
+2. La prueba después de la fila 32 es la prueba real.
+3. Si el botón se cae, use la versión escrita de 2 cadenas: 7 puntos bajos, 2 cadenas, salte 2, 8 puntos bajos, luego 7 puntos bajos, 2 en el espacio, 8 puntos bajos.
+4. Si no pasa, use la versión cadena-4: 6, cadena 4, salte 4, 7, luego 7, 4 en el espacio, 6.
+5. Mantenga esos conteos del lado inverso en la fila de regreso para que el agujero permanezca cerca del centro, debajo del sombrero centrado en el punto 9.
 
-### Can I add more pockets?
+### ¿Puedo agregar más bolsillos?
 
-1. A second divider makes three, but each pocket then holds only one or two cards, and the side seams become very thick.
-2. This pattern's seam is already three layers for positions 1 through 11.
-3. A second divider would need its own row count and its own decision about which positions it reaches, and those decisions are not in the written instructions.
-4. Stay with one divider of 11 rows and 17 chains.
+1. Un segundo divisor forma tres, pero cada bolsillo contiene solo una o dos tarjetas y las costuras laterales se vuelven muy gruesas.
+2. La costura de este patrón ya está lista.Tres capas para las posiciones 1 a 11.
+3. Un segundo divisor necesitaría su propio recuento de filas y su propia decisión sobre qué posiciones alcanza, y esas decisiones no están en las instrucciones escritas.
+4. Quédese con un divisor de 11 filas y 17 cadenas.
 
-### Is the hat sewn or crocheted on?
+### ¿El gorro está cosido o tejido a crochet?
 
-1. Sewn. It is crocheted separately so you can position it exactly.
-2. The cone is orange for the first 4 stitches and changes to black on the 5th, then decreases from 5 to 3 to 1.
-3. The brim is 8 single crochet.
-4. Both are whipstitched to the flap only, brim on row 30, tip reaching row 25, hole on row 31 left clear.
+1. Cosido. Está tejido a crochet por separado para que puedas colocarlo exactamente.
+2. El cono es naranja durante los primeros 4 puntos y cambia a negro en el 5, luego disminuye de 5 a 3 a 1.
+3. El ala tiene 8 puntos bajos.
+4. Ambos están cosidos solo en la solapa, el ala en la fila 30, la punta llegando a la fila 25, el agujero en la fila 31 se deja libre.
 
-### Can I sell wallets I make from it?
+### ¿Puedo vender carteras que hago con él?
 
-Yes. If you share the design, link to this page; do not republish the rows.
+Sí. Si comparte el diseño, enlace a esta página; no vuelva a publicar las filas.
 
-### Why is the divider 11 rows, not 12?
+### ¿Por qué el divisor tiene 11 filas y no 12?
 
-1. The front is 12 rows, about 2.4 inches at the example gauge.
-2. Eleven rows are about 2.2 inches, one row shorter, so the divider hides under the rim.
-3. A 12-row divider shows as a second edge at the opening.
-4. The side seam uses that extra front-and-back row as position 12, worked through two layers only.
-5. Matching the divider to the front removes the stitch that was supposed to stop at the divider's top.
+1. El frente tiene 12 filas, aproximadamente 2,4 pulgadas en el calibre del ejemplo.
+2. Once filas miden aproximadamente 2,2 pulgadas, una fila más corta, por lo que el divisor se esconde debajo del borde.
+3. Un divisor de 12 filas se muestra como segundo borde en la abertura.
+4. La costura lateral usa esa fila adicional delantera y trasera como posición 12, tejida solo en dos capas.
+5. Al hacer coincidir el divisor con el frente se elimina la puntada que se suponía que debía detenerse en la parte superior del divisor.
 
-### When do I test the button?
+### ¿Cuándo pruebo el botón?
 
-1. After row 32, when the count is back to 17, and before row 33's decrease to 15.
-2. A hole that is tested only after the hat is sewn and the sides are closed is much harder to redo, because rows 31 and 32 have to come out together.
-3. The hat goes on after the hole has passed the button, and the button is sewn on the front only after the cards have shown you where the hole lands.
+1. Después de la fila 32, cuando la cuenta vuelva a 17, y antes de la fila 33, disminuya a 15.
+2. Un agujero que se prueba solo después de coser el sombrero y cerrar los lados es mucho más difícil de rehacer, porque las filas 31 y 32 tienen que salir juntas.
+3. El sombrero se coloca después de que el agujero haya pasado el botón, y el botón se cose en el frente solo después de que las cartas le hayan mostrado dónde queda el agujero.
 
-### Which stitch is the center of the hat?
+### ¿Qué punto es el centro del gorro?
 
-1. Stitch 9 of the flap, in the middle of the 8-stitch brim, on row 30.
-2. The buttonhole under it, in the standard version, covers stitches 8, 9, and 10 of row 31.
-3. Those two centers agree.
-4. If you move the brim to stitch 6 so it looks more to the left, the hole stays in the middle and the hat no longer sits above the closure.
-5. The tip still has to reach row 25, at the top fold, not row 24 on the back.
+1. Coser 9 de la solapa, en el medio del ala de 8 puntos, en la hilera 30.
+2. El ojal debajo, en la versión estándar, cubre los puntos 8, 9 y 10 de la fila 31.
+3. Esos dos centros están de acuerdo.
+4. Si mueves el ala al punto 6 para que parezca más hacia la izquierda, el agujero permanece en el medio y el sombrero ya no queda encima del cierre.
+5. La punta todavía tiene que llegar a la fila 25, en el pliegue superior, no a la fila 24 en la parte posterior.
 
-### Where are the decrease names written?
+### ¿Dónde están escritos los nombres de disminución?
 
-1. Single crochet two together and single crochet three together are in the abbreviations on this page and on the [abbreviations chart](/crochet-abbreviations-chart/).
-2. Row 33 of the flap uses the two-together decrease at each end, with 13 single crochet between them, and the row ends at 15.
-3. Row 5 of the cone uses the three-together decrease across the last 3 stitches, and one stitch remains.
-4. They are not interchangeable.
-5. The [gauge guide](/crochet-gauge/) is the other page to keep open while you measure the 17-stitch swatch, because every paper inch on this wallet comes from that swatch.
+1. Dos puntos bajos juntos y tres puntos bajos juntos se encuentran en las abreviaturas de esta página y en [abbreviations chart](/crochet-abbreviations-chart/).
+2. La fila 33 de la solapa usa la disminución de dos juntos en cada extremo, con 13 puntos bajos entre ellos, y la fila termina en 15.
+3. La fila 5 del cono usa la disminución de tres juntos en los últimos 3 puntos y queda un punto.
+4. No son intercambiables.
+5. El [guía de tensión](/crochet-gauge/) es la otra página que debes mantener abierta mientras mides la muestra de 17 puntadas, porque cada centímetro de papel en esta billetera proviene de esa muestra.
 
-## More Halloween wallets
+## Más carteras de Halloween
 
-- [Black cat crochet wallet](/black-cat-crochet-wallet/): a seamless tube with ears
-- [Ghost crochet wallet](/ghost-crochet-wallet/): shaped panels and a scalloped hem
-- [Pumpkin crochet wallet](/pumpkin-crochet-wallet/): back-loop ribs and a leaf tab
-- [Spiderweb crochet wallet](/spiderweb-crochet-wallet/): an embroidered web and a button loop
+- [Black cat crochet wallet](/black-cat-crochet-wallet/): un tubo sin costuras con orejas
+- [Ghost crochet wallet](/ghost-crochet-wallet/): paneles con forma y dobladillo festoneado
+- [Pumpkin crochet wallet](/pumpkin-crochet-wallet/): nervaduras con bucle posterior y lengüeta de hoja
+- [Spiderweb crochet wallet](/spiderweb-crochet-wallet/): red bordada y presilla para botón
 
-The decreases in row 33 and the hat cone are explained in [increases and decreases](/crochet-increase-decrease/).
+Las disminuciones en la fila 33 y el cono del sombrero se explican en [increases and decreases](/crochet-increase-decrease/).
 
-The witch hat wallet depends on two tests: the button through the hole after row 32, and the cards inside before you mark the button. Do both, and the rest is straight single crochet.
+La billetera con sombrero de bruja depende de dos pruebas: el botón a través del agujero después de la fila 32 y las tarjetas dentro antes de marcar el botón. Haz ambas cosas y el resto es punto bajo recto.

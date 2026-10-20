@@ -1,32 +1,45 @@
 ---
-import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PostCard from "./PostCard.astro";
 import AdSlot from "./AdSlot.astro";
 import ArticleToolbar from "./ArticleToolbar.astro";
 import { CATEGORIES, type CategoryId } from "../config";
+import {
+  DEFAULT_LOCALE,
+  categoryLabel,
+  localizePath,
+  t,
+  type Locale,
+  type UiKey,
+} from "../i18n";
+import { listPostsForLocale } from "../lib/i18nContent";
 
 interface Props {
   category: CategoryId;
+  locale?: Locale;
 }
 
-const { category } = Astro.props;
-const meta = CATEGORIES[category];
+const BLURB_KEY: Record<CategoryId, UiKey> = {
+  charts: "cat.charts.blurb",
+  skills: "cat.skills.blurb",
+  patterns: "cat.patterns.blurb",
+  gear: "cat.gear.blurb",
+};
 
-const posts = (
-  await getCollection("posts", ({ data }) => !data.draft && data.category === category)
-).sort((a, b) => {
-  const pin = Number(b.data.pinned) - Number(a.data.pinned);
-  if (pin !== 0) return pin;
-  return b.data.pubDate.getTime() - a.data.pubDate.getTime();
-});
+const { category, locale = DEFAULT_LOCALE } = Astro.props;
+const meta = CATEGORIES[category];
+const label = locale === DEFAULT_LOCALE ? meta.label : categoryLabel(locale, category);
+const blurb =
+  locale === DEFAULT_LOCALE ? meta.blurb : t(locale, BLURB_KEY[category]);
+
+const posts = await listPostsForLocale(locale, category);
 ---
 
-<BaseLayout title={meta.label} description={meta.blurb}>
+<BaseLayout title={label} description={blurb} locale={locale}>
   <div class="mx-auto max-w-4xl px-6 sm:px-8 py-10 sm:py-14">
     <div data-article-browser="page">
-    <h1 class="font-serif text-3xl tracking-tight sm:text-4xl">{meta.label}</h1>
-    <p class="mt-3 text-lg leading-relaxed text-ink-soft">{meta.blurb}</p>
+    <h1 class="font-serif text-3xl tracking-tight sm:text-4xl">{label}</h1>
+    <p class="mt-3 text-lg leading-relaxed text-ink-soft">{blurb}</p>
     {posts.length > 0 && <ArticleToolbar />}
 
     {
@@ -37,7 +50,7 @@ const posts = (
             data-article-list
           >
             {posts.map((post) => (
-              <PostCard post={post} />
+              <PostCard post={post} locale={locale} />
             ))}
           </div>
           {
@@ -71,9 +84,9 @@ const posts = (
         </>
       ) : (
         <p class="mt-10 rounded-lg border border-rule bg-paper-deep px-5 py-6 text-ink-soft">
-          The first {meta.label.toLowerCase()} pages are being written right now.
+          The first {label.toLowerCase()} pages are being written right now.
           In the meantime, the{" "}
-          <a href="/charts/" class="text-terracotta-deep underline">
+          <a href={localizePath("/charts/", locale)} class="text-terracotta-deep underline">
             charts and tools
           </a>{" "}
           section has the quick answers most people are looking for.

@@ -145,7 +145,8 @@ Weigh the yarn from the swatch. The wallet is about 27 square inches of fabric, 
 
 1. Look at the top of the chain. Each chain looks like a V or a braid.
 2. Rotate. On the underside, one free loop sits behind that braid. That loop is the bump.
-ck if a bump is missing. You are looking at the top braid again.
+3. Work one single crochet into each bump for the second half of round 1. You need 16 bumps.
+4. Roll the chain back if a bump is missing. You are looking at the top braid again.
 
 ### A two-stitch decrease
 
@@ -157,6 +158,10 @@ Used on flap rows 8 and 9, and on ear row 2.
 4. Look at the lean. It tips a little toward the second stitch. That lean is the step at the end of the row.
 
 <div class="warning">
+
+
+
+</div>
 
 Worked into one stitch twice, the count does not drop and the edge stays square. Worked over three stitches by mistake, that end drops two stitches and the corner pulls in harder than the pattern.
 
@@ -172,6 +177,10 @@ The abbreviations table calls this sc3tog. It is the last row of each ear only.
 
 <div class="tip">
 
+
+
+</div>
+
 Closing the loops in pairs, the way some cluster stitches are closed, makes a bulkier knot and the point tilts. [Increases and decreases](/crochet-increase-decrease/) shows the loop count if the four-loop tip is new. The wallet counts do not change if you already know the move.
 
 </div>
@@ -184,6 +193,10 @@ Closing the loops in pairs, the way some cluster stitches are closed, makes a bu
 4. Chain 1 to step up to the right height. The first real single crochet goes into the same stitch the slip stitch entered.
 
 <div class="warning">
+
+
+
+</div>
 
 If that first single crochet goes into the next stitch, the join stitch stays empty. The round becomes 31. You will see a small gap in the same place every round, and it stair-steps if you keep skipping.
 
@@ -225,6 +238,10 @@ The pocket is a flat tube 16 stitches across each side. At 4 stitches to the inc
 
 <div class="warning">
 
+
+
+</div>
+
 If 16 stitches measure less than 3.75 inches, the card will be tight. Go up a hook size, or chain 18 so each side has 17 stitches. All flap counts then go up by 1 (17, 15, 13), and the face and ear placements must be recentered on the new flap width. Do not copy the 16-stitch placement chart onto a wider flap.
 
 </div>
@@ -236,6 +253,10 @@ If 16 stitches measure less than 3.75 inches, the card will be tight. Go up a ho
 3. Write stitches-per-inch and rounds-per-inch on a slip of paper and keep it with the hook.
 
 <div class="tip">
+
+
+
+</div>
 
 Width is the stitch count and the hook. Depth is the round count. Extra rounds will not make a tight tube wider. Judge the height at round 12. At round 10 you are only checking that the card enters.
 
@@ -255,7 +276,7 @@ The pattern says that at the example gauge the finished flap covers about 1.6 in
 
 <figure class="diagram">
 <img src="/diagrams/cat-wallet-tube.svg" alt="Diagram. A chain of 17 with the chain nearest the hook skipped. Round 1 works 16 single crochet along the top from right to left, rotates, and works 16 along the other side from left to right, 32 stitches. Rounds 2 to 12 go around without turning, making a flat tube 16 stitches wide and 12 rounds tall." width="480" height="780" loading="lazy" decoding="async" />
-<figcaption>Diagram. Both sides of the chain make round 1. The chain becomes the bottom fold.</figcaption>
+<figcaption>Diagramme. Both sides of the chain make round 1. The chain becomes the bottom fold.</figcaption>
 </figure>
 
 ![The black pocket with a card started inside, before the ears and face](../../../assets/articles/black-cat-crochet-wallet-pocket.jpg "Illustration.")
@@ -271,8 +292,7 @@ Use black.
 7. Count the whole round: 16 + 16 = 32. Thirty-one means the first underside stitch skipped a chain. Thirty-three means the skipped chain next to the hook was worked.
 
 <figure class="diagram">
-<img src="/diagrams/cat-wallet-turn.svg" alt="The slip-knot end of the chain of 17, with single crochet on top and underneath. Correct: the last single crochet on top and the first one underneath go into the same chain, the one next to the slip knot, giving 16 on each side and 32 in the round. Common mistake: the first underside stitch goes into the next chain instead, leaving 15 underneath and 31 in the round. Working the skipped chain next to the hook gives the opposite error, 33." width="480" height="711" loading="lazy" decoding="async" />
-<figcaption>The turn at the end of the chain. The last sc on top and the first sc underneath share one chain.</figcaption>
+<img src="/diagrams/cat-wallet-turn.svg" alt="The slip-knot end of the chain of 17, with single crochet on top and underneath. Correct: the last single crochet on top and the first one underneath go into the same chain, the one next to the slip knot, giving 16 on each side and 32 in the round. Common mistake: the first underside stitch goes into the next chain instead, leaving 15 underneath and 31 in the round. Working the skipped chain next to the hook gives the opposite error, 33." width="480" height="711" loading="lazy" decoding="async" /<figcaption>The turn at the end of the chain. The last sc on top and the first sc underneath share one chain.</figcaption>
 </figure>
 
 #### The two ends are not the same chain
@@ -295,14 +315,13 @@ Use black.
 
 <div class="warning">
 
-A hole at the slip-knot end means the underside started one chain too late. A bulky end at the hook means the skipped chain was worked. A loop of chain sitting outside the stitches means a bump was skipped. Do not sew that loop down. Pull back to the rotation and put the underside stitches in the bumps.
+
 
 </div>
 
-#### Leave the tail where it is
+A hole at the slip-knot end means the underside started one chain too late. A bulky end at the hook means the skipped chain was worked. A loop of chain sitting outside the stitches means a bump was skipped. Do not sew that loop down. Pull back to the rotation and put the underside stitches in the bumps.
 
-1. Leave the slip-knot tail hanging at the bottom fold. Six inches is enough to weave later.
-2. Do not cut it now. A short end in that spot is where cards will rub.
+ cards will rub.
 3. Keep the working yarn on the hook. Round 2 begins in the same stitch as round 1's slip stitch.
 
 ### Step 2: twelve rounds, counted every time

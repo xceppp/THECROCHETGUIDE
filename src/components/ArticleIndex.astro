@@ -3,9 +3,10 @@ import type { CollectionEntry } from "astro:content";
 import PostCard from "./PostCard.astro";
 import Pager from "./Pager.astro";
 import ArticleToolbar from "./ArticleToolbar.astro";
+import { DEFAULT_LOCALE, localizePath, type Locale } from "../i18n";
 
 interface Props {
-  posts: CollectionEntry<"posts">[];
+  posts: Array<CollectionEntry<"posts"> | CollectionEntry<"postsI18n">>;
   current: number;
   last: number;
   heading?: string;
@@ -14,9 +15,18 @@ interface Props {
    * /articles/ so a search is not limited to the twelve newest cards.
    */
   browse?: boolean;
+  locale?: Locale;
 }
 
-const { posts, current, last, heading, browse = false } = Astro.props;
+const {
+  posts,
+  current,
+  last,
+  heading,
+  browse = false,
+  locale = DEFAULT_LOCALE,
+} = Astro.props;
+const articlesHref = localizePath("/articles/", locale);
 ---
 
 <section id="all-articles" data-article-browser={browse ? "page" : undefined}>
@@ -32,11 +42,11 @@ const { posts, current, last, heading, browse = false } = Astro.props;
       </p>
     )
   }
-  <ArticleToolbar action={browse ? undefined : "/articles/"} />
+  <ArticleToolbar action={browse ? undefined : articlesHref} />
   {
     !browse && last > 1 && (
       <p class="mt-2 text-sm text-ink-soft">
-        <a href="/articles/" class="text-terracotta-deep no-underline hover:underline">
+        <a href={articlesHref} class="text-terracotta-deep no-underline hover:underline">
           All articles
         </a>
         has the full list. The cards below are the twelve newest.
@@ -49,7 +59,7 @@ const { posts, current, last, heading, browse = false } = Astro.props;
     data-article-list
   >
     {posts.map((post) => (
-      <PostCard post={post} compact />
+      <PostCard post={post} compact locale={locale} />
     ))}
   </div>
   <Pager current={current} last={last} />

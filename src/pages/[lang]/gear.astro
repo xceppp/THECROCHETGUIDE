@@ -1,0 +1,18 @@
+---
+import CategoryListing from "../../components/CategoryListing.astro";
+import { DEFAULT_LOCALE, isLocale, LOCALES, type Locale } from "../../i18n";
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l !== DEFAULT_LOCALE).map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang as string;
+if (!isLocale(langParam) || langParam === DEFAULT_LOCALE) {
+  return Astro.redirect("/gear/");
+}
+const locale = langParam as Locale;
+---
+
+<CategoryListing category="gear" locale={locale} />

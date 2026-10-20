@@ -1,6 +1,6 @@
 ---
-title: "Spiderweb Crochet Wallet: Free Pattern With an Embroidered Web"
-description: "A black card wallet with a pointed flap, a white backstitched spiderweb, a small purple crochet spider, and a button loop. Full counts, US terms."
+title: "Cartera de crochet con telaraña: patrón gratuito con telaraña bordada"
+description: "Una tarjetero negra con solapa puntiaguda, una telaraña blanca pespunteada, una pequeña araña de crochet morada y un presilla para botones. Recuentos completos, términos estadounidenses."
 pubDate: 2026-10-05
 updatedDate: 2026-10-14
 category: patterns
@@ -8,46 +8,47 @@ level: intermediate
 howTo: true
 printable: true
 tags: ["halloween", "wallet", "spiderweb", "spider", "card holder", "embroidery", "free pattern"]
-quickAnswer: "Work a 17-stitch rectangle: 13 rows of front and 13 of back, then decrease at both ends of every row for an 8-row pointed flap and chain 8 for a button loop. Backstitch 5 white spokes and 3 rings on the flap, add a small purple spider, seam the sides, and sew on a button."
+quickAnswer: "Teje un rectángulo de 17 puntos: 13 hileras del frente y 13 de la espalda, luego disminuye en ambos extremos de cada hilera para obtener una solapa puntiaguda de 8 hileras y haz 8 cadenetas para obtener un bucle de botón. Pespunte 5 radios blancos y 3 anillos en la solapa, agregue una pequeña araña morada, cosa los lados y cosa un botón."
 glance:
   time: "One 34-row rectangle, embroidery, a two-piece spider"
   size: "About 4.25 x 2.6 in closed. Pocket about 3.9 x 2.5 in on paper."
   yarn: "Worsted (CYC 4) in black, scraps of white and purple"
   hook: "US G/6 (4.0 mm), or the size that gives the gauge"
   yardage: "About 26 sq in of fabric, 1.6 times a 4 in swatch. Weigh to estimate."
+translationOf: "spiderweb-crochet-wallet"
 ---
 
-A spiderweb on a crochet wallet usually means a lot of fiddly white color changes. This one skips that. You crochet a plain black wallet with a pointed flap, then draw the web on top with backstitch, which you can pull out and redo until it looks right. A tiny crocheted spider sits on one strand.
+Una telaraña en una billetera de crochet generalmente significa muchos cambios de color blanco complicados. Este se salta eso. Teje una billetera negra lisa con una solapa puntiaguda, luego dibuja la red en la parte superior con un pespunte, que puedes sacar y rehacer hasta que luzca bien. Una pequeña araña tejida a crochet se posa en una hebra.
 
-It is one of five patterns in the [Halloween crochet wallet collection](/halloween-crochet-wallets/), and the one that teaches surface embroidery and a button loop.
+Es uno de los cinco patrones del [Halloween crochet wallet collection](/halloween-crochet-wallets/) y el que enseña bordado de superficie y un bucle de botón.
 
-The pocket size, flap drop, and loop length here are worked out from the example gauge rather than measured from a finished wallet, so swatch first and slip a real bank card in before you join. A standard US bank card is 3.370 by 2.125 inches, the ISO/IEC 7810 ID-1 size.
+El tamaño del bolsillo, la caída de la solapa y la longitud del bucle aquí se calculan a partir del calibre de ejemplo en lugar de medirse a partir de una billetera terminada, así que primero tome una muestra y deslice una tarjeta bancaria real antes de unirse. Una tarjeta bancaria estándar de EE. UU. mide 3,370 por 2,125 pulgadas, el tamaño ISO/IEC 7810 ID-1.
 
-## Materials
+##Materiales
 
-- **Worsted weight (CYC 4) yarn** in black. Smooth cotton makes the white embroidery look crisp; fuzzy yarn blurs it. [Yarn weight chart](/yarn-weight-chart/).
-- **White** worsted or a thinner white yarn, or six-strand embroidery floss, for the web.
-- **Purple** scraps for the spider.
-- **US G/6 (4.0 mm) hook** for the wallet, and a size smaller for the spider if you have one. [Hook size chart](/crochet-hook-size-conversion-chart/).
-- **One button**, 5/8 in (15 mm), flat with holes.
-- Tapestry needle, a sharp embroidery needle if using floss, chalk or a white pencil, stitch markers, one card.
+- **Hilo de estambre (CYC 4)** en negro. El algodón suave hace que el bordado blanco luzca nítido; el hilo borroso lo difumina. [Yarn weight chart](/yarn-weight-chart/).
+- **Peinado blanco** o un hilo blanco más fino, o hilo de bordar de seis hebras, para la red.
+- Restos **morados** para la araña.
+- Gancho **US G/6 (4.0 mm)** para la cartera, y un tamaño más pequeño para la araña si tienes. [Hook size chart](/crochet-hook-size-conversion-chart/).
+- **Un botón**, 5/8 pulg. (15 mm), plano con agujeros.
+- Aguja de tapiz, una aguja de bordar afilada si se usa hilo dental, tiza o lápiz blanco, marcadores de puntadas, una cartulina.
 
-#### Weigh the swatch, then scale it
+#### Pese la muestra y luego escale
 
-1. There is no weighed sample to quote.
-2. The wallet covers about 26 square inches.
-3. Weigh a 4 inch square swatch and allow 1.6 times that weight.
-4. Then allow a fifth more for seams and the spider.
+1. No existe muestra pesada para cotizar.
+2. La billetera cubre aproximadamente 26 pulgadas cuadradas.
+3. Pese una muestra cuadrada de 4 pulgadas y permita 1,6 veces ese peso.
+4. Luego deja un quinto más para las costuras y la araña.
 
 <div class="tip">
 
-White embroidery uses almost no yarn if it is floss, and a full strand of worsted if that is what you chose. Fuzzy black yarn does not change the counts. It blurs the white lines.
+El bordado blanco casi no utiliza hilo si es hilo dental, y una hebra completa de estambre si eso es lo que eliges. El hilo negro difuso no cambia las cuentas. Difumina las líneas blancas.
 
 </div>
 
-## Abbreviations and stitches
+## Abreviaturas y puntos
 
-All terms are American; the [abbreviations chart](/crochet-abbreviations-chart/) lists the UK equivalents.
+Todos los términos son americanos; el [abbreviations chart](/crochet-abbreviations-chart/) enumera los equivalentes del Reino Unido.
 
 | Abbreviation | Meaning |
 | --- | --- |
@@ -61,35 +62,35 @@ All terms are American; the [abbreviations chart](/crochet-abbreviations-chart/)
 | rnd | round |
 | st(s) | stitch(es) |
 
-#### Start each row the same way
+#### Comience cada fila de la misma manera.
 
-1. Chain 1 and turn.
-2. That chain is never counted.
-3. The first single crochet goes into the very first stitch.
+1. Encadenar 1 y girar.
+2. Esa cadena nunca se cuenta.
+3. El primer punto bajo va en el primer punto.
 
-#### How a backstitch line is made
+#### Cómo se hace una línea de pespunte
 
-1. Bring the needle up one stitch length ahead.
-2. Go down at the end of the previous stitch.
-3. Repeat. It makes a solid line that can follow any direction.
+1. Levante la aguja un punto adelante.
+2. Bajar al final del punto anterior.
+3. Repita. Forma una línea sólida que puede seguir cualquier dirección.
 
 <div class="tip">
 
-The [abbreviations chart](/crochet-abbreviations-chart/) separates ch from sc so the turning chain is not mistaken for an edge stitch. It also writes sc2tog and sc3tog on separate lines.
+El [abbreviations chart](/crochet-abbreviations-chart/) separa la cad del pb para que la cadena de giro no se confunda con un punto de borde. También escribe sc2tog y sc3tog en líneas separadas.
 
 </div>
 
-## Size and gauge
+## Tamaño y calibre
 
-**Gauge:** 16 sc and 20 rows to 4 inches. Measure the middle of a 5 inch swatch before starting; the [gauge guide](/crochet-gauge/) explains why the edges lie.
+**Calibre:** 16 sc y 20 filas hasta 4 pulgadas. Mida la mitad de una muestra de 5 pulgadas antes de comenzar; el [guía de tensión](/crochet-gauge/) explica por qué se encuentran los bordes.
 
-#### Apply the gauge to the counts
+#### Aplique el medidor a los conteos.
 
-1. Seventeen stitches are 4.25 inches.
-2. After the side seams, the pocket is about 3.9 inches wide inside against a 3.37 inch card.
-3. The front and back are 13 rows, 2.6 inches, so the pocket is about 2.5 inches deep, enough for a 2.125 inch card with room to grip it.
-4. The flap is 8 rows, about 1.6 inches to the point.
-5. The loop hangs about 0.4 inch past it.
+1. Diecisiete puntos miden 4,25 pulgadas.
+2. Después de las costuras laterales, el bolsillo tiene aproximadamente 3,9 pulgadas de ancho por dentro frente a una tarjeta de 3,37 pulgadas.
+3. El frente y la parte posterior tienen 13 filas, 2,6 pulgadas, por lo que el bolsillo tiene aproximadamente 2,5 pulgadas de profundidad, suficiente para una tarjeta de 2,125 pulgadas con espacio para agarrarla.
+4. La solapa tiene 8 filas, aproximadamente 1,6 pulgadas hasta la punta.
+5. El bucle cuelga aproximadamente 0,4 pulgadas más allá.
 
 | Piece | Count at the example gauge | Figured size |
 | --- | --- | --- |
@@ -100,60 +101,60 @@ The [abbreviations chart](/crochet-abbreviations-chart/) separates ch from sc so
 | Flap to the point | 8 rows | about 1.6 in |
 | Loop past the point | chain 8 | about 0.4 in |
 
-## How to read the three zones
+## Cómo leer las tres zonas.
 
-This wallet is one black rectangle that changes job at two marked rows, then narrows into a point.
+Esta billetera es un rectángulo negro que cambia de función en dos filas marcadas y luego se estrecha hasta convertirse en una punta.
 
 <figure class="diagram">
-<img src="/diagrams/spiderweb-wallet-guide-counts.svg" alt="Row counts for the spiderweb wallet: rows 1 to 13 are the front at 17 stitches, rows 14 to 26 are the back at 17 stitches, and the flap runs 15, 13, 11, 9, 7, 5, 3, then 1, with a chain-8 loop on the last stitch." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. Plain rows stay at 17. The flap counts stay odd, down to 1.</figcaption>
+<img src="/diagrams/spiderweb-wallet-guide-counts.svg" alt="Número de filas para la billetera de telaraña: las filas 1 a 13 son el frente con 17 puntos, las filas 14 a 26 son la parte posterior con 17 puntos y la solapa recorre 15, 13, 11, 9, 7, 5, 3, luego 1, con un bucle de 8 cadenas en el último punto." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagrama. Las filas simples permanecen en 17. Los recuentos de solapas permanecen impares, hasta 1.</figcaption>
 </figure>
 
-#### Name the piece before you count it
+#### Nombra la pieza antes de contarla.
 
-1. It is not a web you crochet in white yarn.
-2. It is not a round doily folded into a pocket.
-3. The web is backstitch on the flap after the point exists.
-
-<div class="warning">
-
-If the white lines start before the decreases are counted, they land on the wrong rows and the spider has no fourth spoke to sit on.
-
-</div>
-
-#### Width from the example gauge
-
-1. At the example gauge, 16 single crochet equal 4 inches, so one stitch is a quarter inch.
-2. Seventeen stitches are 4.25 inches. That is the outside width of the rectangle before the side seams.
-3. After those seams the inside is about 3.9 inches.
-4. The difference, 0.35 inch, is the paper allowance for two seams.
-5. A US bank card is 3.370 inches wide, so the paper clearance across the width is 3.9 minus 3.370, a little over half an inch.
-6. That number is arithmetic from the example gauge. It is not a measurement from a finished wallet.
-7. Put a real card in before you join the sides.
-
-#### Depth from the row gauge
-
-1. Twenty rows equal 4 inches in the example, so one row is 0.2 inch.
-2. Thirteen rows are 2.6 inches. That is the outside height of the front and of the back.
-3. The inside depth on paper is about 2.5 inches, a tenth of an inch for the fold and the seam at the bottom.
-4. The card's short side is 2.125 inches, so the paper room above the card is about 0.375 inch, which is where your fingers grip it.
-5. Measure the swatch the way the [gauge guide](/crochet-gauge/) describes, in the middle, before you decide the hook is close enough.
-6. Do not change 13 and 13 into some other split to chase a different depth. The markers and the pairing list depend on those two blocks being equal.
+1. No es una red que se teje con hilo blanco.
+2. No es un tapete redondo doblado en un bolsillo.
+3. La red se pespunte en la solapa después de que exista el punto.
 
 <div class="warning">
 
-If your row gauge is taller than 20 rows to 4 inches, 13 rows will be deeper than 2.6 inches and the flap, which is also row-based, will hang lower.
+Si las líneas blancas comienzan antes de contar las disminuciones, aterrizan en las filas equivocadas y la araña no tiene un cuarto radio donde sentarse.
 
 </div>
 
-#### Count row 1 out loud
+#### Ancho del indicador de ejemplo
 
-1. Chain 18.
-2. Single crochet in the second chain from the hook and in every chain across.
-3. Count 17.
-4. The loop on the hook is not a chain. The chain nearest the hook is the one you skip.
-5. The rest of the wallet is 17 until row 27, so a wrong first row never heals itself.
-6. Count row 1 out loud before the first turn.
+1. En el calibre del ejemplo, 16 puntos bajos equivalen a 4 pulgadas, por lo que una puntada equivale a un cuarto de pulgada.
+2. Diecisiete puntos miden 4,25 pulgadas. Ese es el ancho exterior del rectángulo antes de las costuras laterales.
+3. Después de esas costuras, el interior mide aproximadamente 3,9 pulgadas.
+4. La diferencia, 0,35 pulgadas, es el margen de papel para dos costuras.
+5. Una tarjeta bancaria estadounidense tiene 3,370 pulgadas de ancho, por lo que el espacio libre del papel a lo ancho es 3,9 menos 3,370, un poco más de media pulgada.
+6. Ese número es aritmético del indicador de ejemplo. No es una medida de una billetera terminada.
+7. Introduce una carta real antes de unir los lados.
+
+#### Profundidad desde el calibre de hilera
+
+1. veinte rLos flujos son iguales a 4 pulgadas en el ejemplo, por lo que una fila mide 0,2 pulgadas.
+2. Trece filas miden 2,6 pulgadas. Esa es la altura exterior del frente y de la parte trasera.
+3. La profundidad interior del papel es de aproximadamente 2,5 pulgadas, una décima de pulgada para el pliegue y la costura en la parte inferior.
+4. El lado corto de la tarjeta mide 2,125 pulgadas, por lo que el espacio para el papel encima de la tarjeta es de aproximadamente 0,375 pulgadas, que es donde lo agarran los dedos.
+5. Mida la muestra como lo describe [guía de tensión](/crochet-gauge/), en el medio, antes de decidir que el anzuelo está lo suficientemente cerca.
+6. No cambies 13 y 13 a otra división para buscar una profundidad diferente. Los marcadores y la lista de emparejamientos dependen de que esos dos bloques sean iguales.
+
+<div class="warning">
+
+Si el calibre de su fila es más alto que 20 filas a 4 pulgadas, 13 filas serán más profundas que 2,6 pulgadas y la solapa, que también se basa en filas, colgará más abajo.
+
+</div>
+
+#### Cuente la fila 1 en voz alta
+
+1. Cadena 18.
+2. Punto bajo en la segunda cadena desde el gancho y en cada cadena a lo largo.
+3. Cuente 17.
+4. El lazo del gancho no es una cadena. La cadena más cercana al anzuelo es la que te saltas.
+5. El resto de la billetera es 17 hasta la fila 27, por lo que una primera fila incorrecta nunca se cura sola.
+6. Cuente la fila 1 en voz alta antes del primer turno.
 
 | Count on row 1 | What happened |
 | --- | --- |
@@ -161,11 +162,11 @@ If your row gauge is taller than 20 rows to 4 inches, 13 rows will be deeper tha
 | 17 | Second chain through the last chain. This is the row. |
 | 15 or 16 | A chain was skipped in the middle |
 
-#### The turning chain is not stitch 1
+#### La cadena de giro no es el punto 1.
 
-1. Each plain row starts with a chain 1 that does not count, then a single crochet in the first stitch.
-2. Stop at the end of the row and count before you turn again.
-3. A slanted side by the first marker means the fault has been repeating since an early row.
+1. Cada fila simple comienza con una cadena 1 que no cuenta, luego un punto bajo en el primer punto.
+2. Deténgase al final de la fila y cuente antes de volver a girar.
+3. Un lado inclinado junto al primer marcador significa que la falta se ha repetido desde una hilera inicial.
 
 | End-of-row count | What happened |
 | --- | --- |
@@ -173,24 +174,24 @@ If your row gauge is taller than 20 rows to 4 inches, 13 rows will be deeper tha
 | 17 | The first single crochet went into the first stitch |
 | 16 | The first stitch was skipped because it hides under the chain |
 
-#### Place the two fold markers
+#### Coloca los dos marcadores de pliegue.
 
-1. Put the first marker in the last stitch of row 13. That marker is the bottom fold, the line between the front and the back.
-2. Put the second marker in the last stitch of row 26. That marker is the top fold, the line between the back and the flap.
-3. Rows 1 through 13 and rows 14 through 26 are the same fabric: 17 single crochet, no decreases, no color change.
-4. The markers are the only difference.
+1. Coloca el primer marcador en el último punto de la fila 13. Ese marcador es el pliegue inferior, la línea entre el frente y la espalda.
+2. Coloca el segundo marcador en el último punto de la fila 26. Ese marcador es el pliegue superior, la línea entre la espalda y la solapa.
+3. Las filas 1 a 13 y las filas 14 a 26 son del mismo tejido: 17 puntos bajos, sin disminuciones, sin cambio de color.
+4. Los marcadores son la única diferencia.
 
 <div class="warning">
 
-If you place the first marker at row 12 because the piece looks long enough, the front is shorter than the back, the side seam will have an extra row end on one layer, and the instruction to make 13 single crochet through both layers will not match the bumps you can see.
+Si colocas el primer marcador en la fila 12 porque la pieza parece lo suficientemente larga, el frente es más corto que la espalda, la costura lateral tendrá un extremo de fila adicional en una capa y las instrucciones para hacer 13 puntos bajos en ambas capas no coincidirán con los bultos que puedes ver.
 
 </div>
 
-#### After the fold, row 1 is the rim
+#### Después del pliegue, la fila 1 es el borde.
 
-1. After the fold, row 1 is the top front rim, not the bottom. Read that twice before you seam.
-2. The chain edge, which was the start of the work and sat at the bottom of the table while you crocheted, swings up to become the opening.
-3. Pair the row ends in this order.
+1. Después del doblez, la fila 1 es el borde frontal superior, no el inferior. Léelo dos veces antes de coser.
+2. El borde de la cadena, que fue el comienzo del trabajo y se encontraba en la parte inferior de la mesa mientras hacías crochet, se balancea hacia arriba para convertirse en la abertura.
+3. Empareje los extremos de la fila en este orden.
 
 | Front row | Meets back row |
 | --- | --- |
@@ -208,25 +209,25 @@ If you place the first marker at row 12 because the piece looks long enough, the
 | 2 | 25 |
 | 1 | 26 |
 
-4. Count those pairs. There are 13.
-5. The side seam is 13 single crochet through both layers, one in each pair, on each side.
-6. Rows 27 through 34 stay free. They are the flap. They are not paired with anything.
+4. Cuente esos pares. Hay 13.
+5. La costura lateral es de 13 puntos bajos a través de ambas capas, una en cada par, en cada lado.
+6. Las filas 27 a 34 quedan libres. Son la solapa. No están emparejados con nada.
 
 | Seam stitches | What they catch |
 | --- | --- |
 | 13 | One stitch in each pair. The opening stays open. |
 | 14 | The extra stitch has nowhere to go except into the flap, and a stitch in the flap sews the point shut. |
 
-## What each flap row should count
+## Lo que debe contar cada fila de solapa
 
-#### One decrease at each end removes two
+#### Una disminución en cada extremo elimina dos
 
-1. A decrease uses two stitches to make one.
-2. Pull up a loop in the first stitch.
-3. Pull up a loop in the next stitch.
-4. Yarn over, and pull through all three loops.
-5. One decrease at each end removes two stitches from the row.
-6. Starting from 17, the row counts have to be 15, 13, 11, 9, 7, 5, 3, and then 1.
+1. Una disminución utiliza dos puntos para hacer uno.
+2. Levante un bucle en el primer punto.
+3. Levante un bucle en el siguiente punto.
+4. Teje un hilo y pasa los tres bucles.
+5. Una disminución en cada extremo elimina dos puntos de la fila.
+6. A partir de 17, el número de filas debe ser 15, 13, 11, 9, 7, 5, 3 y luego 1.
 
 | What you count | What to do |
 | --- | --- |
@@ -234,18 +235,18 @@ If you place the first marker at row 12 because the piece looks long enough, the
 | An even number | One end did not decrease. Pull that row out. |
 | The next row decreased twice at one end to even things up | The point will lean, and stitch 8 of row 27 will no longer be the middle of the web. Pull back instead. |
 
-#### Count the single crochet between the decreases
+#### Cuente los puntos bajos entre las disminuciones.
 
-1. The single crochet between the decreases is the check you can feel.
-2. Row 27 has 13 single crochet between the two decreases. The row count is 15.
-3. Row 28 has 11 between the decreases. The row count is 13.
-4. Row 29 has 9. The row count is 11.
-5. Row 30 has 7. The row count is 9.
-6. Row 31 has 5. The row count is 7.
-7. Row 32 has 3. The row count is 5.
-8. Row 33 has 1 single crochet in the middle stitch, with a decrease on each side, and the row count is 3.
-9. Row 34 is not another pair of decreases. It is one single crochet three together: a loop from each of those 3 stitches, yarn over, pull through all four loops.
-10. One stitch remains. That one stitch is the point the loop and every spoke share.
+1. El punto bajo entre las disminuciones es el punto que puedes sentir.
+2. La hilera 27 tiene 13 puntos bajos entre las dos disminuciones. El número de filas es 15.
+3. La fila 28 tiene 11 entre las disminuciones. El número de filas es 13.
+4. La fila 29 tiene 9. El número de filas es 11.
+5. La fila 30 tiene 7. El número de filas es 9.
+6. La fila 31 tiene 5. El número de filas es 7.
+7. La fila 32 tiene 3. El número de filas es 5.
+8. La hilera 33 tiene 1 punto bajo en el punto central, con una disminución a cada lado, y el número de hileras es 3.
+9. La fila 34 no es otro par de disminuciones. Es un punto bajo, tres juntos: un bucle de cada uno de esos 3 puntos, una lazada y pasar los cuatro bucles.
+10. Queda un punto. Esa puntada es el puntobucle y cada radio compartido.
 
 | Row | Between the decreases | Row count |
 | --- | --- | --- |
@@ -258,29 +259,29 @@ If you place the first marker at row 12 because the piece looks long enough, the
 | 33 | 1 single crochet, decrease on each side | 3 |
 | 34 | sc3tog across the 3 stitches | 1 |
 
-#### The two slanted edges have to mirror
+#### Los dos bordes inclinados deben reflejar
 
-1. Lay the point away from you and look along both slanted sides.
-2. Each side should step in by one stitch per row.
-3. The bumps along a correct edge are even.
-4. If the left side is a smooth diagonal and the right side still has a straight run of two rows, the missed decrease is on the right.
-5. A loose slip stitch around both slanted edges, worked before any embroidery, smooths those bumps. Do it before the web.
+1. Coloque la punta alejada de usted y mire a lo largo de ambos lados inclinados.
+2. Cada lado debe avanzar un punto por fila.
+3. Las protuberancias a lo largo del borde correcto son uniformes.
+4. Si el lado izquierdo es una diagonal suave y el lado derecho todavía tiene una línea recta de dos filas, la disminución omitida está a la derecha.
+5. Una puntada rasa suelta alrededor de ambos bordes inclinados, tejida antes de cualquier bordado, suaviza esos bultos. Hazlo antes que la web.
 
 <div class="warning">
 
-A slip stitch worked after the backstitch crosses the white lines and pins them to the edge.
+Un punto raso trabajado después del pespunte cruza las líneas blancas y las fija con alfileres al borde.
 
 </div>
 
-#### Test the loop on the same button
+#### Pruebe el bucle en el mismo botón.
 
-1. The button loop is chain 8 from that one stitch, then a slip stitch back into the same stitch.
-2. The chains form a ring whose far end hangs about 0.4 inch past the point at the example gauge, which is the figure in the size section.
-3. Hold the 5/8 inch button against the loop. It should pass with a little push and not fall through.
-4. If it falls through, pull the loop out and chain 7.
-5. If it will not pass, chain 9 or 10.
-6. Stay inside 7 to 10 chains.
-7. Fasten off into the point so the tail does not become an extra spoke.
+1. El bucle del botón es 8 cadenas desde ese punto, luego un punto deslizado nuevamente en el mismo punto.
+2. Las cadenas forman un anillo cuyo extremo cuelga aproximadamente 0,4 pulgadas más allá del punto en el indicador de ejemplo, que es la cifra en la sección de tamaño.
+3. Mantenga el botón de 5/8 de pulgada contra el bucle. Debe pasar con un pequeño empujón y no caerse.
+4. Si se cae, saque el lazo y encadene 7.
+5. Si no pasa, encadene 9 o 10.
+6. Manténgase dentro de 7 a 10 cadenas.
+7. Rematar en la punta para que la cola no se convierta en un radio extra.
 
 | Chains | What the button does |
 | --- | --- |
@@ -289,145 +290,145 @@ A slip stitch worked after the backstitch crosses the white lines and pins them 
 | 9 or 10 | Use this if the button will not pass. |
 | 12 or 15 | The wallet will close, but the loop will not sit where this pattern says it sits, a short hang past an 8-row point. |
 
-#### Where the point hangs, and where the button is not
+#### Donde cuelga el punto y donde no está el botón
 
-1. Eight flap rows at 0.2 inch each are 1.6 inches from row 27 to the point.
-2. Row 27 is the base of the triangle, still almost as wide as the wallet, at 15 stitches.
-3. The point is row 34.
-4. When you fold the flap down over the front, row 27 lies near the top of the front wall and the point hangs partway down that wall.
-5. The button is not sewn at a guessed row. You mark it with cards inside, where the loop actually lands.
-6. The size section's 1.6 inch drop is the paper length of the flap, not a button coordinate.
+1. Ocho filas de solapas de 0,2 pulgadas cada una son 1,6 pulgadas desde la fila 27 hasta la punta.
+2. La fila 27 es la base del triángulo, todavía casi tan ancha como la billetera, con 15 puntos.
+3. El punto es la fila 34.
+4. Cuando doblas la solapa hacia abajo sobre el frente, la fila 27 queda cerca de la parte superior de la pared frontal y la punta cuelga parcialmente hacia abajo de esa pared.
+5. El botón no está cosido en una fila adivinada. Lo marcas con tarjetas en el interior, donde realmente aterriza el bucle.
+6. La caída de 1,6 pulgadas de la sección de tamaño es la longitud del papel de la solapa, no la coordenada del botón.
 
-## What the web should look like
+## ¿Cómo debería verse la web?
 
 <figure class="diagram">
-<img src="/diagrams/spiderweb-wallet-guide-web.svg" alt="A pointed flap with five spokes from the tip to stitches 2, 5, 8, 11, and 14 on row 27. Three bowed rings sit at rows 33, 31, and 29. A dot marks the spider on the fourth spoke between rows 29 and 31." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. Five spokes, then the ring at row 33, then row 31, then row 29.</figcaption>
+<img src="/diagrams/spiderweb-wallet-guide-web.svg" alt="Una solapa puntiaguda con cinco radios desde la punta hasta los puntos 2, 5, 8, 11 y 14 en la fila 27. Tres anillos arqueados se encuentran en las filas 33, 31 y 29. Un punto marca la araña en el cuarto radio entre las filas 29 y 31." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagrama. Cinco radios, luego el anillo en la fila 33, luego la fila 31, luego la fila 29.</figcaption>
 </figure>
 
-#### Fold closed before you pin row 27
+#### Doblar para cerrar antes de fijar la fila 27.
 
-1. Fold rows 1 to 13 up and fold the flap down before you mark anything.
-2. You want the flap the way it sits when the wallet is closed, so stitch 2 is on the same edge every time you count.
-3. On row 27, which has 15 stitches, put a pin in stitch 2, stitch 5, stitch 8, stitch 11, and stitch 14.
-4. The gaps are three stitches.
-5. Stitch 8 is the middle of 15.
-6. Stitch 1 and stitch 15 stay empty so the outer spokes do not fall off the slanted edge.
+1. Dobla las filas 1 a 13 hacia arriba y dobla la solapa hacia abajo antes de marcar algo.
+2. Quieres que la solapa quede como queda cuando la billetera está cerrada, por lo que la puntada 2 estará en el mismo borde cada vez que cuentes.
+3. En la fila 27, que tiene 15 puntos, coloca un alfiler en el punto 2, punto 5, punto 8, punto 11 y punto 14.
+4. Los espacios son de tres puntos.
+5. El punto 8 es el medio del 15.
+6. Los puntos 1 y 15 permanecen vacíos para que los radios exteriores no se caigan del borde inclinado.
 
 | Pins on row 27 | What the web will do |
 | --- | --- |
 | 2, 5, 8, 11, 14 | The written web. Gaps of three. Stitch 8 is the middle. |
 | 1, 4, 8, 12, 15 | The web has shifted. The middle spoke will still look straight, and the outer ones will not match the rings. |
 
-#### Five spokes share the point
+#### Cinco radios comparten el punto
 
-1. Five spokes leave the point and end at those five pins.
-2. All five start at row 34, the same stitch.
-3. None of them starts at row 33 or along a ring.
-4. Backstitch each line: needle up one stitch-length ahead, down where the last stitch ended.
-5. Keep each stitch about the length of one crochet stitch.
-6. Go through the flap only.
+1. Cinco radios salen de la punta y terminan en esos cinco pasadores.
+2. Los cinco comienzan en la fila 34, el mismo punto.
+3. Ninguno comienza en la fila 33 o a lo largo de un anillo.
+4. Haga un pespunte en cada línea: avance un punto hacia arriba y baje donde terminó el último punto.
+5. Mantenga cada punto aproximadamente del largo de un punto de crochet.
+6. Pase únicamente por la solapa.
 
 <div class="warning">
 
-A spoke that starts on a ring is a chord, not a radius, and the later rings will not have a common center. A tight line cups the flap into a bowl, and the point will not lie on the front wall when you go to mark the button. A stitch that catches the front wall under the flap sews the wallet shut in a white bar you cannot see from the outside until a card stops.
+Un radio que comienza en un anillo es una cuerda, no un radio, y los anillos posteriores no tendrán un centro común. Una línea apretada envuelve la solapa en un recipiente y la punta no quedará en la pared frontal cuando vayas a marcar el botón. Una puntada que atrapa la pared frontal debajo de la solapa cierra la billetera formando una barra blanca que no se puede ver desde el exterior hasta que se detiene una tarjeta.
 
 </div>
 
-#### Rings after the spokes, inner ring first
+#### Anillos después de las radios, el aro interior primero.
 
-1. The inner ring is four segments at row 33, from spoke to spoke.
-2. The middle ring is the same four segments at row 31.
-3. The outer ring is the same four segments at row 29.
-4. Leave each segment a little long and nudge it toward the point so it bows.
-5. A tight segment is a straight bar.
-6. Five spokes and three rings are the whole web in this pattern.
-7. Seven spokes are listed later as a variation, at different stitches, and they are not a correction if five look sparse. Sparse is the written web.
+1. El anillo interior consta de cuatro segmentos en la fila 33, de radio a radio.
+2. El anillo del medio tiene los mismos cuatro segmentos de la fila 31.
+3. El anillo exterior tiene los mismos cuatro segmentos de la fila 29.
+4. Deje cada segmento un poco largo y empújelo hacia la punta para que se doble.
+5. Un segmento apretado es una barra recta.
+6. Cinco radios y tres anillos forman la red completa de este patrón.
+7. Siete radios se enumeran más adelante como una variación, en diferentes puntos, y no son una corrección si cinco parecen escasos. Escasa es la red escrita.
 
-#### The spider sits on the fourth spoke
+#### La araña se sienta en el cuarto radio.
 
-1. The fourth spoke, counting from stitch 2, is the one that ends at stitch 11.
-2. The spider sits on that spoke between the ring at row 29 and the ring at row 31.
-3. It does not sit at the point, and it does not sit on the middle spoke unless you are deliberately ignoring the written placement.
-4. One tack at the head and one at the back of the abdomen keep it from spinning.
-5. Legs come after those tacks: four legs on each side, eight in all.
-6. Each leg is two straight stitches, the second shorter and bent toward the point.
+1. El cuarto radio, contando desde el punto 2, es el que termina en el punto 11.
+2. La araña se asienta en ese radio entre el anillo de la fila 29 y el anillo de la fila 31.
+3. No se asienta en el punto y no se asienta en el radio medio a menos que estés ignorando deliberadamente elcolocación escrita.
+4. Una tachuela en la cabeza y otra en la parte posterior del abdomen evitan que gire.
+5. Después de esas tachuelas vienen las patas: cuatro patas a cada lado, ocho en total.
+6. Cada pierna tiene dos puntos rectos, el segundo más corto y doblado hacia la punta.
 
-#### Count the spider before you sew it
+#### Cuenta la araña antes de coserla.
 
-1. The abdomen is a closed ball.
-2. Magic ring of 6, then 2 single crochet in each stitch for 12, then one even round of 12, then six decreases back to 6.
-3. A scrap of purple fills the hole before you close the 6 front loops.
-4. The head is a magic ring of 6 and one even round of 6, closed the same way, so it cups into a bead rather than a disk.
-5. Before the legs, the spider is about 0.5 inch across at the example gauge.
-6. Count 6, then 12, then 12, then 6 on the abdomen.
-7. Count 6, then 6 on the head.
-8. Those are the only spider counts in the pattern.
+1. El abdomen es una bola cerrada.
+2. Anillo mágico de 6, luego 2 puntos bajos en cada punto para 12, luego una vuelta par de 12, luego seis disminuciones de nuevo a 6.
+3. Un trozo de morado llena el agujero antes de cerrar los 6 bucles delanteros.
+4. La cabeza es un anillo mágico de 6 y una ronda par de 6, cerrado de la misma manera, por lo que forma una cuenta en lugar de un disco.
+5. Antes de las patas, la araña mide aproximadamente 0,5 pulgadas de ancho en el calibre del ejemplo.
+6. Cuente 6, luego 12, luego 12, luego 6 en el abdomen.
+7. Cuente 6, luego 6 en la cabeza.
+8. Esos son los únicos recuentos de arañas en el patrón.
 
 | Piece | Rounds | If it will not cup |
 | --- | --- | --- |
 | Abdomen | 6, 12, 12, 6 | The 6 were not closed through the front loops, or the even round was increased by mistake |
 | Head | 6, 6 | Same close. A disk means the front loops were missed or the second round increased |
 
-#### Finish the white tails on the back of the flap
+#### Termina las colas blancas en la parte posterior de la solapa.
 
-1. On the back of the flap, run the white tail under stitches you already made.
-2. Do not knot it. The back of the flap rubs the front of the wallet, and a knot becomes a lump under the point.
-3. If a spoke is crooked, unpick that spoke only.
-4. The rings that touched it come out too, and they go back in after the spoke is straight.
+1. En la parte posterior de la solapa, pasa la cola blanca por debajo de los puntos que ya hiciste.
+2. No lo anudes. La parte posterior de la solapa roza el frente de la billetera y un nudo se convierte en un bulto debajo de la punta.
+3. Si un radio está torcido, desmóntelo únicamente.
+4. Los anillos que lo tocaron también salen y vuelven a entrar cuando el radio está recto.
 
-## The pattern
+## el patrón
 
-### Step 1: the straight rectangle
-
-<figure class="diagram">
-<img src="/diagrams/spiderweb-wallet-zones.svg" alt="Diagram. A black rectangle 17 stitches wide. Rows 1 to 13 are the front, rows 14 to 26 the back, and rows 27 to 34 a pointed flap that decreases at both ends of each row, 15, 13, 11, 9, 7, 5, 3, then a three-together decrease. A chain-8 loop sits at the point." width="480" height="652" loading="lazy" decoding="async" />
-<figcaption>Diagram. The flap loses one stitch at each end of every row until it comes to a point.</figcaption>
-</figure>
-
-![The black pointed flap before any embroidery](../../../assets/articles/spiderweb-crochet-wallet-flap.jpg "Illustration.")
-
-Use black.
-
-1. Chain 18. Do not count the loop on the hook.
-2. Single crochet in the second chain from the hook, then in every chain across. Count 17.
-3. For each new row: chain 1, turn, single crochet in the first stitch and in every stitch across, count 17.
-4. Keep a tally. After row 13, put a marker in the last stitch. That marker is the bottom fold.
-5. Keep going the same way through row 26. Put a second marker in the last stitch of row 26. That is the top fold.
-6. Stop the plain rows there. You have one rectangle, 17 stitches wide and 26 rows tall.
-
-#### Stop and name the rectangle
-
-1. Rows 1 to 13 are the front. The marker in the last stitch of row 13 is the bottom fold.
-2. Rows 14 to 26 are the back. The marker in the last stitch of row 26 is the top fold.
-3. Both blocks are 17 single crochet, with no decreases and no color change.
-4. Do not start the point until both markers are in the work.
-
-### Step 2: the point, one decrease row at a time
-
-![Both ends decrease on every flap row until the tip is one stitch.](../../../assets/articles/spider-step-2.jpg "Illustration. Both ends decrease on every flap row until the tip is one stitch.")
+### Paso 1: el rectángulo recto
 
 <figure class="diagram">
-<img src="/diagrams/spider-step-point.svg" alt="Rows 27 to 34 each lose one stitch at both ends: 15, 13, 11, 9, 7, 5, 3, then 1." width="480" height="244" loading="lazy" decoding="async" />
-<figcaption>Diagram. Both ends decrease on every flap row.</figcaption>
+<img src="/diagrams/spiderweb-wallet-zones.svg" alt="Diagrama. Un rectángulo negro de 17 puntos de ancho. Las filas 1 a 13 son el frente, las filas 14 a 26 la espalda y las filas 27 a 34 una solapa puntiaguda que disminuye en ambos extremos de cada fila, 15, 13, 11, 9, 7, 5, 3, luego una disminución de tres juntos. Un bucle de cadena de 8 se encuentra en el punto." width="480" height="652" loading="lazy" decoding="async" />
+<figcaption>Diagrama. La solapa pierde un punto en cada extremo de cada fila hasta llegar a un punto.</figcaption>
 </figure>
 
-A decrease uses two stitches to make one. Pull up a loop in the first stitch, pull up a loop in the next, yarn over, pull through all three loops.
+![The black pointed flap before any embroidery](../../../assets/articles/spiderweb-crochet-wallet-flap.jpg "Ilustración.")
 
-1. **Row 27.** Chain 1, turn. Decrease over the first 2 stitches. Single crochet in the next 13, counting them. Decrease over the last 2. Count the row: 15.
-2. **Row 28.** Chain 1, turn. Decrease, single crochet in the next 11, decrease. Count: 13.
-3. **Row 29.** Decrease, 9 single crochet, decrease. Count: 11.
-4. **Row 30.** Decrease, 7 single crochet, decrease. Count: 9.
-5. **Row 31.** Decrease, 5 single crochet, decrease. Count: 7.
-6. **Row 32.** Decrease, 3 single crochet, decrease. Count: 5.
-7. **Row 33.** Decrease, 1 single crochet in the middle stitch, decrease. Count: 3.
-8. **Row 34.** Chain 1, turn. Pull up a loop in each of the 3 stitches, yarn over, pull through all four loops. One stitch is left.
+Usa negro.
 
-#### An even row is a missed end
+1. Cadena 18. No cuente el bucle en el gancho.
+2. Punto bajo en la segunda cadena desde el gancho, luego en cada cadena a lo largo. Cuenta 17.
+3. Para cada nueva fila: 1 cadena, girar, punto bajo en el primer punto y en cada punto transversal, contar 17.
+4. Lleve la cuenta. Después de la fila 13, coloca un marcador en el último punto. Ese marcador es el pliegue inferior.
+5. Continúe de la misma manera hasta la fila 26. Coloque un segundo marcador en el último punto de la fila 26. Ese es el pliegue superior.
+6. Detén las filas simples allí. Tienes un rectángulo, 17 puntos de ancho y 26 filas de alto.
 
-1. If any row is an even number, a decrease was missed at one end.
-2. Pull that row out.
-3. The list is 15, 13, 11, 9, 7, 5, 3, 1.
+#### Distensión y nombre del rectángulo.
+
+1. Las filas 1 a 13 son el frente. El marcador en el último punto de la fila 13 es el pliegue inferior.
+2. Las filas 14 a 26 son la espalda. El marcador en el último punto de la fila 26 es el pliegue superior.
+3. Ambos bloques son de 17 puntos bajos, sin disminuciones ni cambios de color.
+4. No comience la punta hasta que ambos marcadores estén en el trabajo.
+
+### Paso 2: el punto, una fila de disminución a la vez
+
+![Both ends decrease on every flap row until the tip is one stitch.](../../../assets/articles/spider-step-2.jpg "Ilustración. Both ends decrease on every flap row until the tip is one stitch.")
+
+<figure class="diagram">
+<img src="/diagrams/spider-step-point.svg" alt="Las filas 27 a 34 pierden cada una un punto en ambos extremos: 15, 13, 11, 9, 7, 5, 3, luego 1." width="480" height="244" loading="lazy" decoding="async" />
+<figcaption>Diagrama. Ambos extremos disminuyen en cada hilera de solapa.</figcaption>
+</figure>
+
+Una disminución utiliza dos puntos para hacer uno. Levante un bucle en el primer punto, levante un bucle en el siguiente, haga una lazada y pase los tres bucles.
+
+1. **Row 27.** Cadena 1, girar. Disminuir sobre los primeros 2 puntos. Teje puntos bajos en los siguientes 13, contándolos. Disminuir en los últimos 2. Cuente la fila: 15.
+2. **Row 28.** Cadena 1, girar. Disminuir, punto bajo en los siguientes 11, disminuir. Cuenta: 13.
+3. **Row 29.** Disminución, 9 puntos bajos, disminución. Cuenta: 11.
+4. **Row 30.** Disminución, 7 puntos bajos, disminución. Cuenta: 9.
+5. **Row 31.** Disminución, 5 puntos bajos, disminución. Cuenta: 7.
+6. **Row 32.** Disminución, 3 puntos bajos, disminución. Cuenta: 5.
+7. **Row 33.** Disminuir, 1 punto bajo en el punto medio, disminuir. Cuenta: 3.
+8. **Row 34.** Cadena 1, girar. Levante un bucle en cada uno de los 3 puntos, haga una lazada y pase los cuatro bucles. Queda una puntada.
+
+#### Una fila par es un final perdido
+
+1. Si alguna fila es un número par, se omitió una disminución en un extremo.
+2. Saque esa fila.
+3. La lista es 15, 13, 11, 9, 7, 5, 3, 1.
 
 | Row you just finished | Right count | Even count means |
 | --- | --- | --- |
@@ -442,103 +443,103 @@ A decrease uses two stitches to make one. Pull up a loop in the first stitch, pu
 
 <div class="warning">
 
-Do not fix an even row by decreasing twice at one end on the next row. The point will lean.
+No arregles una fila par disminuyendo dos veces en un extremo en la siguiente fila. El punto se inclinará.
 
 </div>
 
-### Step 3: the button loop
+### Paso 3: el bucle del botón
 
-![The chain loop starts at the point and returns to that same stitch.](../../../assets/articles/spider-step-3.jpg "Illustration. The chain loop starts at the point and returns to that same stitch.")
+![The chain loop starts at the point and returns to that same stitch.](../../../assets/articles/spider-step-3.jpg "Ilustración. The chain loop starts at the point and returns to that same stitch.")
 
 <figure class="diagram">
-<img src="/diagrams/spider-step-loop.svg" alt="Chain from the point and slip stitch back into the same stitch. The button should pass with a little push." width="480" height="244" loading="lazy" decoding="async" />
-<figcaption>Diagram. The loop returns to the same stitch at the point.</figcaption>
+<img src="/diagrams/spider-step-loop.svg" alt="Encadene desde el punto y deslice el punto nuevamente en el mismo punto. El botón debe pasar con un pequeño empujón." width="480" height="244" loading="lazy" decoding="async" />
+<figcaption>Diagrama. El bucle vuelve al mismo punto en el punto.</figcaption>
 </figure>
 
-1. Chain 8 from the one stitch at the point.
-2. Slip stitch back into that same stitch, so the chains form a loop.
-3. Hold your button against the loop. It should pass with a little push, not fall through.
-4. If it falls through, pull the loop out and chain 7. If it will not pass, chain 9 or 10. Stay inside 7 to 10 chains.
-5. Fasten off and weave the tail into the point.
+1. Cadena 8 desde un punto en el punto.
+2. Vuelva a deslizar el punto en el mismo punto, de modo que las cadenas formen un bucle.
+3. Sostén tu perotonelada contra el bucle. Debe pasar con un pequeño empujón, no caerse.
+4. Si se cae, saque el lazo y encadene 7. Si no pasa, encadene 9 o 10. Quédese dentro de 7 a 10 cadenas.
+5. Rematar y tejer la cola en la punta.
 
 <div class="tip">
 
-The flap edges will be a little bumpy where each row decreases. A round of slip stitch along both slanted edges, worked loosely, smooths them. Do it before the embroidery.
+Los bordes de la solapa tendrán un poco de baches donde cada fila disminuye. Una ronda de punto deslizado a lo largo de ambos bordes inclinados, trabajados sin apretar, los alisa. Hazlo antes del bordado.
 
 </div>
 
-#### The tail is not a spoke
+#### La cola no es un radio.
 
-1. Fasten off into the point.
-2. Weave that tail before the white yarn goes in.
-3. A black tail left under the point reads as an extra spoke once the five white lines meet there.
+1. Rematar en la punta.
+2. Teje esa cola antes de que entre el hilo blanco.
+3. Una cola negra que queda debajo del punto se lee como un radio adicional una vez que las cinco líneas blancas se encuentran allí.
 
-### Step 4: mark the five spoke ends
+### Paso 4: marca los extremos de los cinco radios
 
-![A black pointed flap with white lines from the tip and a small purple spider](../../../assets/articles/spiderweb-flap-illustration.jpg "Illustration. The lines start at the point. The rings go on after the spokes.")
-
-<figure class="diagram">
-<img src="/diagrams/spiderweb-wallet-web.svg" alt="Diagram. The closed flap with five white spokes running from the point at row 34 to row 27 at stitches 2, 5, 8, 11, and 14, and three rings at rows 29, 31, and 33, each made of four segments that dip toward the point. A purple spider sits between the rings at rows 29 and 31 on the fourth spoke." width="480" height="684" loading="lazy" decoding="async" />
-<figcaption>Diagram. Spokes first, inner ring first, spider last.</figcaption>
-</figure>
-
-1. Fold rows 1 to 13 up. Fold the flap down over them. You are looking at the flap the way it will sit when the wallet is closed.
-2. On row 27, count stitches from the same edge every time. Put a pin in stitch 2, stitch 5, stitch 8, stitch 11, and stitch 14.
-3. Stitch 8 is the middle. The middle spoke will run straight from the point to that pin.
-
-#### Spokes
-
-1. Thread white.
-2. Start at the point, row 34.
-3. Backstitch a straight line to the pin at stitch 2: come up one stitch-length ahead, go down where the last stitch ended, repeat.
-4. Then a line from the point to stitch 5, then stitch 8, then stitch 11, then stitch 14.
-5. Five lines, all starting at the same point.
-6. Go through the flap only.
-
-#### Inner ring
-
-1. At row 33, stitch from the first spoke over to the second, then second to third, third to fourth, fourth to fifth.
-2. That is 4 segments.
-3. Leave each one a little long and nudge it toward the point with the needle so it bows.
-4. A tight stitch makes a straight bar and cups the flap.
-
-#### Middle ring
-
-1. The same 4 segments at row 31.
-2. Nudge each segment toward the point the same way.
-
-#### Outer ring
-
-1. The same 4 segments at row 29.
-2. Five spokes and three rings are now on the flap.
-
-#### The white tail
-
-1. On the back of the flap, run the white tail under the strands you already stitched.
-2. Do not knot it. The back of the flap rubs the front of the wallet.
-3. If a line is crooked, unpick that line only. Backstitch pulls out cleanly.
-
-### Step 5: the spider body, one round at a time
+![A black pointed flap with white lines from the tip and a small purple spider](../../../assets/articles/spiderweb-flap-illustration.jpg "Ilustración. The lines start at the point. The rings go on after the spokes.")
 
 <figure class="diagram">
-<img src="/diagrams/spider-applique.svg" alt="Diagram. Left, the abdomen: magic ring of 6, round 2 increases to 12, round 3 even, round 4 decreases to 6. The head: magic ring of 6 and one even round. Right, the head sewn to the abdomen with eight two-segment legs, four per side, bent at the knee." width="480" height="716" loading="lazy" decoding="async" />
-<figcaption>Diagram. Two tiny balls and eight stitched legs.</figcaption>
+<img src="/diagrams/spiderweb-wallet-web.svg" alt="Diagrama. La solapa cerrada con cinco radios blancos que van desde la punta en la fila 34 hasta la fila 27 en los puntos 2, 5, 8, 11 y 14, y tres anillos en las filas 29, 31 y 33, cada uno de ellos formado por cuatro segmentos que se sumergen hacia la punta. Una araña violeta se encuentra entre los anillos en las filas 29 y 31 del cuarto radio." width="480" height="684" loading="lazy" decoding="async" />
+<figcaption>Diagrama. Los radios primero, el anillo interior primero y la araña al final.</figcaption>
 </figure>
 
-![The purple spider on the right side of the web, with the loop and button at the point](../../../assets/articles/spiderweb-crochet-wallet-spider.jpg "Illustration. The pattern uses five spokes.")
+1. Dobla las filas 1 a 13 hacia arriba. Dobla la solapa hacia abajo sobre ellos. Estás mirando la solapa cómo quedará cuando la billetera esté cerrada.
+2. En la fila 27, cuente los puntos desde el mismo borde cada vez. Coloque un alfiler en el punto 2, punto 5, punto 8, punto 11 y punto 14.
+3. El punto 8 es el medio. El radio del medio irá directamente desde la punta hasta ese pasador.
 
-Use purple. A hook one size smaller than the wallet hook makes a tighter ball. If you do not have one, use the same hook and keep the stitches snug.
+####radios
+
+1. Hilo blanco.
+2. Comience en el punto, fila 34.
+3. Haga un pespunte en línea recta hasta el alfiler en el punto 2: suba un punto más adelante, baje donde terminó el último punto y repita.
+4. Luego una línea desde el punto hasta el punto 5, luego el punto 8, luego el punto 11, luego el punto 14.
+5. Cinco líneas, todas comenzando en el mismo punto.
+6. Pase únicamente por la solapa.
+
+#### interior del anillo
+
+1. En la fila 33, cosa desde el primer radio hasta el segundo, luego del segundo al tercero, del tercero al cuarto, del cuarto al quinto.
+2. Son 4 segmentos.
+3. Deje cada uno un poco largo y empújelo hacia la punta con la aguja para que se doble.
+4. Una puntada apretada forma una barra recta y cubre la solapa.
+
+#### anillo medio
+
+1. Los mismos 4 segmentos en la fila 31.
+2. Empuje cada segmento hacia el punto de la misma manera.
+
+#### Anillo exterior
+
+1. Los mismos 4 segmentos en la fila 29.
+2. Ahora hay cinco radios y tres anillos en la trampilla.
+
+#### la cola blanca
+
+1. En la parte posterior de la solapa, pasa la cola blanca por debajo de los hilos que ya cosiste.
+2. No lo anudes. La parte posterior de la solapa roza el frente de la billetera.
+3. Si una línea está torcida, deseleccione sólo esa línea. El pespunte sale limpiamente.
+
+### Paso 5: el cuerpo de la araña, una ronda a la vez
+
+<figure class="diagram">
+<img src="/diagrams/spider-applique.svg" alt="Diagrama. Izquierda, el abdomen: anillo mágico de 6, la vuelta 2 aumenta a 12, la vuelta 3 par, la vuelta 4 disminuye a 6. La cabeza: anillo mágico de 6 y una vuelta par. A la derecha, la cabeza cosida al abdomen con ocho patas de dos segmentos, cuatro por lado, dobladas por la rodilla." width="480" height="716" loading="lazy" decoding="async" />
+<figcaption>Diagrama. Dos bolitas y ocho patas cosidas.</figcaption>
+</figure>
+
+![The purple spider on the right side of the web, with the loop and button at the point](../../../assets/articles/spiderweb-crochet-wallet-spider.jpg "Ilustración. The pattern uses five spokes.")
+
+Usa morado. Un gancho de un tamaño más pequeño que el gancho de la billetera forma una bola más apretada. Si no tienes uno, usa el mismo ganchillo y mantén los puntos ajustados.
 
 **Abdomen**
 
-1. Make a magic ring. If the ring is new, the [in the round](/crochet-in-the-round/) page shows the loop. Single crochet 6 into the ring. Count 6. Pull the tail so the hole closes.
-2. Round 2: 2 single crochet in each of the 6 stitches. Count 12.
-3. Round 3: 1 single crochet in each stitch. Count 12. Do not increase.
-4. Round 4: decrease 6 times, once over every pair of stitches. Count 6.
-5. Push a scrap of purple yarn into the hole.
-6. Fasten off. Thread the tail through the front loop of each of the 6 stitches and pull until the hole closes. Keep the tail for sewing.
+1. Haz un anillo mágico. Si el anillo es nuevo, la página [in the round](/crochet-in-the-round/) muestra el bucle. Teje 6 puntos bajos en el anillo. Cuenta 6. Tira de la cola para que se cierre el agujero.
+2. Vuelta 2: 2 puntos bajos en cada uno de los 6 puntos. Cuenta 12.
+3. Vuelta 3: 1 punto bajo en cada punto. Cuente 12. No aumente.
+4. Vuelta 4: disminuir 6 veces, una vez sobre cada par de puntos. Cuenta 6.
+5. Introduce un trozo de hilo morado en el agujero.
+6. Rematar. Pasar la cola por el bucle delantero de cada uno de los 6 puntos y tirar hasta que se cierre el agujero. Guarde la cola para coser.
 
-#### Check the abdomen before you close it
+#### Revisa el abdomen antes de cerrarlo.
 
 | Round | Count | If the count is off |
 | --- | --- | --- |
@@ -547,398 +548,398 @@ Use purple. A hook one size smaller than the wallet hook makes a tighter ball. I
 | 3 | 12, no increase | A second increase round makes 24, and the 0.5 inch figure no longer describes the ball |
 | 4 | 6, six decreases | Stuff, then close the front loops |
 
-**Head**
+**Cabeza**
 
-1. Magic ring, 6 single crochet. Count 6.
-2. One more round of 1 single crochet in each stitch. Count 6.
-3. Fasten off and close the 6 stitches the same way. It should cup into a bead, not a disk.
+1. Anillo mágico, 6 puntos bajos. Cuenta 6.
+2. Una vuelta más de 1 punto bajo en cada punto. Cuenta 6.
+3. Rematar y cerrar los 6 puntos de la misma manera. Debe formar una cuenta, no un disco.
 
-**Sew it on**
+**Cóselo**
 
-1. Sew the head to one end of the abdomen with the abdomen tail.
-2. Find the spoke that ends at stitch 11. That is the fourth spoke if you count from stitch 2.
-3. Sew the spider onto that spoke, between the ring at row 29 and the ring at row 31. Tack the head and the back of the abdomen. One tack lets it spin.
-4. Legs: 4 on each side, 8 in all. Each leg is two straight stitches. The first goes out from the body. The second is shorter and bends toward the point.
-5. Before the legs, the spider is about 0.5 inch across.
+1. Coser la cabeza a un extremo del abdomen con la cola del abdomen.
+2. Encuentra el radio que termina en el punto 11. Ese es el cuarto radio si cuentas desde el punto 2.
+3. Cose la araña en ese radio, entre el anillo de la fila 29 y el anillo de la fila 31. Clava la cabeza y la parte posterior del abdomen. Una tachuela le permite girar.
+4. Patas: 4 de cada lado, 8 en total. Cada pierna tiene dos puntos rectos. El primero sale del cuerpo. El segundo esmás corto y se dobla hacia el punto.
+5. Antes de las patas, la araña mide aproximadamente 0,5 pulgadas de ancho.
 
-### Step 6: fold, seam the sides, then mark the button
+### Paso 6: doblar, coser los lados y luego marcar el botón
 
-![Close the flap with cards inside, then mark where the loop lands.](../../../assets/articles/spider-step-6.jpg "Illustration. Close the flap with cards inside, then mark where the loop lands.")
-
-<figure class="diagram">
-<img src="/diagrams/spiderweb-wallet-closure.svg" alt="The flap ends in a chain-8 loop. With cards inside, close the flap without stretching it and mark where the loop lands on the front wall. Remove the cards and sew the button through the front wall only." width="480" height="1240" loading="lazy" decoding="async" />
-<figcaption>Diagram. Mark the loop on the closed flap, then sew the button through the front wall only.</figcaption>
-</figure>
-
-1. Fold between row 13 and row 14, right side out. Pair front row 13 with back row 14, row 12 with row 15, and keep going until front row 1 meets back row 26. Row 1 is now the top front rim, not the bottom.
-2. The flap, rows 27 to 34, stays free. Do not seam it.
-3. Join black at the bottom fold on one side. Chain 1.
-4. Make 1 single crochet through both layers in each of the 13 paired row ends. Count them. Fasten off.
-5. Do the other side the same way: 13 single crochet, then fasten off.
-6. Put in the cards you mean to carry. Lower the flap without stretching it.
-7. Mark the front wall where the loop actually lands. Ignore any guessed row number if the fit is different.
-8. Take the cards out. Sew the button at that mark, through the front wall only. If the needle comes out inside the pocket, you have stitched the pocket shut.
-9. Weave the tails along the seams. See [weaving in ends](/weaving-in-ends-and-blocking/).
-
-#### The button misses the pocket
-
-1. Mark with the cards in, and sew with the cards out.
-2. The needle stays in the front wall.
-3. A needle that comes out inside the pocket has stitched the pocket shut.
-
-## Order that keeps the web on the flap
-
-The web, the spider, the side seams, and the button are easy to do in an order that belongs to a different object: a picture sewn onto a square, then folded however it looks best. This pattern has a fixed order because the flap has a right side up, the spokes have a row 27, and the button has to miss the pocket.
+![Close the flap with cards inside, then mark where the loop lands.](../../../assets/articles/spider-step-6.jpg "Ilustración. Close the flap with cards inside, then mark where the loop lands.")
 
 <figure class="diagram">
-<img src="/diagrams/spiderweb-wallet-guide-order.svg" alt="Closing order for the spiderweb wallet: fold between row 13 and row 14 so row 1 meets row 26, embroider the flap only, seam 13 row ends on each side, then mark the button with cards inside and sew it through the front wall." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. The flap stays free. The button goes through one layer.</figcaption>
+<img src="/diagrams/spiderweb-wallet-closure.svg" alt="La solapa termina en un bucle de cadena de 8. Con las tarjetas dentro, cierra la solapa sin estirarla y marca dónde aterriza el lazo en la pared frontal. Retire las tarjetas y cosa el botón solo a través de la pared frontal." width="480" height="1240" loading="lazy" decoding="async" />
+<figcaption>Diagrama. Marque el bucle en la solapa cerrada, luego cosa el botón a través de la pared frontal únicamente.</figcaption>
 </figure>
 
-#### Finish 17 stitches through row 26
+1. Doblar entre la fila 13 y la fila 14, con el derecho hacia afuera. Empareje la fila delantera 13 con la fila trasera 14, la fila 12 con la fila 15 y continúe hasta que la fila delantera 1 se encuentre con la fila trasera 26. La fila 1 ahora es el borde delantero superior, no el inferior.
+2. La solapa, filas 27 a 34, queda libre. No lo cosa.
+3. Unir el negro en el pliegue inferior de un lado. Cadena 1.
+4. Haga 1 punto bajo a través de ambas capas en cada uno de los 13 extremos de la fila emparejada. Cuéntalos. Rematar.
+5. Haz el otro lado de la misma manera: 13 puntos bajos, luego remata.
+6. Introduce las cartas que deseas llevar. Bajar la solapa sin estirarla.
+7. Marque la pared frontal donde realmente aterriza el bucle. Ignore cualquier número de fila adivinado si el ajuste es diferente.
+8. Saca las cartas. Cose el botón en esa marca, a través de la pared frontal únicamente. Si la aguja sale dentro del bolsillo, habrá cosido el bolsillo.
+9. Tejer las colas a lo largo de las costuras. Consulte [weaving in ends](/weaving-in-ends-and-blocking/).
 
-1. Finish the 17-stitch rows through row 26 before you decrease.
-2. The two markers should be in the work: last stitch of row 13, last stitch of row 26.
-3. Then work the point one row at a time and write the count at the end of each row: 15, 13, 11, 9, 7, 5, 3, 1.
+#### El botón falta en el bolsillo.
 
-<div class="warning">
+1. Marcar con las tarjetas hacia adentro y coser con las tarjetas hacia afuera.
+2. La aguja permanece en la pared frontal.
+3. Una aguja que sale del interior del bolsillo ha cerrado el bolsillo.
 
-If you embroider a web on a flap that is still 17 stitches wide, you do not have a point for the spokes to share, and row 34 does not exist yet to start them from.
+## Orden que mantiene la web en la solapa
 
-</div>
+La telaraña, la araña, las costuras laterales y el botón son fáciles de hacer en un orden que pertenece a un objeto diferente: un dibujo cosido en un cuadrado y luego doblado como mejor se vea. Este patrón tiene un orden fijo porque la solapa tiene el lado derecho hacia arriba, los radios tienen una fila 27 y el botón tiene que pasar por el bolsillo.
 
-#### Loop, then the edge, then the closed fold
+<figure class="diagram">
+<img src="/diagrams/spiderweb-wallet-guide-order.svg" alt="Orden de cierre para la billetera de telaraña: doblar entre las filas 13 y 14 para que la fila 1 se una con la fila 26, bordar solo la solapa, coser los extremos de 13 filas a cada lado, luego marcar el botón con tarjetas en el interior y coserlo a través de la pared frontal." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagrama. La trampilla permanece libre. El botón pasa por una capa.</figcaption>
+</figure>
 
-1. Make the chain loop next, and test it with the same button you will sew on.
-2. A different button at the end, larger or thicker, will not match a loop you already fastened off.
-3. Stay inside 7 to 10 chains.
-4. Weave the loop's tail into the point before the white yarn goes in, so you are not fishing a black tail out from under five spokes.
-5. Optional slip stitch along both slanted edges happens now, loosely, and not after the web.
-6. Then fold the pocket and the flap into the closed position before any pin goes into row 27.
-7. The fold you use for marking is the same fold you will seam: between row 13 and row 14, right side out.
-8. You can mark and embroider before the side seams, while the front wall is still easy to keep away from the needle.
-9. You should not mark on an unfolded rectangle, with row 1 at the bottom of the table, and hope the left edge stays the left edge after the fold. Turning the flap down reverses which side is stitch 2.
+#### Termina 17 puntos hasta la fila 26.
 
-#### Spokes, rings, spider, then legs
-
-1. Spokes first, all five from row 34 to the pins at stitches 2, 5, 8, 11, and 14.
-2. Inner ring at row 33, four segments, each nudged toward the point.
-3. Middle ring at row 31.
-4. Outer ring at row 29.
-5. Then the spider on the spoke that ends at stitch 11, between row 29 and row 31.
-6. Legs last.
+1. Termine las filas de 17 puntos hasta la fila 26 antes de disminuir.
+2. Los dos marcadores deben estar en la labor: último punto de la hilera 13, último punto de la hilera 26.
+3. Luego trabaja el punto una fila a la vez y escribe la cuenta al final de cada fila: 15, 13, 11, 9, 7, 5, 3, 1.
 
 <div class="warning">
 
-If you sew the spider before the outer ring, the ring has to detour around a body that is already in its path, and the four segments stop being equal.
+Si bordas una red en una solapa que todavía tiene 17 puntos de ancho, no tienes un punto para compartir los radios y la fila 34 aún no existe para comenzar.
 
 </div>
 
-#### Seam 13, then stop
+#### Bucle, luego el borde, luego el pliegue cerrado.
 
-1. Seam the sides only after the needle is out of the flap.
-2. Join black at the bottom fold.
-3. One single crochet through both layers in each of the 13 paired row ends.
-4. Fasten off. Repeat on the other side.
-5. Count 13 twice.
-6. The flap's row ends are above the top fold and they stay unworked.
+1. A continuación, haz el bucle de cadena y pruébalo con el mismo botón que coserás.
+2. Un botón diferente al final, más grande o más grueso, no coincidirá con un lazo que ya remató.
+3. Manténgase dentro de 7 a 10 cadenas.
+4. Teje la cola del bucle en la punta antes de que entre el hilo blanco, de modo que no saques una cola negra de debajo de los cinco radios.
+5. La puntada raso opcional a lo largo de ambos bordes inclinados se realiza ahora, sin apretar y no después de la red.
+6. Luego doble el bolsillo y la solapa a la posición cerrada antes de que cualquier alfiler entre en la fila 27.
+7. El pliegue que utilizas para marcar es el mismo pliegue que coserás: entre las hileras 13 y 14, con el derecho hacia afuera.
+8. Puede marcar y bordar antes de las costuras laterales, mientras que la pared frontal aún es fácil de mantener alejada de la aguja.
+9. No debes marcar en un rectángulo desplegado, con la fila 1 en la parte inferior de la tabla, y esperar que el borde izquierdo siga siendo el borde izquierdo después del doblez. Al girar la solapa hacia abajo se invierte el lado del punto 2.
+
+#### Radios, anillos, araña y luego patas.
+
+1. Primero los radios, los cinco desde la fila 34 hasta los alfileres en los puntos 2, 5, 8, 11 y 14.
+2. Anillo interior en la fila 33, cuatro segmentos, cada uno empujado hacia el punto.
+3. Anillo del medio en la fila 31.
+4. Anillo exterior en la fila 29.
+5. Luego la araña en el radio que termina en el punto 11, entre la hilera 29 y la hilera 31.
+6. Las piernas duran.
 
 <div class="warning">
 
-A seam that continues until the yarn runs out will climb row 27 and row 28 and pinch the base of the triangle.
+Si coses la araña antes del anillo exterior, el anillo tiene que desviarse alrededor de un cuerpo que ya se encuentra en su camino, y los cuatro segmentos dejan de ser iguales.
 
 </div>
 
-#### Mark the button on the stack you will carry
+#### Costura 13, luego parar
 
-1. Put in the cards you mean to carry.
-2. Two cards stack thicker than one and push the flap higher, so the loop lands in a different place.
-3. Lower the flap without stretching it.
-4. Mark the front wall where the loop actually sits.
-5. Take the cards out.
-6. Sew the button at that mark through the front wall only.
-7. If the needle comes out inside the pocket, you have stitched the pocket shut.
-8. The same test catches a spoke that dipped through both layers: the card will stop against a white bar.
-9. Unpick that bar from the pocket side. Do not cut it from the front or the spoke disappears with it.
-
-#### Read this list before the last tail
-
-1. The front and the back are the same height, 13 rows, meeting at 13 pairs.
-2. The flap count ended at 1, not at 3 with a loop stuck through the middle stitch of row 33.
-3. Five spokes meet at the point and at stitches 2, 5, 8, 11, and 14.
-4. Three rings bow toward the point at rows 33, 31, and 29.
-5. The spider is on the fourth spoke between the outer and middle rings.
-6. The button passes the loop with a push and does not pin the back wall.
-7. A failure on that list is fixed at that step.
+1. Cosa los lados solo después de que la aguja haya salido de la solapa.
+2. Unir el negro en el pliegue inferior.
+3. Un punto bajo a través de ambas capas en cada uno de los 13 pai.termina la fila roja.
+4. Rematar. Repita del otro lado.
+5. Cuente 13 dos veces.
+6. Los extremos de la fila de la solapa quedan por encima del pliegue superior y quedan sin trabajar.
 
 <div class="warning">
 
-Adding a sixth spoke to hide a crooked fifth one makes a different web than the one written.
+Una costura que continúa hasta que se acabe el hilo subirá por las hileras 27 y 28 y pellizcará la base del triángulo.
 
 </div>
 
-#### Yardage stays an estimate
+#### Marca el botón en la pila que llevarás
 
-1. About 26 square inches is 1.6 times a 4 inch swatch, plus a fifth for seams and the spider.
-2. Weigh the swatch.
-3. There is no weighed wallet to copy a gram count from.
-4. White embroidery uses almost no yarn if it is floss, and a full strand of worsted if that is what you chose.
-5. Fuzzy black yarn does not change the counts. It blurs the white lines, which is why the materials list asks for a smooth cotton when you want the web to read as lines rather than as a pale smudge.
+1. Introduce las cartas que deseas llevar.
+2. Dos cartas se apilan más gruesas que una y empujan la solapa hacia arriba, de modo que el bucle aterrice en un lugar diferente.
+3. Bajar la solapa sin estirarla.
+4. Marque la pared frontal donde realmente se asienta el bucle.
+5. Saca las tarjetas.
+6. Cose el botón en esa marca a través de la pared frontal únicamente.
+7. Si la aguja sale dentro del bolsillo, habrá cosido el bolsillo.
+8. La misma prueba detecta un radio que atraviesa ambas capas: la tarjeta se detendrá contra una barra blanca.
+9. Quita esa barra del lado del bolsillo. No lo cortes por delante o el radio desaparecerá con él.
 
-#### Wash without crushing the legs
+#### Lee esta lista antes de la última cola.
 
-1. Hand wash in cool water and dry flat, spider up, so the legs are not crushed while the fabric is soft.
-2. Press a damp scrap of the black on a white paper towel first.
-3. Color that transfers will gray the web, and gray backstitch on a black flap disappears.
-4. The spokes can be tightened by accident while the piece is wet.
-5. Ease them back to the length of a crochet stitch with the needle still in the tail if you have not woven it in yet.
-6. Once the tail is buried, a tight ring has to be unpicked.
+1. El frente y la espalda tienen la misma altura, 13 filas, reuniéndose en 13 pares.
+2. El conteo de solapas terminó en 1, no en 3, con un bucle pegado a través del punto central de la fila 33.
+3. Cinco radios se unen en el punto y en los puntos 2, 5, 8, 11 y 14.
+4. Tres anillos se inclinan hacia el punto en las filas 33, 31 y 29.
+5. La araña está en el cuarto radio entre los anillos exterior y medio.
+6. El botón pasa el bucle con un empujón y no fija la pared trasera.
+7. Una falla en esa lista se soluciona en ese paso.
 
-## Make it yours
+<div class="warning">
 
-- **Purple wallet, black web.** Reverse the colors. Black backstitch on purple shows less, so use two strands.
-- **More spokes.** Seven spokes at stitches 1, 3, 5, 8, 11, 13, 15 look closer to a real web but crowd near the point. Stop the outer ones at row 31.
-- **No spider.** Embroider a small one instead: a French knot body and eight straight-stitch legs.
-- **Snap closure.** Skip the loop. Sew a 3/8 inch snap under the flap point and on the front.
-- **Lining.** Line the back only, so the pocket keeps its width. Cut fabric 4.25 by 2.6 inches plus a 1/4 inch fold.
+Agregar un sexto radio para ocultar un quinto torcido crea una red diferente a la escrita.
 
-## Pair the folded pocket rows before marking the button
+</div>
 
-#### Pair 13 row ends, then leave the flap free
+#### Las yardas siguen siendo una estimación
 
-1. Fold between rows 13 and 14.
-2. Pair front row 13 with back row 14, row 12 with 15, continuing to front row 1 with back row 26.
-3. Row 1 is now the top front rim, not the bottom.
-4. Sew only those thirteen row-end pairs on each side.
-5. The flap starts at row 27 and ends at row 34, so it remains free.
-6. With cards inside, lower the flap and mark the loop's actual landing place.
-7. Ignore any estimated front-row number if your fit differs.
-8. Embroider only after fixing the flap's closed orientation, and keep the needle out of the pocket.
+1. Aproximadamente 26 pulgadas cuadradas son 1,6 veces una muestra de 4 pulgadas, más una quinta parte para las costuras y la araña.
+2. Pesar la muestra.
+3. No hay una billetera pesada para copiar el conteo de gramos.
+4. El bordado blanco casi no utiliza hilo si es hilo dental, y un hilo completo de estambre si eso es lo que eliges.
+5. El hilo negro difuso no cambia las cuentas. Difumina las líneas blancas, razón por la cual la lista de materiales solicita un algodón suave cuando desea que la red se lea como líneas en lugar de una mancha pálida.
 
-## A last count before the button
+#### Lavar sin aplastar las piernas.
 
-#### Touch the flap from the base to the point
+1. Lavar a mano en agua fría y secar en plano, con la araña hacia arriba, para que las piernas no se aplasten mientras la tela esté suave.
+2. Primero presione un trozo húmedo de negro sobre una toalla de papel blanca.
+3. El color que se transfiere hará que la red se vuelva gris y el pespunte gris en una solapa negra desaparecerá.
+4. Los radios pueden apretarse accidentalmente mientras la pieza está mojada.
+5. Regrese a la longitud de un punto de crochet con la aguja todavía en la cola si aún no la ha tejido.
+6. Una vez enterrada la cola, hay que quitar un anillo apretado.
 
-1. Read the flap from the base to the point with the wallet closed, and touch each row as you say the number.
-2. Row 27 is the wide base, 15 stitches, with the five pins already replaced by spoke ends at stitches 2, 5, 8, 11, and 14.
-3. Row 28 is 13.
-4. Row 29 is 11, and the outer ring crosses it.
-5. Row 30 is 9.
-6. Row 31 is 7, and the middle ring crosses it.
-7. Row 32 is 5.
-8. Row 33 is 3, and the inner ring crosses it.
-9. Row 34 is the single stitch under your finger at the point, with the chain loop returning to that same stitch.
+##Hazlo tuyo
+
+- **Cartera morada, red negra.** Invierta los colores. El pespunte negro sobre morado se ve menos, así que usa dos hilos.
+- **Más radios.** Siete radios en los puntos 1, 3, 5, 8, 11, 13, 15 se parecen más a una red real, pero se amontonan cerca del punto. Detén los exteriores en la fila 31.
+- **Sin araña.** En su lugar, borda una pequeña: un cuerpo de nudo francés y ocho patas de punto recto.
+- **Cierre a presión.** Sáltate el bucle. Cose un broche de 3/8 de pulgada debajo del punto de la solapa y en el frente.
+- **Forro.** Forra solo la parte trasera, para que el bolsillo mantenga su ancho. Corte la tela de 4,25 por 2,6 pulgadas más un pliegue de 1/4 de pulgada.
+
+## Empareja las filas de bolsillos doblados antes de marcar el botón.
+
+#### Empareja los extremos de 13 filas y luego deja la solapa libre.
+
+1. Doblar entre las filas 13 y 14.
+2. Empareje la fila delantera 13 con la fila trasera 14, la fila 12 con 15, continuando con la fila delantera 1 con la fila trasera 26.
+3. La fila 1 ahora es el borde delantero superior, no el inferior.
+4. Cose sólo esos trece pares de extremos de fila en cada lado.
+5. La solapa comienza en la fila 27 y termina en la fila 34, por lo que queda libre.
+6. Con las tarjetas adentro, baje la tAgite y marque el lugar real de aterrizaje del bucle.
+7. Ignore cualquier número estimado de la primera fila si su ajuste es diferente.
+8. Borde sólo después de fijar la orientación cerrada de la solapa y mantenga la aguja fuera del bolsillo.
+
+## Un último conteo antes del botón
+
+#### Toca la solapa desde la base hasta el punto.
+
+1. Lee la solapa desde la base hasta el punto con la billetera cerrada y toca cada fila mientras dices el número.
+2. La fila 27 es la base ancha, 15 puntos, con los cinco alfileres ya reemplazados por los extremos de los radios en los puntos 2, 5, 8, 11 y 14.
+3. La fila 28 es 13.
+4. La fila 29 es 11 y el anillo exterior la cruza.
+5. La fila 30 es 9.
+6. La fila 31 es 7 y el anillo del medio la cruza.
+7. La fila 32 es 5.
+8. La fila 33 es 3 y el anillo interior la cruza.
+9. La fila 34 es el punto único debajo de tu dedo en el punto, con el bucle de cadena regresando a ese mismo punto.
 
 | Ring sitting on | What to do |
 | --- | --- |
 | Row 33, 31, or 29 | Leave it. Those are the written rings. |
 | Row 30 or row 32 | It has landed on an even row that this web does not use. Move that ring to the odd row next to it: 29, 31, or 33. The spokes can stay. |
 
-#### Touch 13 seam stitches on each side
+#### Toque 13 puntos de costura en cada lado
 
-1. Start at the bottom fold, where row 13 meets row 14, and walk to the opening, where row 1 meets row 26.
-2. You should feel 13 stitches on the left and 13 on the right.
-3. The opening itself is not seamed. You should be able to slide a finger along row 1, the front rim, without crossing a join.
-4. The flap's slanted edges start above that rim.
+1. Comience en el pliegue inferior, donde la fila 13 se encuentra con la fila 14, y camine hasta la abertura, donde la fila 1 se encuentra con la fila 26.
+2. Deberías sentir 13 puntos a la izquierda y 13 a la derecha.
+3. La abertura en sí no está cosida. Deberías poder deslizar un dedo a lo largo de la fila 1, el borde delantero, sin cruzar ninguna unión.
+4. Los bordes inclinados de la solapa comienzan por encima de ese borde.
 
 <div class="warning">
 
-If a side seam stitch sits on the slant, the triangle is narrower than 15 stitches at its base and the outer spokes are pulled toward each other.
+Si una puntada de costura lateral queda inclinada, el triángulo tiene menos de 15 puntadas en su base y los radios exteriores están tirados uno hacia el otro.
 
 </div>
 
-#### Recount the spider by rounds
+#### Cuenta la araña por rondas.
 
-1. The spider is small enough to miscount by one stitch and change its shape.
-2. On the abdomen, round 1 is 6 single crochet in a magic ring, and the tail pulls the center shut.
-3. Round 2 puts 2 single crochet in each of those 6, which is 12.
-4. If you increase in only five of them, you have 11, and round 4 cannot decrease into a clean 6 because the stitches do not pair.
-5. Round 3 is one single crochet in each of the 12, with no increase.
-6. A second increase round makes 24, and the 0.5 inch before the legs figure at the example gauge no longer describes the ball.
-7. Round 4 decreases once over every pair, six decreases, back to 6.
-8. Stuff with a scrap of the same purple before you close, then run the tail through the front loop of each of those 6 and pull.
-9. The head is only two rounds, 6 and then 6 again, closed the same way.
-10. Sew the head to one end of the abdomen before you choose the spoke, so you are attaching a finished spider, not building it on the web.
+1. La araña es lo suficientemente pequeña como para contar un punto mal y cambiar su forma.
+2. En el abdomen, la ronda 1 son 6 puntos bajos en un anillo mágico, y la cola cierra el centro.
+3. La vuelta 2 pone 2 puntos bajos en cada uno de esos 6, que son 12.
+4. Si aumentas solo en cinco de ellos, tienes 11, y la vuelta 4 no puede disminuir a 6 limpios porque los puntos no se emparejan.
+5. La ronda 3 es un punto bajo en cada uno de los 12, sin aumento.
+6. Una segunda ronda de aumento da 24, y la cifra de 0,5 pulgadas antes de las piernas en el indicador de ejemplo ya no describe la bola.
+7. La ronda 4 disminuye una vez sobre cada par, seis disminuciones, de nuevo a 6.
+8. Rellena con un trozo del mismo morado antes de cerrar, luego pasa la cola por el bucle frontal de cada uno de esos 6 y tira.
+9. La cabeza tiene solo dos vueltas, 6 y luego 6 nuevamente, cerradas de la misma manera.
+10. Cose la cabeza a un extremo del abdomen antes de elegir el radio, de modo que estés uniendo una araña terminada, no construyéndola sobre la red.
 
-#### Eight legs, bent toward the point
+#### Ocho patas, dobladas hacia el punto
 
-1. Four legs on the left and four on the right, each made of two straight stitches, are the whole set.
-2. The longer stitch leaves the body.
-3. The shorter stitch bends toward the point, which is toward row 34, not toward row 27.
-4. Legs that bend toward the base of the flap look like they are walking off the web.
-5. Count the white stitches leaving the body: eight.
-6. A ninth usually means one side was given five in an effort to make the spider look busier. Pull the extra one.
-7. The body stays between row 29 and row 31 on the stitch-11 spoke while you add the legs, so a leg that crosses the middle spoke can be shortened until it only reaches toward the point.
+1. Cuatro patas a la izquierda y cuatro a la derecha, cada una hecha de dos puntos rectos, son el conjunto.
+2. El punto más largo sale del cuerpo.
+3. El punto más corto se dobla hacia el punto, que es hacia la fila 34, no hacia la fila 27.
+4. Las patas que se doblan hacia la base de la solapa parecen salirse de la red.
+5. Cuente los puntos blancos que salen del cuerpo: ocho.
+6. Un noveno generalmente significa que a un lado se le dieron cinco en un esfuerzo por hacer que la araña pareciera más ocupada. Tira el extra.
+7. El cuerpo permanece entre las filas 29 y 31 en el radio del punto 11 mientras agregas las piernas, por lo que una pierna que cruza el radio central se puede acortar hasta que solo llegue hacia la punta.
 
-#### sc2tog and sc3tog are not the same row
+#### sc2tog y sc3tog no son la misma fila
 
-1. Single crochet two together is the decrease used on rows 27 through 33: two loops pulled up, yarn over, pull through all three.
-2. Single crochet three together is row 34 only: three loops pulled up, yarn over, pull through all four.
-3. Using sc2tog on row 34 leaves two stitches at the point, and the chain loop has to pick one of them. The spokes will not share a center.
-4. Using sc3tog on an earlier row, where you meant to decrease only the first two stitches, drops the count by two at that end and the list goes even.
-5. The [abbreviations chart](/crochet-abbreviations-chart/) writes both decreases on separate lines.
-6. Keep this page's row list next to the work: two-together while the row still has a middle of single crochet, three-together only when three stitches are left.
+1. Dos puntos bajos juntos es la disminución utilizada en las filas 27 a 33: dos bucles levantados, lazada, pasar los tres.
+2. Tres puntos bajos juntos son solo la fila 34: tres bucles levantados, lazada, pasar los cuatro.
+3. Usar sc2tog en la fila 34 deja dos puntos en el punto, y el bucle de cadena tiene que elegir uno de ellos. Los radios no compartirán centro.
+4. Usando sc3tog en una fila anterior, donde pretendías disminuir solo los primeros dos puntos, deja caer elcuente de dos en dos en ese extremo y la lista estará igualada.
+5. El [abbreviations chart](/crochet-abbreviations-chart/) escribe ambas disminuciones en líneas separadas.
+6. Mantenga la lista de filas de esta página junto al trabajo: dos juntas mientras la fila todavía tenga un medio punto bajo, tres juntas solo cuando queden tres puntos.
 
 | Decrease | Loops on the hook before the yarn over | Rows |
 | --- | --- | --- |
 | sc2tog | 3 | 27 through 33, one at each end |
 | sc3tog | 4 | Row 34 only |
 
-#### Ease a cupped flap without wetting the spider
+#### Facilita una solapa ahuecada sin mojar la araña.
 
-1. If the flap cups after the web is in, the backstitch is shorter than the crochet stitch under it.
-2. Dampen the flap only, pat it flat, and ease the tight segment with the needle until the white line bows toward the point instead of pulling the black fabric up.
-3. Do not steam the spider.
-4. A wet ball of purple can bleed onto the black, which is the same reason the care section tells you to test the black on a paper towel before a full wash.
-5. The pocket underneath should stay dry during that easing so the front wall does not take the shape of the cup.
+1. Si la solapa se ahueca después de que la red esté dentro, el pespunte es más corto que el punto de crochet debajo.
+2. Humedezca únicamente la solapa, déle palmaditas planas y suavice el segmento apretado con la aguja hasta que la línea blanca se doble hacia la punta en lugar de tirar de la tela negra hacia arriba.
+3. No cocines la araña al vapor.
+4. Una bola húmeda de color púrpura puede manchar el negro, que es la misma razón por la que la sección de cuidado le indica que pruebe el negro en una toalla de papel antes de un lavado completo.
+5. El bolsillo de debajo debe permanecer seco durante ese proceso de relajación para que la pared frontal no tome la forma de la copa.
 
-#### Close it full, then close it empty
+#### Ciérralo por completo y luego ciérralo vacío.
 
-1. When the button is on, close the loop with the cards you marked against still inside, then take them out and close it empty.
-2. Both closes should use the same hole in the button and the same chain loop.
-3. If the empty wallet needs a tug that bends row 34, the mark was made without the cards and the button is too high, toward the opening.
-4. Move the button to the mark the loop made when the cards were in.
-5. Do not lengthen the chain past 10 to reach a high button. The pattern's loop range stops at 10.
+1. Cuando el botón esté encendido, cierra el bucle con las cartas que marcaste todavía dentro, luego sácalas y ciérralo vacío.
+2. Ambos cierres deben usar el mismo orificio en el botón y el mismo lazo de cadena.
+3. Si la billetera vacía necesita un tirón que doble la fila 34, la marca se hizo sin las tarjetas y el botón está demasiado alto, hacia la abertura.
+4. Mueva el botón hasta la marca del bucle que se hizo cuando las tarjetas estaban dentro.
+5. No alargues la cadena más allá de 10 para llegar a un botón alto. El rango de bucle del patrón se detiene en 10.
 
-#### The finger test inside the pocket
+#### La prueba del dedo dentro del bolsillo.
 
-1. The pocket, once seamed, should open along row 1 only.
-2. Run a finger inside from the left seam to the right.
-3. You should feel 13 seam stitches at each end and an unseamed rim between them.
-4. The flap folds down from row 27 and does not join that finger's path.
-5. If the finger stops in the center, a spoke or the button thread has caught the back wall.
-6. Unpick the stitch that stopped you, from the inside, and leave the surface line in place if it is still continuous on the flap.
+1. El bolsillo, una vez cosido, debe abrirse únicamente a lo largo de la fila 1.
+2. Pase un dedo hacia adentro desde la costura izquierda hacia la derecha.
+3. Deberías sentir 13 puntos de costura en cada extremo y un borde sin coser entre ellos.
+4. La solapa se pliega hacia abajo desde la fila 27 y no se une al recorrido de ese dedo.
+5. Si el dedo se detiene en el centro, un radio o el hilo del botón se ha enganchado en la pared trasera.
+6. Deshazte del punto que te detuvo, desde el interior, y deja la línea de la superficie en su lugar si aún es continua en la solapa.
 
-## Common mistakes and fixes
+## Errores comunes y correcciones
 
-#### The flap is off center
+#### La solapa está descentrada
 
-1. One decrease row missed a decrease at one end.
-2. Count each row: 15, 13, 11, 9, 7, 5, 3, 1.
-3. Pull the even row out before the next decrease.
+1. En una fila de disminución falta una disminución en un extremo.
+2. Cuente cada fila: 15, 13, 11, 9, 7, 5, 3, 1.
+3. Saque la fila par antes de la siguiente disminución.
 
-#### The spokes pull the flap into a cup
+#### Las radios tiran de la solapa hacia una taza.
 
-1. The backstitch was too tight.
-2. Keep each stitch the length of one crochet stitch and do not tug.
-3. Ease the tight segment toward the point.
+1. El pespunte estaba demasiado apretado.
+2. Mantenga cada punto del largo de un punto de crochet y no tire.
+3. Acerque el segmento apretado hacia la punta.
 
-#### The rings look like straight lines
+#### Los anillos parecen líneas rectas.
 
-1. They need a little slack.
-2. Leave each segment slightly long, then nudge it toward the point with the needle.
+1. Necesitan un poco de holgura.
+2. Deje cada segmento ligeramente largo y luego empújelo hacia la punta con la aguja.
 
-#### The white strand shows gray
+#### La hebra blanca se ve gris.
 
-1. Black fiber traveled with the needle.
-2. Use a sharp needle and go into the center of each stitch.
+1. La fibra negra viajó con la aguja.
+2. Utilice una aguja afilada y vaya al centro de cada punto.
 
-#### The loop is too loose
+#### El bucle está demasiado flojo
 
-1. Crochet loops stretch.
-2. Redo with one chain fewer.
-3. Stay inside 7 to 10 chains.
+1. Estirar los bucles de crochet.
+2. Rehacer con una cadena menos.
+3. Manténgase dentro de 7 a 10 cadenas.
 
-#### The spider wobbles
+#### La araña se tambalea
 
-1. It is sewn only at one point.
-2. Tack it at both the head and the back of the abdomen.
+1. Se cose sólo en un punto.
+2. Póngalo en la cabeza y en la parte posterior del abdomen.
 
-## Care
+##Cuidado
 
-1. Wash by hand in cool water.
-2. Lay it flat to dry, spider up, so the legs are not crushed while the fabric is soft.
-3. Before the first wash, press a damp scrap of the black yarn on a white paper towel.
-4. If color transfers, the web will gray, and gray backstitch on a black flap disappears.
+1. Lavar a mano en agua fría.
+2. Déjelo secar en posición horizontal, con la araña hacia arriba, para que las patas no se aplasten mientras la tela esté suave.
+3. Antes del primer lavado, presione un trozo húmedo de hilo negro sobre una toalla de papel blanca.
+4. Si el color se transfiere, la red se volverá gris y el pespunte gris en una solapa negra desaparecerá.
 
-## Frequently asked
+## Preguntas frecuentes
 
-### Will cards fit?
+### ¿Encajarán las tarjetas?
 
-1. On paper, the pocket is about 3.9 by 2.5 inches inside against a 3.37 by 2.125 inch card, so test the fit with a real card before you join.
-2. The 3.9 inch width is 17 stitches at the example gauge of 16 single crochet to 4 inches, after the side seams.
-3. The 2.5 inch depth is 13 rows at 20 rows to 4 inches, after the bottom fold.
-4. Both figures are paper sizes.
-5. A swatch that does not match the [gauge](/crochet-gauge/) changes the pocket even if you still work 17 stitches and 26 plain rows.
-6. Measure before you start the decreases.
-7. Do not add stitches to row 14 because a card feels tight in the hand.
-8. The seam is the usual reason a card binds, and the fix is a looser single crochet through the pairs, still 13 of them.
+1. En papel, el bolsillo mide aproximadamente 3,9 por 2,5 pulgadas en el interior frente a una tarjeta de 3,37 por 2,125 pulgadas, así que pruebe el ajuste con una tarjeta real antes de unirse.
+2. El ancho de 3,9 pulgadas es de 17 puntadas en elEjemplo de calibre de 16 puntos bajos a 4 pulgadas, después de las costuras laterales.
+3. La profundidad de 2,5 pulgadas es de 13 filas de 20 filas a 4 pulgadas, después del pliegue inferior.
+4. Ambas figuras son tamaños de papel.
+5. Una muestra que no coincide con el [gauge](/crochet-gauge/) cambia el bolsillo incluso si todavía trabajas 17 puntos y 26 filas simples.
+6. Mide antes de comenzar las disminuciones.
+7. No agregue puntos a la fila 14 porque la tarjeta se siente apretada en la mano.
+8. La costura es la razón habitual por la que se une una tarjeta, y la solución es un punto bajo más suelto a través de los pares, todavía 13 de ellos.
 
-### Can I crochet the web instead of embroidering it?
+### ¿Puedo tejer la red en lugar de bordarla?
 
-1. Possible, with surface slip stitch, but it is harder to control on a small triangle.
-2. Backstitch can be undone.
-3. If you do use slip stitch, keep the same map: five lines from row 34 to stitches 2, 5, 8, 11, and 14 on row 27, then four segments at row 33, four at row 31, and four at row 29.
+1. Posible, con punto deslizado en la superficie, pero es más difícil de controlar en un triángulo pequeño.
+2. El pespunte se puede deshacer.
+3. Si usa punto deslizado, mantenga el mismo mapa: cinco líneas desde la fila 34 hasta los puntos 2, 5, 8, 11 y 14 en la fila 27, luego cuatro segmentos en la fila 33, cuatro en la fila 31 y cuatro en la fila 29.
 
 <div class="warning">
 
-A slip-stitched web that starts at the corners of row 26 is sitting on the fold, not on the flap.
+Una red cosida con puntos deslizados que comienza en las esquinas de la fila 26 se asienta en el pliegue, no en la solapa.
 
 </div>
 
-### Is the spider safe for a child?
+### ¿Es la araña segura para un niño?
 
-1. It is sewn on, but small parts on any handmade item can come loose.
-2. For a young child, embroider the spider instead.
-3. An embroidered body still belongs between the ring at row 29 and the ring at row 31 on the spoke that ends at stitch 11, so the web keeps the written center.
+1. Está cosido, pero las piezas pequeñas de cualquier artículo hecho a mano pueden soltarse.
+2. Para un niño pequeño, borda la araña.
+3. Un cuerpo bordado todavía pertenece entre el anillo de la fila 29 y el anillo de la fila 31 en el radio que termina en el punto 11, por lo que la red mantiene el centro escrito.
 
-### Why a loop, not a buttonhole?
+### ¿Por qué un lazo y no un ojal?
 
-1. A buttonhole cannot go into the last few stitches of a point.
-2. Row 34 is one stitch.
-3. A chain-3 skip, the kind the witch hat wallet uses in a straight row, would consume the entire point and leave no stitch to return to.
-4. The chain loop does the same job at the tip, and it is tested against the button before it is fastened off.
-5. The range in the pattern is 7 to 10 chains, with 8 as the start.
+1. Un ojal no puede entrar en los últimos puntos de un punto.
+2. La fila 34 es un punto.
+3. Un salto de cadena 3, del tipo que usa la billetera del sombrero de bruja en una fila recta, consumiría todo el punto y no dejaría ninguna puntada a la que volver.
+4. El bucle de la cadena hace el mismo trabajo en la punta y se prueba con el botón antes de cerrarlo.
+5. El rango en el patrón es de 7 a 10 cadenas, con 8 como comienzo.
 
-### May I sell wallets made from this?
+### ¿Puedo vender carteras hechas con esto?
 
-Go ahead. Share a link to this page instead of copying the instructions.
+Adelante. Comparta un enlace a esta página en lugar de copiar las instrucciones.
 
-### What does an even flap row mean?
+### ¿Qué significa una fila de solapas uniformes?
 
-1. It means one end was not decreased.
-2. The written list is 15, 13, 11, 9, 7, 5, 3, 1.
-3. Those are all odd because you start at 17 and remove two stitches each row, then remove the last three together.
-4. An even count cannot be centered on stitch 8 of row 27.
-5. Pull the even row out and work the decrease at both ends before you continue.
-6. The single crochet between the decreases, 13 then 11 then 9 then 7 then 5 then 3 then 1, is the second count that should match.
+1. Significa que un extremo no fue disminuido.
+2. La lista escrita es 15, 13, 11, 9, 7, 5, 3, 1.
+3. Todos son impares porque comienzas en 17 y quitas dos puntos en cada fila, luego quitas los últimos tres juntos.
+4. Un conteo par no se puede centrar en el punto 8 de la fila 27.
+5. Saque la fila par y trabaje la disminución en ambos extremos antes de continuar.
+6. El punto bajo entre las disminuciones, 13 luego 11 luego 9 luego 7 luego 5 luego 3 luego 1, es el segundo conteo que debe coincidir.
 
-### Which spoke gets the spider?
+### ¿Qué radio se queda con la araña?
 
-1. The spoke that ends at stitch 11 on row 27.
-2. Counting from stitch 2, that is the fourth spoke.
-3. The body sits between the outer ring at row 29 and the middle ring at row 31.
-4. The middle spoke, stitch 8, is the straight line from the point.
-5. It stays empty so the web still has a center after the spider is on.
+1. El radio que termina en el punto 11 de la hilera 27.
+2. Contando desde el punto 2, que es el cuarto radio.
+3. El cuerpo se encuentra entre el anillo exterior en la fila 29 y el anillo central en la fila 31.
+4. El radio del medio, puntada 8, es la línea recta desde el punto.
+5. Permanece vacío para que la red todavía tenga un centro después de que la araña esté encendida.
 
-### When do I fold for the embroidery?
+### ¿Cuándo debo doblar para el bordado?
 
-1. After the loop is finished and before the pins go in.
-2. Fold between row 13 and row 14, bring the flap down, and only then count stitches 2, 5, 8, 11, and 14 on row 27.
-3. Embroider through the flap alone.
-4. Seam the 13 pairs after the white yarn is finished, so a side stitch cannot climb into the triangle.
+1. Después de terminar el bucle y antes de que entren los alfileres.
+2. Doblar entre las hileras 13 y 14, bajar la solapa y solo entonces contar los puntos 2, 5, 8, 11 y 14 en la hilera 27.
+3. Borde solo a través de la solapa.
+4. Cose los 13 pares después de terminar el hilo blanco, de modo que un punto lateral no pueda subir al triángulo.
 
-### How do I know the sides stopped at the opening?
+### ¿Cómo sé que los lados se detuvieron en la apertura?
 
-1. Count 13 single crochet from the bottom fold up to the opening, on each side.
-2. The next row end above that opening is row 27, the base of the flap, and it should still be a single layer.
-3. If it is caught in the seam, the triangle starts at fewer than 15 stitches and the pins at stitches 2 and 14 sit on fabric that can no longer lie flat.
-4. Take those extra stitches out and leave the 13.
+1. Cuente 13 puntos bajos desde el pliegue inferior hasta la abertura, en cada lado.
+2. El siguiente extremo de la fila encima de esa abertura es la fila 27, la base de la solapa, y aún debe ser una sola capa.
+3. Si queda atrapado en la costura, el triángulo comienza en menos de 15 puntos y los alfileres en los puntos 2 y 14 se asientan sobre la tela que ya no puede quedar plana.
+4. Quita esos puntos sobrantes y deja los 13.
 
-### Where do the abbreviations for the spider live?
+### ¿Dónde viven lasabreviaturas de araña?
 
-1. Magic ring, increase, and the two decreases are in the abbreviations list on this page, and the longer names are on the [abbreviations chart](/crochet-abbreviations-chart/).
-2. The abdomen's rounds are 6, 12, 12, and 6.
-3. The head's rounds are 6 and 6.
-4. An increase means two single crochet in the same stitch, which is how round 2 of the abdomen goes from 6 to 12.
+1. El anillo mágico, los aumentos y las dos disminuciones están en la lista de abreviaturas de esta página, y los nombres más largos están en el [abbreviations chart](/crochet-abbreviations-chart/).
+2. Las rondas del abdomen son 6, 12, 12 y 6.
+3. Las rondas de la cabeza son 6 y 6.
+4. Un aumento significa dos puntos bajos en el mismo punto, así es como la vuelta 2 del abdomen pasa del 6 al 12.
 
-## More Halloween wallets
+## Más carteras de Halloween
 
-- [Black cat crochet wallet](/black-cat-crochet-wallet/): a seamless tube with ears
-- [Ghost crochet wallet](/ghost-crochet-wallet/): shaped panels and a scalloped hem
-- [Pumpkin crochet wallet](/pumpkin-crochet-wallet/): back-loop ribs and a leaf tab
-- [Witch hat crochet wallet](/witch-hat-crochet-wallet/): two pockets and a worked buttonhole
+- [Black cat crochet wallet](/black-cat-crochet-wallet/): un tubo sin costuras con orejas
+- [Ghost crochet wallet](/ghost-crochet-wallet/): paneles con forma y dobladillo festoneado
+- [Pumpkin crochet wallet](/pumpkin-crochet-wallet/): nervaduras de bucle posterior y lengüeta de hoja
+- [Witch hat crochet wallet](/witch-hat-crochet-wallet/): dos bolsillos y ojal trabajado
 
-For a standalone spider and web, see [how to crochet a spider and web](/how-to-crochet-a-spider-and-web/). Decreases are explained in [increases and decreases](/crochet-increase-decrease/).
+Para una araña y una telaraña independientes, consulte [how to crochet a spider and web](/how-to-crochet-a-spider-and-web/). Las disminuciones se explican en [increases and decreases](/crochet-increase-decrease/).
 
-The spiderweb wallet is straight crochet followed by drawing. Count every flap row down to 1, put the spokes in first, and keep the backstitch loose enough that the flap stays flat.
+La cartera de telaraña es de crochet recto seguido de dibujo. Cuente cada fila de la solapa hasta 1, coloque los radios primero y mantenga el pespunte lo suficientemente suelto como para que la solapa permanezca plana.

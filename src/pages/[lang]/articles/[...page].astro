@@ -1,0 +1,52 @@
+---
+import type { GetStaticPaths } from "astro";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ArticleIndex from "../../../components/ArticleIndex.astro";
+import {
+  DEFAULT_LOCALE,
+  isLocale,
+  LOCALES,
+  t,
+  type Locale,
+} from "../../../i18n";
+import { listPostsForLocale } from "../../../lib/i18nContent";
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const langs = LOCALES.filter((l) => l !== DEFAULT_LOCALE);
+  const paths = [];
+  for (const lang of langs) {
+    const posts = await listPostsForLocale(lang);
+    const pages = paginate(posts, {
+      pageSize: Math.max(posts.length, 1),
+      params: { lang },
+    });
+    paths.push(...pages);
+  }
+  return paths;
+}) satisfies GetStaticPaths;
+
+const langParam = Astro.params.lang as string;
+if (!isLocale(langParam) || langParam === DEFAULT_LOCALE) {
+  return Astro.redirect("/articles/");
+}
+const locale = langParam as Locale;
+const { page } = Astro.props;
+const title =
+  page.currentPage === 1
+    ? t(locale, "home.browseAll")
+    : `${t(locale, "home.browseAll")}, ${page.currentPage}`;
+const description = t(locale, "site.description");
+---
+
+<BaseLayout title={title} description={description} locale={locale}>
+  <div class="mx-auto max-w-4xl px-4 py-8 sm:px-8 sm:py-12">
+    <ArticleIndex
+      posts={page.data}
+      current={page.currentPage}
+      last={page.lastPage}
+      heading={t(locale, "home.browseAll")}
+      browse
+      locale={locale}
+    />
+  </div>
+</BaseLayout>

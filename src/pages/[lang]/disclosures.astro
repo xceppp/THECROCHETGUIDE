@@ -1,0 +1,52 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { SITE } from "../../config";
+import {
+  DEFAULT_LOCALE,
+  isLocale,
+  LOCALES,
+  localizePath,
+  t,
+  type Locale,
+} from "../../i18n";
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l !== DEFAULT_LOCALE).map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang as string;
+if (!isLocale(langParam) || langParam === DEFAULT_LOCALE) {
+  return Astro.redirect("/disclosures/");
+}
+const locale = langParam as Locale;
+---
+
+<BaseLayout
+  title={t(locale, "footer.disclosures")}
+  description={t(locale, "footer.disclosures")}
+  locale={locale}
+>
+  <div class="mx-auto max-w-3xl px-6 sm:px-8 py-10 sm:py-14">
+    <h1 class="font-serif text-3xl tracking-tight sm:text-4xl">
+      {t(locale, "footer.disclosures")}
+    </h1>
+    <div class="prose mt-8">
+      <p>
+        {SITE.name} uses display advertising and affiliate links. Illustrations
+        of finished objects are computer-generated and labeled as illustrations.
+        The full English disclosure is at <a href="/disclosures/">/disclosures/</a>.
+      </p>
+      <p>
+        <a href={localizePath("/privacy-policy/", locale)}>
+          {t(locale, "footer.privacy")}
+        </a>
+        ·
+        <a href={localizePath("/cookie-settings/", locale)}>
+          {t(locale, "footer.cookies")}
+        </a>
+      </p>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,66 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { SITE } from "../../config";
+import {
+  DEFAULT_LOCALE,
+  isLocale,
+  LOCALES,
+  t,
+  type Locale,
+} from "../../i18n";
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l !== DEFAULT_LOCALE).map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang as string;
+if (!isLocale(langParam) || langParam === DEFAULT_LOCALE) {
+  return Astro.redirect("/cookie-settings/");
+}
+const locale = langParam as Locale;
+---
+
+<BaseLayout
+  title={t(locale, "footer.cookies")}
+  description={`${t(locale, "footer.cookies")} · ${SITE.name}`}
+  robots="noindex, follow"
+  locale={locale}
+>
+  <div class="mx-auto max-w-3xl px-6 sm:px-8 py-10 sm:py-14">
+    <h1 class="font-serif text-3xl tracking-tight sm:text-4xl">
+      {t(locale, "footer.cookies")}
+    </h1>
+    <p class="mt-3 text-lg leading-relaxed text-ink-soft">
+      {t(locale, "consent.body")}
+    </p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <button
+        type="button"
+        id="ce-open-settings"
+        class="rounded-full bg-terracotta px-5 py-2.5 font-medium text-paper no-underline"
+      >
+        {t(locale, "consent.settings")}
+      </button>
+      <a
+        href="/privacy-eu/"
+        class="rounded-full border border-rule px-5 py-2.5 text-ink no-underline"
+      >
+        EU / UK
+      </a>
+      <a
+        href="/privacy-us/"
+        class="rounded-full border border-rule px-5 py-2.5 text-ink no-underline"
+      >
+        US
+      </a>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  document.getElementById("ce-open-settings")?.addEventListener("click", () => {
+    document.dispatchEvent(new CustomEvent("ce:open-consent"));
+  });
+</script>

@@ -13,12 +13,29 @@ import {
 import { getEnglishPosts, getLocalizedPost } from "../../lib/i18nContent";
 
 export async function getStaticPaths() {
+  /** Chrome routes that have dedicated [lang]/page.astro files. */
+  const reserved = new Set([
+    "about",
+    "articles",
+    "charts",
+    "contact",
+    "cookie-settings",
+    "disclosures",
+    "free-patterns",
+    "gear",
+    "privacy-policy",
+    "start-here",
+    "terms",
+    "tutorials",
+  ]);
   const posts = await getEnglishPosts();
   const langs = LOCALES.filter((l) => l !== DEFAULT_LOCALE);
   return langs.flatMap((lang) =>
-    posts.map((post) => ({
-      params: { lang, slug: post.id },
-    })),
+    posts
+      .filter((post) => !reserved.has(post.id))
+      .map((post) => ({
+        params: { lang, slug: post.id },
+      })),
   );
 }
 

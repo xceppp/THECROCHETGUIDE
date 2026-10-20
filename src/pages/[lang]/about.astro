@@ -1,0 +1,79 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { SITE } from "../../config";
+import {
+  DEFAULT_LOCALE,
+  isLocale,
+  LOCALES,
+  localizePath,
+  t,
+  type Locale,
+} from "../../i18n";
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l !== DEFAULT_LOCALE).map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang as string;
+if (!isLocale(langParam) || langParam === DEFAULT_LOCALE) {
+  return Astro.redirect("/about/");
+}
+const locale = langParam as Locale;
+
+const aboutUrl = new URL(localizePath("/about/", locale), SITE.url).href;
+const authorUrl = new URL(SITE.author.url, SITE.url).href;
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  url: aboutUrl,
+  mainEntity: {
+    "@type": "Organization",
+    name: SITE.name,
+    url: SITE.url,
+    description: t(locale, "site.description"),
+    founder: { "@type": "Person", name: SITE.author.name, url: authorUrl },
+  },
+};
+---
+
+<BaseLayout
+  title={t(locale, "nav.about")}
+  description={t(locale, "site.description")}
+  schema={schema}
+  locale={locale}
+>
+  <div class="mx-auto max-w-3xl px-6 py-10 sm:px-8 sm:py-14">
+    <h1 class="font-serif text-3xl tracking-tight sm:text-4xl">
+      {t(locale, "nav.about")} · {SITE.name}
+    </h1>
+
+    <div class="prose mt-8">
+      <p>{t(locale, "site.description")}</p>
+      <p>
+        <a href={localizePath(SITE.author.url, locale)}>{SITE.author.name}</a>
+        · {t(locale, "author.role")}
+      </p>
+
+      <h2>{t(locale, "course.title")}</h2>
+      <p>
+        <a href={localizePath("/start-here/", locale)}>{t(locale, "nav.startHere")}</a>
+        ·
+        <a href={localizePath("/charts/", locale)}>{t(locale, "nav.charts")}</a>
+        ·
+        <a href={localizePath("/tutorials/", locale)}>{t(locale, "nav.tutorials")}</a>
+        ·
+        <a href={localizePath("/free-patterns/", locale)}>{t(locale, "nav.patterns")}</a>
+      </p>
+
+      <h2>{t(locale, "footer.disclosures")}</h2>
+      <p>
+        <a href={localizePath("/disclosures/", locale)}>{t(locale, "footer.disclosures")}</a>
+        ·
+        <a href={localizePath("/contact/", locale)}>{t(locale, "footer.contact")}</a>
+      </p>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,211 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import AdSlot from "../../components/AdSlot.astro";
+import ResumeCard from "../../components/ResumeCard.astro";
+import { getPathStages } from "../../lib/learningPath";
+import { SITE } from "../../config";
+import {
+  DEFAULT_LOCALE,
+  isLocale,
+  LOCALES,
+  localizePath,
+  t,
+  type Locale,
+} from "../../i18n";
+import { getLocalizedPost, postSlug } from "../../lib/i18nContent";
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l !== DEFAULT_LOCALE).map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang as string;
+if (!isLocale(langParam) || langParam === DEFAULT_LOCALE) {
+  return Astro.redirect("/start-here/");
+}
+const locale = langParam as Locale;
+
+const stages = await getPathStages();
+const total = stages.reduce((sum, stage) => sum + stage.steps.length, 0);
+const first = stages[0]?.steps[0]?.post;
+
+const localizedStages = await Promise.all(
+  stages.map(async (stage) => ({
+    ...stage,
+    steps: await Promise.all(
+      stage.steps.map(async (step) => {
+        const localized = await getLocalizedPost(locale, step.post.id);
+        const post = localized ?? step.post;
+        return {
+          ...step,
+          post,
+          slug: postSlug(post, localized ? locale : DEFAULT_LOCALE),
+        };
+      }),
+    ),
+  })),
+);
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Course",
+  name: t(locale, "course.title"),
+  description: t(locale, "course.subtitle"),
+  provider: {
+    "@type": "Organization",
+    name: SITE.name,
+    url: SITE.url,
+  },
+  isAccessibleForFree: true,
+  inLanguage: locale === "es" ? "es" : locale === "fr" ? "fr" : "it",
+  hasCourseInstance: {
+    "@type": "CourseInstance",
+    courseMode: "online",
+    courseWorkload: `PT${total * 12}M`,
+  },
+};
+---
+
+<BaseLayout
+  title={t(locale, "course.title")}
+  description={t(locale, "course.subtitle")}
+  schema={schema}
+  locale={locale}
+>
+  <section class="border-b border-rule bg-paper-deep">
+    <div class="mx-auto max-w-4xl px-6 sm:px-8 py-14 sm:py-16">
+      <p class="text-xs font-semibold tracking-wider text-terracotta-deep uppercase">
+        {t(locale, "course.title")} &middot; {total} &middot; free
+      </p>
+      <h1 class="mt-3 font-serif text-3xl leading-tight tracking-tight sm:text-4xl">
+        {t(locale, "course.subtitle")}
+      </h1>
+      <p class="mt-4 text-lg leading-relaxed text-ink-soft">
+        {t(locale, "site.description")}
+      </p>
+      {
+        first && (
+          <a
+            href={localizePath(`/${first.id}/`, locale)}
+            class="mt-7 inline-block rounded-full bg-terracotta px-6 py-2.5 font-medium text-paper no-underline transition-colors hover:bg-terracotta-deep"
+          >
+            {t(locale, "home.startCourse")}
+          </a>
+        )
+      }
+    </div>
+  </section>
+
+  <ResumeCard />
+
+  <div class="mx-auto max-w-4xl px-6 sm:px-8 py-12">
+    <div
+      data-progress-summary
+      class="no-print mb-8 rounded-lg border border-rule bg-paper-deep px-4 py-3"
+      hidden
+    >
+      <p class="text-sm text-ink-soft" data-progress-text></p>
+      <div
+        class="mt-2.5 h-1.5 w-full overflow-hidden rounded-full bg-rule"
+        aria-hidden="true"
+      >
+        <div class="h-full w-0 rounded-full bg-terracotta" data-progress-fill>
+        </div>
+      </div>
+    </div>
+
+    <ol class="space-y-12">
+      {
+        localizedStages.map((stage, stageIndex) => (
+          <li>
+            <div class="flex items-baseline gap-3">
+              <span class="font-serif text-sm text-ink-faint">
+                {String(stageIndex + 1).padStart(2, "0")}
+              </span>
+              <h2 class="font-serif text-2xl tracking-tight">{stage.stage}</h2>
+            </div>
+            <p class="mt-2 leading-relaxed text-ink-soft">{stage.blurb}</p>
+
+            <ol class="mt-5 divide-y divide-rule border-t border-rule">
+              {stage.steps.map((step) => (
+                <li>
+                  <a
+                    href={localizePath(`/${step.slug}/`, locale)}
+                    data-step-slug={step.slug}
+                    class="group flex gap-4 py-4 no-underline"
+                  >
+                    <span
+                      class="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-rule text-xs text-ink-faint transition-colors group-hover:border-terracotta group-hover:text-terracotta-deep group-data-[read]:border-terracotta group-data-[read]:bg-terracotta group-data-[read]:text-paper"
+                      aria-hidden="true"
+                    >
+                      {step.number}
+                    </span>
+                    <span class="min-w-0">
+                      <span class="block font-medium leading-snug text-ink group-hover:text-terracotta-deep">
+                        {step.post.data.title}
+                      </span>
+                      <span class="mt-1 block text-sm leading-relaxed text-ink-soft">
+                        {step.post.data.description}
+                      </span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </li>
+        ))
+      }
+    </ol>
+
+    <AdSlot placement="footer" />
+
+    <div class="mt-14 rounded-lg border border-rule bg-paper-deep px-5 py-6">
+      <h2 class="font-serif text-xl tracking-tight">
+        {t(locale, "nav.charts")}
+      </h2>
+      <p class="mt-2 leading-relaxed text-ink-soft">
+        <a href={localizePath("/charts/", locale)} class="text-terracotta-deep underline">
+          {t(locale, "nav.charts")}
+        </a>
+        ·
+        <a href="/crochet-gauge-calculator/" class="text-terracotta-deep underline">
+          {t(locale, "tools.gauge.title")}
+        </a>
+        ·
+        <a href={localizePath("/free-patterns/", locale)} class="text-terracotta-deep underline">
+          {t(locale, "nav.patterns")}
+        </a>
+      </p>
+    </div>
+  </div>
+</BaseLayout>
+
+<script>
+  import { getProgress } from "../../scripts/progress";
+
+  const progress = getProgress();
+  const links = document.querySelectorAll<HTMLAnchorElement>("[data-step-slug]");
+
+  let read = 0;
+  for (const link of links) {
+    const slug = link.dataset.stepSlug;
+    if (!slug || !progress.read[slug]) continue;
+    link.setAttribute("data-read", "");
+    read += 1;
+  }
+
+  const summary = document.querySelector<HTMLElement>("[data-progress-summary]");
+  const text = summary?.querySelector<HTMLElement>("[data-progress-text]");
+  const fill = summary?.querySelector<HTMLElement>("[data-progress-fill]");
+
+  if (summary && text && fill && read > 0) {
+    const remaining = links.length - read;
+    text.textContent =
+      remaining === 0
+        ? `You have read all ${links.length} steps.`
+        : `${read} of ${links.length} steps read — ${remaining} to go. They are marked below.`;
+    fill.style.width = `${((read / links.length) * 100).toFixed(1)}%`;
+    summary.hidden = false;
+  }
+</script>

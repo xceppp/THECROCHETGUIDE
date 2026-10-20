@@ -19,6 +19,7 @@ export {
 } from "./paths";
 
 export { t, UI, type UiKey } from "./ui";
+// UiKey re-exported for typed dictionary lookups in components.
 
 import type { CategoryId } from "../config";
 import { t, type UiKey } from "./ui";
