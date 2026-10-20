@@ -397,7 +397,7 @@ Un rayon qui commence sur un cercle est une corde, pas un rayon, et les cercles 
 <figcaption>Diagramme. Le rabat perd une maille à chaque bout de chaque rang jusqu'à la pointe.</figcaption>
 </figure>
 
-![Rabat pointu noir avant toute broderie](../../assets/articles/spiderweb-crochet-wallet-flap.jpg "Illustration.")
+![Rabat pointu noir avant toute broderie](../../../assets/articles/spiderweb-crochet-wallet-flap.jpg "Illustration.")
 
 En noir.
 
@@ -417,7 +417,7 @@ En noir.
 
 ### Étape 2 : la pointe, un rang diminué à la fois
 
-![Les deux bouts diminuent à chaque rang du rabat jusqu'à une maille à la pointe.](../../assets/articles/spider-step-2.jpg "Illustration. Les deux bouts diminuent à chaque rang du rabat jusqu'à une maille à la pointe.")
+![Les deux bouts diminuent à chaque rang du rabat jusqu'à une maille à la pointe.](../../../assets/articles/spider-step-2.jpg "Illustration. Les deux bouts diminuent à chaque rang du rabat jusqu'à une maille à la pointe.")
 
 <figure class="diagram">
 <img src="/diagrams/spider-step-point.svg" alt="Rangs 27 à 34 perdent une maille aux deux bouts : 15, 13, 11, 9, 7, 5, 3, puis 1." width="480" height="244" loading="lazy" decoding="async" />
@@ -460,7 +460,7 @@ Ne corrigez pas un rang pair en diminuant deux fois d'un côté au rang suivant.
 
 ### Étape 3 : la boucle bouton
 
-![La boucle en chaînettes part de la pointe et revient dans la même maille.](../../assets/articles/spider-step-3.jpg "Illustration. La boucle en chaînettes part de la pointe et revient dans la même maille.")
+![La boucle en chaînettes part de la pointe et revient dans la même maille.](../../../assets/articles/spider-step-3.jpg "Illustration. La boucle en chaînettes part de la pointe et revient dans la même maille.")
 
 <figure class="diagram">
 <img src="/diagrams/spider-step-loop.svg" alt="Chaînettes depuis la pointe et maille en l'air serrée dans la même maille. Le bouton doit passer avec une légère poussée." width="480" height="244" loading="lazy" decoding="async" />
@@ -487,7 +487,7 @@ Les bords du rabat seront un peu bosselés où chaque rang diminue. Un tour de m
 
 ### Étape 4 : marquer les cinq extrémités de rayons
 
-![Rabat pointu noir avec lignes blanches depuis la pointe et petite araignée violette](../../assets/articles/spiderweb-flap-illustration.jpg "Illustration. Les lignes partent de la pointe. Les cercles viennent après les rayons.")
+![Rabat pointu noir avec lignes blanches depuis la pointe et petite araignée violette](../../../assets/articles/spiderweb-flap-illustration.jpg "Illustration. Les lignes partent de la pointe. Les cercles viennent après les rayons.")
 
 <figure class="diagram">
 <img src="/diagrams/spiderweb-wallet-web.svg" alt="Diagramme. Rabat fermé avec cinq rayons blancs de la pointe rang 34 au rang 27 aux mailles 2, 5, 8, 11 et 14, et trois cercles aux rangs 29, 31 et 33, chacun en quatre segments bombés vers la pointe. Araignée violette entre les cercles 29 et 31 sur le quatrième rayon." width="480" height="684" loading="lazy" decoding="async" />
@@ -537,7 +537,7 @@ Les bords du rabat seront un peu bosselés où chaque rang diminue. Un tour de m
 <figcaption>Diagramme. Deux minuscules boules et huit pattes brodées.</figcaption>
 </figure>
 
-![Araignée violette sur le côté droit de la toile, boucle et bouton à la pointe](../../assets/articles/spiderweb-crochet-wallet-spider.jpg "Illustration. Le modèle utilise cinq rayons.")
+![Araignée violette sur le côté droit de la toile, boucle et bouton à la pointe](../../../assets/articles/spiderweb-crochet-wallet-spider.jpg "Illustration. Le modèle utilise cinq rayons.")
 
 En violet. Un crochet d'un numéro plus petit que pour le porte-cartes serre mieux la boule. Sinon, même crochet et mailles serrées.
 
@@ -575,7 +575,7 @@ En violet. Un crochet d'un numéro plus petit que pour le porte-cartes serre mie
 
 ### Étape 6 : plier, coudre les côtés, puis marquer le bouton
 
-![Fermez le rabat avec les cartes dedans, puis marquez où tombe la boucle.](../../assets/articles/spider-step-6.jpg "Illustration. Fermez le rabat avec les cartes dedans, puis marquez où tombe la boucle.")
+![Fermez le rabat avec les cartes dedans, puis marquez où tombe la boucle.](../../../assets/articles/spider-step-6.jpg "Illustration. Fermez le rabat avec les cartes dedans, puis marquez où tombe la boucle.")
 
 <figure class="diagram">
 <img src="/diagrams/spiderweb-wallet-closure.svg" alt="Le rabat se termine par une boucle ch-8. Cartes dedans, fermez le rabat sans l'étirer et marquez où la boucle tombe sur le devant. Retirez les cartes et cousez le bouton à travers le devant seulement." width="480" height="1240" loading="lazy" decoding="async" />

@@ -22,7 +22,7 @@ Un cavo di ricarica in fondo alla borsa finisce in nodi perché nulla tiene il r
 
 Termini americani. La maglia bassa US è la maglia alta UK. [Abbreviazioni](/crochet-abbreviations-chart/). Le immagini sono illustrazioni. Nessuna fascetta di questa pagina è stata lavorata o abbottonata su un cavo. Il rotolo da 4 pollici dell'esempio è inventato per dare numeri al calcolo.
 
-![Una fascetta all'uncinetto color avena intorno a un cavo bianco arrotolato](../../assets/articles/how-to-crochet-a-cable-organizer-result.jpg "Illustrazione. Fascetta con bottone intorno a un rotolo.")
+![Una fascetta all'uncinetto color avena intorno a un cavo bianco arrotolato](../../../assets/articles/how-to-crochet-a-cable-organizer-result.jpg "Illustrazione. Fascetta con bottone intorno a un rotolo.")
 
 
 ## Come funziona la fascetta
@@ -44,7 +44,7 @@ Avvolgi una striscia di carta intorno al fascio dove passerà la fascetta, adere
 
 ## Filato e uncinetto
 
-![Filato avena, uncinetto e bottone di legno](../../assets/articles/how-to-crochet-a-cable-organizer-2.jpg "Illustrazione. Filato, uncinetto e bottone.")
+![Filato avena, uncinetto e bottone di legno](../../../assets/articles/how-to-crochet-a-cable-organizer-2.jpg "Illustrazione. Filato, uncinetto e bottone.")
 
 - **Cotone worsted liscio**, da avanzi. È fermo e non si allunga una volta abbottonato. [Pesi del filato](/yarn-weight-chart/).
 - **Uncinetto US G/6 (4,0 mm)**, o quello che dà tessuto compatto. [Tabella uncinetti](/crochet-hook-size-conversion-chart/).

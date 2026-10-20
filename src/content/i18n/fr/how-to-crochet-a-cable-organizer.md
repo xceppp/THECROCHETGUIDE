@@ -22,7 +22,7 @@ Un câble de charge au fond du sac finit en nœud parce que rien ne tient la bob
 
 Termes américains. La maille serrée US est la bride UK. [Abréviations](/crochet-abbreviations-chart/). Les images sont des illustrations. Aucune bande de cette page n’a été crochetée ni boutonnée sur un câble. La bobine de 4 pouces de l’exemple est inventée pour que le calcul ait des chiffres.
 
-![Une bande crochetée couleur avoine autour d’un câble blanc enroulé](../../assets/articles/how-to-crochet-a-cable-organizer-result.jpg "Illustration. Bande boutonnée autour d’une bobine. Ce n’est pas une bande mesurée sur un câble.")
+![Une bande crochetée couleur avoine autour d’un câble blanc enroulé](../../../assets/articles/how-to-crochet-a-cable-organizer-result.jpg "Illustration. Bande boutonnée autour d’une bobine. Ce n’est pas une bande mesurée sur un câble.")
 
 
 ## Comment fonctionne la bande
@@ -44,7 +44,7 @@ Enveloppez une bande de papier autour du faisceau où passera la bande, serrée 
 
 ## Fil et crochet
 
-![Fil avoine, crochet et bouton en bois](../../assets/articles/how-to-crochet-a-cable-organizer-2.jpg "Illustration. Fil, crochet et bouton.")
+![Fil avoine, crochet et bouton en bois](../../../assets/articles/how-to-crochet-a-cable-organizer-2.jpg "Illustration. Fil, crochet et bouton.")
 
 - **Coton worsted lisse**, en restes. Il est ferme et ne s’étire pas une fois boutonné. [Poids du fil](/yarn-weight-chart/).
 - **Crochet US G/6 (4,0 mm)**, ou celui qui donne un tissu ferme. [Tableau de crochets](/crochet-hook-size-conversion-chart/).
