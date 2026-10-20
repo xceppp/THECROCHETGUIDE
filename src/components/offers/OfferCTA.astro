@@ -113,7 +113,7 @@ const buttonClass =
       .catch(function () {
         button.disabled = true;
         button.textContent = "Bonus unavailable";
-        say("The promotional offer could not be loaded. The free tutorial on this site is still available.");
+        say("The offer could not be loaded. Try the button again in a moment.");
         track("offer_locker_error", { locker_id: lockerId });
       });
 

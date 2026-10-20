@@ -64,8 +64,8 @@ export const offers = {
     enabled: true,
     title: "Crochet Kitchen Plastic Bag Holder",
     headline: "Crochet Kitchen Plastic Bag Holder",
-    lede: "A pale yellow mesh holder with two straps, a front oval, and three lemon appliqués. The written tutorial is already free on this site.",
-    badge: "Public tutorial",
+    lede: "Give those crumpled grocery bags a proper home. A lemon-trimmed mesh holder that hangs from one knob, with a front opening for the next bag.",
+    badge: "Kitchen project",
     details: [
       { label: "Difficulty", value: "Confident beginner" },
       { label: "Estimated time", value: "Several hours, plus sewing the lemons and straps" },
@@ -78,37 +78,37 @@ export const offers = {
     features: [
       {
         title: "Written instructions",
-        text: "The stitch sequence is on the public tutorial, not in a separate file.",
+        text: "A clear path from the first round to the hanging straps.",
       },
       {
         title: "Stitch diagrams",
-        text: "Diagrams for the mesh, the front oval, the straps, and the lemons.",
+        text: "Pictures for the mesh, the front opening, the straps, and the lemons.",
       },
       {
         title: "Material checklist",
-        text: "Yarn colors, hook size, and the shopping estimate published with the tutorial.",
+        text: "The yarn colors, hook, and how much to pick up before you start.",
       },
       {
-        title: "Practical notes",
-        text: "Where to hang it, and why plastic bags stay away from children and pets.",
+        title: "Finishing notes",
+        text: "How the holder hangs, and how to keep plastic bags out of little hands.",
       },
     ],
     steps: [
       {
         title: "Click the button",
-        text: "Tap View Available Bonus. The offer wall opens only after that click.",
+        text: "Tap View Available Bonus to open the offer.",
       },
       {
-        title: "Review the offers",
-        text: "A third-party offer may appear. What is offered can vary.",
+        title: "Pick an offer",
+        text: "Choose one of the available promotions. What appears can vary.",
       },
       {
-        title: "Continue only if you choose",
-        text: "You can leave. This site does not record whether an offer was completed.",
+        title: "Finish it",
+        text: "Complete the steps that offer asks for.",
       },
       {
-        title: "Open the tutorial",
-        text: "If the provider accepts a completion, their offer can send you to the public tutorial. That page is also free here. There is no PDF.",
+        title: "Open the holder guide",
+        text: "When the offer is accepted, you continue to the plastic bag holder guide.",
       },
     ],
     images: [
@@ -137,9 +137,9 @@ export const offers = {
       kind: "locker",
       lockerId: "1xjpv1",
       ctaLabel: "View Available Bonus",
-      note: "Some optional bonus resources may require completing a third-party promotional offer. Offer availability and requirements can vary. The tutorial is already free on this site. There is no PDF.",
-      bonusTitle: "the public hanging bag-holder tutorial",
-      bonusItems: ["The public tutorial link configured in the offer"],
+      note: "Some optional bonus resources may require completing a third-party promotional offer. Offer availability and requirements can vary.",
+      bonusTitle: "the plastic bag holder guide",
+      bonusItems: ["The plastic bag holder guide"],
     },
   },
 } as const satisfies Record<string, Offer>;
