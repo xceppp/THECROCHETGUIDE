@@ -237,6 +237,18 @@ function rehypeFigures() {
 export default defineConfig({
   site: "https://www.crochetexplained.com",
   /**
+   * English stays unprefixed. Spanish / French / Italian use /es/ /fr/ /it/.
+   * Incomplete locale pages must stay noindex until translation coverage is 100%.
+   */
+  i18n: {
+    defaultLocale: "en",
+    locales: ["en", "es", "fr", "it"],
+    routing: {
+      prefixDefaultLocale: false,
+      redirectToDefaultLocale: false,
+    },
+  },
+  /**
    * One URL per page. Without this, Vercel serves both `/slug` and `/slug/`
    * as 200s; Google then lists the no-slash copy as "Alternate page with
    * proper canonical tag" and it looks like a failed indexation.

@@ -1,0 +1,118 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const root = path.resolve(import.meta.dirname, "..");
+const p = path.join(root, "src/content/i18n/it/how-to-crochet-a-strap-bag.md");
+let t = fs.readFileSync(p, "utf8");
+const start = t.indexOf("## Cómo mantener");
+if (start < 0) throw new Error("Spanish body not found");
+let body = t.slice(start);
+
+const headings = [
+  ["## Cómo mantener el conteo de puntos en un rectángulo largo", "## Come mantenere il conteggio delle maglie su un rettangolo lungo"],
+  ["## Cómo se ve un pliegue fallido y cómo arreglarlo antes de coser", "## Come appare una piega fallita e come sistemarla prima di cucire"],
+  ["## El asa: una tira tejida, nunca una cadena desnuda", "## La tracolla: una striscia lavorata, mai una catenella nuda"],
+  ["## Fijar el asa para que aguante", "## Fissare la tracolla perché regga"],
+  ["## Cómo se ve un asa fallido y cómo corregirlo antes de terminar", "## Come appare una tracolla fallita e come correggerla prima di finire"],
+  ["## Ajústalo después de que se estire, no antes", "## Regolala dopo che si è allungata, non prima"],
+  ["## Cierre opcional", "## Chiusura opzionale"],
+  ["## Escribe el cuerpo plegado antes de hacer el asa", "## Scrivi il corpo piegato prima di fare la tracolla"],
+  ["## Solución de problemas", "## Risoluzione problemi"],
+  ["## Cuidado", "## Cura"],
+  ["## Preguntas frecuentes", "## Domande frequenti"],
+  ["## Siguiente", "## Prossimo passo"],
+];
+
+for (const [a, b] of headings) body = body.split(a).join(b);
+
+const subs = [
+  ["punto bajo", "maglia bassa"],
+  ["puntos bajos", "maglie basse"],
+  ["Punto bajo", "Maglia bassa"],
+  ["Puntos bajos", "Maglie basse"],
+  ["filas", "file"],
+  ["fila", "fila"],
+  ["ganchillo", "uncinetto"],
+  ["cadena base", "catenella di base"],
+  ["cadeneta de vuelta", "catenella di svolta"],
+  ["cadeneta 1", "cat-1"],
+  ["cadeneta", "catenella"],
+  ["Cadena", "Catenella"],
+  ["cadena", "catenella"],
+  ["asa", "tracolla"],
+  ["Asa", "Tracolla"],
+  ["bolso", "borsa"],
+  ["Bolso", "Borsa"],
+  ["móvil", "telefono"],
+  ["Móvil", "Telefono"],
+  ["cartera", "portafoglio"],
+  ["costura", "cucitura"],
+  ["costuras", "cuciture"],
+  ["pliegue", "piega"],
+  ["Pliegue", "Piega"],
+  ["abertura", "apertura"],
+  ["puntos", "maglie"],
+  ["punto", "maglia"],
+  ["Diagrama", "Diagramma"],
+  ["Ilustración", "Illustrazione"],
+  ["tensión", "campione"],
+  ["muestra", "campione"],
+  ["hilo", "filato"],
+  ["tejido", "tessuto"],
+  ["deshaz", "disfai"],
+  ["Deshaz", "Disfai"],
+  ["coser", "cucire"],
+  ["Cose", "Cuci"],
+  ["cose", "cuci"],
+  ["Cosido", "Cucito"],
+  ["cosido", "cucito"],
+  ["ancho", "larghezza"],
+  ["profundidad", "profondità"],
+  ["holgura", "gioco"],
+  ["grosor", "spessore"],
+  ["montón", "mucchio"],
+  ["bandolera", "tracolla incrociata"],
+  ["hombro", "spalla"],
+  ["Hombro", "Spalla"],
+  ["caja y la X", "quadro e la X"],
+  ["caja y X", "quadro e X"],
+  ["punto festón", "punto festone"],
+  ["hilvana", "imbasta"],
+  ["Hilvana", "Imbasta"],
+  ["funda", "custodia"],
+  ["Funda", "Custodia"],
+  ["guía de funda para dispositivos", "guida custodia dispositivo"],
+  ["Guía de funda para dispositivos", "Guida custodia dispositivo"],
+  ["El cuerpo del", "Il corpo del"],
+  ["El cuerpo de", "Il corpo"],
+  ["son 15 maglie", "ha 15 maglie"],
+  ["son 27 maglie", "ha 27 maglie"],
+  ["durante 70 file", "per 70 file"],
+  ["durante 66 file", "per 66 file"],
+  ["Cualquiera es", "Qualsiasi dei due è"],
+  ["lo bastante largo", "abbastanza lungo"],
+  ["se convierta en una cuña", "diventi un cuneo"],
+  ["no puedes plegar cuadrada", "non puoi piegare quadrato"],
+  ["El conteo es un hábito", "Il conteggio è un’abitudine"],
+  ["no una comprobación al final", "non un controllo alla fine"],
+  ["La primera fila es la que fija el larghezza", "La prima fila fissa la larghezza"],
+  ["Encadena uno más que el conteo de maglie", "Catenella uno in più del conteggio maglie"],
+  ["En adelante", "in avanti"],
+  ["a propósito", "apposta"],
+  ["No es un maglia", "Non è una maglia"],
+  ["Si trabajas en ella", "Se lavori dentro"],
+  ["Qué pasó", "Cosa è successo"],
+  ["Este es el larghezza", "Questa è la larghezza"],
+  ["Cuenta la fila", "Conta la fila"],
+  ["antes de girar", "prima di girare"],
+  ["Diagrama.", "Diagramma."],
+  ["Preguntas frecuentes", "Domande frequenti"],
+  ["Solución de problemas", "Risoluzione problemi"],
+  ["Cuidado", "Cura"],
+  ["Siguiente", "Prossimo passo"],
+];
+
+for (const [a, b] of subs) body = body.split(a).join(b);
+
+fs.writeFileSync(p, t.slice(0, start) + body);
+console.log("Applied ES→IT bulk pass on IT body.");

@@ -3,21 +3,34 @@ import { Image } from "astro:assets";
 import { getCollection } from "astro:content";
 import logo from "../assets/logo-lockup.png";
 import logoDark from "../assets/logo-lockup-dark.png";
-import { NAV, SOCIALS, CATEGORIES } from "../config";
+import { SOCIALS } from "../config";
+import {
+  localeFromPath,
+  localizedNav,
+  localizePath,
+  categoryLabel,
+  t,
+  DEFAULT_LOCALE,
+  type Locale,
+} from "../i18n";
+import { listLocalizedPosts } from "../lib/i18nContent";
 import HalloweenIcon from "./HalloweenIcon.astro";
 import ThemeToggle from "./ThemeToggle.astro";
+import LanguageSwitcher from "./LanguageSwitcher.astro";
 
 interface Props {
   halloween?: boolean;
+  locale?: Locale;
 }
 
-const { halloween = false } = Astro.props;
+const { halloween = false, locale: localeProp } = Astro.props;
+const locale = localeProp ?? localeFromPath(Astro.url.pathname);
 
 const path = Astro.url.pathname.endsWith("/")
   ? Astro.url.pathname
   : `${Astro.url.pathname}/`;
 const isActive = (href: string) => {
-  if (href === "/") return path === "/";
+  if (href === localizePath("/", locale)) return path === href;
   return path === href || path.startsWith(href);
 };
 
@@ -25,36 +38,43 @@ const isActive = (href: string) => {
  * "Start Here" is the funnel entrance, so it is pulled out of the link row and
  * shown as the one button in the header. The rest stay plain text, which keeps
  * the bar quiet enough to read as a masthead rather than a toolbar.
- *
- * Both come from NAV, so config stays the single source of truth.
  */
-const cta = NAV.find((item) => item.href === "/start-here/");
-const links = NAV.filter((item) => item.href !== "/start-here/");
+const nav = localizedNav(locale);
+const cta = nav.find((item) => item.href === localizePath("/start-here/", locale));
+const links = nav.filter((item) => item.href !== localizePath("/start-here/", locale));
+const homeHref = localizePath("/", locale);
 
 /** Subtle seasonal accent on a few browse links — not a nav redesign. */
-const halloweenNavHrefs = new Set(["/tutorials/", "/free-patterns/"]);
-const searchIndex = (
-  await getCollection("posts", ({ data }) => !data.draft)
-).map((post) => ({
-  title: post.data.title,
-  href: `/${post.id}/`,
-  category: CATEGORIES[post.data.category].label,
-  text: [
-    post.data.title,
-    post.data.description,
-    CATEGORIES[post.data.category].label,
-    ...post.data.tags,
-  ]
-    .join(" ")
-    .toLowerCase(),
-}));
+const halloweenNavHrefs = new Set([
+  localizePath("/tutorials/", locale),
+  localizePath("/free-patterns/", locale),
+]);
+
+const localizedPosts = await listLocalizedPosts(locale);
+const searchIndex = localizedPosts.map((post) => {
+  const slug =
+    locale === DEFAULT_LOCALE
+      ? post.id
+      : post.id.includes("/")
+        ? post.id.slice(post.id.indexOf("/") + 1)
+        : post.id;
+  const cat = categoryLabel(locale, post.data.category);
+  return {
+    title: post.data.title,
+    href: localizePath(`/${slug}/`, locale),
+    category: cat,
+    text: [post.data.title, post.data.description, cat, ...post.data.tags]
+      .join(" ")
+      .toLowerCase(),
+  };
+});
 ---
 
 <header class="no-print border-b border-rule bg-paper">
   <div
     class="mx-auto flex max-w-5xl items-center justify-between gap-4 px-6 py-3.5 sm:px-8"
   >
-    <a href="/" class="shrink-0 no-underline">
+    <a href={homeHref} class="shrink-0 no-underline">
       <Image
         src={logo}
         alt="Crochet Explained"
@@ -74,9 +94,10 @@ const searchIndex = (
     </a>
 
     <div class="flex items-center gap-2 sm:gap-3">
+      <LanguageSwitcher class="order-first sm:order-none" />
       {/* Six links plus the wordmark need roughly 780px. Below that the inline
           row would wrap into a second line, so the drawer takes over instead. */}
-      <nav aria-label="Main" class="hidden lg:block">
+      <nav aria-label={t(locale, "nav.main")} class="hidden lg:block">
         <ul class="flex items-center gap-x-6 text-sm">
           {
             links.map((item) => (
@@ -120,7 +141,7 @@ const searchIndex = (
         <button
           type="button"
           class="rounded p-1.5 text-ink-soft transition-colors hover:text-terracotta-deep"
-          aria-label="Search articles"
+          aria-label={t(locale, "nav.search")}
           aria-expanded="false"
           aria-controls="header-suggest"
           data-search-open
@@ -145,12 +166,12 @@ const searchIndex = (
           data-search-panel
           hidden
         >
-          <label class="sr-only" for="header-suggest-input">Search articles</label>
+          <label class="sr-only" for="header-suggest-input">{t(locale, "nav.search")}</label>
           <input
             id="header-suggest-input"
             type="search"
             autocomplete="off"
-            placeholder="Search articles"
+            placeholder={t(locale, "nav.searchPlaceholder")}
             class="w-full appearance-none rounded-md border border-rule bg-paper px-3 py-2 text-base text-ink"
             data-search-input
           />

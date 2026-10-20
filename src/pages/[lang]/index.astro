@@ -1,0 +1,51 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import {
+  isLocale,
+  LOCALES,
+  LOCALE_LABELS,
+  localizePath,
+  t,
+  type Locale,
+} from "../../i18n";
+import { SITE } from "../../config";
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l !== "en").map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang as string;
+if (!isLocale(langParam) || langParam === "en") {
+  return Astro.redirect("/");
+}
+const locale = langParam as Locale;
+---
+
+<BaseLayout
+  title={SITE.name}
+  description={t(locale, "site.description")}
+  locale={locale}
+>
+  <main class="mx-auto max-w-3xl px-6 py-16 sm:px-8">
+    <p class="text-sm uppercase tracking-wide text-ink-faint">
+      {LOCALE_LABELS[locale]}
+    </p>
+    <h1 class="mt-2 font-serif text-4xl text-ink">{SITE.name}</h1>
+    <p class="mt-4 text-lg text-ink-soft">{t(locale, "site.tagline")}</p>
+    <p class="mt-6 text-ink-soft">{t(locale, "site.description")}</p>
+    <div class="mt-10 flex flex-wrap gap-4">
+      <a
+        class="rounded-full bg-terracotta px-5 py-2.5 font-medium text-paper no-underline hover:bg-terracotta-deep"
+        href={localizePath("/start-here/", locale)}
+      >
+        {t(locale, "home.startCourse")}
+      </a>
+      <a
+        class="rounded-full border border-rule px-5 py-2.5 text-ink no-underline hover:border-terracotta"
+        href={localizePath("/articles/", locale)}
+      >
+        {t(locale, "home.browseAll")}
+      </a>
+    </div>
+  </main>
+</BaseLayout>

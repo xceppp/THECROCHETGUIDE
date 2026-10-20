@@ -1,0 +1,103 @@
+---
+import { render } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import {
+  DEFAULT_LOCALE,
+  isLocale,
+  LOCALES,
+  LOCALE_LABELS,
+  localizePath,
+  t,
+  type Locale,
+} from "../../i18n";
+import { getEnglishPosts, getLocalizedPost } from "../../lib/i18nContent";
+
+export async function getStaticPaths() {
+  const posts = await getEnglishPosts();
+  const langs = LOCALES.filter((l) => l !== DEFAULT_LOCALE);
+  return langs.flatMap((lang) =>
+    posts.map((post) => ({
+      params: { lang, slug: post.id },
+    })),
+  );
+}
+
+const langParam = Astro.params.lang as string;
+const slug = Astro.params.slug as string;
+
+if (!isLocale(langParam) || langParam === DEFAULT_LOCALE) {
+  return Astro.redirect(`/${slug}/`);
+}
+
+const locale = langParam as Locale;
+const entry = await getLocalizedPost(locale, slug);
+const englishHref = `/${slug}/`;
+
+let Content: Awaited<ReturnType<typeof render>>["Content"] | null = null;
+let minutes = 1;
+if (entry) {
+  const rendered = await render(entry);
+  Content = rendered.Content;
+  const words = entry.body?.split(/\s+/).filter(Boolean).length ?? 0;
+  minutes = entry.data.readingTime ?? Math.max(1, Math.round(words / 220));
+}
+---
+
+{
+  !entry || !Content ? (
+    <BaseLayout
+      title={t(locale, "lang.unavailableTitle", { lang: LOCALE_LABELS[locale] })}
+      description={t(locale, "lang.unavailableBody", {
+        lang: LOCALE_LABELS[locale],
+      })}
+      locale={locale}
+      noindex={true}
+      hreflang={false}
+    >
+      <main class="mx-auto max-w-xl px-6 py-16 sm:px-8">
+        <h1 class="font-serif text-3xl text-ink">
+          {t(locale, "lang.unavailableTitle", { lang: LOCALE_LABELS[locale] })}
+        </h1>
+        <p class="mt-4 text-ink-soft">
+          {t(locale, "lang.unavailableBody", { lang: LOCALE_LABELS[locale] })}
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a
+            class="rounded-full bg-terracotta px-5 py-2.5 font-medium text-paper no-underline"
+            href={englishHref}
+          >
+            {t(locale, "lang.readInEnglish")}
+          </a>
+          <a
+            class="rounded-full border border-rule px-5 py-2.5 text-ink no-underline"
+            href={localizePath("/", locale)}
+          >
+            {t(locale, "lang.goHome", { lang: LOCALE_LABELS[locale] })}
+          </a>
+        </div>
+      </main>
+    </BaseLayout>
+  ) : (
+    <BaseLayout
+      title={entry.data.title}
+      description={entry.data.description}
+      type="article"
+      publishedTime={entry.data.pubDate}
+      modifiedTime={entry.data.updatedDate ?? entry.data.pubDate}
+      locale={locale}
+    >
+      <article class="mx-auto max-w-3xl px-6 py-10 sm:px-8">
+        <p class="text-sm text-ink-faint">
+          {t(locale, "card.minRead", { n: minutes })}
+        </p>
+        <h1 class="mt-2 font-serif text-4xl text-ink">{entry.data.title}</h1>
+        {entry.data.quickAnswer && (
+          <p class="mt-4 text-lg text-ink-soft">{entry.data.quickAnswer}</p>
+        )}
+        <div class="prose prose-article mt-10">
+          <Content />
+        </div>
+      </article>
+    </BaseLayout>
+  )
+}

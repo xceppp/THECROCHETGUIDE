@@ -13,6 +13,17 @@ import { getThemeClass, getThemeId } from "../lib/seasonalTheme";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import CookieConsent from "../components/CookieConsent.astro";
+import {
+  DEFAULT_LOCALE,
+  LOCALES,
+  LOCALE_TAGS,
+  OG_LOCALES,
+  localeFromPath,
+  localizePath,
+  stripLocalePrefix,
+  t,
+  type Locale,
+} from "../i18n";
 
 interface Props {
   title: string;
@@ -28,11 +39,18 @@ interface Props {
   noindex?: boolean;
   /** Absolute URL for og:image and twitter:image. */
   image?: string;
+  /** Page locale. Inferred from the URL when omitted. */
+  locale?: Locale;
+  /**
+   * When false, skip alternate hreflang (e.g. translation-missing page).
+   * Default true.
+   */
+  hreflang?: boolean;
 }
 
 const {
   title,
-  description = SITE.description,
+  description: descriptionProp,
   type = "website",
   publishedTime,
   modifiedTime,
@@ -40,7 +58,12 @@ const {
   robots,
   noindex = false,
   image,
+  locale: localeProp,
+  hreflang = true,
 } = Astro.props;
+
+const locale = localeProp ?? localeFromPath(Astro.url.pathname);
+const description = descriptionProp ?? t(locale, "site.description");
 
 /**
  * Always emit the www + trailing-slash form, even if this HTML is somehow
@@ -62,7 +85,23 @@ const fullTitle =
     : branded.length > 60
       ? title
       : branded;
-const robotsContent = robots ?? (noindex ? "noindex, nofollow" : "");
+/**
+ * Non-default locales stay noindex until translation coverage is complete
+ * (see planning/I18N_AUDIT.md). English keeps normal indexing.
+ */
+const localeGateNoindex = locale !== DEFAULT_LOCALE;
+const robotsContent =
+  robots ??
+  (noindex || localeGateNoindex ? "noindex, nofollow" : "");
+
+const barePath = stripLocalePrefix(Astro.url.pathname);
+const hreflangLinks = hreflang
+  ? LOCALES.map((code) => ({
+      code: code === DEFAULT_LOCALE ? "en" : code,
+      href: absoluteCanonical(localizePath(barePath, code)),
+    }))
+  : [];
+const xDefault = absoluteCanonical(localizePath(barePath, DEFAULT_LOCALE));
 
 /**
  * Social crawlers need an absolute URL, and Pinterest and Facebook both
@@ -70,7 +109,7 @@ const robotsContent = robots ?? (noindex ? "noindex, nofollow" : "");
  * scripts/generate-brand-assets.mjs at the 1200x630 they expect.
  */
 const ogImage = image ?? new URL("/og-default.png", Astro.site).href;
-const isHome = Astro.url.pathname === "/";
+const isHome = barePath === "/";
 
 const websiteSchema = {
   "@context": "https://schema.org",
@@ -78,7 +117,7 @@ const websiteSchema = {
   name: SITE.name,
   url: SITE.url,
   description: SITE.description,
-  inLanguage: "en-US",
+  inLanguage: LOCALE_TAGS[locale],
   /**
    * Tells Google the social accounts and this site are one entity, which is
    * what lets traffic arriving from Pinterest reinforce the site's own
@@ -120,7 +159,7 @@ const legalPaths = new Set([
   "/terms",
   "/disclosures",
 ]);
-const onLegal = legalPaths.has(Astro.url.pathname.replace(/\/$/, "") || "/");
+const onLegal = legalPaths.has(barePath.replace(/\/$/, "") || "/");
 const themeId = onLegal ? "default" : getThemeId();
 const themeClass = onLegal ? "" : getThemeClass();
 const halloween = themeId === "halloween";
@@ -135,7 +174,7 @@ const themeColor =
 ---
 
 <!doctype html>
-<html lang="en-US">
+<html lang={LOCALE_TAGS[locale]}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -154,17 +193,28 @@ const themeColor =
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {robotsContent && <meta name="robots" content={robotsContent} />}
+    {
+      hreflangLinks.map((alt) => (
+        <link rel="alternate" hreflang={alt.code} href={alt.href} />
+      ))
+    }
+    {hreflang && <link rel="alternate" hreflang="x-default" href={xDefault} />}
 
     <meta property="og:type" content={type} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:site_name" content={SITE.name} />
-    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale" content={OG_LOCALES[locale]} />
+    {
+      LOCALES.filter((code) => code !== locale).map((code) => (
+        <meta property="og:locale:alternate" content={OG_LOCALES[code]} />
+      ))
+    }
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={`${SITE.name} — ${SITE.tagline}`} />
+    <meta property="og:image:alt" content={`${SITE.name} — ${t(locale, "site.tagline")}`} />
     {
       publishedTime && (
         <meta
@@ -193,7 +243,7 @@ const themeColor =
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
-    <meta name="twitter:image:alt" content={`${SITE.name} — ${SITE.tagline}`} />
+    <meta name="twitter:image:alt" content={`${SITE.name} — ${t(locale, "site.tagline")}`} />
 
     {
       PINTEREST_DOMAIN_VERIFY && (
@@ -358,11 +408,11 @@ const themeColor =
     >
       Skip to content
     </a>
-    <Header halloween={halloween} />
+    <Header halloween={halloween} locale={locale} />
     <main id="main" class="flex-1">
       <slot />
     </main>
-    <Footer halloween={halloween} />
+    <Footer halloween={halloween} locale={locale} />
     <CookieConsent />
   </body>
 </html>

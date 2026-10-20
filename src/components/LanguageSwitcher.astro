@@ -1,0 +1,101 @@
+---
+import {
+  LOCALES,
+  LOCALE_LABELS,
+  DEFAULT_LOCALE,
+  type Locale,
+  t,
+  switchLocalePath,
+  localeFromPath,
+} from "../i18n";
+
+interface Props {
+  /** When set, switcher links prefer this locale's counterpart of the same path. */
+  class?: string;
+}
+
+const { class: className = "" } = Astro.props;
+const current = localeFromPath(Astro.url.pathname);
+const barePath = Astro.url.pathname;
+
+const options = LOCALES.map((locale) => ({
+  locale,
+  label: LOCALE_LABELS[locale],
+  href: switchLocalePath(barePath, locale),
+  current: locale === current,
+}));
+---
+
+<div class:list={["lang-switcher relative", className]}>
+  <label class="sr-only" for="lang-switcher-select">{t(current, "lang.label")}</label>
+  <select
+    id="lang-switcher-select"
+    class="lang-switcher__select max-w-[9.5rem] cursor-pointer appearance-none rounded-sm border border-rule bg-paper px-2.5 py-1.5 pr-7 text-sm text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta"
+    aria-label={t(current, "lang.switchTo")}
+    data-lang-switcher
+  >
+    {
+      options.map((opt) => (
+        <option value={opt.href} selected={opt.current} lang={opt.locale}>
+          {opt.label}
+        </option>
+      ))
+    }
+  </select>
+  <span
+    class="pointer-events-none absolute inset-y-0 right-2 flex items-center text-ink-faint"
+    aria-hidden="true"
+  >
+    ▾
+  </span>
+</div>
+
+{/* Desktop text links for larger screens (select remains for a11y / mobile). */}
+<nav
+  class="lang-switcher__links hidden items-center gap-x-2 text-sm text-ink-soft xl:flex"
+  aria-label={t(current, "lang.label")}
+>
+  {
+    options.map((opt, i) => (
+      <>
+        {i > 0 && <span class="text-ink-faint" aria-hidden="true">|</span>}
+        <a
+          href={opt.href}
+          hreflang={opt.locale === DEFAULT_LOCALE ? "en" : opt.locale}
+          lang={opt.locale}
+          class:list={[
+            "no-underline hover:text-terracotta",
+            opt.current && "font-semibold text-ink",
+          ]}
+          aria-current={opt.current ? "true" : undefined}
+        >
+          {opt.label}
+        </a>
+      </>
+    ))
+  }
+</nav>
+
+<script>
+  const select = document.querySelector<HTMLSelectElement>("[data-lang-switcher]");
+  select?.addEventListener("change", () => {
+    const href = select.value;
+    if (href) window.location.assign(href);
+  });
+</script>
+
+<style>
+  @media (min-width: 1280px) {
+    .lang-switcher__select {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+  }
+</style>

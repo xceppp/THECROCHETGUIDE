@@ -1,0 +1,92 @@
+{
+  "generatedAt": "2026-10-20T14:20:12.586Z",
+  "englishPublished": 69,
+  "locales": {
+    "es": {
+      "translated": 68,
+      "missing": 1,
+      "coveragePercent": 113,
+      "missingSlugs": [
+        "how-to-crochet-a-plastic-bag-holder"
+      ],
+      "extraSlugs": [
+        "free-pattern-bat-garland",
+        "free-pattern-ghost-amigurumi",
+        "free-pattern-gnome",
+        "free-pattern-mini-christmas-trees",
+        "free-pattern-pumpkin-amigurumi",
+        "free-pattern-santa-amigurumi",
+        "free-pattern-snowflake-set",
+        "free-pattern-spider-and-web",
+        "how-to-crochet-a-christmas-stocking",
+        "how-to-crochet-a-christmas-tree-skirt"
+      ]
+    },
+    "fr": {
+      "translated": 55,
+      "missing": 14,
+      "coveragePercent": 94.2,
+      "missingSlugs": [
+        "black-cat-crochet-wallet",
+        "crochet-christmas-gift-ideas",
+        "ghost-crochet-wallet",
+        "halloween-crochet-airpods-case",
+        "halloween-crochet-card-wallet",
+        "halloween-crochet-wallets",
+        "how-to-crochet-a-cable-organizer",
+        "how-to-crochet-a-lipstick-holder",
+        "how-to-crochet-a-makeup-pouch",
+        "how-to-crochet-a-phone-case",
+        "how-to-crochet-a-plastic-bag-holder",
+        "pumpkin-crochet-wallet",
+        "spiderweb-crochet-wallet",
+        "witch-hat-crochet-wallet"
+      ],
+      "extraSlugs": [
+        "free-pattern-bat-garland",
+        "free-pattern-ghost-amigurumi",
+        "free-pattern-gnome",
+        "free-pattern-mini-christmas-trees",
+        "free-pattern-pumpkin-amigurumi",
+        "free-pattern-santa-amigurumi",
+        "free-pattern-snowflake-set",
+        "free-pattern-spider-and-web",
+        "how-to-crochet-a-christmas-stocking",
+        "how-to-crochet-a-christmas-tree-skirt"
+      ]
+    },
+    "it": {
+      "translated": 55,
+      "missing": 14,
+      "coveragePercent": 94.2,
+      "missingSlugs": [
+        "black-cat-crochet-wallet",
+        "crochet-christmas-gift-ideas",
+        "ghost-crochet-wallet",
+        "halloween-crochet-airpods-case",
+        "halloween-crochet-wallets",
+        "how-to-crochet-a-cable-organizer",
+        "how-to-crochet-a-drawstring-bag",
+        "how-to-crochet-a-lipstick-holder",
+        "how-to-crochet-a-makeup-pouch",
+        "how-to-crochet-a-phone-case",
+        "how-to-crochet-a-plastic-bag-holder",
+        "pumpkin-crochet-wallet",
+        "spiderweb-crochet-wallet",
+        "witch-hat-crochet-wallet"
+      ],
+      "extraSlugs": [
+        "free-pattern-bat-garland",
+        "free-pattern-ghost-amigurumi",
+        "free-pattern-gnome",
+        "free-pattern-mini-christmas-trees",
+        "free-pattern-pumpkin-amigurumi",
+        "free-pattern-santa-amigurumi",
+        "free-pattern-snowflake-set",
+        "free-pattern-spider-and-web",
+        "how-to-crochet-a-christmas-stocking",
+        "how-to-crochet-a-christmas-tree-skirt"
+      ]
+    }
+  }
+}
