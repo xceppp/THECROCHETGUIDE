@@ -1,0 +1,23 @@
+---
+import OfferLanding from "../../components/offers/OfferLanding.astro";
+import { getOffer } from "../../data/offers";
+import { DEFAULT_LOCALE, isLocale, LOCALES } from "../../i18n";
+
+export function getStaticPaths() {
+  return LOCALES.filter((lang) => lang !== DEFAULT_LOCALE).map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang as string;
+if (!isLocale(langParam) || langParam === DEFAULT_LOCALE) {
+  return Astro.redirect("/offer1/");
+}
+
+const offer = getOffer("offer1");
+if (!offer) {
+  return new Response(null, { status: 404, statusText: "Not Found" });
+}
+---
+
+<OfferLanding offer={offer} />

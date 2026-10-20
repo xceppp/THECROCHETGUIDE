@@ -276,7 +276,7 @@ export default defineConfig({
     sitemap({
       filter: (page) => {
         const path = new URL(page).pathname;
-        if (/^\/offer\d+\/$/.test(path)) return false;
+        if (/\/offer\d+\/$/.test(path)) return false;
         return !["/tools/", "/cookie-settings/", "/privacy-eu/", "/privacy-us/"].some(
           (blocked) => page.includes(blocked),
         );
