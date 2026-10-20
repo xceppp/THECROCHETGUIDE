@@ -8,7 +8,7 @@ interface Props {
 }
 
 const { offer } = Astro.props;
-const preview = offer.images[0];
+const preview = offer.images[3] ?? offer.images[0];
 const icons = ["doc", "image", "check", "bulb"] as const;
 ---
 

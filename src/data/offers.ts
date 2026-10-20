@@ -1,5 +1,5 @@
 import type { ImageMetadata } from "astro";
-import hero from "../assets/articles/how-to-crochet-a-plastic-bag-holder-result.jpg";
+import hero from "../assets/offers/kitchen-campaign-hero.png";
 import detail from "../assets/articles/how-to-crochet-a-plastic-bag-holder-2.jpg";
 import opening from "../assets/articles/how-to-crochet-a-plastic-bag-holder-3.jpg";
 import hanging from "../assets/articles/how-to-crochet-a-plastic-bag-holder-5.jpg";
@@ -114,8 +114,8 @@ export const offers = {
     images: [
       {
         src: hero,
-        alt: "Illustration of a pale yellow crochet mesh bag holder with two straps, a front oval, and three lemon appliqués, hanging from a cabinet knob",
-        caption: "Illustration. The holder this tutorial describes.",
+        alt: "Illustration of a kitchen counter with crochet lemon projects, including a hanging bag, towel, coasters, and a potholder",
+        caption: "Illustration. Campaign artwork for this kitchen project.",
       },
       {
         src: detail,
