@@ -6,8 +6,8 @@ import materials from "../assets/articles/how-to-crochet-a-plastic-bag-holder-1.
 /**
  * OGAds lockers whose published script was inspected.
  * `1xjpv1` defines og_load() and does not call it by itself, so a click can
- * open it. Do not attach a locker to a campaign until that campaign has a
- * real bonus that is not an existing free article.
+ * open it. The offer destination may be a public page. This site does not
+ * pretend that page is a private download.
  */
 export const LOCKER_CATALOG = {
   "1xjpv1": {
@@ -88,10 +88,14 @@ export const offers = {
       },
     ],
     access: {
-      kind: "free-article",
-      href: "/how-to-crochet-a-plastic-bag-holder/",
-      ctaLabel: "Read the free tutorial",
-      note: "This project is not locked. The tutorial, diagrams, and material notes are already published for free. There is no separate bonus file on this page.",
+      kind: "locker",
+      lockerId: "1xjpv1",
+      ctaLabel: "Continue",
+      note: "This opens a third-party promotional offer. The link in that offer can be the public tutorial. The same tutorial is already free on this site. There is no PDF.",
+      bonusTitle: "the public hanging bag-holder tutorial",
+      bonusItems: [
+        "The public tutorial link configured in the offer",
+      ],
     },
   },
 } as const satisfies Record<string, Offer>;
