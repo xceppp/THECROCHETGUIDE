@@ -23,7 +23,7 @@ Cette fleur est un appliqué : un centre de 5 mailles serrées, puis un pétale 
 
 Termes américains. [Abréviations](/crochet-abbreviations-chart/). Il vous faut un [anneau magique](/crochet-in-the-round/) ou le substitut par chaîne ci-dessous, plus la [bride](/basic-crochet-stitches/). Les images sont des illustrations de la fleur finie, qui n’a pas été réalisée en fil ici, donc la taille dépend de votre laine et de votre crochet.
 
-![Une fleur plate au crochet à cinq pétales, rose pâle et jaune, sur un lin](../../assets/articles/how-to-crochet-a-simple-flower-result.jpg "Illustration. Une petite fleur plate.")
+![Une fleur plate au crochet à cinq pétales, rose pâle et jaune, sur un lin](../../../assets/articles/how-to-crochet-a-simple-flower-result.jpg "Illustration. Une petite fleur plate.")
 
 
 ## Étape 1 : Cinq mailles au centre
@@ -36,7 +36,7 @@ Serrez l’anneau avant les pétales. Un anneau lâche laisse un trou au milieu 
 
 Si l’anneau ne se ferme pas, chaîne 2 et travaillez 5 ms dans la deuxième maille, puis fermez. Ce centre a un petit trou. Les pétales en cachent une partie. Ils ne changent pas le compte.
 
-![Mains crochetenant un petit centre jaune en anneau magique pour une fleur](../../assets/articles/how-to-crochet-a-simple-flower-1.jpg "Illustration. Fermez l’anneau avant les pétales. Les mains ne sont pas un échantillon.")
+![Mains crochetenant un petit centre jaune en anneau magique pour une fleur](../../../assets/articles/how-to-crochet-a-simple-flower-1.jpg "Illustration. Fermez l’anneau avant les pétales. Les mains ne sont pas un échantillon.")
 
 Coupez le fil du centre si vous voulez moins de fils à porter. Laissez assez de queue pour rentrer.
 
@@ -59,7 +59,7 @@ La maille coulée qui a fermé le tour 1 n’est pas une sixième maille. Si vou
 
 Si un pétale ressemble à un nœud serré, les brides ont été tirées courtes. Si les pétales cupulent en bol, les brides sont trop hautes pour l’anneau ou le crochet est petit. Montez d’un numéro de crochet et refaites un centre. Ne bloquez pas l’acrylique au fer. Les pétales peuvent fondre.
 
-![Un crochet formant des pétales ouverts autour d’un petit centre de fleur](../../assets/articles/how-to-crochet-a-simple-flower-2.jpg "Illustration. Chaque pétale est un court groupe de mailles plus hautes dans une maille du centre.")
+![Un crochet formant des pétales ouverts autour d’un petit centre de fleur](../../../assets/articles/how-to-crochet-a-simple-flower-2.jpg "Illustration. Chaque pétale est un court groupe de mailles plus hautes dans une maille du centre.")
 
 ## Étape 3 : La feuille en un passage, si vous la voulez
 
@@ -72,7 +72,7 @@ Cela fait 6 mailles sur les 6 mailles de chaîne restantes après le saut : 1 + 
 <figcaption>Les deux brides forment la partie large de la bande. Il n’y a pas de second côté.</figcaption>
 </figure>
 
-![Une petite feuille verte au crochet à côté d’un appliqué de fleur terminé](../../assets/articles/how-to-crochet-a-simple-flower-3.jpg "Illustration. Une bande effilée, pas une feuille mesurée.")
+![Une petite feuille verte au crochet à côté d’un appliqué de fleur terminé](../../../assets/articles/how-to-crochet-a-simple-flower-3.jpg "Illustration. Une bande effilée, pas une feuille mesurée.")
 
 Cousez-la sous un côté de la fleur pour qu’une partie dépasse. Passez si vous n’avez besoin que de la fleur. Une feuille avec des mailles des deux côtés de la chaîne, c’est un second passage. Cette page ne donne pas ce compte, car il n’a pas été vérifié.
 
@@ -80,7 +80,7 @@ Cousez-la sous un côté de la fleur pour qu’une partie dépasse. Passez si vo
 
 Enfilez la queue du pétale. Cousez le centre au tissu, puis attrapez la base de chaque pétale une fois. Une fleur cousue seulement au centre peut se retourner. La colle n’est pas la méthode ici. Ce n’est pas un test de lavage, ni un substitut aux points.
 
-![Une aiguille à tapisserie cousant une fleur au crochet sur du tissu](../../assets/articles/how-to-crochet-a-simple-flower-4.jpg "Illustration. Cousez le centre et la base de chaque pétale.")
+![Une aiguille à tapisserie cousant une fleur au crochet sur du tissu](../../../assets/articles/how-to-crochet-a-simple-flower-4.jpg "Illustration. Cousez le centre et la base de chaque pétale.")
 
 Ne cousez pas ceci sur la [couverture bébé](/how-to-crochet-a-baby-blanket/). Une fleur qu’on peut arracher n’a pas sa place là où un enfant porte le tissu à la bouche. Un [scrunchie](/how-to-crochet-a-scrunchie/) ou le rabat d’un [cache-tasse](/crochet-mug-cozy-for-beginners/) sont des endroits où un appliqué est décoratif, pas une pièce mobile sur une couverture.
 

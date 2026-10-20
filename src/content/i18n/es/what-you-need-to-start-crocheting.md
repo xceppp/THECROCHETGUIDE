@@ -13,7 +13,7 @@ draft: false
 
 Empieza con un **gancho de aluminio de 5 mm, talla estadounidense H/8**, y un **acrílico medio worsted en un color sólido claro**. Son de lo más barato en una tienda de manualidades, y el color claro es lo que te permite ver los puntos.
 
-![Un solo gancho de crochet de aluminio junto a un ovillo de hilo worsted color marfil](../../assets/articles/what-you-need-to-start-crocheting-1.jpg "Ilustración. Esta es, de verdad, toda la lista de compras.")
+![Un solo gancho de crochet de aluminio junto a un ovillo de hilo worsted color marfil](../../../assets/articles/what-you-need-to-start-crocheting-1.jpg "Ilustración. Esta es, de verdad, toda la lista de compras.")
 
 <div class="tip">
 
@@ -21,7 +21,7 @@ Empieza con un **gancho de aluminio de 5 mm, talla estadounidense H/8**, y un **
 
 </div>
 
-![Kit básico de crochet en plano con gancho, hilo, aguja y marcadores](../../assets/articles/what-you-need-to-start-crocheting-result.jpg "Ilustración. Esta es, de verdad, la lista corta de compras.")
+![Kit básico de crochet en plano con gancho, hilo, aguja y marcadores](../../../assets/articles/what-you-need-to-start-crocheting-result.jpg "Ilustración. Esta es, de verdad, la lista corta de compras.")
 
 ## El gancho
 
@@ -29,7 +29,7 @@ Un gancho de 5 mm es lo bastante grande para ver los puntos y coincide con el hi
 
 ### Forma de la punta
 
-![Dos puntas de gancho de crochet lado a lado, una con punta afilada y cónica y otra con cabeza plana inline](../../assets/articles/what-you-need-to-start-crocheting-2.jpg "Ilustración. Cónica a la izquierda, inline a la derecha. La mayoría desarrolla una preferencia firme en una semana.")
+![Dos puntas de gancho de crochet lado a lado, una con punta afilada y cónica y otra con cabeza plana inline](../../../assets/articles/what-you-need-to-start-crocheting-2.jpg "Ilustración. Cónica a la izquierda, inline a la derecha. La mayoría desarrolla una preferencia firme en una semana.")
 
 Las cabezas **cónicas** (Boye) tienen punta afilada y un cuello que se estrecha de forma gradual. Entran con facilidad en puntos apretados, y el lazo puede resbalar, así que el tamaño varía un poco. Las cabezas **inline** (Susan Bates) quedan al ras del vástago, de modo que los puntos se mantienen más uniformes. La punta más roma cuesta más insertarla. Compra uno de cada en 5 mm y quédate con la forma que prefieras.
 
@@ -58,7 +58,7 @@ Acrílicos worsted comunes en EE. UU.: **Red Heart Super Saver** (rígido hasta 
 
 ### Hilos que dificultan el aprendizaje
 
-![Cuatro ovillos en fila: sólido claro liso, muy oscuro, multicolor y afelpado](../../assets/articles/what-you-need-to-start-crocheting-3.jpg "Ilustración. Solo el primero te muestra dónde meter el gancho.")
+![Cuatro ovillos en fila: sólido claro liso, muy oscuro, multicolor y afelpado](../../../assets/articles/what-you-need-to-start-crocheting-3.jpg "Ilustración. Solo el primero te muestra dónde meter el gancho.")
 
 Ninguno de estos es un mal hilo. Son malos maestros. **Negro y colores muy oscuros** ocultan los lazos. Guárdalos para tu quinto proyecto. **Multicolor y autodegradado** hacen que un cambio de color parezca un error. **Chenille y terciopelo** se abren, ocultan puntos y pueden enredarse en lazos que no quedan planos. Espera hasta que la tensión sea estable. **Hilo afelpado** (mohair, bouclé, pestañas, hilo grueso tipo manta) cubre los lazos, y las fibras se pegan al deshacer. **Calcetín o fingering** es minúsculo y lento. Una bufanda puede convertirse en un proyecto de tres meses.
 
@@ -93,7 +93,7 @@ Afloja la mano que tensiona el hilo. La tensión apretada es lo que te hace apre
 
 Compra pronto un **medidor de ganchos**, una placa metálica con agujeros. Da el tamaño en milímetros cuando un gancho no tiene etiqueta o la marca se borró. Los patrones usan milímetros. Las letras no son estándar entre fabricantes.
 
-![Una placa medidora de ganchos, una aguja de tapicería roma, marcadores de anilla partida y una cinta métrica](../../assets/articles/what-you-need-to-start-crocheting-4.jpg "Ilustración. El medidor de ganchos es el accesorio que vale la pena comprar pronto.")
+![Una placa medidora de ganchos, una aguja de tapicería roma, marcadores de anilla partida y una cinta métrica](../../../assets/articles/what-you-need-to-start-crocheting-4.jpg "Ilustración. El medidor de ganchos es el accesorio que vale la pena comprar pronto.")
 
 Añade una aguja de tapicería roma, marcadores de anilla partida y una cinta métrica. Guarda la banda del ovillo fijada a una muestra, en una bolsa etiquetada con sobrantes, para que una reparación siga teniendo la misma fibra y método de lavado.
 

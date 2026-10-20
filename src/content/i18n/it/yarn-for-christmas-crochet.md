@@ -21,7 +21,7 @@ L'uncinetto natalizio è soprattutto piccolo: ornamenti, gnomi, fiocchi, sottobi
 
 </div>
 
-![Cesto di filati natalizi rosso verde crema](../../assets/articles/yarn-for-christmas-crochet-result.jpg "Illustrazione. Adatta il filato al lavoro.")
+![Cesto di filati natalizi rosso verde crema](../../../assets/articles/yarn-for-christmas-crochet-result.jpg "Illustrazione. Adatta il filato al lavoro.")
 
 ## Adatta il filato al lavoro
 
@@ -45,7 +45,7 @@ Entrambe le fibre. Pezzi piccoli in serie; avanzi vanno bene. Mix invisibile da 
 
 ## La questione glitter
 
-![Filato liscio accanto a filato natalizio glitter](../../assets/articles/yarn-for-christmas-crochet-1.jpg "Illustrazione. Brilla in foto e combatte in punti piccoli.")
+![Filato liscio accanto a filato natalizio glitter](../../../assets/articles/yarn-for-christmas-crochet-1.jpg "Illustrazione. Brilla in foto e combatte in punti piccoli.")
 
 Il metallico è spesso filamento poliestere/nylon con acrilico. Il filamento è il problema: si divide, nasconde punti, può graffiare.
 

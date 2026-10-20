@@ -14,14 +14,14 @@ translationOf: "weaving-in-ends-and-blocking"
 La finitura fa gran parte della differenza tra un progetto che sembra fatto a mano con cura e uno che sembra casalingo. Tre compiti: fissare le estremità, bloccare se la fibra risponde, unire i pezzi.
 
 
-![Quadrato all'uncinetto bloccato appuntato su un tappetino](../../assets/articles/weaving-in-ends-and-blocking-result.jpg "Illustrazione. Nascondi le estremità, poi blocca — quell'ordine mantiene la finitura pulita.")
+![Quadrato all'uncinetto bloccato appuntato su un tappetino](../../../assets/articles/weaving-in-ends-and-blocking-result.jpg "Illustrazione. Nascondi le estremità, poi blocca — quell'ordine mantiene la finitura pulita.")
 ## Chiudere il filo
 
 Taglia il filo lasciando almeno quindici centimetri di coda. Lascia venti o venticinque se cucirai con essa. Fai un filo, passa l'estremità tagliata attraverso l'ultimo anellino e tira delicatamente. Così fissi la maglia. La coda è il passo successivo.
 
 ## Nascondere le estremità
 
-![Ago da tapestry che nasconde una coda nel tessuto all'uncinetto](../../assets/articles/weaving-in-ends-and-blocking-1.jpg "Illustrazione. Passa attraverso diverse maglie sul rovescio, poi inverti la direzione una volta.")
+![Ago da tapestry che nasconde una coda nel tessuto all'uncinetto](../../../assets/articles/weaving-in-ends-and-blocking-1.jpg "Illustrazione. Passa attraverso diverse maglie sul rovescio, poi inverti la direzione una volta.")
 
 Una coda passata dritta nel tessuto si allenta con l'uso e il lavaggio. Servono attrito e un cambio di direzione.
 
@@ -57,7 +57,7 @@ Su un pezzo a righe, nascondi man mano. Tenere ogni estremità fino all'ultima f
 
 ## Blocco
 
-![Granny square crema appuntato su tappetino da blocco](../../assets/articles/weaving-in-ends-and-blocking-2.jpg "Illustrazione. Appunta la forma umida — angoli prima, poi metà dei lati.")
+![Granny square crema appuntato su tappetino da blocco](../../../assets/articles/weaving-in-ends-and-blocking-2.jpg "Illustrazione. Appunta la forma umida — angoli prima, poi metà dei lati.")
 
 Bloccare significa bagnare o vaporizzare un pezzo finito, modellarlo e lasciarlo asciugare così. Le maglie si rilassano, la tensione si uniforma, il pizzo si apre e i bordi restano piatti. Se funziona dipende dalla fibra.
 

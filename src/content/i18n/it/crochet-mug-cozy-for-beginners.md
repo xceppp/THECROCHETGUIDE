@@ -31,7 +31,7 @@ Un copri-tazza è una striscia di maglie basse che avvolge la tazza da un lato d
 
 Termini statunitensi. La maglia bassa USA corrisponde alla maglia alta UK. **mb** = `sc`, **m.a.** = `hdc`, **m.a.l.** = `dc`. [Abbreviazioni](/crochet-abbreviations-chart/). Se la tua [maglia bassa](/basic-crochet-stitches/) è uniforme, sei pronto. Le immagini sono illustrazioni. Nessun copri-tazza per questa pagina è stato lavorato o provato su una tazza. La tazza da 10 pollici sotto è un esempio per i calcoli.
 
-![Un copri-tazza all’uncinetto fatto a mano in crema e salvia avvolto intorno a una tazza di ceramica con chiusura a bottone di legno](../../assets/articles/crochet-mug-cozy-for-beginners-result.jpg "Illustrazione. Mostra una fascia con texture e un lembo tondo con bottone. Questa pagina usa mb semplici con un’asola a catenelle.")
+![Un copri-tazza all’uncinetto fatto a mano in crema e salvia avvolto intorno a una tazza di ceramica con chiusura a bottone di legno](../../../assets/articles/crochet-mug-cozy-for-beginners-result.jpg "Illustrazione. Mostra una fascia con texture e un lembo tondo con bottone. Questa pagina usa mb semplici con un’asola a catenelle.")
 
 
 ## Come è costruito il copri-tazza
@@ -49,7 +49,7 @@ Cambia anche le righe a colori. Un cambio colore all’inizio di una riga fa una
 
 ## Misura la tazza
 
-![Un nastro metrico intorno a una tazza di ceramica accanto a un rettangolo di copri-tazza all’uncinetto](../../assets/articles/crochet-mug-cozy-for-beginners-1.jpg "Illustrazione. La tazza è il modello. Misura prima di fare catenelle.")
+![Un nastro metrico intorno a una tazza di ceramica accanto a un rettangolo di copri-tazza all’uncinetto](../../../assets/articles/crochet-mug-cozy-for-beginners-1.jpg "Illustrazione. La tazza è il modello. Misura prima di fare catenelle.")
 
 Annota quattro cose:
 
@@ -81,7 +81,7 @@ Fai un campione a mb e misura in entrambe le direzioni. [Campione](/crochet-gaug
 
 ## Fase 1: catenella per l’altezza
 
-![Mani che fanno catenelle per la base dell’altezza di un copri-tazza](../../assets/articles/crochet-mug-cozy-for-beginners-2.jpg "Illustrazione. Fai catenelle per l’altezza del copri-tazza, non la circonferenza della tazza.")
+![Mani che fanno catenelle per la base dell’altezza di un copri-tazza](../../../assets/articles/crochet-mug-cozy-for-beginners-2.jpg "Illustrazione. Fai catenelle per l’altezza del copri-tazza, non la circonferenza della tazza.")
 
 Catenella 13.
 
@@ -96,7 +96,7 @@ Catenella 13.
 
 ## Fase 2: righe intorno alla tazza
 
-![Un rettangolo di mb che cresce per un copri-tazza tenuto contro una tazza](../../assets/articles/crochet-mug-cozy-for-beginners-3.jpg "Illustrazione. Avvolgi la striscia mentre cresce finché le estremità raggiungono i lati del manico.")
+![Un rettangolo di mb che cresce per un copri-tazza tenuto contro una tazza](../../../assets/articles/crochet-mug-cozy-for-beginners-3.jpg "Illustrazione. Avvolgi la striscia mentre cresce finché le estremità raggiungono i lati del manico.")
 
 **Riga 2 e seguenti:** Mb in ogni punto. Cat 1, gira. (12)
 
@@ -123,7 +123,7 @@ Avvolgi la striscia sulla tazza ogni 10 righe. Fermati quando i due lati corti s
 <figcaption>L’asola passa nello spazio tra il manico e la parete. È l’unico modo per attraversare.</figcaption>
 </figure>
 
-![Cucire un bottone di legno sul lembo di un copri-tazza all’uncinetto](../../assets/articles/crochet-mug-cozy-for-beginners-4.jpg "Illustrazione. Il bottone va all’estremità della catenella di base. L’asola a catenelle va sull’ultima riga.")
+![Cucire un bottone di legno sul lembo di un copri-tazza all’uncinetto](../../../assets/articles/crochet-mug-cozy-for-beginners-4.jpg "Illustrazione. Il bottone va all’estremità della catenella di base. L’asola a catenelle va sull’ultima riga.")
 
 1. **Bottone.** All’estremità della catenella di base, cuci il bottone a metà altezza, circa mezzo pollice dal bordo. Passa attraverso diversi punti del copri-tazza, non un solo filo.
 2. **Asola.** Metti il copri-tazza sulla tazza. All’estremità dell’ultima riga, unisci il filo a metà altezza, tra i punti 6 e 7 su 12. Fai catenelle finché la catenella passa nello spazio del manico e arriva intorno al bottone. Maglia bassissima nello stesso punto per chiudere l’asola, e taglia il filo.

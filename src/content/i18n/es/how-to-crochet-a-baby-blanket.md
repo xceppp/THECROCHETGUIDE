@@ -22,7 +22,7 @@ Una manta de bebé en esta página es un rectángulo de [medio punto bajo](/basi
 
 Términos EE. UU. La cadena de subida de 2 no cuenta. [Abreviaturas](/crochet-abbreviations-chart/). Ninguna manta de esta página fue tejida, lavada ni medida.
 
-![Una manta de crochet doblada en crema, rosa suave y azul con borde festoneado](../../assets/articles/how-to-crochet-a-baby-blanket-thumb.png)
+![Una manta de crochet doblada en crema, rosa suave y azul con borde festoneado](../../../assets/articles/how-to-crochet-a-baby-blanket-thumb.png)
 
 <div class="warning">
 
@@ -33,7 +33,7 @@ Nada en esta página fue probado en seguridad con un bebé. No cosas botones, cu
 
 ## Paso 1: anota el tamaño y lava una muestra
 
-![Una manta rectangular de crochet doblada](../../assets/articles/baby-blanket-illustration.jpg "Ilustración. Un rectángulo con el mismo número de puntos en cada fila.")
+![Una manta rectangular de crochet doblada](../../../assets/articles/baby-blanket-illustration.jpg "Ilustración. Un rectángulo con el mismo número de puntos en cada fila.")
 
 Anota el ancho y el largo que quieres antes de hacer la cadena. Treinta pulgadas de ancho y 36 de largo es el ejemplo. Una manta de regazo para niño pequeño son otros números.
 

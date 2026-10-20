@@ -24,7 +24,7 @@ Tres cosas deciden si funciona. La base tiene que dejar de aumentar en el moment
 
 Términos EE.UU. El punto bajo EE.UU. es el punto bajo británico. El punto alto EE.UU. es el triple británico. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Ningún bolso de esta página fue tejido, llenado ni cargado. Las pulgadas son estimaciones según la tensión del ejemplo.
 
-![Un bolso de mercado de algodón natural con lados de malla y dos asas](../../assets/articles/how-to-crochet-a-market-bag-result.jpg "Ilustración. Base sólida, malla abierta, dos asas. No es una prueba de carga.")
+![Un bolso de mercado de algodón natural con lados de malla y dos asas](../../../assets/articles/how-to-crochet-a-market-bag-result.jpg "Ilustración. Base sólida, malla abierta, dos asas. No es una prueba de carga.")
 
 <div class="warning">
 
@@ -50,7 +50,7 @@ Este bolso no tiene carga nominal y esta página no da un límite de peso. La ma
 
 ## Hilo y gancho
 
-![Hilo de algodón natural, un gancho y una aguja de lana](../../assets/articles/how-to-crochet-a-market-bag-1.jpg "Ilustración. Hilo, gancho y aguja.")
+![Hilo de algodón natural, un gancho y una aguja de lana](../../../assets/articles/how-to-crochet-a-market-bag-1.jpg "Ilustración. Hilo, gancho y aguja.")
 
 - **Algodón worsted liso.** Toda fibra se estira bajo carga. La malla acrílica suele quedarse estirada. [Grosores de hilo](/yarn-weight-chart/).
 - **Gancho G/6 EE.UU. (4,0 mm)**, o el tamaño que te dé la tensión de la base. [Tabla de ganchos](/crochet-hook-size-conversion-chart/).
@@ -109,7 +109,7 @@ Para que el borde sea redondo y no hexagonal, mueve los aumentos: en vueltas alt
 
 Pon un marcador en esta vuelta. Mide la altura del lateral desde aquí.
 
-![Un círculo plano de algodón en punto bajo](../../assets/articles/how-to-crochet-a-market-bag-2.jpg "Ilustración. La base es punto bajo sólido. Mídela antes de empezar la malla.")
+![Un círculo plano de algodón en punto bajo](../../../assets/articles/how-to-crochet-a-market-bag-2.jpg "Ilustración. La base es punto bajo sólido. Mídela antes de empezar la malla.")
 
 ## Etapa 3: la malla
 
@@ -163,7 +163,7 @@ Trabaja hasta unos 18 pulgadas, unas 90 filas a 5 filas por pulgada. Corta dejan
 
 Superpone cada extremo de asa por dentro de la banda y cose a través de los 8 puntos en las tres vueltas de banda, y vuelve al otro lado. Mantén la costura fuera de la malla. Un asa cosido en un espacio de cadeneta estira ese espacio en un desgarro largo.
 
-![Extremos de asa cosidos a lo largo de la banda sólida superior](../../assets/articles/how-to-crochet-a-market-bag-4.jpg "Ilustración. Cada extremo de asa abarca muchos puntos. No hay cifra de peso en este bolso.")
+![Extremos de asa cosidos a lo largo de la banda sólida superior](../../../assets/articles/how-to-crochet-a-market-bag-4.jpg "Ilustración. Cada extremo de asa abarca muchos puntos. No hay cifra de peso en este bolso.")
 
 ## Mantén el ancho del asa acorde al tramo de fijación
 

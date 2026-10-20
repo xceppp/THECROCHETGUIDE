@@ -14,14 +14,14 @@ translationOf: "weaving-in-ends-and-blocking"
 El acabado marca la diferencia entre algo que se ve hecho a mano con intención y algo que se ve casero. Tres tareas: asegurar los extremos, bloquear si la fibra responde, y unir las piezas.
 
 
-![Cuadrado de crochet bloqueado sujeto con alfileres en una alfombrilla](../../assets/articles/weaving-in-ends-and-blocking-result.jpg "Ilustración. Remata extremos, luego bloquea — ese orden mantiene el acabado limpio.")
+![Cuadrado de crochet bloqueado sujeto con alfileres en una alfombrilla](../../../assets/articles/weaving-in-ends-and-blocking-result.jpg "Ilustración. Remata extremos, luego bloquea — ese orden mantiene el acabado limpio.")
 ## Cortar el hilo
 
 Corta el hilo dejando al menos quince centímetros de cola. Deja veinte a veinticinco si vas a coser con ella. Haz una lazada, pasa el extremo cortado por el último lazo y tira suave. Eso fija el punto. La cola es el siguiente paso.
 
 ## Rematar extremos
 
-![Aguja tapiz rematando una cola en la tela de crochet](../../assets/articles/weaving-in-ends-and-blocking-1.jpg "Illustración. Pasa por varios puntos en el revés, luego invierte la dirección una vez.")
+![Aguja tapiz rematando una cola en la tela de crochet](../../../assets/articles/weaving-in-ends-and-blocking-1.jpg "Illustración. Pasa por varios puntos en el revés, luego invierte la dirección una vez.")
 
 Una cola pasada recta por la tela se afloja con el uso y el lavado. Necesitas fricción y un cambio de dirección.
 
@@ -57,7 +57,7 @@ En una pieza a rayas, remata sobre la marcha. Dejar cada extremo hasta la últim
 
 ## Bloqueo
 
-![Granny square crema sujeta en alfombrilla de bloqueo](../../assets/articles/weaving-in-ends-and-blocking-2.jpg "Illustración. Sujeta la forma húmeda — esquinas primero, luego mitades de los lados.")
+![Granny square crema sujeta en alfombrilla de bloqueo](../../../assets/articles/weaving-in-ends-and-blocking-2.jpg "Illustración. Sujeta la forma húmeda — esquinas primero, luego mitades de los lados.")
 
 Bloquear significa mojar o vaporizar una pieza terminada, darle forma y dejarla secar así. Las puntadas se relajan, la tensión se nivela, el encaje se abre y los bordes quedan planos. Si funciona depende de la fibra.
 

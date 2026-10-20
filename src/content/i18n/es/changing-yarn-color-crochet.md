@@ -16,10 +16,10 @@ Las rayas se ven prolijas o desordenadas por una sola razón. **Cambia de color 
 Esa es la diferencia entre una línea recta de color y un puntito del color anterior en el borde de cada fila.
 
 
-![Muestra de crochet con un cambio limpio de crema a terracota](../../assets/articles/changing-yarn-color-crochet-result.jpg "Ilustración. Cambia en la última lazada para que el color nuevo empiece limpio.")
+![Muestra de crochet con un cambio limpio de crema a terracota](../../../assets/articles/changing-yarn-color-crochet-result.jpg "Ilustración. Cambia en la última lazada para que el color nuevo empiece limpio.")
 ## El cambio de color básico
 
-![Gancho uniendo hilo terracota en la última lazada del crema](../../assets/articles/changing-yarn-color-crochet-1.jpg "Ilustración. Termina el punto viejo con el color nuevo.")
+![Gancho uniendo hilo terracota en la última lazada del crema](../../../assets/articles/changing-yarn-color-crochet-1.jpg "Ilustración. Termina el punto viejo con el color nuevo.")
 
 En punto bajo o punto alto, trabaja el último punto del color viejo hasta que queden dos lazadas en el gancho. En medio punto bajo, quedan tres lazadas antes de la lazada final; pasa el color nuevo por las tres.
 
@@ -50,7 +50,7 @@ Trabaja cuatro filas de punto bajo. Cambia mal una vez, al inicio de una fila, y
 
 ## A mitad de vuelta
 
-![Manos uniendo hilo terracota a mitad de vuelta en amigurumi crema](../../assets/articles/changing-yarn-color-crochet-2.jpg "Ilustración. A mitad de vuelta se usa la misma regla de la última lazada.")
+![Manos uniendo hilo terracota a mitad de vuelta en amigurumi crema](../../../assets/articles/changing-yarn-color-crochet-2.jpg "Ilustración. A mitad de vuelta se usa la misma regla de la última lazada.")
 
 La misma lazada. En una vuelta cerrada, haz el cambio en la unión y la costura lo esconde.
 

@@ -15,7 +15,7 @@ El soporte del árbol está en el suelo y los regalos acaban en la alfombra alre
 
 Términos estadounidenses. El punto alto de EE. UU. es el punto triple del Reino Unido. [Abreviaturas](/crochet-abbreviations-chart/). Las fotos son ilustraciones del tamaño de ejemplo. Esta falda no se ha probado en lana ni se ha puesto bajo un árbol. Cada pulgada y cada yarda de abajo es una estimación a partir de la muestra indicada. La fila 24 ronda unos 33 pulgadas de ancho según la muestra en puntos y unos 36 pulgadas según la estimación de altura de fila. Ningún número se midió en una falda terminada, y esta página no promete que el círculo quede plano bajo un árbol. Mide el soporte que tienes y el espacio libre en el suelo alrededor antes de decidir la última fila.
 
-![Un círculo verde oscuro a ganchillo con ranura y hueco central](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-result.jpg "Ilustración. Aspecto previsto: círculo plano, ranura y abertura central. No colocado bajo un árbol.")
+![Un círculo verde oscuro a ganchillo con ranura y hueco central](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-result.jpg "Ilustración. Aspecto previsto: círculo plano, ranura y abertura central. No colocado bajo un árbol.")
 
 <div class="warning">
 
@@ -29,7 +29,7 @@ Un círculo trabajado de ida y vuelta en filas de punto alto. Los extremos de fi
 
 ## Mide el árbol, no la foto
 
-![Una cinta en un soporte de árbol y el suelo alrededor](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-2.jpg "Ilustración. Mide el soporte y el suelo. La foto no es tu árbol.")
+![Una cinta en un soporte de árbol y el suelo alrededor](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-2.jpg "Ilustración. Mide el soporte y el suelo. La foto no es tu árbol.")
 
 Tres medidas, en pulgadas:
 
@@ -41,7 +41,7 @@ Ejemplo de inicio: abertura central de **unos 4 pulgadas** de ancho y diámetro 
 
 ## Materiales
 
-![Lana worsted verde oscuro y un ganchillo](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-1.jpg "Ilustración. El metraje es una estimación de planificación para el diámetro de ejemplo, no una falda pesada.")
+![Lana worsted verde oscuro y un ganchillo](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-1.jpg "Ilustración. El metraje es una estimación de planificación para el diámetro de ejemplo, no una falda pesada.")
 
 - Lana worsted en color liso. Unas **800 yardas** para el ejemplo de 36 pulgadas. Es una estimación de compra a partir del recuento de puntos con la muestra de abajo, no una falda pesada. Un diámetro mayor necesita más. [Grosores de lana](/yarn-weight-chart/).
 - Ganchillo H/8 (5,0 mm) de EE. UU., o el que coincida con la muestra. [Tabla de ganchillos](/crochet-hook-size-conversion-chart/).
@@ -67,7 +67,7 @@ La cadeneta 2 no cuenta. El primer y el último punto real son la ranura. Saltar
 
 ## Construir el círculo
 
-![Filas de punto alto que crecen desde una cadena central corta](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-3.jpg "Ilustración. Los extremos de fila quedan abiertos. Ese borde abierto es la ranura.")
+![Filas de punto alto que crecen desde una cadena central corta](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-3.jpg "Ilustración. Los extremos de fila quedan abiertos. Ese borde abierto es la ranura.")
 
 No cierres la ranura.
 
@@ -101,7 +101,7 @@ Une lana nueva en un borde de la ranura, no en mitad de fila.
 
 ## Borde y lazos
 
-![Borde en punto bajo y lazos de cadeneta a lo largo de la ranura](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-4.jpg "Ilustración. Los lazos son cadenetas a lo largo de la ranura. Colócalos en tu soporte, no según el dibujo.")
+![Borde en punto bajo y lazos de cadeneta a lo largo de la ranura](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-4.jpg "Ilustración. Los lazos son cadenetas a lo largo de la ranura. Colócalos en tu soporte, no según el dibujo.")
 
 Trabaja punto bajo subiendo una ranura, alrededor del hem exterior, bajando la otra ranura y alrededor de la abertura central. Haz 3 pb en cada esquina exterior. Mantén el borde suelto. Un borde apretado encoge el hueco y ondula el hem.
 
@@ -109,7 +109,7 @@ Trabaja punto bajo subiendo una ranura, alrededor del hem exterior, bajando la o
 
 Esconde los extremos después de que la falda haya quedado plana. Si ahueca, corrige los aumentos antes de enterrar las colas.
 
-![El círculo extendido en el suelo, ranura cerrada con lazos](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-5.jpg "Ilustración. Extendido en el suelo para medir. No fotografiado bajo un árbol.")
+![El círculo extendido en el suelo, ranura cerrada con lazos](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-5.jpg "Ilustración. Extendido en el suelo para medir. No fotografiado bajo un árbol.")
 
 ## Otro diámetro
 

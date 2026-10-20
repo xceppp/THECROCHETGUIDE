@@ -20,7 +20,7 @@ glance:
 
 Le petit sac de la photo d’inspiration repose sur une idée très simple : larges rayures horizontales aux tons terre, bord supérieur crème net, bouton en bois central et fine sangle au crochet clipée de chaque côté. Il garde le téléphone à portée tout en ayant l’air d’un accessoire fait main voulu. Ce tutoriel développe ce look en **sac bandoulière téléphone à deux panneaux**, construit en maille serrée US de base. C’est une interprétation pédagogique originale de la photo, pas une reproduction du patron exact ou des comptes d’une pièce que nous n’avons pas vue.
 
-![Un sac téléphone à rayures crème et terracotta avec bouton en bois et fine sangle](../../assets/articles/stripe-bag-hero.jpg "Illustration. Rabat crème, bouton en bois, rayures terracotta et crème. L’image ne compte pas les rangs de l’échantillon.")
+![Un sac téléphone à rayures crème et terracotta avec bouton en bois et fine sangle](../../../assets/articles/stripe-bag-hero.jpg "Illustration. Rabat crème, bouton en bois, rayures terracotta et crème. L’image ne compte pas les rangs de l’échantillon.")
 
 Le projet commence par un échantillon, puis deux panneaux rayés identiques. Le panneau arrière se prolonge en un court rabat crème ; l’avant s’arrête à l’ouverture. Les panneaux se joignent sur les côtés et le fond. Un vrai bouton passe par une boutonnière renforcée dans le rabat, et des languettes au crochet tiennent deux anneaux pour une sangle amovible. Nous expliquons quoi faire si votre téléphone est plus grand, plus étroit, dans une coque épaisse ou un peu différent de l’exemple. **Les chiffres ci-dessous sont un échantillon calculé, pas des mesures testées physiquement.** Vérifiez l’ajustement en cours d’ouvrage, surtout avant de poser le quincaillerie.
 
@@ -54,7 +54,7 @@ L’inspiration couleur est **terracotta chaud ou rouille cannelle** avec **crè
 
 ## Matériaux et outils
 
-![Fil terracotta et crème, crochet, anneaux, mousquetons et bouton en bois](../../assets/articles/stripe-bag-materials.jpg "Illustration. Les deux fils sont du même poids. Le ruban sur la photo n’est pas une longueur mesurée.")
+![Fil terracotta et crème, crochet, anneaux, mousquetons et bouton en bois](../../../assets/articles/stripe-bag-materials.jpg "Illustration. Les deux fils sont du même poids. Le ruban sur la photo n’est pas une longueur mesurée.")
 
 - **Fil principal A :** Terracotta/rouille, coton worsted lisse ou mélange coton solide, environ 55–85 m (60–93 yd) pour l’échantillon ; achetez plus si vous agrandissez ou allongez la sangle.
 - **Fil contrast B :** Ivoire/crème chaud du **même poids et même famille de fibre**, environ 35–60 m (38–66 yd), plus un peu pour un accent optionnel sur la sangle.
@@ -115,7 +115,7 @@ Découpez deux rectangles de papier aux dimensions de panneau proposées. Collez
 
 ## Étape 2 — Faire un échantillon, pas deviner
 
-![Échantillon ms en terracotta](../../assets/articles/stripe-bag-swatch.jpg "Illustration. Comptez les mailles au centre de votre propre échantillon. L’échantillon type : 16 sc et 18 rangs sur 10 cm.")
+![Échantillon ms en terracotta](../../../assets/articles/stripe-bag-swatch.jpg "Illustration. Comptez les mailles au centre de votre propre échantillon. L’échantillon type : 16 sc et 18 rangs sur 10 cm.")
 
 Commencez avec le crochet et le fil choisis, et crochetez un rectangle d’essai de plus de 10 cm de large. Montez environ 25 ch, faites 24 sc à partir de la 2e ch, ch 1 et tournez, jusqu’à au moins 13 cm de haut. **N’incluez pas** la chaîne de tour dans le compte de mailles. Travaillez sc sous les deux brins sauf indication contraire. Laissez reposer ; si l’étiquette le permet, lavez et séchez comme pour le sac fini.
 
@@ -167,13 +167,13 @@ Ce tableau est **la carte couleur exacte de l’échantillon**. Sur un sac redim
 
 ### Changement de couleur propre au bord
 
-![Fil crème joint à la fin d’un rang terracotta](../../assets/articles/stripe-bag-color-change.jpg "Illustration. Terminez la dernière maille de l’ancienne couleur avec le nouveau fil, puis ch 1 et tournez.")
+![Fil crème joint à la fin d’un rang terracotta](../../../assets/articles/stripe-bag-color-change.jpg "Illustration. Terminez la dernière maille de l’ancienne couleur avec le nouveau fil, puis ch 1 et tournez.")
 
 Sur la **dernière maille du dernier rang d’une couleur**, insérez le crochet et tirez une boucle avec l’ancienne couleur. Jeté avec la **nouvelle couleur** et tirez dans les deux boucles. Ch 1 dans la nouvelle couleur et tournez. Gardez le nombre de mailles. Laissez des queues de 12–15 cm à tisser et évitez de remonter le contraste le long des bords où il pourrait apparaître à la couture. Pour des rayures nettes, coupez et rejoignez à chaque transition.
 
 ## Étape 4 — Crocheter le panneau avant
 
-![Mains montant une chaîne de base terracotta](../../assets/articles/stripe-bag-chain.jpg "Illustration. Dans l’échantillon montez 18 ch, puis 17 sc à partir de la 2e ch.")
+![Mains montant une chaîne de base terracotta](../../../assets/articles/stripe-bag-chain.jpg "Illustration. Dans l’échantillon montez 18 ch, puis 17 sc à partir de la 2e ch.")
 
 **Base (A) :** Ch 18.
 
@@ -201,7 +201,7 @@ Sur la **dernière maille du dernier rang d’une couleur**, insérez le crochet
 
 À la fin de chaque rang comptez les 17 V ; travailler dans la chaîne de tour ajoute une maille, en omettant le premier ou dernier sc vous en enlevez une. Si le rectangle s’élargit ou rétrécit, corrigez avant la rayure suivante. Le bord supérieur crème doit être droit. Marquez chaque coin supérieur avec un marqueur amovible pour aligner les coutures.
 
-![Panneau plat rayé, crème en haut](../../assets/articles/stripe-bag-front-panel.jpg "Illustration. L’ordre des rayures de l’échantillon commence en terracotta et finit en crème. Votre panneau doit être plus haut que cette image.")
+![Panneau plat rayé, crème en haut](../../../assets/articles/stripe-bag-front-panel.jpg "Illustration. L’ordre des rayures de l’échantillon commence en terracotta et finit en crème. Votre panneau doit être plus haut que cette image.")
 
 ### Vérifier le panneau avant de continuer
 
@@ -215,7 +215,7 @@ Travaillez **le panneau arrière comme l’avant pour les Rangs 1–34**, avec l
 
 **Rang 38 (rang boutonnière, B) :** 7 sc, **ch 3, sautez 3 mailles**, puis 7 sc dans les sept dernières mailles. Vous avez **14 sc plus un pont ch-3** sur les trois positions sautées. Ch 1 et tournez. Marquez le centre de la boutonnière.
 
-![Boutonnière au crochet crème](../../assets/articles/stripe-bag-buttonhole.jpg "Illustration. L’ouverture est un espace de chaînettes, pas une maille coupée. Essayez le vrai bouton avant de couturer.")
+![Boutonnière au crochet crème](../../../assets/articles/stripe-bag-buttonhole.jpg "Illustration. L’ouverture est un espace de chaînettes, pas une maille coupée. Essayez le vrai bouton avant de couturer.")
 
 ![Boutonnière comptée sur 17 mailles](/diagrams/stripe-bag-buttonhole.svg "Rang 38 : 7 sc, ch 3, sautez 3, 7 sc. Rang 39 revient à 17 sc.")
 
@@ -237,7 +237,7 @@ Posez les panneaux **envers vers l’intérieur et endroit vers l’extérieur**
 
 Pour l’échantillon, avec fil A ou fil neutre et aiguille tapisserie, surjetez ou matelas **couture gauche, fond, couture droite** en utilisant environ 0,5 cm de bord par couture. Gardez la couture régulière, un peu souple et solide ; ne resserrez pas le tissu en tube étroit. **Ne fermez pas l’ouverture supérieure ni le rabat crème.** Une couture continue est pratique ; trois coutures séparées bien fixées conviennent aussi.
 
-![Mains cousant le crochet rayé à l’aiguille tapisserie](../../assets/articles/stripe-bag-seam.jpg "Illustration. Cousez à travers les deux épaisseurs. Gardez les rayures alignées et l’ouverture ouverte.")
+![Mains cousant le crochet rayé à l’aiguille tapisserie](../../../assets/articles/stripe-bag-seam.jpg "Illustration. Cousez à travers les deux épaisseurs. Gardez les rayures alignées et l’ouverture ouverte.")
 
 Les bords au crochet varient : ne fixez pas un nombre arbitraire de points ; placez des points régulièrement à travers les deux panneaux tous les millimètres, en attrapant des boucles solides sans couper le fil. Ajoutez un second passage de renfort aux deux coins supérieurs, où la traction se concentre. Tissez les queues profondément dans plusieurs directions. Vérifiez les trous aux coins du fond où le téléphone pourrait passer.
 
@@ -259,7 +259,7 @@ Avec fil solide assorti ou fil bien retordu, cousez le bouton en plusieurs passa
 
 ## Étape 9 — Languettes renforcées pour la sangle
 
-![Languette terracotta pliée dans un anneau métallique](../../assets/articles/stripe-bag-tab.jpg "Illustration. L’anneau est dans une languette pliée cousue sur le côté supérieur, pas dans une seule maille lâche.")
+![Languette terracotta pliée dans un anneau métallique](../../../assets/articles/stripe-bag-tab.jpg "Illustration. L’anneau est dans une languette pliée cousue sur le côté supérieur, pas dans une seule maille lâche.")
 
 N’attachez pas les mousquetons métalliques dans une seule ms lâche ou seulement sur le bord crème supérieur. La sangle tire vers le bas quand vous bougez : **languettes renforcées et anneaux solides sont essentiels**.
 
@@ -275,7 +275,7 @@ La photo montre une fine sangle couleur rouille reliée à des mousquetons de ch
 
 **Extérieur crochet :** Avec A, **ch 5**, sc dans la 2e ch et sur chaque ch (**4 sc**). Ch 1, tournez. Continuez des rangs de **4 sc** jusqu’à la longueur voulue. Gardez le nombre de rangs et une tension ferme. Largeur finie environ 2,5 cm à la tension d’exemple, variable possible. Tissez les queues solidement.
 
-![Fine sangle terracotta au crochet à côté de ruban tissé](../../assets/articles/stripe-bag-strap.jpg "Illustration. La bande crochet est la couverture. Le ruban non extensible limite l’étirement. Solidité non testée.")
+![Fine sangle terracotta au crochet à côté de ruban tissé](../../../assets/articles/stripe-bag-strap.jpg "Illustration. La bande crochet est la couverture. Le ruban non extensible limite l’étirement. Solidité non testée.")
 
 **Dimensionner la longueur :** Pour estimer la chute, utilisez un mètre ruban comme bandoulière d’essai d’un coin supérieur du sac par-dessus l’épaule opposée jusqu’à l’autre coin. Chez beaucoup d’adultes, la *longueur totale entre mousquetons* peut être environ 100–130 cm, mais morphologie et préférence varient. **Mesurez sur vous** plutôt que de traiter cette plage comme universelle ; incluez la longueur des mousquetons et des bouts pliés. Pour les jeunes, mesurez pour eux et évaluez si une bandoulière convient.
 

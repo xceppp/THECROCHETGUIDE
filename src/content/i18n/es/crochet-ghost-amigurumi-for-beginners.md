@@ -32,7 +32,7 @@ Esta página da dos respuestas. El **fantasma colgante** rellena solo la cabeza 
 
 Si el anillo mágico aún te cuesta, empieza con [ganchillo en espiral](/crochet-in-the-round/). Términos estadounidenses. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones del fantasma terminado, no tejido aquí; el tamaño depende de hilo, ganchillo y relleno.
 
-![Fantasma blanco de ganchillo terminado con dobladillo ondulado y dos ojos bordados simples](../../assets/articles/crochet-ghost-amigurumi-for-beginners-result.jpg "Ilustración. El aspecto previsto.")
+![Fantasma blanco de ganchillo terminado con dobladillo ondulado y dos ojos bordados simples](../../../assets/articles/crochet-ghost-amigurumi-for-beginners-result.jpg "Ilustración. El aspecto previsto.")
 
 ## Dos versiones
 
@@ -49,7 +49,7 @@ Si el anillo mágico aún te cuesta, empieza con [ganchillo en espiral](/crochet
 
 ## Paso 1: cabeza y cuerpo (ambas versiones)
 
-![Manos tejiendo una cúpula blanca redondeada en espiral](../../assets/articles/crochet-ghost-amigurumi-for-beginners-1.jpg "Ilustración. Cabeza y cuerpo en una pieza, empezando arriba.")
+![Manos tejiendo una cúpula blanca redondeada en espiral](../../../assets/articles/crochet-ghost-amigurumi-for-beginners-1.jpg "Ilustración. Cabeza y cuerpo en una pieza, empezando arriba.")
 
 Empieza en la cima de la cabeza y baja en espiral. Marca el primer punto de cada vuelta.
 
@@ -76,7 +76,7 @@ En una vuelta pareja la cuenta debe seguir en 30. Si creció, probablemente hici
 
 ## Paso 2: la cara
 
-![Aguja con hilo negro bordando un ojo ovalado en tejido blanco](../../assets/articles/crochet-ghost-amigurumi-for-beginners-3.jpg "Ilustración. Ojos bordados, no de plástico.")
+![Aguja con hilo negro bordando un ojo ovalado en tejido blanco](../../../assets/articles/crochet-ghost-amigurumi-for-beginners-3.jpg "Ilustración. Ojos bordados, no de plástico.")
 
 Borda dos óvalos pequeños en punto satén, o dos nudos franceses, unos 4 puntos separados en la vuelta marcada. Usa hilo más fino que el del cuerpo o los ojos pesan. Boca minúscula opcional. Esconde los extremos dentro.
 

@@ -21,7 +21,7 @@ El ganchillo navideño es sobre todo pequeño: adornos, gnomos, copos, posavasos
 
 </div>
 
-![Cesta de lanas navideñas rojas, verdes y crema](../../assets/articles/yarn-for-christmas-crochet-result.jpg "Ilustración. Adapta el hilo al trabajo: adornos, gnomos y árboles piden cosas distintas.")
+![Cesta de lanas navideñas rojas, verdes y crema](../../../assets/articles/yarn-for-christmas-crochet-result.jpg "Ilustración. Adapta el hilo al trabajo: adornos, gnomos y árboles piden cosas distintas.")
 
 ## Adapta el hilo al trabajo
 
@@ -45,7 +45,7 @@ Cualquier fibra. Una guirnalda es una cadena de piezas pequeñas; los restos in�
 
 ## La cuestión del brillo
 
-![Hilo worsted liso junto a hilo navideño brillante](../../assets/articles/yarn-for-christmas-crochet-1.jpg "Ilustración. El brillo fotografía bien y pelea en puntadas pequeñas.")
+![Hilo worsted liso junto a hilo navideño brillante](../../../assets/articles/yarn-for-christmas-crochet-1.jpg "Ilustración. El brillo fotografía bien y pelea en puntadas pequeñas.")
 
 El hilo metálico suele ser un filamento fino de poliéster o nailon torcido con un hilo acrílico normal. Ese filamento es el problema.
 
@@ -59,7 +59,7 @@ Sostén un hilo metálico fino junto con worsted normal. El worsted lleva la est
 
 ## Colores que complican el trabajo
 
-![Lana navideña mate roja y verde junto a madeja metálica brillante](../../assets/articles/yarn-for-christmas-crochet-2.jpg "Ilustración. Worsted mate es más fácil en puntadas pequeñas que hilo con purpurina.")
+![Lana navideña mate roja y verde junto a madeja metálica brillante](../../../assets/articles/yarn-for-christmas-crochet-2.jpg "Ilustración. Worsted mate es más fácil en puntadas pequeñas que hilo con purpurina.")
 
 **Verde bosque profundo y burdeos oscuro tragan puntadas.** Fotografían bien y cansan bajo luz cálida interior. Para bolitas, trenzas o textura visible, elige un tono más claro.
 

@@ -24,7 +24,7 @@ La construcción es simple. El tamaño es donde fallan la mayoría de neceseres,
 
 Términos estadounidenses. El punto bajo de EE. UU. es el punto alto británico. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Ningún neceser de esta página se tejó ni se llenó. Los tamaños de abajo son un ejemplo inventado.
 
-![Un pequeño neceser de algodón con cordón](../../assets/articles/how-to-crochet-a-makeup-pouch-result.jpg "Ilustración. Rectángulo cerrado con lazo arriba. No es un neceser probado.")
+![Un pequeño neceser de algodón con cordón](../../../assets/articles/how-to-crochet-a-makeup-pouch-result.jpg "Ilustración. Rectángulo cerrado con lazo arriba. No es un neceser probado.")
 
 
 ## Cómo se construye el neceser
@@ -52,7 +52,7 @@ Extiende lo que llevarás y busca tres números:
 
 ## Hilo, ganchillo y muestra
 
-![Algodón worsted, ganchillo y cadena corta para lazo](../../assets/articles/how-to-crochet-a-makeup-pouch-1.jpg "Ilustración. Algodón. El lazo es cadena.")
+![Algodón worsted, ganchillo y cadena corta para lazo](../../../assets/articles/how-to-crochet-a-makeup-pouch-1.jpg "Ilustración. Algodón. El lazo es cadena.")
 
 - **Algodón worsted liso.** Se lava. También mancha: aceite de maquillaje y lápiz oscuro no salen del algodón claro solo por ser algodón. Elige un color que pueda llevar marca. Hilo peludo agarra polvo y hace bolitas. [Grosores](/yarn-weight-chart/).
 - **Ganchillo G/6 (4,0 mm) de EE. UU.**, o el que dé tejido denso. [Tabla de ganchillos](/crochet-hook-size-conversion-chart/).
@@ -122,7 +122,7 @@ El cordón da una vuelta a la abertura, 14 pulgadas, y deja dos colas de unos 5 
 
 Pásalo por los ojales, empezando y terminando en el centro delantero. Anuda cada cola para que no se escape.
 
-![Cadena tejida por ojales en la parte superior del neceser](../../assets/articles/how-to-crochet-a-makeup-pouch-4.jpg "Ilustración. El lazo empieza y termina delante.")
+![Cadena tejida por ojales en la parte superior del neceser](../../../assets/articles/how-to-crochet-a-makeup-pouch-4.jpg "Ilustración. El lazo empieza y termina delante.")
 
 **Control:** llena el neceser y tira del cordón. La parte superior debe cerrar sobre el objeto más alto sin hueco visible.
 

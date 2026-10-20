@@ -30,7 +30,7 @@ Appoggia il cappuccio di riferimento di lato, piegato al centro posteriore. Misu
 
 ## La piega e i tre bordi
 
-![Una sciarpa all'uncinetto con cappuccio al centro](../../assets/articles/hooded-scarf-illustration.jpg "Illustrazione. Il cappuccio sta al centro della sciarpa.")
+![Una sciarpa all'uncinetto con cappuccio al centro](../../../assets/articles/hooded-scarf-illustration.jpg "Illustrazione. Il cappuccio sta al centro della sciarpa.")
 
 Sia W la larghezza del rettangolo nel senso delle maglie e H l'altezza nel senso delle file. Scegli W = 2D. Piega W a metà avvicinando i due lati corti di lunghezza H. Il pezzo piegato è profondo D e alto H. La piega è il centro posteriore.
 

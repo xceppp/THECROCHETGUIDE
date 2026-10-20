@@ -24,7 +24,7 @@ Uncinetto = cerchio piatto + pareti dritte. La lezione è la cerniera: dritta vs
 
 Terminologia US. Sc US = dc UK. [Abbreviazioni](/crochet-abbreviations-chart/). Illustrazioni. Misure stimate.
 
-![Pochette zucca arancione con gambo verde e cerniera](../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-result.png "Illustrazione. Pochette arancione.")
+![Pochette zucca arancione con gambo verde e cerniera](../../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-result.png "Illustrazione. Pochette arancione.")
 
 ## Costruzione
 
@@ -45,7 +45,7 @@ Denti leggermente più corti. ~13 cm lascia ~1,3 cm per estremità chiuse con pu
 
 ## Materiali
 
-![Filato, uncinetto, cerniera](../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-1.png "Illustrazione. Forniture.")
+![Filato, uncinetto, cerniera](../../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-1.png "Illustrazione. Forniture.")
 
 Cotone worsted arancione/verde. [Spessori](/yarn-weight-chart/). Uncinetto G/6 o tessuto fitto. [Tabella](/crochet-hook-size-conversion-chart/). Cerniera chiusa ~13 cm nylon. Ago e filo, spilli.
 
@@ -111,7 +111,7 @@ Conta a metà. Costole opzionali in sl st di superficie.
 
 Non lavorare nel nastro della cerniera.
 
-![Cucitura cerniera](../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-4.png "Illustrazione. Nastro al tessuto.")
+![Cucitura cerniera](../../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-4.png "Illustrazione. Nastro al tessuto.")
 
 ## Fase 4: gambo
 

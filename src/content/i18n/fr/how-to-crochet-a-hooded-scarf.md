@@ -30,7 +30,7 @@ Posez la capuche de référence sur le côté, pliée au centre arrière. Mesure
 
 ## Le pli et les trois bords
 
-![Une écharpe crochet avec capuche au centre](../../assets/articles/hooded-scarf-illustration.jpg "Illustration. La capuche est au centre de l'écharpe.")
+![Une écharpe crochet avec capuche au centre](../../../assets/articles/hooded-scarf-illustration.jpg "Illustration. La capuche est au centre de l'écharpe.")
 
 Soit W la largeur du rectangle dans le sens des mailles et H sa hauteur dans le sens des rangées. Choisissez W = 2D. Pliez W en deux en rapprochant les deux petits bords de longueur H. Le pli fait D de profondeur et H de haut. Le pli est le centre arrière.
 

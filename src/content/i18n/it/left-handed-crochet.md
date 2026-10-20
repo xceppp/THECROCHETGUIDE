@@ -15,9 +15,9 @@ Circa una persona su dieci è mancina, e la maggior parte dei tutorial di uncine
 
 Oggi puoi fare di meglio. Ecco come seguire qualsiasi schema, diagramma o video da mancino senza tradurre nulla a mano.
 
-![Due paia di mani speculari, una che lavora all'uncinetto con la sinistra e una con la destra](../../assets/articles/left-handed-crochet-1.jpg "Illustrazione. Stesse maglie, stesso tessuto, direzione di lavoro opposta.")
+![Due paia di mani speculari, una che lavora all'uncinetto con la sinistra e una con la destra](../../../assets/articles/left-handed-crochet-1.jpg "Illustrazione. Stesse maglie, stesso tessuto, direzione di lavoro opposta.")
 
-![Una mano sinistra che lavora un campione crema con un uncinetto in alluminio](../../assets/articles/left-handed-crochet-result.jpg "Illustrazione. Stesse maglie, direzione di lavoro opposta.")
+![Una mano sinistra che lavora un campione crema con un uncinetto in alluminio](../../../assets/articles/left-handed-crochet-result.jpg "Illustrazione. Stesse maglie, direzione di lavoro opposta.")
 
 ## La buona notizia per prima
 
@@ -29,7 +29,7 @@ Ci sono solo tre differenze reali, tutte meccaniche.
 
 I destri lavorano un giro da destra a sinistra. Tu da sinistra a destra.
 
-![Una mano sinistra che lavora un giro di uncinetto da sinistra a destra sul tessuto](../../assets/articles/left-handed-crochet-2.jpg "Illustrazione. Le maglie finite del giro stanno a sinistra dell'uncinetto, e il tessuto da lavorare si estende a destra.")
+![Una mano sinistra che lavora un giro di uncinetto da sinistra a destra sul tessuto](../../../assets/articles/left-handed-crochet-2.jpg "Illustrazione. Le maglie finite del giro stanno a sinistra dell'uncinetto, e il tessuto da lavorare si estende a destra.")
 
 Questo è tutto il cambiamento per il lavoro piatto a righe. Catenella, gira, torna indietro. Le tue maglie sono identiche, il tessuto è identico, il pezzo finito è identico.
 
@@ -102,7 +102,7 @@ Ma non forzarti. Se dopo qualche sessione non va, cambia. Lavorare mancino non t
 
 **Gli uncinetti sono simmetrici.** Alluminio e plastica standard funzionano uguale in entrambe le mani, niente di speciale da comprare. Eccezione: alcuni manici ergonomici con poggiapollice asimmetrico — verifica che il poggia sia simmetrico, o usa un uncinetto semplice.
 
-![Un semplice uncinetto in alluminio tenuto nella mano sinistra, che lavora un campione di filo avorio](../../assets/articles/left-handed-crochet-4.jpg "Illustrazione. Un uncinetto normale da negozio. Entrambe le mani lavorano comunque — cambia solo quale tiene l'uncinetto.")
+![Un semplice uncinetto in alluminio tenuto nella mano sinistra, che lavora un campione di filo avorio](../../../assets/articles/left-handed-crochet-4.jpg "Illustrazione. Un uncinetto normale da negozio. Entrambe le mani lavorano comunque — cambia solo quale tiene l'uncinetto.")
 
 **Cuciture e giunzioni invariate.** Punto festone, giunzioni a maglia bassissima e infilare le estremità non hanno lateralità.
 

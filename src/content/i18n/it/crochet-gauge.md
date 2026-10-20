@@ -14,7 +14,7 @@ translationOf: "crochet-gauge"
 Il campione è il numero di maglie e file che stanno in una misura fissa, quasi sempre 10 cm (4 pollici). Due persone possono usare lo stesso filo, uncinetto e istruzioni e finire distanziate di diversi centimetri, perché una tiene il filo più stretto.
 
 
-![Campione di tensione crema misurato con un righello metallico](../../assets/articles/crochet-gauge-result.jpg "Illustrazione. Misura maglie e file su pollici, non contando tutto il campione.")
+![Campione di tensione crema misurato con un righello metallico](../../../assets/articles/crochet-gauge-result.jpg "Illustrazione. Misura maglie e file su pollici, non contando tutto il campione.")
 ## Come leggere la riga del campione
 
 Uno schema dirà qualcosa come:
@@ -39,7 +39,7 @@ Conserva il campione. Appunta la banda del gomitolo. Un campione è scomodo da r
 
 ## Misurare
 
-![Mani che contano maglie su un campione con un righello](../../assets/articles/crochet-gauge-1.jpg "Illustrazione. Conta dentro il tessuto, lontano dai bordi.")
+![Mani che contano maglie su un campione con un righello](../../../assets/articles/crochet-gauge-1.jpg "Illustrazione. Conta dentro il tessuto, lontano dai bordi.")
 
 Stendi il campione piatto. Non tenerlo in aria, non appuntarlo, non stirarlo, non lisciarlo. L’uncinetto si allunga di un centimetro se glielo chiedi, e allora la misura mente.
 
@@ -58,7 +58,7 @@ Una finestra campione è una scheda rigida o una piastra metallica con un foro q
 
 ## Aggiustare
 
-![Due campioni crema confrontati con un righello metallico](../../assets/articles/crochet-gauge-2.jpg "Illustrazione. Troppe maglie per pollice significa salire di una misura di uncinetto.")
+![Due campioni crema confrontati con un righello metallico](../../../assets/articles/crochet-gauge-2.jpg "Illustrazione. Troppe maglie per pollice significa salire di una misura di uncinetto.")
 
 **Più maglie dello schema in 10 cm** significa che ogni maglia è più piccola. Lavori stretto. Sal **di una misura** di uncinetto e rifai il campione.
 

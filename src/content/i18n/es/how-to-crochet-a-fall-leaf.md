@@ -24,7 +24,7 @@ También enseña una técnica que aparece en muchos motivos: **dar forma solo co
 
 Términos EE. UU. El punto bajo EE. UU. es el punto bajo UK, y el punto alto EE. UU. es el punto alto UK. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones de la hoja terminada; las medidas en pulgadas vienen de la tensión, así que mide sobre la pieza.
 
-![Una pequeña hoja de crochet color óxido sobre lino](../../assets/articles/how-to-crochet-a-fall-leaf-result.jpg "Ilustración. La hoja plana que describe esta página.")
+![Una pequeña hoja de crochet color óxido sobre lino](../../../assets/articles/how-to-crochet-a-fall-leaf-result.jpg "Ilustración. La hoja plana que describe esta página.")
 
 ## Cómo funciona la forma
 
@@ -45,7 +45,7 @@ La tensión no cambia la forma, solo el tamaño. Para un juego uniforme, haz una
 
 ## La hoja pequeña
 
-![Una hoja otoñal en punto bajo](../../assets/articles/fall-leaf-illustration.jpg "Ilustración. Una sola forma puntiaguda con tallo corto.")
+![Una hoja otoñal en punto bajo](../../../assets/articles/fall-leaf-illustration.jpg "Ilustración. Una sola forma puntiaguda con tallo corto.")
 
 Trabaja por un lado de la cadena, alrededor de la punta y por el otro lado. No gires.
 

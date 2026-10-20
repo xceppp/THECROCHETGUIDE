@@ -22,7 +22,7 @@ Ce bandana est un triangle granny : rangées de coquilles de trois br séparées
 
 Termes US. Br US = br UK. [Abréviations](/crochet-abbreviations-chart/). Illustrations. Long bord 16 po ci-dessous = arrêt courant pour le calcul, pas taille ajustée.
 
-![Bandana ajouré crème noué à la nuque](../../assets/articles/how-to-crochet-a-lace-bandana-result.jpg "Illustration. Bandana coton, liens à la nuque.")
+![Bandana ajouré crème noué à la nuque](../../../assets/articles/how-to-crochet-a-lace-bandana-result.jpg "Illustration. Bandana coton, liens à la nuque.")
 
 
 ## Construction du triangle
@@ -42,7 +42,7 @@ Profondeur 5 po avec long bord 16 po impossible avec ce coin. Pointe trop basse 
 
 ## Fil, crochet, outils
 
-![Fil crème et crochet](../../assets/articles/how-to-crochet-a-lace-bandana-1.jpg "Illustration. Coton DK.")
+![Fil crème et crochet](../../../assets/articles/how-to-crochet-a-lace-bandana-1.jpg "Illustration. Coton DK.")
 
 - **Coton DK.** Coquilles nettes. Pas de ressort après étirement → bloquez. Worsted = napperon rigide. [Grosseurs](/yarn-weight-chart/).
 - **Crochet US G/6 (4,0 mm)** ou taille coquilles ouvertes sans filet. [Tableau](/crochet-hook-size-conversion-chart/).
@@ -65,7 +65,7 @@ Ficelle où ira le long bord ; marquez fins triangle / début liens. Mesurez = l
 
 Intérieur : coquilles dans espaces ch uniquement. Bords : coquilles dans mailles.
 
-![Texture granny crème](../../assets/articles/how-to-crochet-a-lace-bandana-2.jpg "Illustration texture, pas carte mailles.")
+![Texture granny crème](../../../assets/articles/how-to-crochet-a-lace-bandana-2.jpg "Illustration texture, pas carte mailles.")
 
 ## Triangle rangée par rangée
 

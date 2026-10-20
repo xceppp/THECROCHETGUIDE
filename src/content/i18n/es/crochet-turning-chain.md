@@ -18,10 +18,10 @@ Si tu rectángulo sale trapezoide, o empezaste con 20 puntos y ahora tienes 17, 
 Es algo pequeño que los patrones explican mal, y explica más filas deshechas que cualquier otro error.
 
 
-![Primer plano de una cadena de subida al inicio de una fila de crochet](../../assets/articles/crochet-turning-chain-result.jpg "Ilustración. La cadena de subida eleva la fila a la altura correcta — y puede o no contar como punto.")
+![Primer plano de una cadena de subida al inicio de una fila de crochet](../../../assets/articles/crochet-turning-chain-result.jpg "Ilustración. La cadena de subida eleva la fila a la altura correcta — y puede o no contar como punto.")
 ## Qué es
 
-![Manos haciendo una cadena de subida al final de una fila](../../assets/articles/crochet-turning-chain-1.jpg "Ilustración. Cadena, girar, luego trabajar la siguiente fila.")
+![Manos haciendo una cadena de subida al final de una fila](../../../assets/articles/crochet-turning-chain-1.jpg "Ilustración. Cadena, girar, luego trabajar la siguiente fila.")
 
 Cuando terminas una fila y giras, el gancho queda en la base de la fila nueva, y los siguientes puntos son más altos que eso. Una cadena eleva el gancho a la altura del punto que vas a trabajar. Esa cadena es la cadena de subida. Sin ella, el primer punto de cada fila se aplasta y el borde se encoge.
 
@@ -105,7 +105,7 @@ Voltea el trabajo igual cada fila, hacia ti o lejos de ti. Alternar añade un gi
 
 ### Un hueco al inicio de filas de punto alto
 
-![Tela de punto alto crema con un hueco junto a la cadena de subida](../../assets/articles/crochet-turning-chain-2.jpg "Ilustración. Una cadena de subida suelta deja un hueco al inicio de filas de pa.")
+![Tela de punto alto crema con un hueco junto a la cadena de subida](../../../assets/articles/crochet-turning-chain-2.jpg "Ilustración. Una cadena de subida suelta deja un hueco al inicio de filas de pa.")
 
 Un `ch 3` que sustituye un punto alto deja un agujero pequeño, porque una cadena es más delgada que un punto alto real. Es normal.
 

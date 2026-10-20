@@ -24,7 +24,7 @@ La forma es tipo zueco: suela plana, capucha sobre los dedos y pared baja alrede
 
 Términos EE. UU. El punto bajo EE. UU. es el punto bajo UK. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Ningún par de esta página fue tejido ni usado. Las medidas del ejemplo son inventadas para mostrar la aritmética.
 
-![Un par de pantuflas sencillas con puntera y lengüeta de talón](../../assets/articles/how-to-crochet-slippers-result.jpg "Ilustración. Suela plana, puntera y talón.")
+![Un par de pantuflas sencillas con puntera y lengüeta de talón](../../../assets/articles/how-to-crochet-slippers-result.jpg "Ilustración. Suela plana, puntera y talón.")
 
 <div class="warning">
 
@@ -52,7 +52,7 @@ El pie del ejemplo mide 9 pulgadas de largo, 3,5 de ancho y 6 por encima del emp
 
 ## Hilo y gancho
 
-![Hilo worsted, gancho y cinta métrica](../../assets/articles/how-to-crochet-slippers-1.jpg "Ilustración. Hilo y herramientas. La suela sigue resbalando.")
+![Hilo worsted, gancho y cinta métrica](../../../assets/articles/how-to-crochet-slippers-1.jpg "Ilustración. Hilo y herramientas. La suela sigue resbalando.")
 
 - **Hilo worsted.** Lana o mezcla con lana abriga más. Algodón lava mejor y refresca. Ambos resbalan en suelos duros. [Grosores de hilo](/yarn-weight-chart/).
 - **Gancho G/6 (4,0 mm) EE. UU.**, o el tamaño que dé tela densa. Un gancho más grande hace una suela blanda. [Tabla de ganchos](/crochet-hook-size-conversion-chart/).
@@ -112,7 +112,7 @@ Cadena 25.
 2. Pasa un hilo por el borde de cadena de la puntera. Frúncelo hasta que encaje en los 14 puntos del extremo del pie, luego cósalo. Los pliegues dejan sitio a los dedos.
 3. La última fila de la puntera queda abierta. Es el borde del empeine.
 
-![Puntera cosida a un extremo de suela rectangular](../../assets/articles/how-to-crochet-slippers-3.jpg "Ilustración. El extremo marcado es la punta del pie. La última fila de la puntera queda abierta.")
+![Puntera cosida a un extremo de suela rectangular](../../../assets/articles/how-to-crochet-slippers-3.jpg "Ilustración. El extremo marcado es la punta del pie. La última fila de la puntera queda abierta.")
 
 **Comprobación:** Mete el pie. Los dedos deben caber bajo la puntera sin apretarla. Si no caben, la puntera necesita más puntos. Si cuelga suelta, tiene demasiados.
 
@@ -126,7 +126,7 @@ Cadena 27.
 
 **Costura:** Encuentra el centro del borde de cadena. Fíjalo al centro del extremo del talón. Cose 14 puntos a lo ancho del talón, luego 6 puntos arriba en cada lateral sobre las últimas 8 filas de la suela. La pared se levanta alrededor del talón. El borde superior queda abierto.
 
-![Lengüeta corta de talón en el extremo no marcado de la suela](../../assets/articles/how-to-crochet-slippers-4.jpg "Ilustración. El talón es el extremo sin marcar.")
+![Lengüeta corta de talón en el extremo no marcado de la suela](../../../assets/articles/how-to-crochet-slippers-4.jpg "Ilustración. El talón es el extremo sin marcar.")
 
 ## Etapa 4: acabado
 

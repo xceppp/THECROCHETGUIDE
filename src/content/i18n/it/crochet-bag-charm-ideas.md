@@ -18,7 +18,7 @@ Ecco 12 forme con avanzi cotone worsted. Solo il cuore minuscolo ha modello comp
 
 Termini americani. Foto illustrazioni. Cuore non testato fisicamente.
 
-![Gruppo di charm piccoli su lino](../../assets/articles/crochet-bag-charm-ideas-result.jpg "Illustrazione. Solo il cuore è scritto per intero.")
+![Gruppo di charm piccoli su lino](../../../assets/articles/crochet-bag-charm-ideas-result.jpg "Illustrazione. Solo il cuore è scritto per intero.")
 
 ## Regole comuni
 
@@ -29,7 +29,7 @@ Termini americani. Foto illustrazioni. Cuore non testato fisicamente.
 
 Cuci asola su parte solida, passa filo tre volte nella catenella, clip anello dopo. Non lavorare attorno al metallo.
 
-![Quattro charm: fragola, cuore, margherita, zucca](../../assets/articles/crochet-bag-charm-ideas-1.jpg "Illustrazione. Quattro idee senza modelli completi tranne cuore.")
+![Quattro charm: fragola, cuore, margherita, zucca](../../../assets/articles/crochet-bag-charm-ideas-1.jpg "Illustrazione. Quattro idee senza modelli completi tranne cuore.")
 
 ## Le dodici
 
@@ -61,7 +61,7 @@ Cuci asola su parte solida, passa filo tre volte nella catenella, clip anello do
 
 A righe. Catenella 1 fine riga non conta.
 
-![Mani su cuore rosa piccolo](../../assets/articles/crochet-bag-charm-ideas-2.jpg "Illustrazione. Righe mb, due lobi in alto.")
+![Mani su cuore rosa piccolo](../../../assets/articles/crochet-bag-charm-ideas-2.jpg "Illustrazione. Righe mb, due lobi in alto.")
 
 Catenella 2.
 
@@ -92,13 +92,13 @@ Catenella 2.
 
 Catenella 12, cuci tra lobi sul retro.
 
-![Cuore su anello ottone](../../assets/articles/crochet-bag-charm-ideas-3.jpg "Illustrazione. Anello in catenella cucita.")
+![Cuore su anello ottone](../../../assets/articles/crochet-bag-charm-ideas-3.jpg "Illustrazione. Anello in catenella cucita.")
 
 ## Sulla borsa
 
 Un charm per zip. Tre si aggrovigliano. Set: anelli separati.
 
-![Charm su borsa](../../assets/articles/crochet-bag-charm-ideas-4.jpg "Illustrazione. Styling.")
+![Charm su borsa](../../../assets/articles/crochet-bag-charm-ideas-4.jpg "Illustrazione. Styling.")
 
 ## Finisci un cuore prima di un set
 

@@ -22,7 +22,7 @@ Un cuerpo verde bosque, una franja burdeos y una correa fina de crochet forman u
 
 Las medidas de abajo se obtienen a partir del gauge de puntos, no de una muestra terminada. Las imágenes son ilustraciones de esa construcción. Mide tu propio móvil, con la funda que uses a diario, y comprueba la funda con ese móvil antes de coser el hardware.
 
-![Funda de crochet verde bosque con franja burdeos, un móvil en la abertura y correa verde con mosquetones dorados lisos](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-result.jpg "Ilustración. Funda verde bosque, franja burdeos baja en el cuerpo, correa de crochet.")
+![Funda de crochet verde bosque con franja burdeos, un móvil en la abertura y correa verde con mosquetones dorados lisos](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-result.jpg "Ilustración. Funda verde bosque, franja burdeos baja en el cuerpo, correa de crochet.")
 
 <div class="warning">
 
@@ -48,7 +48,7 @@ El sobre de ejemplo usado en los cálculos es un móvil con funda de unos **16,5
 
 ## Materiales
 
-![Hilo de algodón verde bosque y burdeos, ganchillo, aguja, tijeras, cinta métrica, dos anillas en D lisas y dos mosquetones giratorios](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-1.jpg "Ilustración. Ambos hilos son del mismo grosor. Las anillas son anillas en D lisas.")
+![Hilo de algodón verde bosque y burdeos, ganchillo, aguja, tijeras, cinta métrica, dos anillas en D lisas y dos mosquetones giratorios](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-1.jpg "Ilustración. Ambos hilos son del mismo grosor. Las anillas son anillas en D lisas.")
 
 - **100–150 g de algodón worsted** en total. Verde bosque es el color principal. Burdeos es la franja. Compra un ovillo extra si la correa será larga. Es una estimación de compra, no un peso tomado de una funda terminada.
 - **Ganchillo de 3,5 mm**, o el que te dé el gauge en algodón firme.
@@ -92,7 +92,7 @@ Con verde bosque y el ganchillo de 3,5 mm, teje un cuadrado de punto bajo de al 
 
 Más de 20 puntos en 10 cm significa tejido apretado: sube un tamaño de ganchillo. Menos de 20 significa flojo: baja un tamaño. Comprueba también que un móvil pueda deslizarse en un tubo hecho a esa tensión. Un tejido rígido puede cumplir el conteo y ser incómodo de usar.
 
-![Muestra de punto bajo verde bosque con regla, ganchillo e hilo burdeos cerca](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-2.jpg "Ilustración. Mide los puntos, no la regla de la foto.")
+![Muestra de punto bajo verde bosque con regla, ganchillo e hilo burdeos cerca](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-2.jpg "Ilustración. Mide los puntos, no la regla de la foto.")
 
 **Control.** Anota tus puntos por 10 cm. Si no son 20, ajusta la cadena con la fórmula de la sección de medidas antes de seguir los conteos del ejemplo.
 
@@ -100,7 +100,7 @@ Más de 20 puntos en 10 cm significa tejido apretado: sube un tamaño de ganchil
 
 Cadena 21 en verde bosque. Marca la primera cadena para encontrarla de nuevo. La cadena debe quedar plana. Una cadena muy tensa hace que el óvalo se curve.
 
-![Cadena de base verde bosque en un ganchillo](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-3.jpg "Ilustración. La cadena es el inicio del óvalo, no una correa.")
+![Cadena de base verde bosque en un ganchillo](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-3.jpg "Ilustración. La cadena es el inicio del óvalo, no una correa.")
 
 ## Paso 4 — Óvalo, vuelta 1
 
@@ -112,7 +112,7 @@ Trabajas alrededor de ambos lados de la cadena para que la base sea una sola pie
 
 Pon el marcador en el primer punto. Con este método, una cadena inicial de N da 2N puntos. Cadena 21 da 42. Cadena 19 da 38. Cadena 23 da 46.
 
-![Óvalo verde bosque de punto bajo con marcador de puntos en un extremo](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-4.jpg "Ilustración. Los puntos recorren el óvalo. Es una vuelta, no un círculo desde el centro.")
+![Óvalo verde bosque de punto bajo con marcador de puntos en un extremo](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-4.jpg "Ilustración. Los puntos recorren el óvalo. Es una vuelta, no un círculo desde el centro.")
 
 <img src="/diagrams/fgb-phone-oval.svg" alt="Vuelta 1 del óvalo. Veinte puntos bajos en el primer lado, tres en el extremo lejano, diecinueve al volver y dos en el extremo cercano. Total escrito: 42." width="480" height="420" loading="lazy" decoding="async" />
 
@@ -128,7 +128,7 @@ Las siguientes vueltas no aumentan. Un punto de más aquí ensancha la funda en 
 
 Coloca el óvalo junto al cartón del móvil. A la muestra del ejemplo el óvalo mide unos **10,5 cm (4,1 in)** de punta a punta. Es una base estrecha y redondeada, no una caja plana, porque no añadirás vueltas de aumento.
 
-![Base ovalada verde con marcadores en ambos extremos redondeados y cinta métrica al lado](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-5.jpg "Ilustración. Compara el óvalo con tu cartón del móvil, no con la cinta de la foto.")
+![Base ovalada verde con marcadores en ambos extremos redondeados y cinta métrica al lado](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-5.jpg "Ilustración. Compara el óvalo con tu cartón del móvil, no con la cinta de la foto.")
 
 **Error habitual.** Contar los nudos de la cadena en lugar de las coronas de los puntos. Cuenta las V que acabas de hacer.
 
@@ -140,7 +140,7 @@ Coloca el óvalo junto al cartón del móvil. A la muestra del ejemplo el óvalo
 
 Son 11 vueltas de pared, unos **5,5 cm (2,2 in)** a la muestra del ejemplo. Cada vuelta sigue teniendo **42 sc**.
 
-![Tubo corto de crochet verde bosque con lados rectos y ganchillo en el borde](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-6.jpg "Ilustración. Las paredes suben rectas. No hay ala ni aumentos.")
+![Tubo corto de crochet verde bosque con lados rectos y ganchillo en el borde](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-6.jpg "Ilustración. Las paredes suben rectas. No hay ala ni aumentos.")
 
 **Control.** El tubo no debe ensancharse. Si lo hace, estás trabajando dos veces el punto marcado o añadiendo un punto donde sube la espiral. Cuenta 42 y quita el punto extra ahora.
 
@@ -152,7 +152,7 @@ En el **último paso de hebra del último sc de la vuelta 12**, pasa el hilo bur
 
 La espiral deja un pequeño escalón en el cambio de color. Colócalo en la parte trasera, cerca de un pliegue lateral. Un [cambio de color sin salto](/changing-yarn-color-crochet/) es opcional. De cualquier modo, cuenta 42 antes y después del cambio.
 
-![Funda verde con franja burdeos baja en el cuerpo y puntos verdes encima](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-7.jpg "Ilustración. La franja son las vueltas 13–17, baja en la funda, no una banda en el borde.")
+![Funda verde con franja burdeos baja en el cuerpo y puntos verdes encima](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-7.jpg "Ilustración. La franja son las vueltas 13–17, baja en la funda, no una banda en el borde.")
 
 <img src="/diagrams/fgb-phone-color.svg" alt="Mapa de color. Vueltas 2 a 12 verdes abajo, vueltas 13 a 17 banda burdeos, vueltas 18 a 40 tramo verde más largo sobre la banda. Cada vuelta 42 puntos bajos." width="480" height="640" loading="lazy" decoding="async" />
 
@@ -166,7 +166,7 @@ En el último paso de hebra del último punto burdeos de la vuelta 17, vuelve a 
 
 Prueba el móvil en la funda antes de rematar. Si el borde no deja unos 1 cm por encima del móvil, añade vueltas verdes después de la 40. Si necesitas una funda más corta, para solo **después** de terminar las vueltas burdeos, y deja espacio sobre el móvil.
 
-![Funda más alta verde bosque con la franja burdeos en el tercio inferior](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-8.jpg "Ilustración. La mayor parte de la altura es el tramo verde sobre la franja.")
+![Funda más alta verde bosque con la franja burdeos en el tercio inferior](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-8.jpg "Ilustración. La mayor parte de la altura es el tramo verde sobre la franja.")
 
 **Control.** 42 puntos. Lados rectos. Una banda burdeos, con más verde encima que debajo.
 
@@ -176,7 +176,7 @@ Tras la vuelta 40, punto deslizado en el siguiente sc para suavizar el escalón 
 
 Corta el hilo, deja unos 15 cm (6 in) y pasa la cola. Remata por dentro entre 5 o 6 patas de puntos, gira y remata de vuelta. Recorta solo cuando la cola quede fija. Desliza el móvil varias veces. El borde no debe enganchar.
 
-![Aguja tapizera en el borde de la funda verde, con la franja burdeos debajo](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-9.jpg "Ilustración. Remata la cola por dentro del borde.")
+![Aguja tapizera en el borde de la funda verde, con la franja burdeos debajo](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-9.jpg "Ilustración. Remata la cola por dentro del borde.")
 
 ## Paso 10 — Dos pestañas
 
@@ -188,7 +188,7 @@ A la muestra del ejemplo una pestaña mide unos **3 cm de ancho y 5 cm de largo 
 
 <img src="/diagrams/fgb-phone-tab.svg" alt="Pestaña de 6 puntos bajos de ancho y 10 filas de largo, doblada por la mitad alrededor de una anilla en D con cinco filas a cada lado, luego cosida." width="480" height="360" loading="lazy" decoding="async" />
 
-![Dos pestañas verdes de punto bajo, cada una en una anilla en D dorada lisa, con aguja](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-10.jpg "Ilustración. Dobla la tira con el lado recto de la anilla en D hacia dentro, luego cose las capas.")
+![Dos pestañas verdes de punto bajo, cada una en una anilla en D dorada lisa, con aguja](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-10.jpg "Ilustración. Dobla la tira con el lado recto de la anilla en D hacia dentro, luego cose las capas.")
 
 **Control.** La anilla no puede salir del pliegue. Haz la segunda pestaña antes de coser cualquiera a la funda.
 
@@ -208,7 +208,7 @@ Trabaja hasta que la tira mida **115–125 cm (45–49 in)** para bandolera, o l
 
 Una línea opcional de puntos deslizados burdeos por el centro es solo decoración. No la tires. Remata las puntas en ambas direcciones.
 
-![Correa larga y estrecha verde con una línea fina burdeos en el centro](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-11.jpg "Ilustración. La correa tiene 6 puntos bajos de ancho. Mide la longitud terminada en tu propia tira.")
+![Correa larga y estrecha verde con una línea fina burdeos en el centro](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-11.jpg "Ilustración. La correa tiene 6 puntos bajos de ancho. Mide la longitud terminada en tu propia tira.")
 
 <div class="warning">
 
@@ -220,11 +220,11 @@ Una correa de algodón de 6 puntos es para una funda de móvil. No es correa par
 
 Pasa **3–4 cm (unos 3,8 cm)** de cada extremo de la correa alrededor de la barra de un mosquetón giratorio. Dobla hacia atrás y cose al menos dos filas en el solape, más los bordes. El mosquetón debe girar y el pliegue no debe salir. Si prefieres omitir mosquetones, cose los extremos de la correa en las pestañas con el mismo solape ancho.
 
-![Extremo verde de correa en un mosquetón liso, junto a la funda mientras se cose el otro lado](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-12.jpg "Ilustración. Cose el extremo de la correa alrededor de la barra del mosquetón antes de engancharlo a la anilla.")
+![Extremo verde de correa en un mosquetón liso, junto a la funda mientras se cose el otro lado](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-12.jpg "Ilustración. Cose el extremo de la correa alrededor de la barra del mosquetón antes de engancharlo a la anilla.")
 
 Engancha los mosquetones a las anillas en D. Mete el móvil, con su funda habitual, dentro. El borde debe dejar **1–2 cm** sobre el móvil. Agita la funda suavemente sobre un sofá, no sobre suelo duro. Llévala puesta, siéntate e inclínate. Ajusta la longitud de la correa si la funda golpea la cadera.
 
-![Funda verde terminada con móvil en la abertura y correa en hardware dorado liso](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-13.jpg "Ilustración. Abertura superior, una franja burdeos, correa a ambos lados.")
+![Funda verde terminada con móvil en la abertura y correa en hardware dorado liso](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-13.jpg "Ilustración. Abertura superior, una franja burdeos, correa a ambos lados.")
 
 Limpia manchas en agua fría con un poco de detergente suave. Seca en plano y recompón la forma. No seques en secadora ni planches el hardware. Si el acabado del metal puede oxidarse, quita anillas y mosquetones antes de mojar la funda.
 

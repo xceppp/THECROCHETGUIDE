@@ -22,7 +22,7 @@ Un corps vert forêt, une bande bordeaux et une fine bandoulière au crochet for
 
 Les mesures ci-dessous sont calculées à partir de la tension des mailles, pas d’un exemplaire terminé. Les images illustrent cette construction. Mesurez votre propre téléphone, dans sa coque habituelle, et vérifiez la pochette avec ce téléphone avant de coudre le quincaillerie.
 
-![Pochette téléphone au crochet vert forêt avec bande bordeaux, un téléphone à l’ouverture et bandoulière verte sur mousquetons dorés unis](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-result.jpg "Illustration. Pochette vert forêt, bande bordeaux basse sur le corps, bandoulière au crochet.")
+![Pochette téléphone au crochet vert forêt avec bande bordeaux, un téléphone à l’ouverture et bandoulière verte sur mousquetons dorés unis](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-result.jpg "Illustration. Pochette vert forêt, bande bordeaux basse sur le corps, bandoulière au crochet.")
 
 <div class="warning">
 
@@ -48,7 +48,7 @@ L’enveloppe d’exemple utilisée pour le calcul est un téléphone avec coque
 
 ## Matériaux
 
-![Fil coton vert forêt et bordeaux, crochet, aiguille, ciseaux, mètre, deux anneaux en D unis et deux mousquetons pivotants](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-1.jpg "Illustration. Les deux fils ont la même grosseur. Les anneaux sont des anneaux en D unis.")
+![Fil coton vert forêt et bordeaux, crochet, aiguille, ciseaux, mètre, deux anneaux en D unis et deux mousquetons pivotants](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-1.jpg "Illustration. Les deux fils ont la même grosseur. Les anneaux sont des anneaux en D unis.")
 
 - **100–150 g de coton worsted** au total. Vert forêt est la couleur principale. Bordeaux est la bande. Achetez une pelote de plus si la bandoulière sera longue. C’est une estimation d’achat, pas un poids pris sur une pochette terminée.
 - **Crochet 3,5 mm**, ou celui qui vous donne la tension en coton ferme.
@@ -92,7 +92,7 @@ Avec le vert forêt et le crochet 3,5 mm, crochettez un carré en maille serrée
 
 Plus de 20 mailles en 10 cm signifie un tissu serré : montez d’une taille de crochet. Moins de 20 signifie lâche : descendez d’une taille. Vérifiez aussi qu’un téléphone peut glisser dans un tube tricoté à cette tension. Un tissu rigide peut atteindre le compte de mailles et rester pénible à utiliser.
 
-![Échantillon maille serrée vert forêt avec règle, crochet et fil bordeaux à proximité](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-2.jpg "Illustration. Mesurez les mailles, pas la règle sur la photo.")
+![Échantillon maille serrée vert forêt avec règle, crochet et fil bordeaux à proximité](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-2.jpg "Illustration. Mesurez les mailles, pas la règle sur la photo.")
 
 **Point de contrôle.** Notez vos mailles par 10 cm. Si ce n’est pas 20, redimensionnez la chaîne avec la formule de la section dimensionnement avant de suivre les comptes du modèle.
 
@@ -100,7 +100,7 @@ Plus de 20 mailles en 10 cm signifie un tissu serré : montez d’une taille de 
 
 Chaîne 21 en vert forêt. Marquez la première maille pour la retrouver. La chaîne doit rester plate. Une chaîne trop serrée fait friser l’ovale.
 
-![Chaîne de fond vert forêt sur un crochet](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-3.jpg "Illustration. La chaîne est le début de l’ovale, pas une bandoulière.")
+![Chaîne de fond vert forêt sur un crochet](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-3.jpg "Illustration. La chaîne est le début de l’ovale, pas une bandoulière.")
 
 ## Étape 4 — Ovale, tour 1
 
@@ -112,7 +112,7 @@ Vous travaillez autour des deux côtés de la chaîne pour que le fond soit une 
 
 Placez le marqueur dans la première maille. Avec cette méthode, une chaîne de départ N donne 2N mailles. Chaîne 21 donne 42. Chaîne 19 donne 38. Chaîne 23 donne 46.
 
-![Ovale vert forêt en maille serrée avec marqueur à une extrémité](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-4.jpg "Illustration. Les mailles suivent l’ovale. C’est un tour, pas un cercle depuis le centre.")
+![Ovale vert forêt en maille serrée avec marqueur à une extrémité](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-4.jpg "Illustration. Les mailles suivent l’ovale. C’est un tour, pas un cercle depuis le centre.")
 
 <img src="/diagrams/fgb-phone-oval.svg" alt="Tour 1 de l’ovale. Vingt mailles serrées sur le premier côté, trois au bout lointain, dix-neuf au retour, deux au bout proche. Total écrit : 42." width="480" height="420" loading="lazy" decoding="async" />
 
@@ -128,7 +128,7 @@ Les tours suivants n’augmentent pas. Une maille en trop ici élargit la pochet
 
 Posez l’ovale à côté du gabarit carton du téléphone. À l’échantillon du modèle, l’ovale mesure environ **10,5 cm (4,1 in)** d’extrémité à extrémité. C’est une base étroite et arrondie, pas une boîte plate, car vous n’ajouterez pas de tours d’augmentation.
 
-![Base ovale verte avec marqueurs aux deux bouts arrondis et mètre à côté](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-5.jpg "Illustration. Comparez l’ovale à votre carton téléphone, pas au mètre sur la photo.")
+![Base ovale verte avec marqueurs aux deux bouts arrondis et mètre à côté](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-5.jpg "Illustration. Comparez l’ovale à votre carton téléphone, pas au mètre sur la photo.")
 
 **Erreur fréquente.** Compter les bosses de la chaîne au lieu des sommets de mailles. Comptez les V que vous venez de faire.
 
@@ -140,7 +140,7 @@ Posez l’ovale à côté du gabarit carton du téléphone. À l’échantillon 
 
 Cela fait 11 tours de paroi, environ **5,5 cm (2,2 in)** à l’échantillon du modèle. Chaque tour a toujours **42 sc**.
 
-![Court tube au crochet vert forêt aux côtés droits, crochet sur le bord](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-6.jpg "Illustration. Les parois montent droit. Pas de bordure ni d’augmentation.")
+![Court tube au crochet vert forêt aux côtés droits, crochet sur le bord](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-6.jpg "Illustration. Les parois montent droit. Pas de bordure ni d’augmentation.")
 
 **Point de contrôle.** Le tube ne doit pas s’élargir. Si c’est le cas, vous travaillez deux fois la maille marquée ou ajoutez une maille où la spirale monte. Comptez 42 et retirez la maille en trop maintenant.
 
@@ -152,7 +152,7 @@ Sur le **dernier jeté de la dernière sc du tour 12**, tirez le fil bordeaux po
 
 La spirale crée un petit décalage au changement de couleur. Placez-le à l’arrière, près d’un pli latéral. Un [changement de couleur sans décalage](/changing-yarn-color-crochet/) est optionnel. Dans tous les cas, comptez 42 avant et après la jonction.
 
-![Pochette verte au crochet avec bande bordeaux basse sur le corps et mailles vertes au-dessus](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-7.jpg "Illustration. La bande correspond aux tours 13–17, basse sur la pochette, pas une bande au bord.")
+![Pochette verte au crochet avec bande bordeaux basse sur le corps et mailles vertes au-dessus](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-7.jpg "Illustration. La bande correspond aux tours 13–17, basse sur la pochette, pas une bande au bord.")
 
 <img src="/diagrams/fgb-phone-color.svg" alt="Carte des couleurs. Tours 2 à 12 verts en bas, tours 13 à 17 bande bordeaux, tours 18 à 40 section verte plus longue au-dessus. Chaque tour 42 mailles serrées." width="480" height="640" loading="lazy" decoding="async" />
 
@@ -166,7 +166,7 @@ Sur le dernier jeté de la dernière maille bordeaux du tour 17, reprenez le ver
 
 Essayez le téléphone dans la pochette avant de couper le fil. Si le bord ne dépasse pas le téléphone d’environ 1 cm, ajoutez des tours verts après le tour 40. Si vous voulez une pochette plus courte, arrêtez seulement **après** la fin des tours bordeaux, et laissez de la marge au-dessus du téléphone.
 
-![Pochette plus haute vert forêt avec bande bordeaux dans le tiers inférieur](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-8.jpg "Illustration. La majeure partie de la hauteur est la section verte au-dessus de la bande.")
+![Pochette plus haute vert forêt avec bande bordeaux dans le tiers inférieur](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-8.jpg "Illustration. La majeure partie de la hauteur est la section verte au-dessus de la bande.")
 
 **Point de contrôle.** 42 mailles. Côtés droits. Une bande bordeaux, avec plus de vert au-dessus qu’en dessous.
 
@@ -176,7 +176,7 @@ Après le tour 40, maille coulée dans la sc suivante pour adoucir le décalage 
 
 Coupez le fil, laissez environ 15 cm (6 in) et tirez la queue. Rentrez-la à l’intérieur à travers 5 ou 6 pieds de mailles, puis revenez en sens inverse. Coupez seulement quand la queue tient. Glissez le téléphone plusieurs fois. Le bord ne doit pas accrocher.
 
-![Aiguille à laine au bord de la pochette verte, bande bordeaux en dessous](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-9.jpg "Illustration. Rentrez la queue à l’intérieur du bord.")
+![Aiguille à laine au bord de la pochette verte, bande bordeaux en dessous](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-9.jpg "Illustration. Rentrez la queue à l’intérieur du bord.")
 
 ## Étape 10 — Deux languettes
 
@@ -188,7 +188,7 @@ Chaîne 7. **Rang 1 :** sc dans la 2e maille à partir du crochet et dans chacun
 
 <img src="/diagrams/fgb-phone-tab.svg" alt="Languette 6 mailles serrées de large et 10 rangs de long, pliée en deux autour d’un anneau en D avec cinq rangs de chaque côté, puis cousue." width="480" height="360" loading="lazy" decoding="async" />
 
-![Deux languettes vertes en maille serrée, chacune dans un anneau en D doré uni, avec aiguille](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-10.jpg "Illustration. Pliez la bande avec le côté droit de l’anneau en D à l’intérieur, puis cousez les épaisseurs.")
+![Deux languettes vertes en maille serrée, chacune dans un anneau en D doré uni, avec aiguille](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-10.jpg "Illustration. Pliez la bande avec le côté droit de l’anneau en D à l’intérieur, puis cousez les épaisseurs.")
 
 **Point de contrôle.** L’anneau ne doit pas sortir du pli. Faites la deuxième languette avant de coudre l’une ou l’autre à la pochette.
 
@@ -208,7 +208,7 @@ Travaillez jusqu’à ce que la bande mesure **115–125 cm (45–49 in)** pour 
 
 Une ligne optionnelle de mailles coulées bordeaux au centre est décorative seulement. Ne la tirez pas. Rentrez les extrémités dans les deux sens.
 
-![Longue bande étroite verte au crochet avec fine ligne bordeaux au centre](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-11.jpg "Illustration. La bandoulière fait 6 mailles serrées de large. Mesurez la longueur terminée sur votre propre bande.")
+![Longue bande étroite verte au crochet avec fine ligne bordeaux au centre](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-11.jpg "Illustration. La bandoulière fait 6 mailles serrées de large. Mesurez la longueur terminée sur votre propre bande.")
 
 <div class="warning">
 
@@ -220,11 +220,11 @@ Une bandoulière coton de 6 mailles convient à une pochette téléphone. Ce n�
 
 Passez **3–4 cm (environ 3,8 cm)** de chaque extrémité de bandoulière autour de la barre d’un mousqueton pivotant. Repliez et cousez au moins deux rangs sur le chevauchement, plus les bords. Le mousqueton doit pivoter et le pli ne doit pas se défaire. Si vous préférez omettre les mousquetons, cousez les extrémités de la bandoulière dans les languettes avec le même chevauchement large.
 
-![Extrémité verte de bandoulière sur mousqueton uni, à côté de la pochette pendant que l’autre côté se coud](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-12.jpg "Illustration. Cousez l’extrémité de la bandoulière autour de la barre du mousqueton avant de l’accrocher à l’anneau.")
+![Extrémité verte de bandoulière sur mousqueton uni, à côté de la pochette pendant que l’autre côté se coud](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-12.jpg "Illustration. Cousez l’extrémité de la bandoulière autour de la barre du mousqueton avant de l’accrocher à l’anneau.")
 
 Accrochez les mousquetons aux anneaux en D. Mettez le téléphone, dans sa coque habituelle, à l’intérieur. Le bord doit dépasser le téléphone d’environ **1–2 cm**. Secouez doucement la pochette au-dessus d’un canapé, pas d’un sol dur. Portez-la, asseyez-vous, penchez-vous. Ajustez la longueur de la bandoulière si la pochette frappe la hanche.
 
-![Pochette verte terminée avec téléphone à l’ouverture et bandoulière sur quincaillerie dorée unie](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-13.jpg "Illustration. Haut ouvert, une bande bordeaux, bandoulière des deux côtés.")
+![Pochette verte terminée avec téléphone à l’ouverture et bandoulière sur quincaillerie dorée unie](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-13.jpg "Illustration. Haut ouvert, une bande bordeaux, bandoulière des deux côtés.")
 
 Nettoyage local à l’eau fraîche avec un peu de détergent doux. Séchez à plat et remettez en forme. Pas de sèche-linge, pas de repassage du métal. Si la finition métallique peut ternir, retirez anneaux et mousquetons avant de mouiller la pochette.
 

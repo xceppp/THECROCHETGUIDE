@@ -26,7 +26,7 @@ Se non hai mai cambiato colore in modo pulito, leggi prima [Come cambiare colore
 
 Termini americani in tutto il testo. I giri sono quelli del granny square standard. Le immagini illustrano il risultato finito; tratta i layout colore come un piano adattabile al tuo filo.
 
-![Un set di granny square di Halloween finiti in caramella, arancione e colori scuri stagionali](../../assets/articles/halloween-granny-square-variations-result.jpg "Illustrazione. L’aspetto verso cui tendono queste variazioni di colore.")
+![Un set di granny square di Halloween finiti in caramella, arancione e colori scuri stagionali](../../../assets/articles/halloween-granny-square-variations-result.jpg "Illustrazione. L’aspetto verso cui tendono queste variazioni di colore.")
 
 ## Iniziare ogni giro granny in modo coerente
 
@@ -42,7 +42,7 @@ Abbreviazioni: [tabella](/crochet-abbreviations-chart/). Il granny classico usa 
 
 ## Passo 1: movimento granny classico (un colore)
 
-![Un uncinetto che lavora un gruppo di tre maglie alte lunghe nello spazio a catenella di un granny square arancione](../../assets/articles/halloween-granny-square-variations-1.jpg "Illustrazione. Passo 1 — i gruppi vanno negli spazi, mai sulla cima delle maglie.")
+![Un uncinetto che lavora un gruppo di tre maglie alte lunghe nello spazio a catenella di un granny square arancione](../../../assets/articles/halloween-granny-square-variations-1.jpg "Illustrazione. Passo 1 — i gruppi vanno negli spazi, mai sulla cima delle maglie.")
 
 **Giro 1.** Cat 4, unire per formare un anello (o anello magico). Cat 3 (conta come m.a.l.), 2 m.a.l. nell’anello, cat 2, *3 m.a.l. nell’anello, cat 2; ripetere da * altre due volte, unire alla terza catenella iniziale. (4 gruppi, 4 spazi d’angolo)
 
@@ -64,7 +64,7 @@ Conta prima di cambiare colore. Un lato con troppo pochi gruppi è molto più fa
 
 ## Passo 2: anelli a caramella
 
-![Un granny square piatto in giri concentrici giallo, arancione e bianco](../../assets/articles/halloween-granny-square-variations-2.jpg "Illustrazione. Passo 2 — caramella dal centro verso l’esterno: giallo, poi arancione, poi bianco.")
+![Un granny square piatto in giri concentrici giallo, arancione e bianco](../../../assets/articles/halloween-granny-square-variations-2.jpg "Illustrazione. Passo 2 — caramella dal centro verso l’esterno: giallo, poi arancione, poi bianco.")
 
 Lavora ogni giro in un colore diverso: giallo dorato al centro, poi arancione zucca, poi bianco morbido (o crema) sui giri esterni.
 
@@ -90,7 +90,7 @@ Se le giunture formano una diagonale sul quadrato, inizia ogni nuovo colore in u
 
 ## Passo 3: centro inquietante, bordo quieto
 
-![Un granny square con centro nero scuro e giri esterni arancione zucca brillante](../../assets/articles/halloween-granny-square-variations-4.jpg "Illustrazione. Passo 3 — centro scuro, bordo chiaro. I giri esterni assorbono gli avanzi.")
+![Un granny square con centro nero scuro e giri esterni arancione zucca brillante](../../../assets/articles/halloween-granny-square-variations-4.jpg "Illustrazione. Passo 3 — centro scuro, bordo chiaro. I giri esterni assorbono gli avanzi.")
 
 Tieni i giri 1–2 in nero, poi passa ad arancione o viola sui giri esterni. Il centro scuro si legge come un vuoto; gli anelli chiari evitano che una coperta sembri un buco nel tessuto.
 
@@ -102,7 +102,7 @@ Questa variazione perdona gli avanzi perché i giri esterni usano più filato.
 
 ## Passo 4: unire i quadrati in un set
 
-![Due granny square tenuti bordo a bordo mentre un ago li unisce maglia per maglia](../../assets/articles/halloween-granny-square-variations-3.jpg "Illustrazione. Passo 4 — allinea i due bordi maglia per maglia o gli angoli deriveranno.")
+![Due granny square tenuti bordo a bordo mentre un ago li unisce maglia per maglia](../../../assets/articles/halloween-granny-square-variations-3.jpg "Illustrazione. Passo 4 — allinea i due bordi maglia per maglia o gli angoli deriveranno.")
 
 Blocca ogni quadrato alla stessa misura prima di unire — vedi [nascondere le estremità e bloccare](/weaving-in-ends-and-blocking/). Unisci con slip stitch o punto sopra in nero così le cuciture spariscono nel colore più scuro.
 

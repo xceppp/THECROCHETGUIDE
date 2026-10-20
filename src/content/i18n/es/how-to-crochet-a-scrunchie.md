@@ -32,7 +32,7 @@ Tejes una tira plana, la doblas alrededor de una goma forrada, la coses en tubo 
 
 Hay un segundo método: trabajar punto bajo directamente sobre la goma. A algunas les va más rápido. El método de la tira es más fácil de ajustar, más fácil de deshacer y da un scrunchie más voluminoso, así que es el que se explica aquí. El otro se describe al final.
 
-![Un scrunchie a crochet de hilo suave en terracota cálido sobre un tocador de madera junto a un cepillo](../../assets/articles/how-to-crochet-a-scrunchie-result.jpg "Ilustración. Un tubo de crochet fruncido sobre una goma elástica normal.")
+![Un scrunchie a crochet de hilo suave en terracota cálido sobre un tocador de madera junto a un cepillo](../../../assets/articles/how-to-crochet-a-scrunchie-result.jpg "Ilustración. Un tubo de crochet fruncido sobre una goma elástica normal.")
 
 ## Qué necesitas
 
@@ -70,7 +70,7 @@ Los números del ejemplo son típicos de punto bajo en worsted. No salen de una 
 
 ## Paso 1: cadeneta del largo
 
-![Manos cadeneteando una base larga para la tira de un scrunchie](../../assets/articles/how-to-crochet-a-scrunchie-1.jpg "Ilustración. La cadena es el largo de la tira.")
+![Manos cadeneteando una base larga para la tira de un scrunchie](../../../assets/articles/how-to-crochet-a-scrunchie-1.jpg "Ilustración. La cadena es el largo de la tira.")
 
 Cadeneta hasta que la cadena, suelta, mida unas dos veces la goma. No la estires para medir. Anota el conteo para que el siguiente coincida.
 
@@ -84,7 +84,7 @@ La cadena de base suele quedar más apretada que las filas de arriba y la tira s
 
 ## Paso 2: trabaja el rectángulo
 
-![Un rectángulo plano de crochet en curso para un scrunchie](../../assets/articles/how-to-crochet-a-scrunchie-2.jpg "Ilustración. Filas de punto bajo hasta que la tira tenga el ancho suficiente.")
+![Un rectángulo plano de crochet en curso para un scrunchie](../../../assets/articles/how-to-crochet-a-scrunchie-2.jpg "Ilustración. Filas de punto bajo hasta que la tira tenga el ancho suficiente.")
 
 Cad 1 y gira al final de cada fila. La cad 1 no cuenta como punto. Mantén el mismo conteo.
 
@@ -99,7 +99,7 @@ Para una raya, trabaja las dos últimas filas en un segundo color. [Cambiar de c
 
 ## Paso 3: cose alrededor de la goma
 
-![Una aguja tapiz cosiendo una tira de crochet en tubo alrededor de una goma elástica](../../assets/articles/how-to-crochet-a-scrunchie-3.jpg "Ilustración. Dobla los bordes largos sobre la goma y cierra con punto festón.")
+![Una aguja tapiz cosiendo una tira de crochet en tubo alrededor de una goma elástica](../../../assets/articles/how-to-crochet-a-scrunchie-3.jpg "Ilustración. Dobla los bordes largos sobre la goma y cierra con punto festón.")
 
 Coloca la goma a lo largo del centro del revés. Dobla los bordes largos uno sobre otro encima de ella. Cierra con punto festón a lo largo de todo el borde largo, cogiendo ambos bordes pero no la goma. Empuja la tela a lo largo de la goma mientras avanzas, porque la tira es el doble de larga.
 
@@ -114,7 +114,7 @@ Une los dos extremos cortos con unas puntadas firmes para cerrar el anillo. Esco
 
 ## Paso 4: reparte los fruncidos
 
-![Manos deslizando y repartiendo fruncidos en un scrunchie de crochet terminado](../../assets/articles/how-to-crochet-a-scrunchie-4.jpg "Illustración. Desliza la tela hasta que los fruncidos queden uniformes.")
+![Manos deslizando y repartiendo fruncidos en un scrunchie de crochet terminado](../../../assets/articles/how-to-crochet-a-scrunchie-4.jpg "Illustración. Desliza la tela hasta que los fruncidos queden uniformes.")
 
 Desliza la tela alrededor de la goma hasta que los fruncidos queden parejos. Gíralo dos veces, como un scrunchie de tienda. Si se resiste, la tira era demasiado corta o la costura demasiado apretada.
 

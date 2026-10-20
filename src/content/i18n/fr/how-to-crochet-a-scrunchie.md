@@ -33,7 +33,7 @@ Vous crochetez une bande plate, la pliez autour d’un élastique recouvert, la 
 
 Il existe une seconde méthode : travailler des ms directement sur l’élastique. C’est plus rapide pour certaines personnes. La méthode de la bande est plus simple à dimensionner, plus simple à défaire et donne un chouchou plus volumineux ; c’est celle qui est détaillée ici. L’autre est décrite à la fin.
 
-![Un chouchou au crochet en fil doux terracotta chaud sur une coiffeuse en bois à côté d’une brosse](../../assets/articles/how-to-crochet-a-scrunchie-result.jpg "Illustration. Un tube crocheté froncé sur un élastique ordinaire.")
+![Un chouchou au crochet en fil doux terracotta chaud sur une coiffeuse en bois à côté d’une brosse](../../../assets/articles/how-to-crochet-a-scrunchie-result.jpg "Illustration. Un tube crocheté froncé sur un élastique ordinaire.")
 
 ## Ce qu’il vous faut
 
@@ -71,7 +71,7 @@ Les chiffres de l’exemple sont typiques pour des ms en worsted. Ils ne viennen
 
 ## Étape 1 : chaîner la longueur
 
-![Mains en train de chaîner une longue fondation pour la bande d’un chouchou](../../assets/articles/how-to-crochet-a-scrunchie-1.jpg "Illustration. La chaîne est la longueur de la bande.")
+![Mains en train de chaîner une longue fondation pour la bande d’un chouchou](../../../assets/articles/how-to-crochet-a-scrunchie-1.jpg "Illustration. La chaîne est la longueur de la bande.")
 
 Chaînez jusqu’à ce que la chaîne, tenue relâchée, fasse environ deux fois l’élastique. Ne l’étirez pas pour mesurer. Notez le nombre pour que le suivant corresponde.
 
@@ -85,7 +85,7 @@ Une chaîne de fondation est en général plus serrée que les rangs au-dessus, 
 
 ## Étape 2 : travailler le rectangle
 
-![Un rectangle plat au crochet en cours pour un chouchou](../../assets/articles/how-to-crochet-a-scrunchie-2.jpg "Illustration. Des rangs de ms jusqu’à ce que la bande soit assez large.")
+![Un rectangle plat au crochet en cours pour un chouchou](../../../assets/articles/how-to-crochet-a-scrunchie-2.jpg "Illustration. Des rangs de ms jusqu’à ce que la bande soit assez large.")
 
 Ml 1 et tournez à la fin de chaque rang. Le ml 1 ne compte pas comme maille. Gardez le même nombre.
 
@@ -100,7 +100,7 @@ Pour une rayure, travaillez les deux derniers rangs dans une seconde couleur. [C
 
 ## Étape 3 : coudre autour de l’élastique
 
-![Une aiguille à tapisserie cousant une bande au crochet en tube autour d’un élastique](../../assets/articles/how-to-crochet-a-scrunchie-3.jpg "Illustration. Pliez les bords longs l’un sur l’autre autour de l’élastique et fermez au point de surjet.")
+![Une aiguille à tapisserie cousant une bande au crochet en tube autour d’un élastique](../../../assets/articles/how-to-crochet-a-scrunchie-3.jpg "Illustration. Pliez les bords longs l’un sur l’autre autour de l’élastique et fermez au point de surjet.")
 
 Posez l’élastique le long du milieu de l’envers. Pliez les bords longs l’un sur l’autre par-dessus. Fermez au point de surjet le long de tout le bord long, en prenant les deux bords mais pas l’élastique. Poussez le tissu le long de l’élastique au fur et à mesure, car la bande est deux fois plus longue.
 
@@ -115,7 +115,7 @@ Joignez les deux bouts courts avec quelques points fermes pour fermer l’anneau
 
 ## Étape 4 : répartir les fronces
 
-![Mains glissant et égalisant les fronces sur un chouchou au crochet terminé](../../assets/articles/how-to-crochet-a-scrunchie-4.jpg "Illustration. Faites glisser le tissu jusqu’à ce que les fronces soient régulières.")
+![Mains glissant et égalisant les fronces sur un chouchou au crochet terminé](../../../assets/articles/how-to-crochet-a-scrunchie-4.jpg "Illustration. Faites glisser le tissu jusqu’à ce que les fronces soient régulières.")
 
 Faites glisser le tissu autour de l’élastique jusqu’à ce que les fronces soient égales. Tournez-le deux fois, comme un chouchou du commerce. S’il résiste, la bande était trop courte ou la couture trop serrée.
 

@@ -31,7 +31,7 @@ Solo cotone. L’acrilico può fondere e bruciare. Non usare filo metallico, fil
 
 ## Passo 1: misura tre punti del bowl
 
-![Un nastro steso su un bowl liscio](../../assets/articles/how-to-crochet-a-bowl-cozy-2.jpg "Illustrazione. Misura il tuo bowl. I segni nel disegno non sono la misura dell’esempio.")
+![Un nastro steso su un bowl liscio](../../../assets/articles/how-to-crochet-a-bowl-cozy-2.jpg "Illustrazione. Misura il tuo bowl. I segni nel disegno non sono la misura dell’esempio.")
 
 Annota tre misure in pollici, non due:
 
@@ -70,7 +70,7 @@ Checkpoint prima del quadrato vero: puoi dire i tuoi punti al pollice e i tuoi g
 
 ## Materiali
 
-![Filato di cotone crema, uncinetto e bowl liscio](../../assets/articles/how-to-crochet-a-bowl-cozy-1.jpg "Illustrazione. Solo cotone. Il metraggio non è di un copribowl pesato.")
+![Filato di cotone crema, uncinetto e bowl liscio](../../../assets/articles/how-to-crochet-a-bowl-cozy-1.jpg "Illustrazione. Solo cotone. Il metraggio non è di un copribowl pesato.")
 
 - **Cotone** worsted. Leggi l’etichetta. Se dice acrilico, misto, metallico, o non dice cotone, usalo per un altro progetto. L’acrilico può fondere. Il filo metallico può scaldarsi. La lana può bruciare. [Spessore filati](/yarn-weight-chart/).
 - L’uncinetto che ha prodotto il tuo campione. L’uncinetto dell’esempio è G/6 USA (4,0 mm) solo se quell’uncinetto ti dà davvero 4 maglie basse al pollice.
@@ -108,7 +108,7 @@ Fai il secondo quadrato con lo stesso conteggio. Se esce più largo, la tensione
 
 ## Passo 4: unisci senza far ondulare i lati
 
-![Due quadrati crema impilati, bordi allineati](../../assets/articles/how-to-crochet-a-bowl-cozy-3.jpg "Illustrazione. Entrambi i quadrati devono avere lo stesso conteggio prima dell’unione.")
+![Due quadrati crema impilati, bordi allineati](../../../assets/articles/how-to-crochet-a-bowl-cozy-3.jpg "Illustrazione. Entrambi i quadrati devono avere lo stesso conteggio prima dell’unione.")
 
 Tieni i quadrati insieme, rovescio contro rovescio se distingui un rovescio. Unisci il cotone in un angolo. Maglia bassa attraverso entrambi gli strati.
 
@@ -144,11 +144,11 @@ Nell’esempio, una pinza da 2 pollici dà 12 − 2 − 2 = **8 pollici** di cen
 
 Cuci prima due angoli opposti, metti il bowl e regola gli ultimi due. Se il bowl non scende, le pinze sono troppo lunghe. Togline una. Se il bordo sporge dal tessuto, le pinze sono troppo corte, o il quadrato era piccolo prima di cucire. Accorciare una pinza restituisce centro. Non aggiunge filato a un quadrato che non è mai stato abbastanza alto. In quel caso, disfai le pinze e aggiungi giri.
 
-![Un angolo pinzato e cucito così che il lato si alza](../../assets/articles/how-to-crochet-a-bowl-cozy-4.jpg "Illustrazione. La lunghezza della pinza viene dal tuo bowl. Due pollici è l’esempio che fallisce la parete da 3 pollici.")
+![Un angolo pinzato e cucito così che il lato si alza](../../../assets/articles/how-to-crochet-a-bowl-cozy-4.jpg "Illustrazione. La lunghezza della pinza viene dal tuo bowl. Due pollici è l’esempio che fallisce la parete da 3 pollici.")
 
 Il fondo deve restare abbastanza largo per la base misurata al passo 1.
 
-![Il copribowl su un tavolo con un bowl liscio dentro](../../assets/articles/how-to-crochet-a-bowl-cozy-5.jpg "Illustrazione. Supporto da tavolo nel disegno. Comportamento al calore non testato.")
+![Il copribowl su un tavolo con un bowl liscio dentro](../../../assets/articles/how-to-crochet-a-bowl-cozy-5.jpg "Illustrazione. Supporto da tavolo nel disegno. Comportamento al calore non testato.")
 
 ## Calore
 

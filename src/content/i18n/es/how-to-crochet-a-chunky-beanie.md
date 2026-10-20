@@ -24,7 +24,7 @@ Ese abrirse es el error en torno al que gira esta página. El borde se trabaja d
 
 Términos estadounidenses. El punto bajo de EE. UU. es el punto alto del Reino Unido. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Ningún gorro de esta página fue tejido ni llevado. Las muestras del ejemplo son inventadas para mostrar la aritmética.
 
-![Un gorro grueso a ganchillo color avena con borde doblado](../../assets/articles/how-to-crochet-a-chunky-beanie-result.jpg "Ilustración. Gorro grueso con el borde doblado una vez.")
+![Un gorro grueso a ganchillo color avena con borde doblado](../../../assets/articles/how-to-crochet-a-chunky-beanie-result.jpg "Ilustración. Gorro grueso con el borde doblado una vez.")
 
 
 ## Medir la cabeza
@@ -39,7 +39,7 @@ El ejemplo: cabeza de **22 pulgadas**, gorro de **20 pulgadas**.
 
 ## Hilo y ganchillo
 
-![Un ovillo de lana gruesa color avena y un ganchillo grande](../../assets/articles/how-to-crochet-a-chunky-beanie-1.jpg "Ilustración. Empieza con el ganchillo de la etiqueta, luego haz muestra.")
+![Un ovillo de lana gruesa color avena y un ganchillo grande](../../../assets/articles/how-to-crochet-a-chunky-beanie-1.jpg "Ilustración. Empieza con el ganchillo de la etiqueta, luego haz muestra.")
 
 - **Lana gruesa**, grosor 5 en la [tabla de grosores](/yarn-weight-chart/).
 - **El ganchillo impreso en la etiqueta**, a menudo en el rango L a N de EE. UU. (8,0 a 10,0 mm). [Tabla de ganchillos](/crochet-hook-size-conversion-chart/).
@@ -75,7 +75,7 @@ La copa disminuye en grupos de cinco, así que un conteo de cuerpo divisible ent
 
 Cad 1 no cuenta como punto.
 
-![Una banda acanalada a ganchillo color avena](../../assets/articles/how-to-crochet-a-chunky-beanie-2.jpg "Ilustración. El punto bajo en lazada trasera hace el relieve. La banda es plana.")
+![Una banda acanalada a ganchillo color avena](../../../assets/articles/how-to-crochet-a-chunky-beanie-2.jpg "Ilustración. El punto bajo en lazada trasera hace el relieve. La banda es plana.")
 
 Cadena 9.
 
@@ -103,7 +103,7 @@ Junta la fila 1 con la última sin retorcer la banda. Cose los extremos cortos. 
 
 Une el hilo en la costura, en el borde de filas que quedará encima del borde. El borde de filas opuesto sigue siendo el borde inferior; si el borde se dobla, el pliegue va a mitad de sus ocho puntos de profundidad, no a lo largo del borde de recogida.
 
-![El cuerpo del gorro trabajado hacia arriba desde el borde](../../assets/articles/how-to-crochet-a-chunky-beanie-3.jpg "Ilustración. El cuerpo se trabaja en espiral o en vuelta cerrada desde la banda.")
+![El cuerpo del gorro trabajado hacia arriba desde el borde](../../../assets/articles/how-to-crochet-a-chunky-beanie-3.jpg "Ilustración. El cuerpo se trabaja en espiral o en vuelta cerrada desde la banda.")
 
 **Vuelta 1:** Reparte el conteo del cuerpo de forma uniforme en los bordes de fila. En el ejemplo: (pb en cada uno de los siguientes 5 bordes de fila, saltar 1 borde de fila) 10 veces. Cierra. (50)
 
@@ -117,7 +117,7 @@ Pruébatelo con el borde doblado. Mide también tu tensión en vueltas. Las nuev
 
 Cada vuelta quita 5 puntos, lo que mantiene la copa casi plana en punto bajo.
 
-![La copa del gorro disminuyendo hacia dentro](../../assets/articles/how-to-crochet-a-chunky-beanie-4.jpg "Ilustración. Las disminuciones cierran la parte superior.")
+![La copa del gorro disminuyendo hacia dentro](../../../assets/articles/how-to-crochet-a-chunky-beanie-4.jpg "Ilustración. Las disminuciones cierran la parte superior.")
 
 **Vuelta 1:** (Pb 8, pb2j) 5 veces. (45)
 

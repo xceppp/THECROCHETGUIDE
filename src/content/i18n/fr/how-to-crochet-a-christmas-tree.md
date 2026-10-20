@@ -25,7 +25,7 @@ Cône debout du sommet vers le bas ; base plate en fin. Partir de la base vers l
 
 Termes US. [Abréviations](/crochet-abbreviations-chart/). Illustrations.
 
-![Sapin vert au crochet debout sur table en bois](../../assets/articles/how-to-crochet-a-christmas-tree-result.jpg "Illustration. Aspect visé.")
+![Sapin vert au crochet debout sur table en bois](../../../assets/articles/how-to-crochet-a-christmas-tree-result.jpg "Illustration. Aspect visé.")
 
 ## Lequel choisir
 
@@ -50,7 +50,7 @@ Worsted vert. [Poids](/yarn-weight-chart/). Crochet serré. [Tableau](/crochet-h
 
 ## Méthode 1 : cône à étages
 
-![Mains crochetenant cône vert](../../assets/articles/how-to-crochet-a-christmas-tree-1.jpg "Illustration. Spirale.")
+![Mains crochetenant cône vert](../../../assets/articles/how-to-crochet-a-christmas-tree-1.jpg "Illustration. Spirale.")
 
 **Tour 1 :** 6 sc anneau. (6)
 
@@ -78,13 +78,13 @@ Trois cercles 30/24/18 comme [citrouille](/how-to-crochet-a-pumpkin-step-by-step
 
 ## Tenir debout
 
-![Rembourrage](../../assets/articles/how-to-crochet-a-christmas-tree-2.jpg "Illustration. Lestage.")
+![Rembourrage](../../../assets/articles/how-to-crochet-a-christmas-tree-2.jpg "Illustration. Lestage.")
 
 Poids centré, base BLO, bas ferme, augmentations décalées.
 
 ## Décorer
 
-![Tronc](../../assets/articles/how-to-crochet-a-christmas-tree-3.jpg "Illustration. Nœuds français, pas perles pour enfants.")
+![Tronc](../../../assets/articles/how-to-crochet-a-christmas-tree-3.jpg "Illustration. Nœuds français, pas perles pour enfants.")
 
 ## Dépannage & FAQ
 

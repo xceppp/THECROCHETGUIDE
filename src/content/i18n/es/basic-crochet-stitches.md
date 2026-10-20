@@ -18,7 +18,7 @@ Casi todo en crochet son cinco puntos. Conchas, bodoques, racimos y puff son eso
 
 Usa worsted medio en color sólido claro y un gancho de 5 mm (H/8). Hilo oscuro y multicolor ocultan la estructura que necesitas ver.
 
-![Una muestra de crochet crema con puntos básicos junto a un gancho](../../assets/articles/basic-crochet-stitches-result.jpg "Ilustración. Cinco puntos construyen casi todo — apréndelos por altura.")
+![Una muestra de crochet crema con puntos básicos junto a un gancho](../../../assets/articles/basic-crochet-stitches-result.jpg "Ilustración. Cinco puntos construyen casi todo — apréndelos por altura.")
 ## Los dos movimientos
 
 **Lazada (`yo`)** — enrolla el hilo de trabajo sobre el gancho de atrás hacia adelante.
@@ -34,7 +34,7 @@ Los cinco puntos solo difieren en cuántas veces lazas antes y cuántos lazos ci
 
 ## La cadena base
 
-![Manos haciendo una cadena base en hilo crema](../../assets/articles/basic-crochet-stitches-1.jpg "Ilustración. La cadena base es donde empieza toda pieza plana.")
+![Manos haciendo una cadena base en hilo crema](../../../assets/articles/basic-crochet-stitches-1.jpg "Ilustración. La cadena base es donde empieza toda pieza plana.")
 
 Toda pieza plana empieza con una cadena. La cadena empieza con un nudo corredizo, que no es un punto y no cuenta.
 
@@ -83,7 +83,7 @@ Queda un lazo.
 
 ## 2. Punto bajo (`sc` / pb)
 
-![Primer plano de puntos bajos formándose](../../assets/articles/basic-crochet-stitches-2.jpg "Ilustración. Punto bajo — bajo, denso, y el punto donde viven la mayoría de principiantes.")
+![Primer plano de puntos bajos formándose](../../../assets/articles/basic-crochet-stitches-2.jpg "Ilustración. Punto bajo — bajo, denso, y el punto donde viven la mayoría de principiantes.")
 
 Bajo, denso y resistente. Úsalo para amigurumi, bolsos y paños de cocina.
 
@@ -134,7 +134,7 @@ Lazas *antes* de entrar en el punto. Esa vuelta extra es la altura. En cadena, e
 
 ## 4. Punto alto (`dc` / pa)
 
-![Primer plano de un punto alto en progreso](../../assets/articles/basic-crochet-stitches-3.jpg "Ilustración. Punto alto — lazada primero, luego cierras los lazos de a pares.")
+![Primer plano de un punto alto en progreso](../../../assets/articles/basic-crochet-stitches-3.jpg "Ilustración. Punto alto — lazada primero, luego cierras los lazos de a pares.")
 
 El punto más usado: alto, rápido y algo abierto.
 

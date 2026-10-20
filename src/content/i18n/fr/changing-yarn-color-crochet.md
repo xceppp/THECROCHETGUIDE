@@ -16,10 +16,10 @@ Les rayures paraissent nettes ou brouillonnes pour une seule raison. **Changez d
 C’est la différence entre une ligne de couleur droite et une tache de l’ancienne couleur sur le bord de chaque rangée.
 
 
-![Échantillon au crochet avec un changement propre de crème à terracotta](../../assets/articles/changing-yarn-color-crochet-result.jpg "Illustration. Changez sur le dernier jeté pour que la nouvelle couleur parte proprement.")
+![Échantillon au crochet avec un changement propre de crème à terracotta](../../../assets/articles/changing-yarn-color-crochet-result.jpg "Illustration. Changez sur le dernier jeté pour que la nouvelle couleur parte proprement.")
 ## Le changement de couleur de base
 
-![Crochet joignant le fil terracotta sur le dernier jeté crème](../../assets/articles/changing-yarn-color-crochet-1.jpg "Illustration. Terminez l’ancien point avec la nouvelle couleur.")
+![Crochet joignant le fil terracotta sur le dernier jeté crème](../../../assets/articles/changing-yarn-color-crochet-1.jpg "Illustration. Terminez l’ancien point avec la nouvelle couleur.")
 
 En maille serrée ou brin double, travaillez la dernière maille de l’ancienne couleur jusqu’à ce qu’il reste deux boucles sur le crochet. En demi-bride (m.b.), trois boucles restent avant le jeté final ; tirez la nouvelle couleur à travers les trois.
 
@@ -50,7 +50,7 @@ Travaillez quatre rangées de mailles serrées. Changez une fois mal, au début 
 
 ## Au milieu d’un tour
 
-![Mains joignant le fil terracotta au milieu d’un tour sur un amigurumi crème](../../assets/articles/changing-yarn-color-crochet-2.jpg "Illustration. En milieu de tour, même règle du dernier jeté.")
+![Mains joignant le fil terracotta au milieu d’un tour sur un amigurumi crème](../../../assets/articles/changing-yarn-color-crochet-2.jpg "Illustration. En milieu de tour, même règle du dernier jeté.")
 
 Même jeté. Sur un tour fermé, faites le changement à la jointure et la couture le dissimule.
 

@@ -32,7 +32,7 @@ Il problema dello specchio ha una risposta semplice, ed è la lezione di questa 
 
 Serve familiarità con [lavoro a spirale](/crochet-in-the-round/) e cucitura con ago da lana. Terminologia US. [Abbreviazioni](/crochet-abbreviations-chart/). Immagini: pipistrello finito illustrato, non realizzato qui; dimensione da filato e uncinetto.
 
-![Pipistrello nero all'uncinetto finito con ali uguali e piccole orecchie triangolari](../../assets/articles/bat-amigurumi-wings-body-and-ears-result.jpg "Illustrazione. Aspetto previsto.")
+![Pipistrello nero all'uncinetto finito con ali uguali e piccole orecchie triangolari](../../../assets/articles/bat-amigurumi-wings-body-and-ears-result.jpg "Illustrazione. Aspetto previsto.")
 
 ## Cosa ti serve
 
@@ -44,7 +44,7 @@ Filato scuro: punti difficili da vedere. Buona luce; conta ogni giro e fila ad a
 
 ## Passo 1: il corpo
 
-![Mani che lavorano una piccola sfera nera a spirale con segnapunti](../../assets/articles/bat-amigurumi-wings-body-and-ears-1.jpg "Illustrazione. Corpo prima. Ali e orecchie a parte.")
+![Mani che lavorano una piccola sfera nera a spirale con segnapunti](../../../assets/articles/bat-amigurumi-wings-body-and-ears-1.jpg "Illustrazione. Corpo prima. Ali e orecchie a parte.")
 
 Ovale corto: stessa logica aumento, uniforme, diminuzione della [zucca](/how-to-crochet-a-pumpkin-step-by-step/), meno aumenti e più giri uniformi, più alto che largo.
 
@@ -76,7 +76,7 @@ Per pipistrello più lungo, aggiungi giri uniformi. Più tozzo: togli. Il resto 
 
 ## Passo 2: due orecchie
 
-![Due piccoli triangoli neri uguali piatti](../../assets/articles/bat-amigurumi-wings-body-and-ears-4.jpg "Illustrazione. Due triangoli uguali.")
+![Due piccoli triangoli neri uguali piatti](../../../assets/articles/bat-amigurumi-wings-body-and-ears-4.jpg "Illustrazione. Due triangoli uguali.")
 
 Piatto. Fanne due.
 
@@ -92,7 +92,7 @@ Ogni fila gira: l'aumento a fine fila alterna i lati. L'orecchio si allarga su e
 
 ## Passo 3: due ali
 
-![Due ali piatte nere e due orecchie](../../assets/articles/bat-amigurumi-wings-body-and-ears-2.jpg "Illustrazione. Stessa dimensione. Conta ogni fila.")
+![Due ali piatte nere e due orecchie](../../../assets/articles/bat-amigurumi-wings-body-and-ears-2.jpg "Illustrazione. Stessa dimensione. Conta ogni fila.")
 
 Piatto. Due identiche.
 
@@ -128,7 +128,7 @@ Prima di cucire, sovrapponi ali con bordi dritti insieme. Dimensione diversa: fi
 
 ## Passo 5: assemblare
 
-![Ago che cuce un'ala piatta sul corpo](../../assets/articles/bat-amigurumi-wings-body-and-ears-3.jpg "Illustrazione. Cuci tutto il bordo dritto.")
+![Ago che cuce un'ala piatta sul corpo](../../../assets/articles/bat-amigurumi-wings-body-and-ears-3.jpg "Illustrazione. Cuci tutto il bordo dritto.")
 
 1. **Orecchie.** Spilla in cima al corpo, un po' in avanti, distanziate. Pizzica la base cucendo per farle curvare. Spilla entrambe prima di cucire.
 2. **Ali.** Bordo dritto su un lato del corpo, ~2 giri sotto la cima, festoni verso il basso. Controlla l'altezza dal fronte.
@@ -136,7 +136,7 @@ Prima di cucire, sovrapponi ali con bordi dritti insieme. Dimensione diversa: fi
 
 ## Passo 6: il viso
 
-![Ricamo occhi e piccole zanne bianche a V](../../assets/articles/bat-amigurumi-wings-body-and-ears-5.jpg "Illustrazione. Due occhi e una V bianca bastano.")
+![Ricamo occhi e piccole zanne bianche a V](../../../assets/articles/bat-amigurumi-wings-body-and-ears-5.jpg "Illustrazione. Due occhi e una V bianca bastano.")
 
 Due nodi francesi per gli occhi, colore contrastante, e una piccola V bianca per le zanne. Meno è meglio su un viso piccolo.
 

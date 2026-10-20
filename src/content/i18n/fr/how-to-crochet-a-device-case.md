@@ -24,7 +24,7 @@ Deux constructions couvrent presque tout ce qui est assez petit pour se transpor
 
 Termes américains. La maille serrée US est la bride UK. Voir le [tableau d’abréviations](/crochet-abbreviations-chart/) si un terme est nouveau. Les tailles sont calculées à partir d’une jauge d’exemple plutôt que d’un échantillon fini, alors échantillonnez d’abord et glissez l’appareil dedans avant de fermer les coutures. Aucun de ces nombres ne promet quoi que ce soit pour votre fil.
 
-![Une pochette à rabat beige fermée par un bouton en bois](../../assets/articles/how-to-crochet-a-device-case-thumb.png)
+![Une pochette à rabat beige fermée par un bouton en bois](../../../assets/articles/how-to-crochet-a-device-case-thumb.png)
 
 ## Quelle construction votre appareil nécessite
 
@@ -149,7 +149,7 @@ Cinquante-trois mailles, c’est 13,1 pouces de large à 4 mailles au pouce. À 
 
 ## Méthode 1 : une pochette pliée pour appareils plats
 
-![Un appareil plat reçoit un rectangle plié et un rabat.](../../assets/articles/device-case-sleeve.jpg "Illustration. Un appareil plat reçoit un rectangle plié et un rabat.")
+![Un appareil plat reçoit un rectangle plié et un rabat.](../../../assets/articles/device-case-sleeve.jpg "Illustration. Un appareil plat reçoit un rectangle plié et un rabat.")
 
 Une pochette plate est un seul rectangle, plié en deux, fermé sur les deux côtés, ouvert en haut. Le nombre de mailles fixe la largeur de l’ouverture. Le nombre de rangs, plié en deux, fixe la profondeur de l’appareil. Le pli devient le fond.
 
@@ -424,7 +424,7 @@ Les coutures n’ajoutent pas de tissu. Une couture plus serrée enlève du jeu.
 
 Un petit objet volumineux veut un fond rond fermé et un tube droit, pas un pli. Six mailles dans un anneau magique grandissent en cercle plat. Quand le cercle est assez large pour entourer l’objet, vous arrêtez d’augmenter et les parois montent d’elles-mêmes.
 
-![Un petit sachet rond au crochet avec rabat à bouton à côté d’un boîtier d’écouteurs](../../assets/articles/how-to-crochet-an-earbud-pouch-result.jpg "Illustration. Sachet rond avec rabat à bouton, dimensionné sur un boîtier de charge.")
+![Un petit sachet rond au crochet avec rabat à bouton à côté d’un boîtier d’écouteurs](../../../assets/articles/how-to-crochet-an-earbud-pouch-result.jpg "Illustration. Sachet rond avec rabat à bouton, dimensionné sur un boîtier de charge.")
 
 ### Dimensionnez le tube au périmètre, pas à la largeur
 

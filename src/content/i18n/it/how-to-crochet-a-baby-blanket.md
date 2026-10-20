@@ -22,7 +22,7 @@ Una copertina per neonati in questa pagina è un rettangolo di [mezza maglia alt
 
 Termini USA. La catenella di svolta di 2 non conta. [Abbreviazioni](/crochet-abbreviations-chart/). Nessuna copertina di questa pagina è stata lavorata, lavata o misurata.
 
-![Una copertina all'uncinetto piegata in crema, rosa cipria e blu con bordo festonato](../../assets/articles/how-to-crochet-a-baby-blanket-thumb.png)
+![Una copertina all'uncinetto piegata in crema, rosa cipria e blu con bordo festonato](../../../assets/articles/how-to-crochet-a-baby-blanket-thumb.png)
 
 <div class="warning">
 
@@ -33,7 +33,7 @@ Nulla in questa pagina è stato testato per la sicurezza con un neonato. Non cuc
 
 ## Passo 1: scrivi la misura, poi lava un campione
 
-![Una copertina rettangolare all'uncinetto piegata](../../assets/articles/baby-blanket-illustration.jpg "Illustrazione. Un rettangolo con lo stesso numero di maglie in ogni fila.")
+![Una copertina rettangolare all'uncinetto piegata](../../../assets/articles/baby-blanket-illustration.jpg "Illustrazione. Un rettangolo con lo stesso numero di maglie in ogni fila.")
 
 Scrivi larghezza e lunghezza prima di fare la catenella. Trenta pollici di larghezza e 36 di lunghezza è l'esempio. Una copertina da grembo per bambino piccolo ha numeri diversi.
 

@@ -20,11 +20,11 @@ Une ligne comme `2 hdc in next st, sk 1, rep from *` est l'abréviation habituel
 
 </div>
 
-![Une fiche de référence d'abréviations crochet à côté de fil et d'un crochet](../../assets/articles/crochet-abbreviations-chart-result.jpg "Illustration. Gardez ce tableau ouvert jusqu'à ce que les abréviations courantes restent.")
+![Une fiche de référence d'abréviations crochet à côté de fil et d'un crochet](../../../assets/articles/crochet-abbreviations-chart-result.jpg "Illustration. Gardez ce tableau ouvert jusqu'à ce que les abréviations courantes restent.")
 
 ## Les mailles
 
-![Tissu crochet crème à côté d'une petite note de référence de mailles](../../assets/articles/crochet-abbreviations-chart-1.jpg "Illustration. Les mêmes abréviations reviennent dans presque tous les modèles US.")
+![Tissu crochet crème à côté d'une petite note de référence de mailles](../../../assets/articles/crochet-abbreviations-chart-1.jpg "Illustration. Les mêmes abréviations reviennent dans presque tous les modèles US.")
 
 | Abréviation | Maille | En clair |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ Les designers les définissent différemment. Une note « mailles spéciales » 
 
 ## Termes US vs UK : celui qui piège tout le monde
 
-![Échantillon dense en maille serrée à côté d'un tissu plus haut en bride](../../assets/articles/crochet-abbreviations-chart-2.jpg "Illustration. US et UK réutilisent les mêmes lettres pour des hauteurs différentes.")
+![Échantillon dense en maille serrée à côté d'un tissu plus haut en bride](../../../assets/articles/crochet-abbreviations-chart-2.jpg "Illustration. US et UK réutilisent les mêmes lettres pour des hauteurs différentes.")
 
 Les noms sont décalés d'un cran. Ce que les US appellent single crochet, le UK appelle double crochet. Un `dc` UK est la maille courte et dense. Un `dc` US est la maille haute.
 

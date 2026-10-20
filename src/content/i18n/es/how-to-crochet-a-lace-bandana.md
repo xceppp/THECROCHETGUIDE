@@ -22,7 +22,7 @@ Esta bandana es un triángulo granny: filas de abanicos de tres puntos altos sep
 
 Términos EE. UU. El punto alto EE. UU. es el punto alto UK. Nombres en la [tabla de abreviaturas](/crochet-abbreviations-chart/). Ilustraciones. El borde largo de 16 pulgadas abajo es parada habitual para la matemática, no talla ajustada; sigue hasta que el triángulo te quede.
 
-![Bandana calada crema atada en la nuca](../../assets/articles/how-to-crochet-a-lace-bandana-result.jpg "Ilustración. Bandana de algodón con lazos en la nuca. La malla dibujada no es mapa de puntos; no hay muestra hecha.")
+![Bandana calada crema atada en la nuca](../../../assets/articles/how-to-crochet-a-lace-bandana-result.jpg "Ilustración. Bandana de algodón con lazos en la nuca. La malla dibujada no es mapa de puntos; no hay muestra hecha.")
 
 
 ## Cómo se construye el triángulo
@@ -42,7 +42,7 @@ No puedes parar a 16 pulgadas de borde y esperar 5 pulgadas de profundidad. Con 
 
 ## Hilo, gancho y herramientas
 
-![Hilo crema y gancho](../../assets/articles/how-to-crochet-a-lace-bandana-1.jpg "Ilustración. Algodón DK y gancho.")
+![Hilo crema y gancho](../../../assets/articles/how-to-crochet-a-lace-bandana-1.jpg "Ilustración. Algodón DK y gancho.")
 
 - **Algodón peso DK.** Mantiene abanicos nítidos y no se emborrona en los huecos. No recupera tras estirarse; bloquea a medida en lugar de tirar. Worsted queda rígido como servilleta. Hilo fino exige gancho mucho más pequeño y muchas más filas. [Grosores](/yarn-weight-chart/).
 - **Gancho G/6 (4,0 mm) EE. UU.** para DK, o el que deje abanicos abiertos sin red. [Tabla de ganchos](/crochet-hook-size-conversion-chart/).
@@ -65,7 +65,7 @@ Unos 16 pulgadas con lazos de 12 pulgadas es parada habitual. Volumen de pelo y 
 
 En el interior, cada abanico va en espacio de cadena, nunca en la cima de un pa. Solo los dos abanicos de borde van en puntadas.
 
-![Textura de grupos crema](../../assets/articles/how-to-crochet-a-lace-bandana-2.jpg "Ilustración de textura. No mapa de puntos. Aquí cada abanico interior va en espacio de cadena.")
+![Textura de grupos crema](../../../assets/articles/how-to-crochet-a-lace-bandana-2.jpg "Ilustración de textura. No mapa de puntos. Aquí cada abanico interior va en espacio de cadena.")
 
 ## El triángulo, fila a fila
 

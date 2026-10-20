@@ -34,7 +34,7 @@ L’astuccio è una cupola calibrata sul case. Il metodo della borsa tonda nella
 
 Termini americani. La maglia bassa USA è la maglia bassa UK. [Abbreviazioni](/crochet-abbreviations-chart/). Le immagini sono illustrazioni. Nessun astuccio di questa pagina è stato lavorato. Le misure in pollici sono stime dal campione di esempio.
 
-![Un piccolo astuccio pipistrello nero all’uncinetto con ali viola, orecchie, bottone in legno e asola di filo](../../assets/articles/gothic-bat-earbuds-pouch-result.jpg "Illustrazione. Corpo nero, ali viola, orecchie, patta a bottone, asola.")
+![Un piccolo astuccio pipistrello nero all’uncinetto con ali viola, orecchie, bottone in legno e asola di filo](../../../assets/articles/gothic-bat-earbuds-pouch-result.jpg "Illustrazione. Corpo nero, ali viola, orecchie, patta a bottone, asola.")
 
 
 ## Come è costruito
@@ -86,7 +86,7 @@ Per un corpo a 36 maglie: **Giro 6:** (Mb 4, 2 mb nella successiva) 6 volte. (36
 
 **Giri pari:** Mb in ogni maglia finché il case sta appena dentro al bordo. A 5 giri per pollice, circa 10 giri per un case da 2 pollici.
 
-![Un cilindro nero corto all’uncinetto ancora sull’uncinetto](../../assets/articles/gothic-bat-earbuds-pouch-3.jpg "Illustrazione. Giri pari, senza aumenti.")
+![Un cilindro nero corto all’uncinetto ancora sull’uncinetto](../../../assets/articles/gothic-bat-earbuds-pouch-3.jpg "Illustrazione. Giri pari, senza aumenti.")
 
 ## Fase 2: la patta
 
@@ -149,7 +149,7 @@ Un picot è un piccolo anello a catenelle che sporge dal bordo. Tre per lato leg
 
 ## Fase 5: posizionare e cucire
 
-![Un’ala viola cucita sul lato dell’astuccio nero](../../assets/articles/gothic-bat-earbuds-pouch-5.jpg "Illustrazione. Ali ai lati, orecchie in alto.")
+![Un’ala viola cucita sul lato dell’astuccio nero](../../../assets/articles/gothic-bat-earbuds-pouch-5.jpg "Illustrazione. Ali ai lati, orecchie in alto.")
 
 1. **Prima il case.** Metti il case nell’astuccio e chiudi la patta. Tutto si posiziona con l’astuccio pieno, perché vuoto è più stretto.
 2. **Orecchie.** Cuci il bordo a catenella di ogni orecchio al bordo accanto alla patta, una per lato dove inizia la patta. Non devono stare sulla patta, o impediscono di piegarla.
@@ -160,7 +160,7 @@ Un picot è un piccolo anello a catenelle che sporge dal bordo. Tre per lato leg
 
 Controlla il case un’ultima volta. Deve entrare e la patta chiudersi senza tirare.
 
-![Un case orecchini bianco nell’astuccio pipistrello aperto](../../assets/articles/gothic-bat-earbuds-pouch-6.jpg "Illustrazione. Il case entra. La patta si chiude sopra.")
+![Un case orecchini bianco nell’astuccio pipistrello aperto](../../../assets/articles/gothic-bat-earbuds-pouch-6.jpg "Illustrazione. Il case entra. La patta si chiude sopra.")
 
 ## Usa i segnapunti per tenere la decorazione fuori dall’apertura
 

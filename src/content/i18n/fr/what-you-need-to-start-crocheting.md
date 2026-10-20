@@ -13,7 +13,7 @@ draft: false
 
 Commencez avec un **crochet en aluminium de 5 mm, taille US H/8**, et un **acrylique medium worsted en couleur unie claire**. Ce sont parmi les articles les moins chers en magasin de loisirs créatifs, et la couleur claire permet de voir vos mailles.
 
-![Un seul crochet en aluminium à côté d'une pelote de fil worsted ivoire](../../assets/articles/what-you-need-to-start-crocheting-1.jpg "Illustration. C'est vraiment toute la liste d'achats.")
+![Un seul crochet en aluminium à côté d'une pelote de fil worsted ivoire](../../../assets/articles/what-you-need-to-start-crocheting-1.jpg "Illustration. C'est vraiment toute la liste d'achats.")
 
 <div class="tip">
 
@@ -21,7 +21,7 @@ Commencez avec un **crochet en aluminium de 5 mm, taille US H/8**, et un **acryl
 
 </div>
 
-![Kit débutant crochet en flat lay avec crochet, fil, aiguille et marqueurs](../../assets/articles/what-you-need-to-start-crocheting-result.jpg "Illustration. C'est vraiment la courte liste d'achats.")
+![Kit débutant crochet en flat lay avec crochet, fil, aiguille et marqueurs](../../../assets/articles/what-you-need-to-start-crocheting-result.jpg "Illustration. C'est vraiment la courte liste d'achats.")
 
 ## Le crochet
 
@@ -29,7 +29,7 @@ Un crochet de 5 mm est assez grand pour voir les mailles et correspond au fil wo
 
 ### Forme de la tête
 
-![Deux têtes de crochet côte à côte, l'une à pointe effilée conique et l'autre à tête plate inline](../../assets/articles/what-you-need-to-start-crocheting-2.jpg "Illustration. Effilée à gauche, inline à droite. La plupart des crocheteurs fixent une préférence en une semaine.")
+![Deux têtes de crochet côte à côte, l'une à pointe effilée conique et l'autre à tête plate inline](../../../assets/articles/what-you-need-to-start-crocheting-2.jpg "Illustration. Effilée à gauche, inline à droite. La plupart des crocheteurs fixent une préférence en une semaine.")
 
 Les têtes **effilées** (Boye) ont une pointe fine et un col qui se rétrécit progressivement. Elles entrent facilement dans les mailles serrées, et la boucle peut glisser, donc la taille varie un peu. Les têtes **inline** (Susan Bates) sont au niveau du manche, les mailles restent plus régulières. La pointe plus émoussée est plus difficile à insérer. Achetez un de chaque en 5 mm et gardez la forme que vous préférez.
 
@@ -58,7 +58,7 @@ Acryliques worsted US courants : **Red Heart Super Saver** (rigide jusqu'au lava
 
 ### Fils qui compliquent l'apprentissage
 
-![Quatre pelotes en rangée : uni clair lisse, très foncé, multicolore et duveteux](../../assets/articles/what-you-need-to-start-crocheting-3.jpg "Illustration. Seule la première montre où mettre le crochet.")
+![Quatre pelotes en rangée : uni clair lisse, très foncé, multicolore et duveteux](../../../assets/articles/what-you-need-to-start-crocheting-3.jpg "Illustration. Seule la première montre où mettre le crochet.")
 
 Aucun de ces fils n'est mauvais. Ce sont de mauvais professeurs. **Noir et couleurs très foncées** cachent les boucles. Gardez-les pour votre cinquième projet. **Multicolore et autodégradé** font qu'un changement de couleur ressemble à une erreur. **Chenille et velours** se fendent, cachent les mailles et peuvent s'enrouler en boucles qui ne restent pas plates. Attendez que votre tension soit stable. **Fil duveteux** (mohair, bouclé, eyelash, gros fil type couverture) couvre les boucles, et les fibres accrochent quand vous défaites. **Chaussette ou fingering** est minuscule et lent. Une écharpe peut devenir un projet de trois mois.
 
@@ -93,7 +93,7 @@ Détendez la main qui tensionne le fil. Une tension serrée vous fait serrer la 
 
 Achetez tôt un **jauge de crochets**, une plaque métallique avec des trous. Elle donne la taille en millimètres quand un crochet n'est pas étiqueté ou que l'impression s'est effacée. Les modèles parlent en millimètres. Les lettres ne sont pas standard entre fabricants.
 
-![Une plaque jauge, une aiguille à tapisserie émoussée, des marqueurs anneau brisé et un mètre ruban](../../assets/articles/what-you-need-to-start-crocheting-4.jpg "Illustration. Le jauge de crochets est l'accessoire qui vaut le coup tôt.")
+![Une plaque jauge, une aiguille à tapisserie émoussée, des marqueurs anneau brisé et un mètre ruban](../../../assets/articles/what-you-need-to-start-crocheting-4.jpg "Illustration. Le jauge de crochets est l'accessoire qui vaut le coup tôt.")
 
 Ajoutez une aiguille à tapisserie émoussée, des marqueurs anneau brisé et un mètre ruban. Gardez la bande de la pelote épinglée à un échantillon, dans un sac étiqueté avec les restes, pour qu'une réparation ait encore la même fibre et le même lavage.
 

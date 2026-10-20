@@ -18,10 +18,10 @@ Si votre rectangle devient un trapèze, ou si vous avez commencé avec 20 maille
 C'est un détail que les modèles expliquent mal, et il explique plus de rangs défaites que toute autre erreur.
 
 
-![Gros plan d'une maille de montée au début d'un rang crochet](../../assets/articles/crochet-turning-chain-result.jpg "Illustration. La montée soulève le rang à la bonne hauteur — et peut compter ou non comme maille.")
+![Gros plan d'une maille de montée au début d'un rang crochet](../../../assets/articles/crochet-turning-chain-result.jpg "Illustration. La montée soulève le rang à la bonne hauteur — et peut compter ou non comme maille.")
 ## Ce que c'est
 
-![Mains faisant une montée en fin de rang](../../assets/articles/crochet-turning-chain-1.jpg "Illustration. Mailles en l'air, tourner, puis travailler le rang suivant.")
+![Mains faisant une montée en fin de rang](../../../assets/articles/crochet-turning-chain-1.jpg "Illustration. Mailles en l'air, tourner, puis travailler le rang suivant.")
 
 Quand vous finissez un rang et tournez, le crochet est en bas du nouveau rang, et les mailles suivantes sont plus hautes. Une chaîne soulève le crochet à la hauteur de la maille que vous allez faire. Cette chaîne est la maille de montée. Sans elle, la première maille de chaque rang s'écrase et le bord se resserre.
 
@@ -105,7 +105,7 @@ Retournez l'ouvrage de la même façon à chaque rang, vers vous ou loin de vous
 
 ### Un trou au début des rangs de bride
 
-![Tissu bride crème montrant un trou à côté de la montée](../../assets/articles/crochet-turning-chain-2.jpg "Illustration. Une montée lâche laisse un trou au début des rangs br.")
+![Tissu bride crème montrant un trou à côté de la montée](../../../assets/articles/crochet-turning-chain-2.jpg "Illustration. Une montée lâche laisse un trou au début des rangs br.")
 
 Un `ch 3` qui remplace une bride laisse un petit trou, car une chaîne est plus fine qu'une vraie bride. C'est normal.
 

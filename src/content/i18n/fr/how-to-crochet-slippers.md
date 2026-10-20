@@ -24,7 +24,7 @@ La forme est type sabot : semelle plate, capuchon sur les orteils, paroi basse a
 
 Termes US. La ms US est la ms UK. [Abréviations](/crochet-abbreviations-chart/). Les images sont des illustrations. Aucune paire de cette page n’a été crochetée ni portée. Les mesures d’exemple sont inventées pour l’arithmétique.
 
-![Une paire de chaussons simples avec capuchon de orteils et languette de talon](../../assets/articles/how-to-crochet-slippers-result.jpg "Illustration. Semelle plate, capuchon et talon.")
+![Une paire de chaussons simples avec capuchon de orteils et languette de talon](../../../assets/articles/how-to-crochet-slippers-result.jpg "Illustration. Semelle plate, capuchon et talon.")
 
 <div class="warning">
 
@@ -52,7 +52,7 @@ Le pied d’exemple : 9 pouces de long, 3,5 de large, 6 par-dessus.
 
 ## Fil et crochet
 
-![Fil worsted, crochet et mètre](../../assets/articles/how-to-crochet-slippers-1.jpg "Illustration. Fil et outils. La semelle glisse toujours.")
+![Fil worsted, crochet et mètre](../../../assets/articles/how-to-crochet-slippers-1.jpg "Illustration. Fil et outils. La semelle glisse toujours.")
 
 - **Fil worsted.** Laine ou mélange laine : plus chaud. Coton : lavage plus facile, plus frais. Les deux glissent sur sol dur. [Grosseurs de fil](/yarn-weight-chart/).
 - **Crochet US G/6 (4,0 mm)**, ou la taille qui donne un tissu dense. Un crochet plus grand fait une semelle molle. [Tableau de crochets](/crochet-hook-size-conversion-chart/).
@@ -112,7 +112,7 @@ Chaîne 25.
 2. Passez un fil le long du bord de chaîne du capuchon. Froncez jusqu’à ce que ça tienne sur les 14 mailles du bout du pied, puis cousez. Les fronces laissent de la place aux orteils.
 3. La dernière rangée du capuchon reste ouverte. C’est le bord du cou-de-pied.
 
-![Capuchon cousu à une extrémité de semelle rectangulaire](../../assets/articles/how-to-crochet-slippers-3.jpg "Illustration. Le bout marqué est les orteils. La dernière rangée du capuchon reste ouverte.")
+![Capuchon cousu à une extrémité de semelle rectangulaire](../../../assets/articles/how-to-crochet-slippers-3.jpg "Illustration. Le bout marqué est les orteils. La dernière rangée du capuchon reste ouverte.")
 
 **Contrôle :** Mettez le pied. Les orteils doivent tenir sous le capuchon sans le serrer. Sinon, plus de mailles. S’il baille, il y en a trop.
 
@@ -126,7 +126,7 @@ Chaîne 27.
 
 **Couture :** Trouvez le milieu du bord de chaîne. Épinglez-le au milieu du bout talon. Cousez 14 mailles sur le bout talon, puis 6 mailles sur chaque côté le long des 8 dernières rangées de la semelle. La paroi se dresse autour du talon. Le bord supérieur reste ouvert.
 
-![Courte languette de talon à l’extrémité non marquée de la semelle](../../assets/articles/how-to-crochet-slippers-4.jpg "Illustration. Le talon est l’extrémité non marquée.")
+![Courte languette de talon à l’extrémité non marquée de la semelle](../../../assets/articles/how-to-crochet-slippers-4.jpg "Illustration. Le talon est l’extrémité non marquée.")
 
 ## Étape 4 : finition
 

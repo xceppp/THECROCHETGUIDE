@@ -34,7 +34,7 @@ La telaraña tiene su propia regla: es una malla plana en vueltas, y los arcos d
 
 Deberías sentirte cómodo con [anillos mágicos y espirales](/crochet-in-the-round/). Términos estadounidenses. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones de la araña y la telaraña terminadas, que no se han tejido aquí en hilo; el tamaño depende de tu hilo y ganchillo.
 
-![Una araña negra de ganchillo terminada junto a una telaraña plana gris pálido](../../assets/articles/how-to-crochet-a-spider-and-web-result.jpg "Ilustración. El aspecto previsto.")
+![Una araña negra de ganchillo terminada junto a una telaraña plana gris pálido](../../../assets/articles/how-to-crochet-a-spider-and-web-result.jpg "Ilustración. El aspecto previsto.")
 
 ## El plan
 
@@ -51,7 +51,7 @@ Deberías sentirte cómodo con [anillos mágicos y espirales](/crochet-in-the-ro
 
 ## Paso 1: cuerpo trasero (abdomen)
 
-![Manos tejiendo una esfera negra pequeña en espiral](../../assets/articles/how-to-crochet-a-spider-and-web-1.jpg "Ilustración. Cada parte del cuerpo es una bolita pequeña.")
+![Manos tejiendo una esfera negra pequeña en espiral](../../../assets/articles/how-to-crochet-a-spider-and-web-1.jpg "Ilustración. Cada parte del cuerpo es una bolita pequeña.")
 
 Negro. Trabaja en espiral y marca el primer punto de cada vuelta.
 
@@ -100,7 +100,7 @@ Cose el cuerpo delantero a un extremo del trasero, con la costura escondida abaj
 
 ## Paso 3: ocho patas iguales
 
-![Ocho cordones negros delgados de ganchillo dispuestos en cuatro pares iguales](../../assets/articles/how-to-crochet-a-spider-and-web-2.jpg "Ilustración. Ocho patas, todas del mismo largo.")
+![Ocho cordones negros delgados de ganchillo dispuestos en cuatro pares iguales](../../../assets/articles/how-to-crochet-a-spider-and-web-2.jpg "Ilustración. Ocho patas, todas del mismo largo.")
 
 Elige un largo de pata y úsalo en las ocho. Anota el número.
 
@@ -120,13 +120,13 @@ Fija las patas antes de bordar la cara. Ocho patas implican mucho paso de aguja 
 
 ## Paso 4: ojos
 
-![Aguja tapiz bordando dos ojos negros pequeños en el cuerpo de la araña](../../assets/articles/how-to-crochet-a-spider-and-web-4.jpg "Ilustración. Dos ojos cerca del frente de la cabeza.")
+![Aguja tapiz bordando dos ojos negros pequeños en el cuerpo de la araña](../../../assets/articles/how-to-crochet-a-spider-and-web-4.jpg "Ilustración. Dos ojos cerca del frente de la cabeza.")
 
 La mayoría de arañas tienen ocho ojos, pero a este tamaño dos nudos franceses en blanco o rojo, juntos al frente del cuerpo delantero, se leen mejor. Bordar los ocho en una araña pequeña parece textura, no cara.
 
 ## Paso 5: la telaraña
 
-![Telaraña gris pálido de ganchillo trabajada plana, con el ganchillo aún en la labor](../../assets/articles/how-to-crochet-a-spider-and-web-3.jpg "Ilustración. La telaraña se trabaja plana en vueltas de arcos de cadenas.")
+![Telaraña gris pálido de ganchillo trabajada plana, con el ganchillo aún en la labor](../../../assets/articles/how-to-crochet-a-spider-and-web-3.jpg "Ilustración. La telaraña se trabaja plana en vueltas de arcos de cadenas.")
 
 Blanco o gris, ganchillo de tamaño de etiqueta.
 
@@ -150,7 +150,7 @@ Para cada vuelta posterior, etiqueta los ocho arcos A–H en sentido horario o a
 
 ## Paso 6: unir las piezas
 
-![Araña negra de ganchillo cosida ligeramente descentrada en telaraña gris pálido](../../assets/articles/how-to-crochet-a-spider-and-web-5.jpg "Ilustración. Descentrada parece colocada. En el centro parece estampada.")
+![Araña negra de ganchillo cosida ligeramente descentrada en telaraña gris pálido](../../../assets/articles/how-to-crochet-a-spider-and-web-5.jpg "Ilustración. Descentrada parece colocada. En el centro parece estampada.")
 
 Cose la araña descentrada en la telaraña por el underside del abdomen. Añade un lazo colgante en el borde superior de la telaraña. No cuelgues de una pata.
 

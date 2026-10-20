@@ -20,11 +20,11 @@ Una riga come `2 hdc in next st, sk 1, rep from *` è l'abbreviazione usuale deg
 
 </div>
 
-![Una scheda di riferimento abbreviazioni uncinetto accanto a filo e uncinetto](../../assets/articles/crochet-abbreviations-chart-result.jpg "Illustrazione. Tieni aperta questa tabella finché le abbreviazioni comuni non restano.")
+![Una scheda di riferimento abbreviazioni uncinetto accanto a filo e uncinetto](../../../assets/articles/crochet-abbreviations-chart-result.jpg "Illustrazione. Tieni aperta questa tabella finché le abbreviazioni comuni non restano.")
 
 ## Le maglie
 
-![Tessuto uncinetto crema accanto a una piccola nota di riferimento maglie](../../assets/articles/crochet-abbreviations-chart-1.jpg "Illustrazione. Le stesse abbreviazioni compaiono in quasi ogni schema US.")
+![Tessuto uncinetto crema accanto a una piccola nota di riferimento maglie](../../../assets/articles/crochet-abbreviations-chart-1.jpg "Illustrazione. Le stesse abbreviazioni compaiono in quasi ogni schema US.")
 
 | Abbreviazione | Maglia | In parole semplici |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ I designer le definiscono diversamente. Una nota maglie speciali nello schema vi
 
 ## Termini US vs UK: quello che prende tutti
 
-![Campione denso in maglia bassa accanto a tessuto più alto in maglia alta](../../assets/articles/crochet-abbreviations-chart-2.jpg "Illustrazione. US e UK riusano le stesse lettere per altezze diverse.")
+![Campione denso in maglia bassa accanto a tessuto più alto in maglia alta](../../../assets/articles/crochet-abbreviations-chart-2.jpg "Illustrazione. US e UK riusano le stesse lettere per altezze diverse.")
 
 I nomi sono spostati di uno. Ciò che gli US chiamano single crochet, il UK chiama double crochet. Un `dc` UK è la maglia bassa e compatta. Un `dc` US è la maglia alta.
 

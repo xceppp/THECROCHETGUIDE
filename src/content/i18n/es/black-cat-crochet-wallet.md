@@ -1,20 +1,21 @@
 ---
-title: "Black Cat Crochet Wallet: Free Pattern With Ears and Gold Eyes"
-description: "A black cat card wallet worked as a seamless tube, with a snap flap, standing ears, and embroidered gold eyes. Full rounds and counts, US terms."
+title: "Monedero gato negro en crochet: patrón gratis con orejas y ojos dorados"
+description: "Monedero de tarjetas gato negro en tubo sin costuras, con solapa a presión, orejas erguidas y ojos dorados bordados. Vueltas y conteos completos, términos estadounidenses."
 pubDate: 2026-10-02
 updatedDate: 2026-10-14
 category: patterns
 level: beginner
 howTo: true
 printable: true
-tags: ["halloween", "wallet", "black cat", "card holder", "beginner", "free pattern"]
-quickAnswer: "Chain 17 and work 16 single crochet along each side of the chain for a 32-stitch round. Twelve joined rounds make a seamless pocket about 4 inches wide. Work a 9-row flap over the back half, sew two 3-row ear triangles on the fold, embroider the face, and close with a snap."
+tags: ["halloween", "monedero", "gato negro", "tarjetero", "principiante", "patrón gratis"]
+quickAnswer: "Cadena 17 y 16 puntos bajos a cada lado de la cadena para una vuelta de 32 puntos. Doce vueltas unidas forman un bolsillo sin costuras de unos 4 pulgadas de ancho. Trabaja una solapa de 9 filas sobre la mitad trasera, cose dos triángulos de oreja de 3 filas en el pliegue, borda la cara y cierra con un broche a presión."
 glance:
-  time: "12 rounds, a 9-row flap, two small ears, embroidery"
-  size: "About 4.0 x 2.4 in, ears extra. Inside about 3.8 x 2.3 in on paper."
-  yarn: "Worsted (CYC 4) in black, scraps of gold, pink, white"
-  hook: "US G/6 (4.0 mm), or the size that gives the gauge"
-  yardage: "About 27 sq in of fabric, 1.7 times a 4 in swatch. Weigh to estimate."
+  time: "12 vueltas, solapa de 9 filas, dos orejas pequeñas, bordado"
+  size: "Unos 4,0 × 2,4 in; las orejas suman altura. Por dentro unos 3,8 × 2,3 in en papel."
+  yarn: "Worsted (CYC 4) negro, retazos dorado, rosa y blanco"
+  hook: "G/6 (4,0 mm) de EE. UU., o el gancho que dé la tensión"
+  yardage: "Unos 27 in² de tela, 1,7 veces una muestra de 4 in. Pesa la muestra para estimar."
+translationOf: "black-cat-crochet-wallet"
 ---
 
 A black cat is the Halloween wallet people recognize from across the room, and this one is built so the pocket has no side seams at all. You work around both sides of a starting chain, which turns the chain into the bottom fold. Then a flap grows from the back half, two small triangles become ears on the fold, and a snap keeps it shut.
@@ -246,7 +247,7 @@ The pattern says that at the example gauge the finished flap covers about 1.6 in
 <figcaption>Diagram. Both sides of the chain make round 1. The chain becomes the bottom fold.</figcaption>
 </figure>
 
-![The black pocket with a card started inside, before the ears and face](../../assets/articles/black-cat-crochet-wallet-pocket.jpg "Illustration.")
+![The black pocket with a card started inside, before the ears and face](../../../assets/articles/black-cat-crochet-wallet-pocket.jpg "Illustration.")
 
 Use black.
 
@@ -295,7 +296,7 @@ A hole at the slip-knot end means the underside started one chain too late. A bu
 
 ### Step 2: twelve rounds, counted every time
 
-![A black pocket of 32 single crochet each round, before the ears or the face.](../../assets/articles/black-cat-step-2.jpg "Illustration. A black pocket of 32 single crochet each round, before the ears or the face.")
+![A black pocket of 32 single crochet each round, before the ears or the face.](../../../assets/articles/black-cat-step-2.jpg "Illustration. A black pocket of 32 single crochet each round, before the ears or the face.")
 
 <figure class="diagram">
 <img src="/diagrams/cat-step-rounds.svg" alt="Each round is chain 1, 32 single crochet, slip stitch to the first stitch. Do not turn. Test a card at round 10." width="480" height="322" loading="lazy" decoding="async" />
@@ -356,7 +357,7 @@ Crocheting with the card inside bends the side folds. The next stitches go tight
 
 ### Step 3: mark 16 stitches for the flap
 
-![The flap rises from the back. It is not closed yet.](../../assets/articles/black-cat-step-3.jpg "Illustration. The flap rises from the back. It is not closed yet.")
+![The flap rises from the back. It is not closed yet.](../../../assets/articles/black-cat-step-3.jpg "Illustration. The flap rises from the back. It is not closed yet.")
 
 <figure class="diagram">
 <img src="/diagrams/cat-wallet-flap.svg" alt="Diagram. Side view of the pocket with the flap rising from the back and folding over the front, and a snap on the front. Flap rows as worked: rows 1 to 7 are 16 stitches, row 8 is 14 and row 9 is 12, each with a decrease at both ends." width="480" height="556" loading="lazy" decoding="async" />
@@ -445,7 +446,7 @@ If you number rows while the flap is still standing up, row 9 is at the top and 
 <figcaption>Diagram. 1 + 5 + 4 + 5 + 1 = 16, so the ears sit symmetrically.</figcaption>
 </figure>
 
-![Two small black ears on the top fold of the wallet](../../assets/articles/black-cat-crochet-wallet-ears.jpg "Illustration.")
+![Two small black ears on the top fold of the wallet](../../../assets/articles/black-cat-crochet-wallet-ears.jpg "Illustration.")
 
 Make 2 in black. Leave a tail about 10 inches long at the start of each, for sewing.
 
@@ -513,7 +514,7 @@ The height at the example gauge is about 0.6 inch, which is 3 rows at 5 rows to 
 <figcaption>Diagram. Count stitches and rows on the flap before the first stitch of embroidery.</figcaption>
 </figure>
 
-![Close view of the gold eyes, pink nose, and three whiskers on each side](../../assets/articles/black-cat-crochet-wallet-face.jpg "Illustration.")
+![Close view of the gold eyes, pink nose, and three whiskers on each side](../../../assets/articles/black-cat-crochet-wallet-face.jpg "Illustration.")
 
 1. Close the flap before the first embroidery stitch. Row 1 is now at the top fold. Rows 8 and 9, the narrower ones, are at the bottom of the flap.
 2. Count across the closed flap from the same edge every time. Rows 1 through 7 have 16 stitches. Row 8 has 14, so its middle is not the same stitch number as row 1.
@@ -578,7 +579,7 @@ A dense satin nose covers the place the whiskers should start. A whisker that re
 
 ### Step 6: ears on the fold
 
-![Two black triangles on the top edge of a black rectangle](../../assets/articles/cat-ears-illustration.jpg "Illustration. Two ears on the fold, with a gap between them.")
+![Two black triangles on the top edge of a black rectangle](../../../assets/articles/cat-ears-illustration.jpg "Illustration. Two ears on the fold, with a gap between them.")
 
 <figure class="diagram">
 <img src="/diagrams/cat-step-ears-on.svg" alt="Skip 1 stitch, ear over 5, gap of 4, ear over 5, skip 1. The bases must not bridge the opening." width="480" height="244" loading="lazy" decoding="async" />
@@ -628,7 +629,7 @@ A base that bridges the opening catches the front wall. The flap then stops a st
 
 ### Step 7: the snap
 
-![Mark the snap with a card inside, then sew the front wall only.](../../assets/articles/black-cat-step-7.jpg "Illustration. Mark the snap with a card inside, then sew the front wall only.")
+![Mark the snap with a card inside, then sew the front wall only.](../../../assets/articles/black-cat-step-7.jpg "Illustration. Mark the snap with a card inside, then sew the front wall only.")
 
 <figure class="diagram">
 <img src="/diagrams/cat-step-snap.svg" alt="Mark with a card inside. Ball under flap row 8 at its middle. Socket on the front at the mark, through the front only." width="480" height="244" loading="lazy" decoding="async" />
@@ -670,7 +671,7 @@ A stitch that enters the tube will rub the card and will show on the inside as a
 
 ### Step 8: tails
 
-![Weave each tail inside the tube, then change direction once.](../../assets/articles/black-cat-step-8.jpg "Illustration. Weave each tail inside the tube, then change direction once.")
+![Weave each tail inside the tube, then change direction once.](../../../assets/articles/black-cat-step-8.jpg "Illustration. Weave each tail inside the tube, then change direction once.")
 
 <figure class="diagram">
 <img src="/diagrams/cat-step-tails.svg" alt="Run each tail inside the tube along a fold, then change direction once before you cut it." width="480" height="244" loading="lazy" decoding="async" />

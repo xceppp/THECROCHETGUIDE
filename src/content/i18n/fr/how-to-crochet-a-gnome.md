@@ -25,7 +25,7 @@ Direction : plus large en bas, doit tenir debout. Corps **du haut vers le bas** 
 
 Termes US. [Abréviations](/crochet-abbreviations-chart/). Illustrations ; taille selon fil et rembourrage.
 
-![Gnome de Noël au crochet fini, bonnet haut et barbe](../../assets/articles/how-to-crochet-a-gnome-result.jpg "Illustration. Aspect visé.")
+![Gnome de Noël au crochet fini, bonnet haut et barbe](../../../assets/articles/how-to-crochet-a-gnome-result.jpg "Illustration. Aspect visé.")
 
 ## Assemblage
 
@@ -44,7 +44,7 @@ Termes US. [Abréviations](/crochet-abbreviations-chart/). Illustrations ; taill
 
 ## Étape 1 : corps du haut vers le bas
 
-![Mains crochetenant le corps en rond](../../assets/articles/how-to-crochet-a-gnome-1.jpg "Illustration. Corps en spirale.")
+![Mains crochetenant le corps en rond](../../../assets/articles/how-to-crochet-a-gnome-1.jpg "Illustration. Corps en spirale.")
 
 Couleur corps. Spirale.
 
@@ -111,7 +111,7 @@ Franges : brins doublés, arc inversé ~tour 10. Plus que prévu ; taillez.
 
 ## Étape 6 : montage
 
-![Coudre le bonnet](../../assets/articles/how-to-crochet-a-gnome-2.jpg "Illustration. Bonnet en dernier.")
+![Coudre le bonnet](../../../assets/articles/how-to-crochet-a-gnome-2.jpg "Illustration. Bonnet en dernier.")
 
 Barbe → nez → bonnet bord sur nez ; épinglez tout le bord.
 

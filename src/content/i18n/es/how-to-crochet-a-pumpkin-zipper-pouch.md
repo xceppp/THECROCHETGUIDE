@@ -24,7 +24,7 @@ El ganchillo es círculo plano con lados rectos. La lección real es la cremalle
 
 Términos estadounidenses. El sc de EE. UU. es el dc del Reino Unido. [Abreviaturas](/crochet-abbreviations-chart/). Ilustraciones. Tamaños estimados desde la muestra.
 
-![Monedero calabaza naranja pequeño con tallo verde y cremallera](../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-result.png "Ilustración. Monedero naranja con tallo y cremallera.")
+![Monedero calabaza naranja pequeño con tallo verde y cremallera](../../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-result.png "Ilustración. Monedero naranja con tallo y cremallera.")
 
 ## Cómo se construye
 
@@ -45,7 +45,7 @@ Los dientes deben ser un poco más cortos. Cremallera de 13 cm deja ~1,3 cm en c
 
 ## Hilo, cremallera y herramientas
 
-![Hilo naranja y verde, ganchillo y cremallera corta](../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-1.png "Ilustración. Materiales.")
+![Hilo naranja y verde, ganchillo y cremallera corta](../../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-1.png "Ilustración. Materiales.")
 
 - **Algodón worsted** naranja y verde para tallo. El algodón mantiene el borde contra la cinta. [Grosores](/yarn-weight-chart/).
 - **Ganchillo US G/6 (4,0 mm)** o el que dé tejido firme. [Tabla](/crochet-hook-size-conversion-chart/).
@@ -104,7 +104,7 @@ Costillas opcionales: slip stitch de superficie en naranja más oscuro del centr
 
 No tejas en la cinta de cremallera.
 
-![Cremallera cosida en monedero naranja](../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-4.png "Ilustración. Cose la cinta, no los dientes.")
+![Cremallera cosida en monedero naranja](../../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-4.png "Ilustración. Cose la cinta, no los dientes.")
 
 ## Etapa 4: tallo
 

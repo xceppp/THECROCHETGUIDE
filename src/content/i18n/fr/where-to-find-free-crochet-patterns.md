@@ -14,11 +14,11 @@ Si vous cherchez où trouver des modèles de crochet gratuits, la réponse utile
 
 **Chaque lien externe de cette page mène à l’éditeur.** Ce site ne copie pas leurs instructions. Le [tableau d’abréviations](/crochet-abbreviations-chart/) est ici quand un modèle emploie un terme que vous ne connaissez pas encore.
 
-![Ordinateur portable et tablette à côté de laine et d’un crochet sur un bureau](../../assets/articles/where-to-find-free-crochet-patterns-result.jpg "Illustration. Commencez par des bibliothèques fiables — puis vérifiez que le modèle s’ouvre encore.")
+![Ordinateur portable et tablette à côté de laine et d’un crochet sur un bureau](../../../assets/articles/where-to-find-free-crochet-patterns-result.jpg "Illustration. Commencez par des bibliothèques fiables — puis vérifiez que le modèle s’ouvre encore.")
 
 ## Les meilleures bases de modèles gratuits
 
-![Portable ouvert à côté d’un modèle imprimé, laine et crochet](../../assets/articles/where-to-find-free-crochet-patterns-2.jpg "Illustration. Commencez par des bibliothèques connues, puis vérifiez que la page du modèle s’ouvre encore.")
+![Portable ouvert à côté d’un modèle imprimé, laine et crochet](../../../assets/articles/where-to-find-free-crochet-patterns-2.jpg "Illustration. Commencez par des bibliothèques connues, puis vérifiez que la page du modèle s’ouvre encore.")
 
 Utilisez le tableau pour choisir un point de départ. « Volume » décrit la bibliothèque, ce n’est pas un classement. Les chiffres évoluent. Quand un site publie un nombre, c’est le sien, et il inclut ce qu’il compte.
 
@@ -55,7 +55,7 @@ Les modèles gratuits suffisent pour crocheter des années. Payer vaut quand un 
 
 ## Ce qu’une page modèle doit inclure
 
-![Carnet liste de projets à côté de laine et crochet](../../assets/articles/where-to-find-free-crochet-patterns-1.jpg "Illustration. Matériaux clairs, échantillon et photos valent mieux qu’une belle couverture seule.")
+![Carnet liste de projets à côté de laine et crochet](../../../assets/articles/where-to-find-free-crochet-patterns-1.jpg "Illustration. Matériaux clairs, échantillon et photos valent mieux qu’une belle couverture seule.")
 
 Un modèle qui manque plusieurs de ces éléments gaspillera la laine.
 

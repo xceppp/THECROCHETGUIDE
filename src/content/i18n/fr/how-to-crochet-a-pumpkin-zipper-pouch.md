@@ -24,7 +24,7 @@ Le crochet = cercle plat + parois droites. La leçon, c'est la fermeture éclair
 
 Termes US. Sc US = dc UK. [Abréviations](/crochet-abbreviations-chart/). Illustrations. Tailles estimées.
 
-![Pochette citrouille orange avec tige verte et fermeture](../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-result.png "Illustration. Pochette orange zippée.")
+![Pochette citrouille orange avec tige verte et fermeture](../../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-result.png "Illustration. Pochette orange zippée.")
 
 ## Construction
 
@@ -45,7 +45,7 @@ Dents un peu plus courtes. ~13 cm laisse ~1,3 cm par extrémité à fermer par s
 
 ## Matériel
 
-![Fil, crochet, fermeture](../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-1.png "Illustration. Fournitures.")
+![Fil, crochet, fermeture](../../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-1.png "Illustration. Fournitures.")
 
 Coton worsted orange/vert. [Poids](/yarn-weight-chart/). Crochet G/6 ou tissu ferme. [Tableau](/crochet-hook-size-conversion-chart/). Fermeture fermée ~13 cm nylon. Aiguille fil assorti, épingles.
 
@@ -111,7 +111,7 @@ Comptez au milieu. Côtes optionnelles en sl st de surface.
 
 Ne crochetez pas dans la bande de la fermeture.
 
-![Couture de la fermeture](../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-4.png "Illustration. Bande au tissu.")
+![Couture de la fermeture](../../../assets/articles/how-to-crochet-a-pumpkin-zipper-pouch-4.png "Illustration. Bande au tissu.")
 
 ## Étape 4 : tige
 

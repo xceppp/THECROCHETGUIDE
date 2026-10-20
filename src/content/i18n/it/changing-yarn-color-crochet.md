@@ -16,10 +16,10 @@ Le righe sembrano ordinate o disordinate per un solo motivo. **Cambia colore sul
 Questa è la differenza tra una linea di colore dritta e un puntino del colore vecchio sul bordo di ogni fila.
 
 
-![Campione all’uncinetto con cambio pulito da crema a terracotta](../../assets/articles/changing-yarn-color-crochet-result.jpg "Illustrazione. Cambia sull’ultimo filo così il nuovo colore parte pulito.")
+![Campione all’uncinetto con cambio pulito da crema a terracotta](../../../assets/articles/changing-yarn-color-crochet-result.jpg "Illustrazione. Cambia sull’ultimo filo così il nuovo colore parte pulito.")
 ## Il cambio colore di base
 
-![Uncinetto che unisce filo terracotta sull’ultimo filo crema](../../assets/articles/changing-yarn-color-crochet-1.jpg "Illustrazione. Chiudi il punto vecchio con il colore nuovo.")
+![Uncinetto che unisce filo terracotta sull’ultimo filo crema](../../../assets/articles/changing-yarn-color-crochet-1.jpg "Illustrazione. Chiudi il punto vecchio con il colore nuovo.")
 
 In maglia bassa o maglia alta lunga, lavora l’ultima maglia del colore vecchio finché restano due anellini sull’uncinetto. In mezza maglia alta, restano tre anellini prima del filo finale; passa il colore nuovo attraverso tutti e tre.
 
@@ -50,7 +50,7 @@ Lavora quattro file di maglia bassa. Cambia male una volta, all’inizio di una 
 
 ## A metà giro
 
-![Mani che uniscono filo terracotta a metà giro su amigurumi crema](../../assets/articles/changing-yarn-color-crochet-2.jpg "Illustrazione. A metà giro vale la stessa regola dell’ultimo filo.")
+![Mani che uniscono filo terracotta a metà giro su amigurumi crema](../../../assets/articles/changing-yarn-color-crochet-2.jpg "Illustrazione. A metà giro vale la stessa regola dell’ultimo filo.")
 
 Stesso filo. Su un giro chiuso, fai il cambio alla giunzione e la cucitura lo nasconde.
 

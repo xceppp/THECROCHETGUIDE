@@ -15,10 +15,10 @@ Votre modèle demande un crochet 4 mm. Le vôtre indique `G/6`. Est-ce la même 
 Oui. **La mesure en millimètres est la vraie taille.** Les lettres et numéros sont une convention américaine que les fabricants n’ont jamais totalement harmonisée, donc un H d’une marque peut différer légèrement d’un autre. Quand le modèle donne les deux, fiez-vous aux millimètres.
 
 
-![Rangée de crochets aluminium en tailles graduées avec une jauge](../../assets/articles/crochet-hook-size-conversion-chart-result.jpg "Illustration. Lettre, métrique et acier sont des règles différentes — convertissez avant d’acheter.")
+![Rangée de crochets aluminium en tailles graduées avec une jauge](../../../assets/articles/crochet-hook-size-conversion-chart-result.jpg "Illustration. Lettre, métrique et acier sont des règles différentes — convertissez avant d’acheter.")
 ## Tailles standard
 
-![Crochets aluminium vérifiés dans une jauge métallique](../../assets/articles/crochet-hook-size-conversion-chart-2.jpg "Illustration. Une jauge vaut mieux que la lettre gravée seule.")
+![Crochets aluminium vérifiés dans une jauge métallique](../../../assets/articles/crochet-hook-size-conversion-chart-2.jpg "Illustration. Une jauge vaut mieux que la lettre gravée seule.")
 
 Ce sont les crochets aluminium et plastique pour fil ordinaire, du chaussette au chunky.
 
@@ -106,7 +106,7 @@ Un crochet marqué G peut faire 4,0 ou 4,25 mm selon le fabricant. Choisissez d�
 
 ## Erreurs fréquentes
 
-![Deux formes de pointe de crochet comparées](../../assets/articles/crochet-hook-size-conversion-chart-1.jpg "Illustration. La forme de la pointe et le vrai millimètre comptent.")
+![Deux formes de pointe de crochet comparées](../../../assets/articles/crochet-hook-size-conversion-chart-1.jpg "Illustration. La forme de la pointe et le vrai millimètre comptent.")
 
 **Faire confiance à la lettre sur le manche.** Il n’y a pas de norme imposée. Un I est en général 5,5 mm, mais le tableau du Craft Yarn Council liste un « I » à 5,25 mm que certaines marques vendent, et un « J » à 5,75 mm à côté du J/10 habituel à 6 mm. Le Council indique F/5 à 3,75 mm et G/6 à 4 mm, donc un crochet marqué seulement « F » ou « G » mérite vérification. Les crochets japonais, et beaucoup de sets ergonomiques, sont étiquetés uniquement en millimètres. Une jauge — une petite plaque métallique à trous gradués — tranche pour chaque crochet, y compris sans étiquette.
 

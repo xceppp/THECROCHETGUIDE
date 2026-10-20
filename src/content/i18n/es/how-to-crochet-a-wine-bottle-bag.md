@@ -24,7 +24,7 @@ El patrón es simple, pero es alto, y dos cosas se confunden con facilidad. La b
 
 Términos EE. UU. El punto bajo EE. UU. es el punto bajo UK. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Ninguna funda de esta página fue tejida ni probada en botella. Las medidas de botella abajo son un ejemplo inventado.
 
-![Una funda verde salvia con cordón alrededor de una botella lisa](../../assets/articles/how-to-crochet-a-wine-bottle-bag-result.jpg "Illustración. Tubo y cordón. No es ajuste probado en botella real.")
+![Una funda verde salvia con cordón alrededor de una botella lisa](../../../assets/articles/how-to-crochet-a-wine-bottle-bag-result.jpg "Illustración. Tubo y cordón. No es ajuste probado en botella real.")
 
 
 ## Mide la botella
@@ -49,7 +49,7 @@ Añade unos medio pulgada de holgura a la circunferencia. Vidrio a la fuerza atr
 
 ## Hilo y gancho
 
-![Algodón verde salvia, gancho y botella lisa](../../assets/articles/how-to-crochet-a-wine-bottle-bag-1.jpg "Ilustración. Hilo y gancho.")
+![Algodón verde salvia, gancho y botella lisa](../../../assets/articles/how-to-crochet-a-wine-bottle-bag-1.jpg "Ilustración. Hilo y gancho.")
 
 - **Algodón worsted liso.** Una botella fría condensa; el algodón lo gestiona mejor que el acrílico. [Grosores de hilo](/yarn-weight-chart/).
 - **Gancho G/6 (4,0 mm) EE. UU.**, o el tamaño que dé tela firme. [Tabla de ganchos](/crochet-hook-size-conversion-chart/).

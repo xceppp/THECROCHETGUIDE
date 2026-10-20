@@ -24,7 +24,7 @@ Le modèle est simple mais haut, et deux pièges sont fréquents. Le fond plat n
 
 Termes US. La ms US est la ms UK. [Abréviations](/crochet-abbreviations-chart/). Images = illustrations. Aucune housse ici n'a été crochetée ni essayée sur bouteille. Mesures bouteille = exemple inventé.
 
-![Housse vert sauge à cordon autour d'une bouteille unie](../../assets/articles/how-to-crochet-a-wine-bottle-bag-result.jpg "Illustration. Tube et cordon. Pas d'ajustement testé sur vraie bouteille.")
+![Housse vert sauge à cordon autour d'une bouteille unie](../../../assets/articles/how-to-crochet-a-wine-bottle-bag-result.jpg "Illustration. Tube et cordon. Pas d'ajustement testé sur vraie bouteille.")
 
 
 ## Mesurer la bouteille
@@ -49,7 +49,7 @@ Ajoutez ~0,5 po de aisance au tour. Du verre forcé dans le crochet, c'est du ve
 
 ## Fil et crochet
 
-![Coton sauge, crochet et bouteille unie](../../assets/articles/how-to-crochet-a-wine-bottle-bag-1.jpg "Illustration. Fil et crochet.")
+![Coton sauge, crochet et bouteille unie](../../../assets/articles/how-to-crochet-a-wine-bottle-bag-1.jpg "Illustration. Fil et crochet.")
 
 - **Coton worsted lisse.** Bouteille froide = condensation ; le coton gère mieux que l'acrylique. [Grosseurs](/yarn-weight-chart/).
 - **Crochet US G/6 (4,0 mm)**, ou taille pour tissu ferme. [Tableau crochets](/crochet-hook-size-conversion-chart/).

@@ -452,7 +452,7 @@ A wrong-side-out seam hides the jog until you turn the pouch. The opening is onl
 <figcaption>Diagram. One raised rib for every two rows, on one face of the fabric.</figcaption>
 </figure>
 
-![The orange piece laid flat, with the ribs running vertically, before the face or the fold](../../assets/articles/pumpkin-crochet-wallet-result.jpg "Illustration. Back-loop ribs, laid flat, before the fold.")
+![The orange piece laid flat, with the ribs running vertically, before the face or the fold](../../../assets/articles/pumpkin-crochet-wallet-result.jpg "Illustration. Back-loop ribs, laid flat, before the fold.")
 
 Use orange.
 
@@ -477,7 +477,7 @@ Row 1 is the only row worked through both loops of the chain. From row 2 on, the
 
 ### Step 2: every row after row 1, back loop only
 
-![Orange ribbed crochet with a hook in one stitch](../../assets/articles/pumpkin-rib-illustration.jpg "Illustration. The raised lines are the loops left unworked.")
+![Orange ribbed crochet with a hook in one stitch](../../../assets/articles/pumpkin-rib-illustration.jpg "Illustration. The raised lines are the loops left unworked.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-step-blo.svg" alt="After row 1, every row is worked under the back loop. The front loop stays on the surface and makes the rib." width="480" height="322" loading="lazy" decoding="async" />
@@ -531,7 +531,7 @@ Count 20 at the end of every few rows. Back-loop rows are easy to miscount at th
 
 ### Step 3: one stitch per row end on each rim
 
-![One single crochet in each row-end bump along the long edge.](../../assets/articles/pumpkin-step-3.jpg "Illustration. One single crochet in each row-end bump along the long edge.")
+![One single crochet in each row-end bump along the long edge.](../../../assets/articles/pumpkin-step-3.jpg "Illustration. One single crochet in each row-end bump along the long edge.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-step-rims.svg" alt="Each long edge gets one single crochet in each row-end bump. The stitch count matches the row count." width="480" height="322" loading="lazy" decoding="async" />
@@ -567,7 +567,7 @@ A rim that is longer than the edge will ripple again when the tab pulls on the o
 
 ### Step 4: place the face on the front half only
 
-![The face sits on the front half, before the fold.](../../assets/articles/pumpkin-step-4.jpg "Illustration. The face sits on the front half, before the fold.")
+![The face sits on the front half, before the fold.](../../../assets/articles/pumpkin-step-4.jpg "Illustration. The face sits on the front half, before the fold.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-wallet-face.svg" alt="Diagram. A grid of the front half with rows 1 to 22 left to right and stitches 1 to 10 down from the rim. The leaf tab covers rows 10 to 13 on stitches 1 to 5. Triangle eyes span rows 5 to 7 and 16 to 18 on stitches 3 to 5. The nose covers rows 11 and 12 on stitches 6 and 7. A zigzag mouth runs from row 6 to row 17 on stitches 8 and 9." width="480" height="652" loading="lazy" decoding="async" />
@@ -632,7 +632,7 @@ On a 22-row piece, row 5 mirrors row 18 because 23 minus 5 is 18. The same mirro
 
 ### Step 5: fold, then seam one short edge at a time
 
-![Fold right side out so the ribs and face stay outside.](../../assets/articles/pumpkin-step-5.jpg "Illustration. Fold right side out so the ribs and face stay outside.")
+![Fold right side out so the ribs and face stay outside.](../../../assets/articles/pumpkin-step-5.jpg "Illustration. Fold right side out so the ribs and face stay outside.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-wallet-fold.svg" alt="Seam the foundation edge and the last-row edge. The two rims meet at the top and stay open. Fold right side out between stitch positions 10 and 11." width="480" height="860" loading="lazy" decoding="async" />
@@ -677,7 +677,7 @@ Ten pairs on each short edge is the whole seam. Adding a stitch to the 20-stitch
 
 ### Step 6: the stem, flat first, then rolled
 
-![The stem is a small green strip, rolled into a short cylinder.](../../assets/articles/pumpkin-step-6.jpg "Illustration. The stem is a small green strip, rolled into a short cylinder.")
+![The stem is a small green strip, rolled into a short cylinder.](../../../assets/articles/pumpkin-step-6.jpg "Illustration. The stem is a small green strip, rolled into a short cylinder.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-wallet-stem-tab.svg" alt="A stem of 6 stitches by 3 rows. Roll the six-stitch width so the two three-row edges meet. The three-row direction is the cylinder height. Sew the stem upright on the back rim over the tab base. The tab folds over the opening on its own." width="480" height="1480" loading="lazy" decoding="async" />
@@ -712,7 +712,7 @@ A roll from the short end sends the 6-stitch length up as the height. You get a 
 
 ### Step 7: the leaf tab
 
-![The leaf tab is a narrow green strip that ends in a point.](../../assets/articles/pumpkin-step-7.jpg "Illustration. The leaf tab is a narrow green strip that ends in a point.")
+![The leaf tab is a narrow green strip that ends in a point.](../../../assets/articles/pumpkin-step-7.jpg "Illustration. The leaf tab is a narrow green strip that ends in a point.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-step-tab.svg" alt="Chain 4 for 3 stitches, work rows 2 to 6 even, then single crochet three together on row 7." width="480" height="244" loading="lazy" decoding="async" />
@@ -746,7 +746,7 @@ At the example gauge the tab is about 0.75 inch wide and 1.4 inches long. Over 7
 
 ### Step 8: sew the tab, the snap, then the stem
 
-![The stem stands on the back rim. The tab closes over the opening.](../../assets/articles/pumpkin-step-8.jpg "Illustration. The stem stands on the back rim. The tab closes over the opening.")
+![The stem stands on the back rim. The tab closes over the opening.](../../../assets/articles/pumpkin-step-8.jpg "Illustration. The stem stands on the back rim. The tab closes over the opening.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-step-close.svg" alt="Sew the tab inside the back rim, mark the snap with a card inside, then stand the stem on the tab's base." width="480" height="322" loading="lazy" decoding="async" />

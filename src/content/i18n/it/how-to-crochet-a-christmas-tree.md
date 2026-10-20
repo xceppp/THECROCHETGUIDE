@@ -25,7 +25,7 @@ Cono in piedi dalla punta; base piatta alla fine. Partire dal basso verso l'alto
 
 Terminologia US. [Abbreviazioni](/crochet-abbreviations-chart/). Illustrazioni.
 
-![Albero di Natale verde all'uncinetto in piedi su tavolo di legno](../../assets/articles/how-to-crochet-a-christmas-tree-result.jpg "Illustrazione. Aspetto previsto.")
+![Albero di Natale verde all'uncinetto in piedi su tavolo di legno](../../../assets/articles/how-to-crochet-a-christmas-tree-result.jpg "Illustrazione. Aspetto previsto.")
 
 ## Quale vuoi
 
@@ -50,7 +50,7 @@ Worsted verde. [Spessori](/yarn-weight-chart/). Uncinetto fitto. [Tabella](/croc
 
 ## Metodo 1: cono a ripiani
 
-![Mani che lavorano cono verde](../../assets/articles/how-to-crochet-a-christmas-tree-1.jpg "Illustrazione. Spirale.")
+![Mani che lavorano cono verde](../../../assets/articles/how-to-crochet-a-christmas-tree-1.jpg "Illustrazione. Spirale.")
 
 **Giro 1:** 6 sc anello. (6)
 
@@ -78,13 +78,13 @@ Tre cerchi 30/24/18 come [zucca](/how-to-crochet-a-pumpkin-step-by-step/) giri 1
 
 ## Stare in piedi
 
-![Imbottitura](../../assets/articles/how-to-crochet-a-christmas-tree-2.jpg "Illustrazione. Zavorra.")
+![Imbottitura](../../../assets/articles/how-to-crochet-a-christmas-tree-2.jpg "Illustrazione. Zavorra.")
 
 Zavorra centrata, base BLO, metà inferiore ferma, aumenti spostati.
 
 ## Decorare
 
-![Tronco](../../assets/articles/how-to-crochet-a-christmas-tree-3.jpg "Illustrazione. Nodi francesi, no perline per bambini.")
+![Tronco](../../../assets/articles/how-to-crochet-a-christmas-tree-3.jpg "Illustrazione. Nodi francesi, no perline per bambini.")
 
 ## Problemi & FAQ
 

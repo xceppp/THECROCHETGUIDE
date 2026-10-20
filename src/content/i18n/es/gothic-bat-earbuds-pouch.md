@@ -34,7 +34,7 @@ El estuche en sí es un vaso a la medida de la funda. El método de estuche en r
 
 Términos estadounidenses. El punto bajo de EE. UU. es el punto bajo británico. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Ningún estuche de esta página fue tejido. Las pulgadas son estimaciones de la tensión de ejemplo.
 
-![Un pequeño estuche murciélago negro en crochet con alas moradas, orejas, botón de madera y asa de hilo](../../assets/articles/gothic-bat-earbuds-pouch-result.jpg "Ilustración. Cuerpo negro, alas moradas, orejas, solapa con botón, asa.")
+![Un pequeño estuche murciélago negro en crochet con alas moradas, orejas, botón de madera y asa de hilo](../../../assets/articles/gothic-bat-earbuds-pouch-result.jpg "Ilustración. Cuerpo negro, alas moradas, orejas, solapa con botón, asa.")
 
 
 ## Cómo se construye
@@ -86,7 +86,7 @@ Para cuerpo de 36 puntos: **Vuelta 6:** (Pb 4, 2 pb en el siguiente) 6 veces. (3
 
 **Vueltas lisas:** Pb en cada punto hasta que la funda quede justo dentro del borde. A 5 vueltas por pulgada, unas 10 vueltas para funda de 2 pulgadas.
 
-![Un cilindro negro corto en crochet aún en el gancho](../../assets/articles/gothic-bat-earbuds-pouch-3.jpg "Ilustración. Vueltas lisas, sin aumentos.")
+![Un cilindro negro corto en crochet aún en el gancho](../../../assets/articles/gothic-bat-earbuds-pouch-3.jpg "Ilustración. Vueltas lisas, sin aumentos.")
 
 ## Etapa 2: la solapa
 
@@ -149,7 +149,7 @@ Un picot es un bucle pequeño de cadenas que sobresale del borde. Tres por lado 
 
 ## Etapa 5: colocar y coser
 
-![Un ala morada cosida al lateral del estuche negro](../../assets/articles/gothic-bat-earbuds-pouch-5.jpg "Ilustración. Alas a los lados, orejas arriba.")
+![Un ala morada cosida al lateral del estuche negro](../../../assets/articles/gothic-bat-earbuds-pouch-5.jpg "Ilustración. Alas a los lados, orejas arriba.")
 
 1. **Funda primero.** Mete la funda en el estuche y cierra la solapa. Todo se coloca con el estuche lleno, porque vacío es más estrecho.
 2. **Orejas.** Cose el borde de cadena de cada oreja al borde junto a la solapa, una a cada lado de donde empieza la solapa. No deben estar sobre la solapa o impiden que se pliegue.
@@ -160,7 +160,7 @@ Un picot es un bucle pequeño de cadenas que sobresale del borde. Tres por lado 
 
 Comprueba la funda una última vez. Debe entrar y la solapa debe cerrar sin tirar.
 
-![Una funda blanca de auriculares dentro del estuche murciélago abierto](../../assets/articles/gothic-bat-earbuds-pouch-6.jpg "Ilustración. La funda entra. La solapa cierra encima.")
+![Una funda blanca de auriculares dentro del estuche murciélago abierto](../../../assets/articles/gothic-bat-earbuds-pouch-6.jpg "Ilustración. La funda entra. La solapa cierra encima.")
 
 ## Usa marcadores para mantener la decoración fuera de la abertura
 

@@ -22,7 +22,7 @@ Une couverture de bébé ici est un rectangle en [demi-br](/basic-crochet-stitch
 
 Termes US. La chaîne de montée de 2 ne compte pas. [Abréviations](/crochet-abbreviations-chart/). Aucune couverture de cette page n’a été crochetée, lavée ou mesurée.
 
-![Une couverture crochet pliée crème, rose poudré et bleu avec bord festonné](../../assets/articles/how-to-crochet-a-baby-blanket-thumb.png)
+![Une couverture crochet pliée crème, rose poudré et bleu avec bord festonné](../../../assets/articles/how-to-crochet-a-baby-blanket-thumb.png)
 
 <div class="warning">
 
@@ -33,7 +33,7 @@ Rien sur cette page n’a été testé pour la sécurité avec un bébé. Ne cou
 
 ## Étape 1 : notez la taille, puis lavez un échantillon
 
-![Une couverture rectangulaire crochet pliée](../../assets/articles/baby-blanket-illustration.jpg "Illustration. Un rectangle avec le même nombre de mailles à chaque rangée.")
+![Une couverture rectangulaire crochet pliée](../../../assets/articles/baby-blanket-illustration.jpg "Illustration. Un rectangle avec le même nombre de mailles à chaque rangée.")
 
 Notez largeur et longueur avant de chaîner. Trente pouces de large sur 36 de long est l’exemple. Une couverture genoux pour tout-petit, ce sont d’autres chiffres.
 

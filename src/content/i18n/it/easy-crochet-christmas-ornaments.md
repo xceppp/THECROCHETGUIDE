@@ -18,7 +18,7 @@ Questa pagina elenca 15 forme. La stella piatta è un modello completo. Altre du
 
 Termini americani. La maglia bassa USA è la maglia alta UK. [Abbreviazioni](/crochet-abbreviations-chart/).
 
-![Un gruppo di piccoli ornamenti natalizi all'uncinetto su un tavolo](../../assets/articles/easy-crochet-christmas-ornaments-result.jpg "Illustrazione. Idee di ornamenti in una foto. Solo il modello stella è scritto per intero qui.")
+![Un gruppo di piccoli ornamenti natalizi all'uncinetto su un tavolo](../../../assets/articles/easy-crochet-christmas-ornaments-result.jpg "Illustrazione. Idee di ornamenti in una foto. Solo il modello stella è scritto per intero qui.")
 
 ## Cosa serve a ogni ornamento
 
@@ -60,13 +60,13 @@ Imbottitura opzionale e di solito un errore su un ornamento piatto. Lo rende pes
 
 **Fiocco festivo.** Idea principiante. Due anelli, avvolgimento centrale, catenella. Fissa gli anelli prima di avvolgere o diventa nodo. Non modello fiocco completo.
 
-![Stella, piccolo albero e ornamento tondo](../../assets/articles/easy-crochet-christmas-ornaments-1.jpg "Illustratione. Tre forme dalla lista.")
+![Stella, piccolo albero e ornamento tondo](../../../assets/articles/easy-crochet-christmas-ornaments-1.jpg "Illustrazione. Tre forme dalla lista.")
 
 ## Modello stella piatta
 
 Giri uniti. Lo sl st di unione non conta. La catenella 1 all'inizio del giro non conta.
 
-![Mani che lavorano una piccola stella crema](../../assets/articles/easy-crochet-christmas-ornaments-2.jpg "Illustrazione. Punte = gruppi negli spazi catenella.")
+![Mani che lavorano una piccola stella crema](../../../assets/articles/easy-crochet-christmas-ornaments-2.jpg "Illustrazione. Punte = gruppi negli spazi catenella.")
 
 **Giro 1:** 5 mb in anello magico. Unisci con sl st alla prima mb. (5)
 
@@ -83,13 +83,13 @@ Se lavori anche nelle mb del giro 2, tessuto extra tra punte e la stella sembra 
 
 Il picot fa la stella. Senza picot le punte sembrano petali. Catenella 12, cuci estremità dietro una punta.
 
-![Cordoncino cucito in cima a una stella](../../assets/articles/easy-crochet-christmas-ornaments-3.jpg "Illustrazione. Cordoncino cucito.")
+![Cordoncino cucito in cima a una stella](../../../assets/articles/easy-crochet-christmas-ornaments-3.jpg "Illustrazione. Cordoncino cucito.")
 
 ## Appendere
 
 Ramo che regge il peso. Pallina imbottita = cordino più robusto. Spazia gli ornamenti.
 
-![Ornamenti su piccolo albero](../../assets/articles/easy-crochet-christmas-ornaments-4.jpg "Illustrazione. Idea esposizione.")
+![Ornamenti su piccolo albero](../../../assets/articles/easy-crochet-christmas-ornaments-4.jpg "Illustrazione. Idea esposizione.")
 
 ## Separare cinque punte dalle unioni
 

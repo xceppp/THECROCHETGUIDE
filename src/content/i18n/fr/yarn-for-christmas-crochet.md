@@ -21,7 +21,7 @@ Le crochet de Noël est surtout petit : ornements, gnomes, flocons, sous-verres,
 
 </div>
 
-![Panier de fils de Noël rouge vert crème](../../assets/articles/yarn-for-christmas-crochet-result.jpg "Illustration. Adaptez le fil au travail — ornements, gnomes et sapins demandent des choses différentes.")
+![Panier de fils de Noël rouge vert crème](../../../assets/articles/yarn-for-christmas-crochet-result.jpg "Illustration. Adaptez le fil au travail — ornements, gnomes et sapins demandent des choses différentes.")
 
 ## Adapter le fil au travail
 
@@ -45,7 +45,7 @@ Les deux fibres. Une guirlande est une chaîne de petites pièces ; les restes i
 
 ## La question paillettes
 
-![Fil worsted lisse à côté d’un fil de Noël pailleté](../../assets/articles/yarn-for-christmas-crochet-1.jpg "Illustration. Le brillant photographie bien et se bat en petites mailles.")
+![Fil worsted lisse à côté d’un fil de Noël pailleté](../../../assets/articles/yarn-for-christmas-crochet-1.jpg "Illustration. Le brillant photographie bien et se bat en petites mailles.")
 
 Le fil métallique est souvent un fin filament polyester ou nylon retordu avec un brin acrylique normal. Ce filament est le problème.
 
@@ -59,7 +59,7 @@ Tenez un fin fil métallique avec du worsted ordinaire. Le worsted porte la stru
 
 ## Couleurs qui compliquent le travail
 
-![Fil de Noël mat rouge vert à côté d’une pelote métallique](../../assets/articles/yarn-for-christmas-crochet-2.jpg "Illustration. Worsted mat est plus facile en petites mailles que fil glitter.")
+![Fil de Noël mat rouge vert à côté d’une pelote métallique](../../../assets/articles/yarn-for-christmas-crochet-2.jpg "Illustration. Worsted mat est plus facile en petites mailles que fil glitter.")
 
 **Vert forêt profond et bordeaux foncé avalent les mailles.** Ils photographient bien et fatiguent sous lumière intérieure chaude. Pour bobbles, torsades ou texture visible, prenez un ton plus clair.
 

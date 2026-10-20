@@ -24,7 +24,7 @@ Le corps est simple : une pièce, pas de couture de cou. La compétence, c'est l
 
 Termes US. [Abréviations](/crochet-abbreviations-chart/). Illustrations ; pas de hauteur finie indiquée.
 
-![Père Noël amigurumi débutant fini avec bonnet rouge](../../assets/articles/crochet-santa-amigurumi-for-beginners-result.jpg "Illustration. Aspect visé.")
+![Père Noël amigurumi débutant fini avec bonnet rouge](../../../assets/articles/crochet-santa-amigurumi-for-beginners-result.jpg "Illustration. Aspect visé.")
 
 ## Ce qu'il faut
 
@@ -41,7 +41,7 @@ Yeux de sécurité : pas pour moins de trois ans. Nom pour la rondelle, pas l'â
 
 ## Étape 1 : corps et tête
 
-![Mains crochetenant un tube de bonnet rouge](../../assets/articles/crochet-santa-amigurumi-for-beginners-1.jpg "Illustration. En rond.")
+![Mains crochetenant un tube de bonnet rouge](../../../assets/articles/crochet-santa-amigurumi-for-beginners-1.jpg "Illustration. En rond.")
 
 Rouge. Spirale ; marquez la première maille.
 
@@ -104,7 +104,7 @@ Reculez avant de coudre.
 
 ## Étape 3 : yeux et nez
 
-![Broderie des yeux](../../assets/articles/crochet-santa-amigurumi-for-beginners-3.jpg "Illustration. Yeux brodés.")
+![Broderie des yeux](../../../assets/articles/crochet-santa-amigurumi-for-beginners-3.jpg "Illustration. Yeux brodés.")
 
 **Yeux :** sur une maille, noir, 2–3 passes ou nœud français, même nombre des deux côtés.
 

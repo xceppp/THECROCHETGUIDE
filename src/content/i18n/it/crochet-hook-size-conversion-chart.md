@@ -15,10 +15,10 @@ Lo schema chiede un uncinetto da 4 mm. Il tuo dice `G/6`. Sono la stessa cosa?
 Sì. **La misura in millimetri è la taglia reale.** Lettere e numeri sono una convenzione statunitense che i produttori non hanno mai allineato del tutto, quindi una H di una marca può differire leggermente da un’altra. Quando lo schema dà entrambi, fidati dei millimetri.
 
 
-![Fila di uncinetti in alluminio in taglie graduate con piastra campione](../../assets/articles/crochet-hook-size-conversion-chart-result.jpg "Illustrazione. Lettera, metrico e acciaio sono righelli diversi — converti prima di comprare.")
+![Fila di uncinetti in alluminio in taglie graduate con piastra campione](../../../assets/articles/crochet-hook-size-conversion-chart-result.jpg "Illustrazione. Lettera, metrico e acciaio sono righelli diversi — converti prima di comprare.")
 ## Taglie standard
 
-![Uncinetti in alluminio controllati in piastra campione metallica](../../assets/articles/crochet-hook-size-conversion-chart-2.jpg "Illustrazione. Una piastra campione batte fidarsi solo della lettera sul manico.")
+![Uncinetti in alluminio controllati in piastra campione metallica](../../../assets/articles/crochet-hook-size-conversion-chart-2.jpg "Illustrazione. Una piastra campione batte fidarsi solo della lettera sul manico.")
 
 Sono gli uncinetti in alluminio e plastica per filato comune, dal peso calza al grosso.
 
@@ -106,7 +106,7 @@ Un uncinetto marcato G può essere 4,0 o 4,25 mm a seconda del produttore. Scegl
 
 ## Errori comuni
 
-![Due forme di punta uncinetto a confronto](../../assets/articles/crochet-hook-size-conversion-chart-1.jpg "Illustrazione. Forma della punta e millimetro reale contano entrambi.")
+![Due forme di punta uncinetto a confronto](../../../assets/articles/crochet-hook-size-conversion-chart-1.jpg "Illustrazione. Forma della punta e millimetro reale contano entrambi.")
 
 **Fidarsi della lettera sul manico.** Non c’è uno standard imposto. Una I di solito è 5,5 mm, ma la tabella del Craft Yarn Council elenca una « I » da 5,25 mm venduta da alcune marche, e una « J » da 5,75 mm accanto alla J/10 usuale da 6 mm. Il Council indica F/5 a 3,75 mm e G/6 a 4 mm, quindi un uncinetto marcato solo « F » o « G » merita controllo. Gli uncinetti giapponesi, e molti set ergonomici, sono etichettati solo in millimetri. Una piastra campione — una piccola lastra metallica con fori graduati — risolve per ogni uncinetto, inclusi quelli senza etichetta.
 

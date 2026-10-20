@@ -15,11 +15,11 @@ Un sacchetto regalo non si appende al camino. Una calza sì, e il tallone è ci�
 
 I pollici sono un esempio stimato da un campione non lavorato per questa pagina. La calza non è stata appesa né riempita di lana. Il giro del tallone sotto è una sequenza scritta, non un tallone lavorato in lana per questa pagina. Se le diminuzioni non consumano i punti in attesa, il tallone non ha la forma del disegno. Le foto sono illustrazioni, non una calza finita. Misura il regalo più lungo che pensi di metterci dentro e aggiungi giri se l’esempio è corto. Termini statunitensi. La maglia bassa USA è la maglia alta UK. [Abbreviazioni](/crochet-abbreviations-chart/).
 
-![Una calza di Natale all’uncinetto in worsted con polsino piegato](../../assets/articles/how-to-crochet-a-christmas-stocking-result.jpg "Illustrazione. Aspetto previsto: polsino a coste, tallone e punta chiusa.")
+![Una calza di Natale all’uncinetto in worsted con polsino piegato](../../../assets/articles/how-to-crochet-a-christmas-stocking-result.jpg "Illustrazione. Aspetto previsto: polsino a coste, tallone e punta chiusa.")
 
 ## Misurare
 
-![Un metro accanto a un piccolo regalo incartato e la sagoma di una calza in worsted](../../assets/articles/how-to-crochet-a-christmas-stocking-2.jpg "Illustrazione. Misura il regalo. I pollici dell’esempio non sono quel regalo.")
+![Un metro accanto a un piccolo regalo incartato e la sagoma di una calza in worsted](../../../assets/articles/how-to-crochet-a-christmas-stocking-2.jpg "Illustrazione. Misura il regalo. I pollici dell’esempio non sono quel regalo.")
 
 Con il campione sotto, l’esempio è circa:
 
@@ -32,7 +32,7 @@ Quei numeri sono aritmetica dei punti, non un metro su una calza finita. Misura 
 
 ## Materiali
 
-![Lana worsted in due colori, uncinetto e ago da lana](../../assets/articles/how-to-crochet-a-christmas-stocking-1.jpg "Illustrazione. Il colore del polsino è opzionale. Il metraggio è una stima.")
+![Lana worsted in due colori, uncinetto e ago da lana](../../../assets/articles/how-to-crochet-a-christmas-stocking-1.jpg "Illustrazione. Il colore del polsino è opzionale. Il metraggio è una stima.")
 
 - Lana worsted. Circa **220 iarde** del colore principale e **50 iarde** per il polsino, stimate per questo esempio. Non pesate su una calza finita. Un solo colore va bene: non tagliare il filo al polsino. [Spessore lana](/yarn-weight-chart/).
 - Uncinetto USA H/8 (5,0 mm), o quello che rispetta il campione. [Tabella uncinetti](/crochet-hook-size-conversion-chart/).
@@ -78,7 +78,7 @@ Ventotto giri sono circa **5,6 pollici**. Aggiungi giri prima del tallone se vuo
 
 Il tallone usa metà dei punti. Lascia l’altra metà in attesa. Quei punti in attesa sono l’instep. Metti un segnapunti sul primo per trovarlo dopo.
 
-![Un lembo del tallone lavorato a piano su metà punti della calza](../../assets/articles/how-to-crochet-a-christmas-stocking-3.jpg "Illustrazione. Il lembo sono file su 20 punti. Gli altri 20 aspettano.")
+![Un lembo del tallone lavorato a piano su metà punti della calza](../../../assets/articles/how-to-crochet-a-christmas-stocking-3.jpg "Illustrazione. Il lembo sono file su 20 punti. Gli altri 20 aspettano.")
 
 **Fila 1:** Mb nei successivi 20 punti. Lascia gli altri 20 non lavorati. Cat. 1, gira. (20)
 
@@ -130,7 +130,7 @@ Piega il piede così che 20 punti stiano sopra e 20 sulla suola. Passa con magli
 
 Usa **16, poi 14, 12, 10, 8, 6 e 4**. Dopo il giro che usa 16, ogni lato ha 18 punti (36 intorno). Poi 16 per lato (32), 14 (28), 12 (24), 10 (20), 8 (16) e 6 per lato (12 intorno). Lavora un giro liscio dopo ogni diminuzione tranne l’ultima. Il giro che usa 4 termina a **12 punti**. Fermati.
 
-![La punta della calza chiusa con ago](../../assets/articles/how-to-crochet-a-christmas-stocking-4.jpg "Illustrazione. Appiattisci gli ultimi 12 punti e cuci 6 contro 6.")
+![La punta della calza chiusa con ago](../../../assets/articles/how-to-crochet-a-christmas-stocking-4.jpg "Illustrazione. Appiattisci gli ultimi 12 punti e cuci 6 contro 6.")
 
 Appiattisci la punta e cuci 6 punti contro 6. Nascondi il filo.
 
@@ -138,7 +138,7 @@ Appiattisci la punta e cuci 6 punti contro 6. Nascondi il filo.
 
 Unisci il filo sul retro del polsino. Catenella 18 e maglia bassissima nel polsino qualche punto più avanti. Se il gancio non entra, aggiungi catenelle. Cuci le estremità così l’asola non esce dalle coste.
 
-![Una breve asola a catenella sul retro del polsino](../../assets/articles/how-to-crochet-a-christmas-stocking-5.jpg "Illustrazione. L’asola serve per appendere. Provala sul gancio che userai.")
+![Una breve asola a catenella sul retro del polsino](../../../assets/articles/how-to-crochet-a-christmas-stocking-5.jpg "Illustrazione. L’asola serve per appendere. Provala sul gancio che userai.")
 
 ## Errori frequenti
 

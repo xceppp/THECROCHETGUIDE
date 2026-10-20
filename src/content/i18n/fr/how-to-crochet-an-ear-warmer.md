@@ -22,7 +22,7 @@ Un cache-oreilles est une bande côtelée jointe en boucle. La chaîne de dépar
 
 Termes américains. La maille serrée US est la bride UK. Le côtelé est maille serrée dans la brin arrière uniquement. [Abréviations](/crochet-abbreviations-chart/). Les images sont des illustrations. Ce bandeau n’a pas été porté.
 
-![Un bandeau cache-oreilles au crochet couleur avoine](../../assets/articles/how-to-crochet-an-ear-warmer-result.jpg "Illustration. Une large boucle côtelée.")
+![Un bandeau cache-oreilles au crochet couleur avoine](../../../assets/articles/how-to-crochet-an-ear-warmer-result.jpg "Illustration. Une large boucle côtelée.")
 
 
 ## Étape 1 : Mesurer la tête, puis choisir l’aisance
@@ -48,7 +48,7 @@ Douze mailles à 3,5 par pouce, c’est 12 ÷ 3,5 = environ **3,4 pouces** de la
 
 Laine worsted qui s’étirera un peu après l’assemblage. [Grosseurs de laine](/yarn-weight-chart/). Le crochet de l’exemple est un US H/8 (5,0 mm) seulement s’il correspond à votre échantillon. Aiguille à laine, ciseaux, ruban. Pas de métrage pesé.
 
-![Laine worsted, un crochet et un mètre ruban](../../assets/articles/how-to-crochet-an-ear-warmer-1.jpg "Illustration. Le métrage n’est pas une bande pesée.")
+![Laine worsted, un crochet et un mètre ruban](../../../assets/articles/how-to-crochet-an-ear-warmer-1.jpg "Illustration. Le métrage n’est pas une bande pesée.")
 
 ## Étape 3 : Côtelé jusqu’à ce que la bande détendue corresponde au ruban
 
@@ -72,11 +72,11 @@ Chaîne 13.
 <figcaption>Chaque rang à partir du rang 2 va dans le brin arrière uniquement. Les brins avant non travaillés deviennent les côtes.</figcaption>
 </figure>
 
-![Maille serrée brin arrière en laine avoine](../../assets/articles/how-to-crochet-an-ear-warmer-2.jpg "Illustration. Le côtelé, c’est le brin arrière. La bande reste plate.")
+![Maille serrée brin arrière en laine avoine](../../../assets/articles/how-to-crochet-an-ear-warmer-2.jpg "Illustration. Le côtelé, c’est le brin arrière. La bande reste plate.")
 
 Répétez le rang 2 jusqu’à ce que la bande, posée détendue, corresponde à la longueur choisie à l’étape 1. Ne l’étirez pas jusqu’à 70 rangs pour coller à l’exemple. Si votre échantillon de rangs est à 3,5 et que vous avez choisi 20 pouces, 70 rangs, c’est cette arithmétique. Sinon, arrêtez au ruban.
 
-![La bande plate à côté d’un mètre ruban](../../assets/articles/how-to-crochet-an-ear-warmer-3.jpg "Illustration. Mesurez la bande détendue. Ne l’étirez pas jusqu’à l’exemple.")
+![La bande plate à côté d’un mètre ruban](../../../assets/articles/how-to-crochet-an-ear-warmer-3.jpg "Illustration. Mesurez la bande détendue. Ne l’étirez pas jusqu’à l’exemple.")
 
 Contrôle : la bande fait toujours 12 mailles de large, ou votre nombre plus large. Un gain au bord rend un côté plus long que l’autre, et la couture ne restera pas plate.
 
@@ -89,7 +89,7 @@ Posez la bande à plat. Les deux bouts courts doivent être orientés pareil. Co
 <figcaption>Alignez les bouts, puis cousez. Une torsion, c’est un bout retourné, pas un petit nombre de rangs.</figcaption>
 </figure>
 
-![Les bouts courts cousus en boucle](../../assets/articles/how-to-crochet-an-ear-warmer-4.jpg "Illustration. Cousez les bouts courts. Ne tordez pas le bandeau.")
+![Les bouts courts cousus en boucle](../../../assets/articles/how-to-crochet-an-ear-warmer-4.jpg "Illustration. Cousez les bouts courts. Ne tordez pas le bandeau.")
 
 Enfilez la boucle avant de cacher les fils. Cette page ne peut pas vous dire qu’elle tiendra quand vous regardez vers le bas. Elle peut vous dire quoi changer : si le bandeau est lâche, la bande était longue ; s’il ne passe pas, la bande était courte ou le retrait d’aisance trop fort. Ouvrez la couture et ajoutez ou retirez des rangs. Cacher les fils dans la couture, plutôt qu’à travers les côtes, évite qu’ils se lisent comme une rayure.
 
@@ -97,7 +97,7 @@ Un devant croisé, où les bouts se chevauchent en X, consomme de la longueur. M
 
 La couture peut se placer à la nuque pour que le bourrelet ne soit pas sur le front. C’est une préférence de confort, pas un ajustement testé.
 
-![Le cache-oreilles à côté d’un bonnet](../../assets/articles/how-to-crochet-an-ear-warmer-5.jpg "Illustration. Le bonnet est un projet séparé, pas une partie de ce bandeau.")
+![Le cache-oreilles à côté d’un bonnet](../../../assets/articles/how-to-crochet-an-ear-warmer-5.jpg "Illustration. Le bonnet est un projet séparé, pas une partie de ce bandeau.")
 
 ## Aligner les deux bouts courts maille par maille
 

@@ -18,7 +18,7 @@ Voici 12 formes à faire en restes de coton worsted. Seul le mini cœur a un mod
 
 Termes américains. Photos : illustrations. Le cœur n’a pas été testé physiquement.
 
-![Un groupe de petites breloques au crochet sur lin](../../assets/articles/crochet-bag-charm-ideas-result.jpg "Illustration. Set d’idées. Seul le cœur est entièrement écrit sur cette page.")
+![Un groupe de petites breloques au crochet sur lin](../../../assets/articles/crochet-bag-charm-ideas-result.jpg "Illustration. Set d’idées. Seul le cœur est entièrement écrit sur cette page.")
 
 ## Règles communes
 
@@ -29,7 +29,7 @@ Termes américains. Photos : illustrations. Le cœur n’a pas été testé phys
 
 Cousez la boucle sur une partie solide, passez la queue trois fois dans la chaîne, clippez l’anneau après. Ne crochetez pas autour du métal.
 
-![Quatre breloques : fraise, cœur, marguerite, citrouille](../../assets/articles/crochet-bag-charm-ideas-1.jpg "Illustration. Quatre idées. Modèles absents sauf le cœur.")
+![Quatre breloques : fraise, cœur, marguerite, citrouille](../../../assets/articles/crochet-bag-charm-ideas-1.jpg "Illustration. Quatre idées. Modèles absents sauf le cœur.")
 
 ## Les douze
 
@@ -61,7 +61,7 @@ Cousez la boucle sur une partie solide, passez la queue trois fois dans la chaî
 
 En rangées. Ch 1 en fin de rang ne compte pas.
 
-![Mains travaillant un petit cœur rose](../../assets/articles/crochet-bag-charm-ideas-2.jpg "Illustration. Cœur en ms par rangées, deux lobes en haut.")
+![Mains travaillant un petit cœur rose](../../../assets/articles/crochet-bag-charm-ideas-2.jpg "Illustration. Cœur en ms par rangées, deux lobes en haut.")
 
 Chaînette 2.
 
@@ -102,13 +102,13 @@ Le rang 5 fait 8 (6 + 2 augm). Chaque lobe prend 4 des 8. Deux diminutions sur 4
 
 Ch 12 pour suspension. Cousez les bouts entre les lobes, au dos, pointe vers le bas.
 
-![Petit cœur sur anneau laiton](../../assets/articles/crochet-bag-charm-ideas-3.jpg "Illustration. Anneau dans chaîne cousue.")
+![Petit cœur sur anneau laiton](../../../assets/articles/crochet-bag-charm-ideas-3.jpg "Illustration. Anneau dans chaîne cousue.")
 
 ## Sur le sac
 
 Une breloque par fermeture. Trois sur la même tirette s’emmêlent. Set : anneaux séparés.
 
-![Breloques sur un sac](../../assets/articles/crochet-bag-charm-ideas-4.jpg "Illustration. Anneaux séparés. Idée de style.")
+![Breloques sur un sac](../../../assets/articles/crochet-bag-charm-ideas-4.jpg "Illustration. Anneaux séparés. Idée de style.")
 
 ## Finir un cœur avant un set
 

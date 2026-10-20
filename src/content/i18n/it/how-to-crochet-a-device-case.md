@@ -24,7 +24,7 @@ Due costruzioni coprono quasi tutto ciò che è abbastanza piccolo da portarsi a
 
 Termini statunitensi. La maglia bassa USA è la maglia alta UK. Vedi la [tabella abbreviazioni](/crochet-abbreviations-chart/) se un termine è nuovo. Le misure sono calcolate da un campione di esempio, non da un campione finito, quindi fai il campione prima e prova il dispositivo prima di chiudere le cuciture. Nessuno di questi conteggi promette nulla sul tuo filo.
 
-![Una fodera a lembo beige chiusa con bottone di legno](../../assets/articles/how-to-crochet-a-device-case-thumb.png)
+![Una fodera a lembo beige chiusa con bottone di legno](../../../assets/articles/how-to-crochet-a-device-case-thumb.png)
 
 ## Quale costruzione serve al tuo dispositivo
 
@@ -149,7 +149,7 @@ Cinquanta-tre punti sono 13,1 pollici di larghezza a 4 punti al pollice. A 3,5 p
 
 ## Metodo 1: fodera pieghevole per dispositivi piatti
 
-![Un dispositivo piatto riceve un rettangolo piegato e un lembo.](../../assets/articles/device-case-sleeve.jpg "Illustrazione. Un dispositivo piatto riceve un rettangolo piegato e un lembo.")
+![Un dispositivo piatto riceve un rettangolo piegato e un lembo.](../../../assets/articles/device-case-sleeve.jpg "Illustrazione. Un dispositivo piatto riceve un rettangolo piegato e un lembo.")
 
 Una fodera piatta è un solo rettangolo, piegato a metà, chiuso su entrambi i lati, aperto in alto. Il conteggio punti fissa la larghezza dell’apertura. Il conteggio file, piegato a metà, fissa quanto in profondità sta il dispositivo. La piega diventa il fondo.
 
@@ -424,7 +424,7 @@ Le cuciture non aggiungono tessuto. Una cucitura più stretta toglie gioco. Se i
 
 Un oggetto piccolo e voluminoso vuole un fondo rotondo chiuso e un tubo dritto, non una piega. Sei punti in un anello magico crescono in un cerchio piatto. Quando il cerchio è abbastanza largo da circondare l’oggetto, smetti di aumentare e le pareti si alzano da sole.
 
-![Un piccolo sacchetto rotondo all’uncinetto con lembo a bottone accanto a una custodia auricolari](../../assets/articles/how-to-crochet-an-earbud-pouch-result.jpg "Illustrazione. Sacchetto rotondo con lembo a bottone, dimensionato su una custodia di ricarica.")
+![Un piccolo sacchetto rotondo all’uncinetto con lembo a bottone accanto a una custodia auricolari](../../../assets/articles/how-to-crochet-an-earbud-pouch-result.jpg "Illustrazione. Sacchetto rotondo con lembo a bottone, dimensionato su una custodia di ricarica.")
 
 ### Dimensiona il tubo dal perimetro, non dalla larghezza
 

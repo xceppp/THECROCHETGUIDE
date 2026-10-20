@@ -32,7 +32,7 @@ La lección aquí es la forma. Toda bola amigurumi tiene tres partes: vueltas de
 
 Si puedes trabajar [en espiral](/crochet-in-the-round/) y hacer [aumento y disminución básicos](/crochet-increase-decrease/), puedes hacer esto. Términos estadounidenses. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones de la calabaza terminada, que no se ha tejido aquí en hilo, así que no se da un tamaño acabado.
 
-![Una calabaza de ganchillo naranja terminada con surcos verticales y un tallo marrón corto](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-result.jpg "Ilustración. La forma prevista.")
+![Una calabaza de ganchillo naranja terminada con surcos verticales y un tallo marrón corto](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-result.jpg "Ilustración. La forma prevista.")
 
 ## Cómo funciona la forma
 
@@ -51,7 +51,7 @@ Seis aumentos por vuelta mantiene un círculo de punto bajo creciendo de forma u
 
 ## Paso 1: aumentar hasta 36
 
-![Manos tejiendo una esfera naranja en espiral, los lados curvándose hacia arriba](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-1.jpg "Ilustración. Aumenta hasta que el círculo sea lo bastante ancho; luego los lados suben.")
+![Manos tejiendo una esfera naranja en espiral, los lados curvándose hacia arriba](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-1.jpg "Ilustración. Aumenta hasta que el círculo sea lo bastante ancho; luego los lados suben.")
 
 Trabaja en espiral. Marca el primer punto de cada vuelta y sube el marcador.
 
@@ -87,7 +87,7 @@ Cuatro vueltas parejas es achatado a propósito. Para una calabaza más redonda,
 
 ## Paso 3: disminuir y rellenar
 
-![Una esfera naranja de ganchillo siendo rellenada y cerrada con aguja de lana en los últimos puntos](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-4.jpg "Ilustración. Rellena con firmeza mientras la abertura sigue siendo ancha.")
+![Una esfera naranja de ganchillo siendo rellenada y cerrada con aguja de lana en los últimos puntos](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-4.jpg "Ilustración. Rellena con firmeza mientras la abertura sigue siendo ancha.")
 
 **Vuelta 11:** (Sc 4, sc2tog) 6 veces. (30)
 
@@ -118,7 +118,7 @@ Rellena más firme de lo que parece necesario. Los surcos comprimen el cuerpo. U
 
 ## Paso 4: tensar los surcos
 
-![Un tramo de hilo envuelto alrededor de una bola naranja rellena y tirado para formar un surco](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-2.jpg "Ilustración. Los surcos se tensan desde fuera, no se tejen.")
+![Un tramo de hilo envuelto alrededor de una bola naranja rellena y tirado para formar un surco](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-2.jpg "Ilustración. Los surcos se tensan desde fuera, no se tejen.")
 
 Enhebra un hilo largo del color del cuerpo, o un naranja un poco más oscuro, en aguja de lana.
 
@@ -131,7 +131,7 @@ Tira cada vuelta lo bastante para ver un surco claro pero no tan fuerte que arri
 
 ## Paso 5: el tallo
 
-![Un tubito marrón pequeño de ganchillo y una hoja verde junto a una aguja tapiz](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-3.jpg "Ilustración. Tallo y hoja opcional, hechos aparte y cosidos.")
+![Un tubito marrón pequeño de ganchillo y una hoja verde junto a una aguja tapiz](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-3.jpg "Ilustración. Tallo y hoja opcional, hechos aparte y cosidos.")
 
 Con marrón o verde:
 

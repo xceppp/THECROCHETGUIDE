@@ -18,7 +18,7 @@ Esta página lista 15 formas. La estrella plana es un patrón completo. Otras do
 
 Términos estadounidenses. El punto bajo de EE. UU. es el punto alto del Reino Unido. [Abreviaturas](/crochet-abbreviations-chart/).
 
-![Un grupo de adornos navideños pequeños a ganchillo sobre una mesa](../../assets/articles/easy-crochet-christmas-ornaments-result.jpg "Ilustración. Ideas de adornos en una foto. Solo el patrón de estrella está escrito completo en esta página.")
+![Un grupo de adornos navideños pequeños a ganchillo sobre una mesa](../../../assets/articles/easy-crochet-christmas-ornaments-result.jpg "Ilustración. Ideas de adornos en una foto. Solo el patrón de estrella está escrito completo en esta página.")
 
 ## Lo que todo adorno necesita
 
@@ -60,13 +60,13 @@ El relleno es opcional y suele ser un error en un adorno plano. Lo hace pesado p
 
 **Lazo festivo.** Idea principiante. Dos lazos, envoltura central, cadena para colgar. Fija los lazos antes de envolver o el lazo se convierte en nudo. No es un patrón completo de lazo.
 
-![Una estrella, un árbol pequeño y un adorno redondo](../../assets/articles/easy-crochet-christmas-ornaments-1.jpg "Ilustración. Tres formas de la lista. El patrón del árbol está en su propia página.")
+![Una estrella, un árbol pequeño y un adorno redondo](../../../assets/articles/easy-crochet-christmas-ornaments-1.jpg "Ilustración. Tres formas de la lista. El patrón del árbol está en su propia página.")
 
 ## Patrón de estrella plana
 
 Vueltas unidas. El punto deslizado que une no cuenta como punto. La cadeneta 1 al inicio de una vuelta no cuenta.
 
-![Manos tejiendo una estrella crema pequeña](../../assets/articles/easy-crochet-christmas-ornaments-2.jpg "Ilustración. Las puntas son grupos de puntos en espacios de cadena.")
+![Manos tejiendo una estrella crema pequeña](../../../assets/articles/easy-crochet-christmas-ornaments-2.jpg "Ilustración. Las puntas son grupos de puntos en espacios de cadena.")
 
 **Vuelta 1:** 5 pb en anillo mágico. Unir con pd al primer pb. (5)
 
@@ -87,13 +87,13 @@ El pico es lo que la hace estrella. Un lazo lleno de pb, pbm, pa, pbm, pb sube y
 
 Esconde el hilo del anillo. Cadena 12, cose ambos extremos detrás de una punta.
 
-![Un lazo de hilo cosido en la punta de una estrella](../../assets/articles/easy-crochet-christmas-ornaments-3.jpg "Ilustración. El lazo está cosido. No es un hilo suelto.")
+![Un lazo de hilo cosido en la punta de una estrella](../../../assets/articles/easy-crochet-christmas-ornaments-3.jpg "Ilustración. El lazo está cosido. No es un hilo suelto.")
 
 ## Colgar
 
 Usa una rama que aguante el peso. Una bola rellena necesita asa más firme que esta estrella plana. Separa adornos para que las asas no compartan la misma ramita.
 
-![Adornos a ganchillo en un árbol pequeño](../../assets/articles/easy-crochet-christmas-ornaments-4.jpg "Ilustración. Idea de exposición. La foto no son quince patrones separados.")
+![Adornos a ganchillo en un árbol pequeño](../../../assets/articles/easy-crochet-christmas-ornaments-4.jpg "Ilustración. Idea de exposición. La foto no son quince patrones separados.")
 
 ## Separar cinco puntas de estrella de los puntos de unión
 

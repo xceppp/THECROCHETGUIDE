@@ -14,11 +14,11 @@ Se cerchi dove trovare schemi all'uncinetto gratuiti, la risposta utile è un el
 
 **Ogni link esterno di questa pagina va all'editore.** Questo sito non copia le loro istruzioni. La [tabella abbreviazioni](/crochet-abbreviations-chart/) è qui quando uno schema usa un termine che non conosci ancora.
 
-![Portatile e tablet accanto a filato e uncinetto su una scrivania](../../assets/articles/where-to-find-free-crochet-patterns-result.jpg "Illustrazione. Parti da biblioteche affidabili — poi verifica che lo schema si apra ancora.")
+![Portatile e tablet accanto a filato e uncinetto su una scrivania](../../../assets/articles/where-to-find-free-crochet-patterns-result.jpg "Illustrazione. Parti da biblioteche affidabili — poi verifica che lo schema si apra ancora.")
 
 ## I migliori database di schemi gratis
 
-![Portatile aperto accanto a schema stampato, filato e uncinetto](../../assets/articles/where-to-find-free-crochet-patterns-2.jpg "Illustrazione. Parti da biblioteche note, poi verifica che la pagina dello schema si apra ancora.")
+![Portatile aperto accanto a schema stampato, filato e uncinetto](../../../assets/articles/where-to-find-free-crochet-patterns-2.jpg "Illustrazione. Parti da biblioteche note, poi verifica che la pagina dello schema si apra ancora.")
 
 Usa la tabella per scegliere un punto di partenza. «Volume» descrive la biblioteca, non è un punteggio. I numeri cambiano. Dove un sito pubblica una cifra, è la sua e include ciò che conta.
 
@@ -55,7 +55,7 @@ Gli schemi gratis bastano per lavorare anni. Pagare vale quando un capo è gradu
 
 ## Cosa deve includere una pagina schema
 
-![Quaderno lista progetti accanto a filato e uncinetto](../../assets/articles/where-to-find-free-crochet-patterns-1.jpg "Illustrazione. Materiali chiari, campione e foto battono una bella copertina sola.")
+![Quaderno lista progetti accanto a filato e uncinetto](../../../assets/articles/where-to-find-free-crochet-patterns-1.jpg "Illustrazione. Materiali chiari, campione e foto battono una bella copertina sola.")
 
 Uno schema a cui mancano diversi di questi sprecherà il filato.
 

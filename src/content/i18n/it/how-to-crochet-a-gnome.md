@@ -25,7 +25,7 @@ Direzione: più largo in basso, deve stare in piedi. Corpo **dall'alto verso il 
 
 Terminologia US. [Abbreviazioni](/crochet-abbreviations-chart/). Illustrazioni; dimensione da filato e imbottitura.
 
-![Gnomo natalizio all'uncinetto finito con cappello alto e barba](../../assets/articles/how-to-crochet-a-gnome-result.jpg "Illustrazione. Aspetto previsto.")
+![Gnomo natalizio all'uncinetto finito con cappello alto e barba](../../../assets/articles/how-to-crochet-a-gnome-result.jpg "Illustrazione. Aspetto previsto.")
 
 ## Come si monta
 
@@ -44,7 +44,7 @@ Terminologia US. [Abbreviazioni](/crochet-abbreviations-chart/). Illustrazioni; 
 
 ## Passo 1: corpo top-down
 
-![Mani che lavorano il corpo a spirale](../../assets/articles/how-to-crochet-a-gnome-1.jpg "Illustrazione. Corpo a spirale.")
+![Mani che lavorano il corpo a spirale](../../../assets/articles/how-to-crochet-a-gnome-1.jpg "Illustrazione. Corpo a spirale.")
 
 Colore corpo. Spirale.
 
@@ -111,7 +111,7 @@ Frange doppie, arco invertito ~giro 10. Più fili del previsto; taglia.
 
 ## Passo 6: assemblaggio
 
-![Cucire il cappello](../../assets/articles/how-to-crochet-a-gnome-2.jpg "Illustrazione. Cappello per ultimo.")
+![Cucire il cappello](../../../assets/articles/how-to-crochet-a-gnome-2.jpg "Illustrazione. Cappello per ultimo.")
 
 Barba → naso → cappello con bordo sul naso; spilla tutto il bordo.
 

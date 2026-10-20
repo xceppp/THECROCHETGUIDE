@@ -24,7 +24,7 @@ Esta página enseña el método y luego muestra tres tallas trabajadas para que 
 
 Términos estadounidenses. El punto bajo EE.UU. es el punto bajo británico. Consulta la [tabla de abreviaturas](/crochet-abbreviations-chart/) si un término es nuevo. Las cifras en pulgadas salen de una tensión de ejemplo, no de un bolso terminado; haz muestra primero y mete el contenido real antes de fijar la longitud del cordón.
 
-![Un bolso de cordón de ganchillo color salvia con cuentas de madera en los cordones](../../assets/articles/how-to-crochet-a-drawstring-bag-thumb.png)
+![Un bolso de cordón de ganchillo color salvia con cuentas de madera en los cordones](../../../assets/articles/how-to-crochet-a-drawstring-bag-thumb.png)
 
 Si la abertura se cierra al apretar, esta es tu página. Si en cambio quieres un monedero plano que se pliega y cierra con cordón en un borde recto, es el [monedero de maquillaje](/how-to-crochet-a-makeup-pouch/). Si quieres cremallera en lugar de cordón, es el [monedero calabaza con cremallera](/how-to-crochet-a-pumpkin-zipper-pouch/).
 
@@ -141,7 +141,7 @@ Un círculo medido en la mano sale pequeño. Los dedos lo curvan. Déjalo en la 
 
 ## Etapa 1: la base, según el fondo que quieras
 
-![Un bolso redondo de ganchillo con ojales y cordón](../../assets/articles/drawstring-bag-illustration.jpg "Ilustración. El cordón pasa por la vuelta de ojales.")
+![Un bolso redondo de ganchillo con ojales y cordón](../../../assets/articles/drawstring-bag-illustration.jpg "Ilustración. El cordón pasa por la vuelta de ojales.")
 
 Trabaja en espiral sin cerrar vueltas, y sube un marcador al primer punto de cada vuelta. [Trabajar en espiral](/crochet-in-the-round/) cubre las espirales.
 
@@ -349,7 +349,7 @@ Unas 23 vueltas parejas son 4,6 pulg de pared solo a 5 vueltas por pulgada. A 6 
 
 ## Etapa 2: el tubo
 
-![Tras la base, el mismo conteo cada vuelta forma el tubo.](../../assets/articles/drawstring-stage-2.jpg "Ilustración. Tras la base, el mismo conteo cada vuelta forma el tubo.")
+![Tras la base, el mismo conteo cada vuelta forma el tubo.](../../../assets/articles/drawstring-stage-2.jpg "Ilustración. Tras la base, el mismo conteo cada vuelta forma el tubo.")
 
 **Vueltas parejas:** Punto bajo en cada punto, el mismo conteo cada vuelta, hasta que la pared tenga la altura que necesitas. El tejido se levanta en tubo solo cuando paran los aumentos.
 
@@ -388,7 +388,7 @@ Unas 23 vueltas parejas son 4,6 pulg de pared solo a 5 vueltas por pulgada. A 6 
 
 ## Etapa 3: la vuelta de ojales
 
-![La vuelta de ojales deja agujeros parejos para el cordón.](../../assets/articles/drawstring-stage-3.jpg "Ilustración. La vuelta de ojales deja agujeros parejos para el cordón.")
+![La vuelta de ojales deja agujeros parejos para el cordón.](../../../assets/articles/drawstring-stage-3.jpg "Ilustración. La vuelta de ojales deja agujeros parejos para el cordón.")
 
 #### La cadeneta es lo que mantiene la vuelta del mismo largo
 
@@ -506,7 +506,7 @@ Un hueco final corto es donde se amontona el cordón. Deshaz esa vuelta de ojale
 
 ## Etapa 4: el cordón
 
-![El cordón pasa por los ojales y cierra la parte superior.](../../assets/articles/drawstring-stage-4.jpg "Ilustración. El cordón pasa por los ojales y cierra la parte superior.")
+![El cordón pasa por los ojales y cierra la parte superior.](../../../assets/articles/drawstring-stage-4.jpg "Ilustración. El cordón pasa por los ojales y cierra la parte superior.")
 
 <figure class="diagram">
 <img src="/diagrams/drawstring-cord.svg" alt="El cordón pasa por la vuelta de ojales." width="480" height="300" loading="lazy" decoding="async" />

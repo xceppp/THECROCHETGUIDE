@@ -21,7 +21,7 @@ Cada país y marca tiene su nombre para el mismo grosor. Lo que en EE. UU. llama
 </div>
 
 
-![Ovillos de hilo fino encaje a grueso alineados por tamaño](../../assets/articles/yarn-weight-chart-result.jpg "Illustración. Las categorías de grosor indican espesor — no calidad de marca.")
+![Ovillos de hilo fino encaje a grueso alineados por tamaño](../../../assets/articles/yarn-weight-chart-result.jpg "Illustración. Las categorías de grosor indican espesor — no calidad de marca.")
 ## La tabla
 
 El calibre abajo es punto bajo en 10 cm (4 pulgadas), como expresa el Craft Yarn Council el calibre de crochet por grosor. Categorías, nombres, ganchillos y calibres siguen el Sistema estándar de grosor del Council.
@@ -41,7 +41,7 @@ El calibre abajo es punto bajo en 10 cm (4 pulgadas), como expresa el Craft Yarn
 
 Los rangos de gancho son puntos de partida. Aprende en categoría 4, worsted: mantas, gorros, bufandas, amigurumi, trapos. El encaje es un mal primer hilo porque no ves las puntadas. DK es el grosor más útil para prendas. Una manta super fina es un compromiso de meses, y el super bulky se encarece a tamaño manta.
 
-![Hilo fingering fino junto a worsted para comparar](../../assets/articles/yarn-weight-chart-1.jpg "Illustración. Hilos más finos necesitan más puntos y normalmente un gancho más pequeño.")
+![Hilo fingering fino junto a worsted para comparar](../../../assets/articles/yarn-weight-chart-1.jpg "Illustración. Hilos más finos necesitan más puntos y normalmente un gancho más pequeño.")
 
 <div class="tip">
 
@@ -51,7 +51,7 @@ Los rangos de gancho son puntos de partida. Aprende en categoría 4, worsted: ma
 
 ## Sustituir un hilo por otro
 
-![Cuatro ovillos crema alineados de fino a grueso](../../assets/articles/yarn-weight-chart-2.jpg "Illustración. Iguala el grosor primero — luego comprueba yardas y fibra.")
+![Cuatro ovillos crema alineados de fino a grueso](../../../assets/articles/yarn-weight-chart-2.jpg "Illustración. Iguala el grosor primero — luego comprueba yardas y fibra.")
 
 El hilo que nombra un patrón a menudo está descontinuado. Iguala esto, en orden.
 

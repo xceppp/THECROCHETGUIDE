@@ -32,7 +32,7 @@ Cette page propose deux réponses. Le **fantôme suspendu** rembourre seulement 
 
 Si l'anneau magique est fragile, commencez par [crochet en rond](/crochet-in-the-round/). Termes US. [Abréviations](/crochet-abbreviations-chart/). Images : fantôme fini illustré, non réalisé ici ; taille selon fil, crochet et rembourrage.
 
-![Fantôme blanc au crochet fini, ourlet ondulé et deux yeux brodés simples](../../assets/articles/crochet-ghost-amigurumi-for-beginners-result.jpg "Illustration. Aspect visé.")
+![Fantôme blanc au crochet fini, ourlet ondulé et deux yeux brodés simples](../../../assets/articles/crochet-ghost-amigurumi-for-beginners-result.jpg "Illustration. Aspect visé.")
 
 ## Deux versions
 
@@ -49,7 +49,7 @@ Si l'anneau magique est fragile, commencez par [crochet en rond](/crochet-in-the
 
 ## Étape 1 : tête et corps (les deux)
 
-![Mains crochetenant un dôme blanc arrondi en rond](../../assets/articles/crochet-ghost-amigurumi-for-beginners-1.jpg "Illustration. Tête et corps en une pièce, du haut.")
+![Mains crochetenant un dôme blanc arrondi en rond](../../../assets/articles/crochet-ghost-amigurumi-for-beginners-1.jpg "Illustration. Tête et corps en une pièce, du haut.")
 
 Commencez au sommet de la tête en spirale vers le bas. Marquez la première maille de chaque tour.
 
@@ -76,7 +76,7 @@ Sur un tour régulier le compte reste à 30. S'il a grandi, vous avez probableme
 
 ## Étape 2 : le visage
 
-![Aiguille brodant un œil ovale en noir sur blanc](../../assets/articles/crochet-ghost-amigurumi-for-beginners-3.jpg "Illustration. Yeux brodés, pas plastique.")
+![Aiguille brodant un œil ovale en noir sur blanc](../../../assets/articles/crochet-ghost-amigurumi-for-beginners-3.jpg "Illustration. Yeux brodés, pas plastique.")
 
 Brodez deux petits ovales en point de satin ou deux nœuds français, ~4 mailles d'écart au tour marqué. Fil plus fin que le corps ou les yeux alourdissent. Petite bouche optionnelle. Enterrez les extrémités.
 

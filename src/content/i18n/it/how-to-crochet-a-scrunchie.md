@@ -32,7 +32,7 @@ Lavori una striscia piatta, la pieghi intorno a un elastico rivestito, la cuci a
 
 C’è un secondo metodo: lavorare mb direttamente sull’elastico. Per alcuni è più veloce. Il metodo della striscia è più facile da adattare, più facile da disfare e dà uno scrunchie più pieno, ed è quello spiegato qui. L’altro è descritto alla fine.
 
-![Uno scrunchie morbido all’uncinetto in terracotta caldo su un mobile in legno accanto a una spazzola](../../assets/articles/how-to-crochet-a-scrunchie-result.jpg "Illustrazione. Un tubo all’uncinetto arricciato su un elastico normale.")
+![Uno scrunchie morbido all’uncinetto in terracotta caldo su un mobile in legno accanto a una spazzola](../../../assets/articles/how-to-crochet-a-scrunchie-result.jpg "Illustrazione. Un tubo all’uncinetto arricciato su un elastico normale.")
 
 ## Cosa ti serve
 
@@ -70,7 +70,7 @@ I numeri dell’esempio sono tipici per mb in worsted. Non provengono da un camp
 
 ## Passo 1: catenella della lunghezza
 
-![Mani che lavorano una lunga base a catenella per la striscia di uno scrunchie](../../assets/articles/how-to-crochet-a-scrunchie-1.jpg "Illustrazione. La catenella è la lunghezza della striscia.")
+![Mani che lavorano una lunga base a catenella per la striscia di uno scrunchie](../../../assets/articles/how-to-crochet-a-scrunchie-1.jpg "Illustrazione. La catenella è la lunghezza della striscia.")
 
 Catenella finché la catenella, tenuta morbida, misura circa il doppio dell’elastico. Non tirarla per misurare. Annota il conteggio così il prossimo corrisponde.
 
@@ -84,7 +84,7 @@ La catenella di base di solito è più stretta delle righe sopra, e la striscia 
 
 ## Passo 2: lavora il rettangolo
 
-![Un rettangolo piatto all’uncinetto in corso per uno scrunchie](../../assets/articles/how-to-crochet-a-scrunchie-2.jpg "Illustrazione. Righe di maglia bassa finché la striscia è abbastanza larga.")
+![Un rettangolo piatto all’uncinetto in corso per uno scrunchie](../../../assets/articles/how-to-crochet-a-scrunchie-2.jpg "Illustrazione. Righe di maglia bassa finché la striscia è abbastanza larga.")
 
 Cat 1 e gira a fine riga. La cat 1 non conta come punto. Mantieni lo stesso conteggio.
 
@@ -99,7 +99,7 @@ Per una riga a contrasto, lavora le ultime due righe in un secondo colore. [Camb
 
 ## Passo 3: cuci intorno all’elastico
 
-![Un ago da arazzo che cuce una striscia all’uncinetto a tubo intorno a un elastico](../../assets/articles/how-to-crochet-a-scrunchie-3.jpg "Illustrazione. Piega i bordi lunghi insieme intorno all’elastico e chiudi a punto festone.")
+![Un ago da arazzo che cuce una striscia all’uncinetto a tubo intorno a un elastico](../../../assets/articles/how-to-crochet-a-scrunchie-3.jpg "Illustrazione. Piega i bordi lunghi insieme intorno all’elastico e chiudi a punto festone.")
 
 Appoggia l’elastico lungo il centro del rovescio. Piega i bordi lunghi l’uno sull’altro sopra di esso. Chiudi a punto festone lungo tutto il bordo lungo, prendendo entrambi i bordi ma non l’elastico. Spingi il tessuto lungo l’elastico man mano, perché la striscia è lunga il doppio.
 
@@ -114,7 +114,7 @@ Unisci le due estremità corte con qualche punto saldo per chiudere l’anello. 
 
 ## Passo 4: distribuisci le arricciature
 
-![Mani che fanno scorrere e livellano le arricciature su uno scrunchie finito](../../assets/articles/how-to-crochet-a-scrunchie-4.jpg "Illustrazione. Fai scorrere il tessuto finché le arricciature sono uniformi.")
+![Mani che fanno scorrere e livellano le arricciature su uno scrunchie finito](../../../assets/articles/how-to-crochet-a-scrunchie-4.jpg "Illustrazione. Fai scorrere il tessuto finché le arricciature sono uniformi.")
 
 Fai scorrere il tessuto intorno all’elastico finché le arricciature sono uniformi. Ruotalo due volte, come uno scrunchie comprato. Se oppone resistenza, la striscia era troppo corta o la cucitura troppo stretta.
 

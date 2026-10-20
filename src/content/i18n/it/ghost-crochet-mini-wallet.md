@@ -32,7 +32,7 @@ Una carta ID-1 standard, la misura della maggior parte delle carte bancarie e pa
 
 Termini americani. La maglia bassa USA è la maglia bassa UK. [Abbreviazioni](/crochet-abbreviations-chart/). Le immagini sono illustrazioni. Nessun portafoglio di questa pagina è stato lavorato o misurato. Appoggia una carta sul tessuto prima di cucire.
 
-![Un mini portafoglio fantasma bianco all’uncinetto con patta a bottone e una carta in tasca](../../assets/articles/ghost-crochet-mini-wallet-result.jpg "Illustrazione. Portafoglio a patta bianco con viso.")
+![Un mini portafoglio fantasma bianco all’uncinetto con patta a bottone e una carta in tasca](../../../assets/articles/ghost-crochet-mini-wallet-result.jpg "Illustrazione. Portafoglio a patta bianco con viso.")
 
 
 ## Come è costruito il portafoglio
@@ -56,7 +56,7 @@ Una diminuzione in maglia bassa (sc2tog) unisce due maglie in una. Una all’ini
 
 ## Cosa ti serve
 
-![Filato bianco, avanzo nero, uncinetto, bottone, ago e carta vuota](../../assets/articles/ghost-crochet-mini-wallet-1.jpg "Illustrazione. Materiali. La carta serve a controllare la larghezza.")
+![Filato bianco, avanzo nero, uncinetto, bottone, ago e carta vuota](../../../assets/articles/ghost-crochet-mini-wallet-1.jpg "Illustrazione. Materiali. La carta serve a controllare la larghezza.")
 
 - **Cotone worsted**, bianco, e un avanzo di **nero**. Il cotone tiene meglio la forma di una tasca dell’acrilico peloso. [Tabella spessori](/yarn-weight-chart/).
 - **Uncinetto US G/6 (4,0 mm)**, o quello che ti dà 4 maglie per pollice. [Tabella uncinetti](/crochet-hook-size-conversion-chart/).

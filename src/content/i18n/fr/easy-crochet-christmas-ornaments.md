@@ -18,7 +18,7 @@ Cette page liste 15 formes. L’étoile plate est un modèle complet. Deux autre
 
 Termes américains. La maille serrée US est la bride UK. [Abréviations](/crochet-abbreviations-chart/).
 
-![Un groupe de petits ornements de Noël au crochet sur une table](../../assets/articles/easy-crochet-christmas-ornaments-result.jpg "Illustration. Idées d’ornements en une photo. Seul le modèle d’étoile est entièrement écrit sur cette page.")
+![Un groupe de petits ornements de Noël au crochet sur une table](../../../assets/articles/easy-crochet-christmas-ornaments-result.jpg "Illustration. Idées d’ornements en une photo. Seul le modèle d’étoile est entièrement écrit sur cette page.")
 
 ## Ce que tout ornement demande
 
@@ -60,13 +60,13 @@ Le rembourrage est optionnel et souvent une erreur sur un ornement plat. Il alou
 
 **Nœud festif.** Idée débutant. Deux boucles, enroulement central, chaîne pour pendre. Épinglez les boucles avant d’enrouler ou le nœud devient un nœud dur. Ce n’est pas un modèle de nœud complet.
 
-![Une étoile, un petit sapin et un ornement rond](../../assets/articles/easy-crochet-christmas-ornaments-1.jpg "Illustration. Trois formes de la liste. Le sapin a sa propre page.")
+![Une étoile, un petit sapin et un ornement rond](../../../assets/articles/easy-crochet-christmas-ornaments-1.jpg "Illustration. Trois formes de la liste. Le sapin a sa propre page.")
 
 ## Modèle d’étoile plate
 
 Tours joints. Le sl st qui joint ne compte pas comme maille. La ch 1 au début d’un tour ne compte pas.
 
-![Mains crochettant une petite étoile crème](../../assets/articles/easy-crochet-christmas-ornaments-2.jpg "Illustration. Les branches sont des groupes de mailles dans des espaces de chaînette.")
+![Mains crochettant une petite étoile crème](../../../assets/articles/easy-crochet-christmas-ornaments-2.jpg "Illustration. Les branches sont des groupes de mailles dans des espaces de chaînette.")
 
 **Tour 1 :** 5 ms dans un anneau magique. Joindre par sl st à la première ms. (5)
 
@@ -87,13 +87,13 @@ Le picot fait l’étoile. Une boucle remplie ms, ms serrée, bride, ms serrée,
 
 Cachez la queue de l’anneau. Ch 12, cousez les deux bouts derrière une branche.
 
-![Une boucle de fil cousue au sommet d’une étoile](../../assets/articles/easy-crochet-christmas-ornaments-3.jpg "Illustration. La boucle est cousue. Ce n’est pas une queue libre.")
+![Une boucle de fil cousue au sommet d’une étoile](../../../assets/articles/easy-crochet-christmas-ornaments-3.jpg "Illustration. La boucle est cousue. Ce n’est pas une queue libre.")
 
 ## Suspendre
 
 Branche qui supporte le poids. Une boule rembourrée demande une boucle plus solide que cette étoile plate. Espacez les ornements pour que les boucles ne partagent pas la même brindille.
 
-![Ornements au crochet sur un petit sapin](../../assets/articles/easy-crochet-christmas-ornaments-4.jpg "Illustration. Idée de présentation. La photo n’est pas quinze modèles séparés.")
+![Ornements au crochet sur un petit sapin](../../../assets/articles/easy-crochet-christmas-ornaments-4.jpg "Illustration. Idée de présentation. La photo n’est pas quinze modèles séparés.")
 
 ## Séparer cinq branches d’étoile des mailles de jointure
 

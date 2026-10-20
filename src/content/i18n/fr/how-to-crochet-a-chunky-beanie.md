@@ -24,7 +24,7 @@ Cet évasement est l’erreur autour de laquelle cette page est construite. Le b
 
 Termes américains. La maille serrée US est la branche UK. [Abréviations](/crochet-abbreviations-chart/). Les images sont des illustrations. Aucun bonnet de cette page n’a été crocheté ni porté. Les échantillons de l’exemple sont inventés pour montrer le calcul.
 
-![Un bonnet épais au crochet couleur avoine avec bord plié](../../assets/articles/how-to-crochet-a-chunky-beanie-result.jpg "Illustration. Bonnet épais avec le bord plié une fois.")
+![Un bonnet épais au crochet couleur avoine avec bord plié](../../../assets/articles/how-to-crochet-a-chunky-beanie-result.jpg "Illustration. Bonnet épais avec le bord plié une fois.")
 
 
 ## Mesurer la tête
@@ -39,7 +39,7 @@ L’exemple : tête de **22 pouces**, bonnet de **20 pouces**.
 
 ## Fil et crochet
 
-![Une pelote de laine épaisse avoine et un gros crochet](../../assets/articles/how-to-crochet-a-chunky-beanie-1.jpg "Illustration. Commencez avec le crochet de l’étiquette, puis échantillonnez.")
+![Une pelote de laine épaisse avoine et un gros crochet](../../../assets/articles/how-to-crochet-a-chunky-beanie-1.jpg "Illustration. Commencez avec le crochet de l’étiquette, puis échantillonnez.")
 
 - **Laine épaisse**, grosseur 5 sur le [tableau des grosseurs](/yarn-weight-chart/).
 - **Le crochet imprimé sur l’étiquette**, souvent dans la plage US L à N (8,0 à 10,0 mm). [Tableau de crochets](/crochet-hook-size-conversion-chart/).
@@ -75,7 +75,7 @@ La calotte diminue par groupes de cinq, donc un nombre de corps divisible par 5 
 
 La ml 1 ne compte pas comme maille.
 
-![Une bande côtelée au crochet couleur avoine](../../assets/articles/how-to-crochet-a-chunky-beanie-2.jpg "Illustration. La ms dans le brin arrière forme le côtelé. La bande est plate.")
+![Une bande côtelée au crochet couleur avoine](../../../assets/articles/how-to-crochet-a-chunky-beanie-2.jpg "Illustration. La ms dans le brin arrière forme le côtelé. La bande est plate.")
 
 Chaînette 9.
 
@@ -103,7 +103,7 @@ Rapprochez le rang 1 du dernier sans tordre la bande. Cousez les bouts courts. C
 
 Joignez le fil à la couture, sur le bord de rangs qui ira au-dessus du bord. Le bord de rangs opposé reste le bord inférieur ; si le bord est plié, le pli traverse la moitié de sa profondeur de huit mailles, pas le long du bord de relevé.
 
-![Le corps du bonnet travaillé vers le haut depuis le bord](../../assets/articles/how-to-crochet-a-chunky-beanie-3.jpg "Illustration. Le corps se travaille en rond depuis la bande.")
+![Le corps du bonnet travaillé vers le haut depuis le bord](../../../assets/articles/how-to-crochet-a-chunky-beanie-3.jpg "Illustration. Le corps se travaille en rond depuis la bande.")
 
 **Tour 1 :** Répartissez le nombre du corps uniformément dans les bords de rang. Dans l’exemple : (ms dans chacun des 5 bords de rang suivants, sauter 1 bord de rang) 10 fois. Joindre. (50)
 
@@ -117,7 +117,7 @@ Essayez avec le bord plié. Mesurez aussi votre jauge en tours. Les neuf tours d
 
 Chaque tour retire 5 mailles, ce qui garde la calotte presque plate en ms.
 
-![La calotte du bonnet diminuant vers l’intérieur](../../assets/articles/how-to-crochet-a-chunky-beanie-4.jpg "Illustration. Les diminutions ferment le sommet.")
+![La calotte du bonnet diminuant vers l’intérieur](../../../assets/articles/how-to-crochet-a-chunky-beanie-4.jpg "Illustration. Les diminutions ferment le sommet.")
 
 **Tour 1 :** (Ms 8, ms2tog) 5 fois. (45)
 

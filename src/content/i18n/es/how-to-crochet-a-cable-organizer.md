@@ -22,7 +22,7 @@ Un cable de carga en el bolso acaba en nudo porque nada sujeta el rollo. Una tir
 
 Términos estadounidenses. El punto bajo de EE. UU. es el punto alto británico. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Ninguna tira de esta página se tejó ni se abrochó en un cable. El rollo de 4 pulgadas del ejemplo es inventado para que la aritmética tenga números.
 
-![Una tira de ganchillo color avena alrededor de un cable blanco enrollado](../../assets/articles/how-to-crochet-a-cable-organizer-result.jpg "Ilustración. Tira con botón alrededor de un rollo. No es una tira medida en un cable.")
+![Una tira de ganchillo color avena alrededor de un cable blanco enrollado](../../../assets/articles/how-to-crochet-a-cable-organizer-result.jpg "Ilustración. Tira con botón alrededor de un rollo. No es una tira medida en un cable.")
 
 
 ## Cómo funciona la tira
@@ -44,7 +44,7 @@ Envuelve una tira de papel alrededor del manojo donde irá la tira, ajustada per
 
 ## Hilo y ganchillo
 
-![Hilo color avena, ganchillo y botón de madera](../../assets/articles/how-to-crochet-a-cable-organizer-2.jpg "Ilustración. Hilo, ganchillo y botón.")
+![Hilo color avena, ganchillo y botón de madera](../../../assets/articles/how-to-crochet-a-cable-organizer-2.jpg "Ilustración. Hilo, ganchillo y botón.")
 
 - **Algodón worsted liso**, de restos. Es firme y no estira mucho abrochada. [Grosores de hilo](/yarn-weight-chart/).
 - **Ganchillo G/6 (4,0 mm) de EE. UU.**, o uno que dé tejido firme. [Tabla de ganchillos](/crochet-hook-size-conversion-chart/).

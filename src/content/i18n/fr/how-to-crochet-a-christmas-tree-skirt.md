@@ -15,7 +15,7 @@ Le pied du sapin est au sol, et les cadeaux finissent sur le tapis autour. Une j
 
 Termes américains. La bride US est la triple UK. [Abréviations](/crochet-abbreviations-chart/). Les photos illustrent la taille d’exemple. Cette jupe n’a pas été testée en laine ni mise sous un sapin. Chaque pouce et chaque yard ci-dessous est une estimation à partir de la jauge indiquée. Le rang 24 fait environ 33 pouces de large selon la jauge en mailles et environ 36 pouces selon l’estimation de hauteur de rang. Aucun chiffre n’a été mesuré sur une jupe finie, et cette page ne promet pas que le cercle restera plat sous un sapin. Mesurez le pied que vous avez et l’espace libre au sol autour avant de décider du dernier rang.
 
-![Un cercle vert foncé au crochet avec fente et trou central](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-result.jpg "Illustration. Rendu visé : cercle plat, fente et ouverture centrale. Non placé sous un sapin.")
+![Un cercle vert foncé au crochet avec fente et trou central](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-result.jpg "Illustration. Rendu visé : cercle plat, fente et ouverture centrale. Non placé sous un sapin.")
 
 <div class="warning">
 
@@ -29,7 +29,7 @@ Un cercle travaillé en allers-retours en rangs de brides. Les bouts de rang for
 
 ## Mesurez le sapin, pas la photo
 
-![Un mètre sur un pied de sapin et le sol autour](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-2.jpg "Illustration. Mesurez le pied et le sol. La photo n’est pas votre sapin.")
+![Un mètre sur un pied de sapin et le sol autour](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-2.jpg "Illustration. Mesurez le pied et le sol. La photo n’est pas votre sapin.")
 
 Trois mesures, en pouces :
 
@@ -41,7 +41,7 @@ Exemple de départ : ouverture centrale d’**environ 4 pouces** de large et dia
 
 ## Matériel
 
-![Laine worsted vert foncé et crochet](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-1.jpg "Illustration. Le métrage est une estimation de planification pour le diamètre d’exemple, pas une jupe pesée.")
+![Laine worsted vert foncé et crochet](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-1.jpg "Illustration. Le métrage est une estimation de planification pour le diamètre d’exemple, pas une jupe pesée.")
 
 - Laine worsted unie. Environ **800 yards** pour l’exemple de 36 pouces. C’est une estimation d’achat à partir du nombre de mailles à la jauge ci-dessous, pas une jupe pesée. Un diamètre plus grand demande plus de laine. [Grosseurs de laine](/yarn-weight-chart/).
 - Crochet US H/8 (5,0 mm), ou celui qui atteint la jauge. [Tableau de crochets](/crochet-hook-size-conversion-chart/).
@@ -67,7 +67,7 @@ Le ch 2 ne compte pas. La première et la dernière vraie maille sont la fente. 
 
 ## Construire le cercle
 
-![Rangs de brides qui grandissent à partir d’une courte chaîne centrale](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-3.jpg "Illustration. Les bouts de rang restent ouverts. Ce bord ouvert est la fente.")
+![Rangs de brides qui grandissent à partir d’une courte chaîne centrale](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-3.jpg "Illustration. Les bouts de rang restent ouverts. Ce bord ouvert est la fente.")
 
 Ne joignez pas la fente.
 
@@ -101,7 +101,7 @@ Joignez un nouveau fil sur un bord de fente, pas au milieu d’un rang.
 
 ## Bordure et liens
 
-![Bordure en maille serrée et liens en chaînette le long de la fente](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-4.jpg "Illustration. Les liens sont des chaînettes le long de la fente. Placez-les sur votre pied, pas d’après le dessin.")
+![Bordure en maille serrée et liens en chaînette le long de la fente](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-4.jpg "Illustration. Les liens sont des chaînettes le long de la fente. Placez-les sur votre pied, pas d’après le dessin.")
 
 Travaillez la maille serrée le long d’une fente, autour du ourlet extérieur, le long de l’autre fente, puis autour de l’ouverture centrale. Faites 3 ms dans chaque coin extérieur. Gardez la bordure souple. Une bordure serrée rétrécit le trou et ondule le ourlet.
 
@@ -109,7 +109,7 @@ Travaillez la maille serrée le long d’une fente, autour du ourlet extérieur,
 
 Rentrez les fils après que la jupe soit restée à plat. Si elle cupule, corrigez les augmentations avant de cacher les queues.
 
-![Le cercle étalé au sol, fente fermée avec les liens](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-5.jpg "Illustration. Posé au sol pour mesurer. Non photographié sous un sapin.")
+![Le cercle étalé au sol, fente fermée avec les liens](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-5.jpg "Illustration. Posé au sol pour mesurer. Non photographié sous un sapin.")
 
 ## Un autre diamètre
 

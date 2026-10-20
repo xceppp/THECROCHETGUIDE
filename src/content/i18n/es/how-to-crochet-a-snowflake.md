@@ -30,9 +30,9 @@ La parte de crochet de un copo de nieve son tres vueltas cortas. Lo que decide s
 
 El tejido es [trabajo en espiral o vueltas](/crochet-in-the-round/) normal, con los puntos separados a propósito. El tamaño final depende del hilo y de cómo bloquees; las medidas en pulgadas aquí son orientación, no un resultado medido. Las imágenes son ilustraciones de la forma prevista.
 
-![Manos trabajando un copo de nieve en hilo blanco con gancho de acero fino](../../assets/articles/how-to-crochet-a-snowflake-1.jpg "Ilustración. El crochet es rápido. El bloqueo decide el aspecto.")
+![Manos trabajando un copo de nieve en hilo blanco con gancho de acero fino](../../../assets/articles/how-to-crochet-a-snowflake-1.jpg "Ilustración. El crochet es rápido. El bloqueo decide el aspecto.")
 
-![Copo de nieve blanco terminado con puntas rígidas abiertas](../../assets/articles/how-to-crochet-a-snowflake-result.jpg "Ilustración. Puntas planas tras el endurecido.")
+![Copo de nieve blanco terminado con puntas rígidas abiertas](../../../assets/articles/how-to-crochet-a-snowflake-result.jpg "Ilustración. Puntas planas tras el endurecido.")
 
 ## Qué necesitas
 
@@ -47,7 +47,7 @@ Las abreviaturas son términos EE. UU.
 
 Los copos reales tienen simetría de seis, por cómo se encajan las moléculas de agua al helar. Hay copos de crochet de ocho puntas y se ven bien. Seis se lee como copo al instante. Cinco parece flor o estrella de mar. Trabaja múltiplos de seis y la forma hace gran parte del trabajo.
 
-![Motivo en hilo blanco con cinco pétalos de cadenas desde un anillo central cerrado](../../assets/articles/how-to-crochet-a-snowflake-4.jpg "Ilustración. La misma construcción con cinco lazos en lugar de seis. Nadie lo llamaría copo de nieve; por eso el conteo es lo primero.")
+![Motivo en hilo blanco con cinco pétalos de cadenas desde un anillo central cerrado](../../../assets/articles/how-to-crochet-a-snowflake-4.jpg "Ilustración. La misma construcción con cinco lazos en lugar de seis. Nadie lo llamaría copo de nieve; por eso el conteo es lo primero.")
 
 ## Tres vueltas
 
@@ -92,7 +92,7 @@ Los cuatro funcionan y fallan distinto. Si el copo importa, usa endurecedor come
 
 ## Bloqueo
 
-![Copo de nieve blanco húmedo fijado en plano sobre tabla de bloqueo de espuma](../../assets/articles/how-to-crochet-a-snowflake-3.jpg "Ilustración. Cada punta fijada, estirada a longitud completa, hasta secar del todo.")
+![Copo de nieve blanco húmedo fijado en plano sobre tabla de bloqueo de espuma](../../../assets/articles/how-to-crochet-a-snowflake-3.jpg "Ilustración. Cada punta fijada, estirada a longitud completa, hasta secar del todo.")
 
 1. Remoja hasta que la solución atraviese el hilo, no solo la superficie.
 2. Exprime suave. No retuerzas, o los brazos secan torcidos.

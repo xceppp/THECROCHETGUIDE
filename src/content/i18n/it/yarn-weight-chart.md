@@ -21,7 +21,7 @@ Ogni paese e marca ha un nome per lo stesso spessore. Ciò che gli americani chi
 </div>
 
 
-![Gomitoli dal pizzo fine al grosso allineati per dimensione](../../assets/articles/yarn-weight-chart-result.jpg "Illustrazione. Le categorie indicano lo spessore — non la qualità del marchio.")
+![Gomitoli dal pizzo fine al grosso allineati per dimensione](../../../assets/articles/yarn-weight-chart-result.jpg "Illustrazione. Le categorie indicano lo spessore — non la qualità del marchio.")
 ## La tabella
 
 Il campione sotto è maglia bassa su 10 cm (4 pollici), come il Craft Yarn Council esprime il campione uncinetto per spessore. Categorie, nomi, uncinetti e campioni seguono il sistema standard del Council.
@@ -41,7 +41,7 @@ Il campione sotto è maglia bassa su 10 cm (4 pollici), come il Craft Yarn Counc
 
 Le fasce di uncinetto sono punti di partenza. Impara sulla categoria 4, worsted: coperte, cappelli, sciarpe, amigurumi, strofinacci. Il pizzo è un cattivo primo filato perché non si vedono le maglie. Il DK è lo spessore più utile per i capi. Una coperta super fine è un impegno di mesi, e il super bulky costa caro in formato coperta.
 
-![Filo fingering sottile accanto al worsted a confronto](../../assets/articles/yarn-weight-chart-1.jpg "Illustrazione. Filati più sottili richiedono più maglie e di solito un uncinetto più piccolo.")
+![Filo fingering sottile accanto al worsted a confronto](../../../assets/articles/yarn-weight-chart-1.jpg "Illustrazione. Filati più sottili richiedono più maglie e di solito un uncinetto più piccolo.")
 
 <div class="tip">
 
@@ -51,7 +51,7 @@ Le fasce di uncinetto sono punti di partenza. Impara sulla categoria 4, worsted:
 
 ## Sostituire un filato con un altro
 
-![Quattro cake crema dal sottile al grosso](../../assets/articles/yarn-weight-chart-2.jpg "Illustrazione. Abbina prima lo spessore — poi controlla metraggio e fibra.")
+![Quattro cake crema dal sottile al grosso](../../../assets/articles/yarn-weight-chart-2.jpg "Illustrazione. Abbina prima lo spessore — poi controlla metraggio e fibra.")
 
 Il filato nominato in uno schema è spesso fuori produzione. Abbina questi, in ordine.
 

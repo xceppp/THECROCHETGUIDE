@@ -18,10 +18,10 @@ Se il rettangolo esce trapezoidale, o hai iniziato con 20 maglie e ora ne hai 17
 È un dettaglio che gli schemi spiegano male, e spiega più righe disfatte di qualsiasi altro errore.
 
 
-![Primo piano di catenella di svolta all'inizio di una riga uncinetto](../../assets/articles/crochet-turning-chain-result.jpg "Illustrazione. La svolta alza la riga all'altezza giusta — e può contare o no come maglia.")
+![Primo piano di catenella di svolta all'inizio di una riga uncinetto](../../../assets/articles/crochet-turning-chain-result.jpg "Illustrazione. La svolta alza la riga all'altezza giusta — e può contare o no come maglia.")
 ## Cos'è
 
-![Mani che fanno svolta a fine riga](../../assets/articles/crochet-turning-chain-1.jpg "Illustrazione. Catenella, gira, poi lavora la riga successiva.")
+![Mani che fanno svolta a fine riga](../../../assets/articles/crochet-turning-chain-1.jpg "Illustrazione. Catenella, gira, poi lavora la riga successiva.")
 
 Quando finisci una riga e giri, l'uncinetto è in fondo alla riga nuova, e le maglie successive sono più alte. Una catenella alza l'uncinetto all'altezza della maglia che stai per fare. Quella catenella è la catenella di svolta. Senza di essa, la prima maglia di ogni riga si schiaccia e il bordo si restringe.
 
@@ -105,7 +105,7 @@ Capovolgi il lavoro allo stesso modo ogni riga, verso di te o lontano. Alternare
 
 ### Un buco all'inizio di righe di maglia alta
 
-![Tessuto maglia alta crema con buco accanto alla svolta](../../assets/articles/crochet-turning-chain-2.jpg "Illustrazione. Una svolta morbida lascia un buco all'inizio delle righe m.a.l.")
+![Tessuto maglia alta crema con buco accanto alla svolta](../../../assets/articles/crochet-turning-chain-2.jpg "Illustrazione. Una svolta morbida lascia un buco all'inizio delle righe m.a.l.")
 
 Un `ch 3` che sostituisce una maglia alta lascia un piccolo buco, perché una catenella è più sottile di una maglia alta vera. È normale.
 

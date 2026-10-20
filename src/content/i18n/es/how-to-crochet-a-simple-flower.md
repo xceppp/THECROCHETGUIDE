@@ -23,7 +23,7 @@ Esta flor es un aplique: un centro de 5 puntos bajos y un pétalo en cada uno de
 
 Términos estadounidenses. [Abreviaturas](/crochet-abbreviations-chart/). Necesitas un [anillo mágico](/crochet-in-the-round/) o la sustitución con cadena de abajo, más [punto alto](/basic-crochet-stitches/). Las imágenes son ilustraciones de la flor terminada, que aquí no se ha tejido con hilo, así que el tamaño depende de tu hilo y gancho.
 
-![Una flor plana de cinco pétalos en crochet, rosa suave y amarillo, sobre lino](../../assets/articles/how-to-crochet-a-simple-flower-result.jpg "Ilustración. Una flor pequeña y plana.")
+![Una flor plana de cinco pétalos en crochet, rosa suave y amarillo, sobre lino](../../../assets/articles/how-to-crochet-a-simple-flower-result.jpg "Ilustración. Una flor pequeña y plana.")
 
 
 ## Paso 1: Cinco puntos en el centro
@@ -36,7 +36,7 @@ Cierra el anillo antes de los pétalos. Un anillo flojo es un agujero en el medi
 
 Si el anillo no cierra, cadena 2 y trabaja 5 puntos bajos en la segunda cadena, luego une. Ese centro tiene un agujero pequeño. Los pétalos tapan parte. No cambian el conteo.
 
-![Manos tejiendo un centro amarillo pequeño en anillo mágico para una flor](../../assets/articles/how-to-crochet-a-simple-flower-1.jpg "Ilustración. Cierra el anillo antes de los pétalos. Las manos no son una muestra.")
+![Manos tejiendo un centro amarillo pequeño en anillo mágico para una flor](../../../assets/articles/how-to-crochet-a-simple-flower-1.jpg "Ilustración. Cierra el anillo antes de los pétalos. Las manos no son una muestra.")
 
 Remata el color del centro si quieres menos hebras que llevar. Deja cola suficiente para rematar.
 
@@ -59,7 +59,7 @@ El punto deslizado que cerró la vuelta 1 no es un sexto punto. Si pones un pét
 
 Si un pétalo parece un nudo apretado, los puntos altos quedaron cortos. Si los pétalos se curvan en cuenco, los puntos altos son demasiado altos para el anillo o el gancho es pequeño. Sube un tamaño de gancho y haz otro centro. No bloquees acrílico con plancha. Los pétalos pueden fundirse.
 
-![Un gancho formando pétalos abiertos alrededor de un centro pequeño de flor](../../assets/articles/how-to-crochet-a-simple-flower-2.jpg "Ilustración. Cada pétalo es un grupo corto de puntos más altos en un punto del centro.")
+![Un gancho formando pétalos abiertos alrededor de un centro pequeño de flor](../../../assets/articles/how-to-crochet-a-simple-flower-2.jpg "Ilustración. Cada pétalo es un grupo corto de puntos más altos en un punto del centro.")
 
 ## Paso 3: La hoja es un solo paso, si la quieres
 
@@ -72,7 +72,7 @@ Son 6 puntos en las 6 cadenas que quedan tras el salto: 1 + 1 + 2 + 1 + 1.
 <figcaption>Los dos puntos altos son la parte ancha de la tira. No hay segundo lado.</figcaption>
 </figure>
 
-![Una hoja verde pequeña de crochet junto a un aplique de flor terminado](../../assets/articles/how-to-crochet-a-simple-flower-3.jpg "Ilustración. Una tira afilada, no una hoja con medidas.")
+![Una hoja verde pequeña de crochet junto a un aplique de flor terminado](../../../assets/articles/how-to-crochet-a-simple-flower-3.jpg "Ilustración. Una tira afilada, no una hoja con medidas.")
 
 Cósela bajo un lado de la flor para que se vea parte. Omitela si solo necesitas la flor. Una hoja con puntos a ambos lados de la cadena es un segundo paso. Esta página no da ese conteo porque no se comprobó.
 
@@ -80,7 +80,7 @@ Cósela bajo un lado de la flor para que se vea parte. Omitela si solo necesitas
 
 Enhebra la cola del pétalo. Cose el centro a la tela y coge la base de cada pétalo una vez. Una flor cosida solo por el centro puede voltearse. El pegamento no es el método aquí. No es prueba de lavado ni sustituto de las puntadas.
 
-![Una aguja de tapicería cosiendo una flor de crochet sobre tela](../../assets/articles/how-to-crochet-a-simple-flower-4.jpg "Ilustración. Cose el centro y la base de cada pétalo.")
+![Una aguja de tapicería cosiendo una flor de crochet sobre tela](../../../assets/articles/how-to-crochet-a-simple-flower-4.jpg "Ilustración. Cose el centro y la base de cada pétalo.")
 
 No cosas esto en la [manta de bebé](/how-to-crochet-a-baby-blanket/). Una flor que se pueda arrancar no va donde un niño se lleva la tela a la boca. Un [scrunchie](/how-to-crochet-a-scrunchie/) o la solapa de un [posavasos](/crochet-mug-cozy-for-beginners/) son sitios donde un aplique es decoración, no una pieza suelta en una manta.
 

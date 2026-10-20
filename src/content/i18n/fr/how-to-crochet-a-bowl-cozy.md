@@ -31,7 +31,7 @@ Coton uniquement. L’acrylique peut fondre et brûler. N’utilisez pas de fil 
 
 ## Étape 1 : mesurer trois endroits sur le bol
 
-![Un ruban tendu sur un bol uni](../../assets/articles/how-to-crochet-a-bowl-cozy-2.jpg "Illustration. Mesurez votre bol. Les marques du dessin ne sont pas la taille de l’exemple.")
+![Un ruban tendu sur un bol uni](../../../assets/articles/how-to-crochet-a-bowl-cozy-2.jpg "Illustration. Mesurez votre bol. Les marques du dessin ne sont pas la taille de l’exemple.")
 
 Notez trois mesures en pouces, pas deux :
 
@@ -70,7 +70,7 @@ Point de contrôle avant le vrai carré : vous pouvez donner vos mailles au pouc
 
 ## Matériel
 
-![Fil de coton crème, un crochet et un bol uni](../../assets/articles/how-to-crochet-a-bowl-cozy-1.jpg "Illustration. Coton uniquement. Le métrage n’est pas celui d’un manchon pesé.")
+![Fil de coton crème, un crochet et un bol uni](../../../assets/articles/how-to-crochet-a-bowl-cozy-1.jpg "Illustration. Coton uniquement. Le métrage n’est pas celui d’un manchon pesé.")
 
 - **Coton** worsted. Lisez l’étiquette. Si c’est acrylique, mélange, métallique, ou si ce n’est pas indiqué coton, utilisez-le sur un autre projet. L’acrylique peut fondre. Le fil métallique peut chauffer. La laine peut brûler. [Grosseurs de fil](/yarn-weight-chart/).
 - Le crochet qui a produit votre échantillon. Le crochet de l’exemple est un G/6 US (4,0 mm) seulement si ce crochet vous donne réellement 4 ms au pouce.
@@ -108,7 +108,7 @@ Faites le deuxième carré au même compte. S’il sort plus large, la tension a
 
 ## Étape 4 : assembler sans froncer les côtés
 
-![Deux carrés crème empilés, bords alignés](../../assets/articles/how-to-crochet-a-bowl-cozy-3.jpg "Illustration. Les deux carrés doivent avoir le même compte avant l’assemblage.")
+![Deux carrés crème empilés, bords alignés](../../../assets/articles/how-to-crochet-a-bowl-cozy-3.jpg "Illustration. Les deux carrés doivent avoir le même compte avant l’assemblage.")
 
 Tenez les carrés ensemble, envers contre envers si vous distinguez un envers. Assemblez le coton à un coin. Ms à travers les deux épaisseurs.
 
@@ -144,11 +144,11 @@ Dans l’exemple, une pince de 2 pouces donne 12 − 2 − 2 = **8 pouces** de c
 
 Cousez d’abord deux coins opposés, posez le bol, et ajustez les deux derniers. Si le bol ne s’assoit pas, les pinces sont trop longues. Retirez-en une. Si le bord dépasse du tissu, les pinces sont trop courtes, ou le carré était trop petit avant de coudre. Raccourcir une pince rend du centre. Cela n’ajoute pas de fil à un carré qui n’a jamais été assez haut. Dans ce cas, défaites les pinces et ajoutez des rangs.
 
-![Un coin pincé et cousu pour que le côté se dresse](../../assets/articles/how-to-crochet-a-bowl-cozy-4.jpg "Illustration. La longueur de pince vient de votre bol. Deux pouces est l’exemple qui échoue à la paroi de 3 pouces.")
+![Un coin pincé et cousu pour que le côté se dresse](../../../assets/articles/how-to-crochet-a-bowl-cozy-4.jpg "Illustration. La longueur de pince vient de votre bol. Deux pouces est l’exemple qui échoue à la paroi de 3 pouces.")
 
 Le fond doit rester assez large pour la base mesurée à l’étape 1.
 
-![Le manchon sur une table avec un bol uni posé dedans](../../assets/articles/how-to-crochet-a-bowl-cozy-5.jpg "Illustration. Support de table dans le dessin. Comportement à la chaleur non testé.")
+![Le manchon sur une table avec un bol uni posé dedans](../../../assets/articles/how-to-crochet-a-bowl-cozy-5.jpg "Illustration. Support de table dans le dessin. Comportement à la chaleur non testé.")
 
 ## Chaleur
 

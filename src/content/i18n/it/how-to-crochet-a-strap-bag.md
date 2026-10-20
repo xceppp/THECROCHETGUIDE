@@ -170,13 +170,13 @@ Un campione morbido copiato per 70 file fa una custodia che si allunga intorno a
 4. La maglia bassa USA è il punto basso.
 5. Uno schema UK che dice maglia alta e intende il punto basso non corrisponderà a questi conteggi se segui il nome UK con una maglia alta USA, che è la maglia alta lunga (m.a.l.).
 
-![Una borsa a spalla all’uncinetto rosa polvere con tracolla lunga](../../assets/articles/how-to-crochet-a-strap-bag-thumb.png)
+![Una borsa a spalla all’uncinetto rosa polvere con tracolla lunga](../../../assets/articles/how-to-crochet-a-strap-bag-thumb.png)
 
 ## Il corpo: un rettangolo piegato, dimensionato a ciò che porti
 
-![Il corpo è un rettangolo piegato una volta. La tracolla è una striscia separata.](../../assets/articles/strap-bag-body.jpg "Illustrazione. Il corpo è un rettangolo piegato una volta. La tracolla è una striscia separata.")
+![Il corpo è un rettangolo piegato una volta. La tracolla è una striscia separata.](../../../assets/articles/strap-bag-body.jpg "Illustrazione. Il corpo è un rettangolo piegato una volta. La tracolla è una striscia separata.")
 
-![Una borsa all’uncinetto piegata con tracolla larga](../../assets/articles/strap-bag-illustration.jpg "Illustrazione. La tracolla è una striscia lavorata cucita alla borsa.")
+![Una borsa all’uncinetto piegata con tracolla larga](../../../assets/articles/strap-bag-illustration.jpg "Illustrazione. La tracolla è una striscia lavorata cucita alla borsa.")
 
 Il corpo è un rettangolo a maglia bassa piegato a metà e cucito sui lati, aperto in alto, con un giro intorno all’apertura per rinforzarla. Quel metodo completo, misurare il contenuto, aggiungere lo spessore del mucchio alla larghezza e mantenere il conteggio onesto su molte file, è il metodo custodia piegata della [guida custodia dispositivo](/how-to-crochet-a-device-case/). Lavora il corpo alla misura che ti serve.
 
@@ -197,780 +197,966 @@ Il corpo è un rettangolo a maglia bassa piegato a metà e cucito sui lati, aper
 <figcaption>Diagramma. Il corpo è un rettangolo piegato; il giro superiore unisce entrambi i bordi e rinforza l’apertura.</figcaption>
 </figure>
 
-## Come mantenere il conteggio delle maglie su un rettangolo lungo
+## Come mantenere il conteggio dei punti in un lungo rettangolo
 
-Il corpo del telefono ha 15 maglie per 70 file. Il corpo spalla ha 27 maglie per 66 file. Qualsiasi dei due è abbastanza lungo para que un maglia de más, repetido, diventi un cuneo que non puoi piegare quadrato. Il conteggio è un’abitudine en cada fila, non un controllo alla fine.
+Il corpo del telefono ha 15 maglie per 70 file. Il corpo a spalla ha 27 maglie per 66 file. Qualunque punto è abbastanza lungo in modo che un punto in più, ripetuto, diventi un cuneo che non puoi piegare in quadrato. Il conteggio è un'abitudine in ogni riga, non un controllo alla fine.
 
-### La prima fila fissa la larghezza
+### La prima riga è quella che imposta la larghezza
 
-#### Encatenella uno más que el conteo de maglie
+#### Concatena una catena in più rispetto al conteggio dei punti
 
-1. El ejemplo del telefono es catenella 16, luego maglia bassa en la segunda catenella desde el uncinetto y en adelante, para 15.
-2. El ejemplo de spalla es catenella 28 para 27 maglie basse.
-3. La catenella junto al uncinetto se salta apposta. Non è una maglia y no forma parte del larghezza.
-4. Se lavori dentro, la fila 1 es un maglia más ancha que el plan, y cada fila posterior copia ese larghezza salvo que te des cuenta.
+1. L'esempio telefono è la catenella 16, poi una maglia bassa nella seconda catenella dall'uncinetto in poi, per 15.
+2. L'esempio della spalla è la catenella 28 per 27 maglie basse.
+3. La catenella accanto al uncinetto viene saltata di proposito. Non è un punto e non fa parte della larghezza.
+4.
 
-| Conteo fila 1 | Cosa è successo |
+Se ci lavori, la riga 1 è un punto più larga del piano e ogni riga successiva copia quella larghezza a meno che non la noti.
+
+| Contare la riga 1 | Cosa è successo |
 | --- | --- |
-| 15 en el telefono, o 27 en el spalla | La catenella junto al uncinetto quedó fuera. Questa è la larghezza. |
-| Un maglia por encima del plan | Se trabajó la catenella junto al uncinetto. Disfai la fila 1. |
-| Un maglia por debajo del plan | Se saltó una catenella en el extremo más lejano del uncinetto. Disfai la fila 1. |
+| 15 al cellulare, oppure 27 a spalla | La catenella accanto al uncinetto è stata tralasciata. Questa è la larghezza. |
+| Un punto sopra il piano | La catenella è stata lavorata insieme all'uncinetto. Annulla riga 1. |
 
-#### Conta la fila 1 prima di girare
+| Un punto sotto il piano | Una catena è stata saltata all'estremità del uncinetto. Annulla riga 1. |
 
-1. Conta la fila 1 prima di girare para la fila 2.
-2. Quince es un grupo de diez y un grupo de cinco.
-3. Veintisiete son dos grupos de diez y un grupo de siete.
-4. Cuenta los grupos, no un borrón de lazadas.
-5. Si el conteo falta, mira el extremo más lejano del uncinetto. Ahí es donde se salta una catenella por accidente.
-6. Si el conteo sobra, incluiste la catenella junto al uncinetto.
-7. Disfai la fila 1 en lugar de arreglarla con una disminución en la fila 2.
+#### Conta la riga 1 prima di girare
 
-<div class="warning">
+1. Conta la riga 1 prima di passare alla riga 2.
+2. Quindici è un gruppo di dieci e un gruppo di cinque.
+3. Ventisette sono due gruppi da dieci e un gruppo da sette.
+4. Conta i gruppi, non una sequenza confusa di anelli.
+5.
 
-Una disminución en la fila 2 devuelve el número y deja un bulto en la esquina, donde tirará el tracolla. El bulto permanece en cada fila por encima.
+Se manca il conteggio, guarda l'estremità del uncinetto. È lì che salti accidentalmente una catena.
+6. Se il conteggio avanza, hai incluso la catenella accanto al uncinetto.
+7. Annulla la riga 1 invece di correggerla con una diminuzione nella riga 2.
 
-</div>
+<div class="avviso">
 
-#### La catenella di svolta es cat-1, y no cuenta
+Una diminuzione nella riga 2 restituisce il numero e lascia un rigonfiamento nell'angolo, dove tirerà la maniglia.
 
-1. [La catenella di svolta](/crochet-turning-chain/) es la razón habitual de que una pieza plana se convierta en trapecio.
-2. Tras cat-1 y girar, el primer maglia bassa va en el primer maglia de la fila que acabas de terminar, el del borde.
-3. La catenella-1 queda al lado de ese maglia.
-4. Trabajar en la catenella-1 añade un maglia y el borde sale hacia fuera.
-5. Saltarse el último maglia de la fila de abajo, porque queda bajo el uncinetto, quita un maglia y el borde entra hacia dentro.
-
-#### Marca el primer y el último maglia de la fila 1
-
-1. Pon un marcador en el primer y el último maglia de la fila 1.
-2. En cada fila nueva, trabaja el primer maglia bassa en el maglia marcado, luego sube el marcador al maglia que acabas de hacer.
-3. Haz lo mismo al final.
-4. El marcador no es la catenella-1.
-5. Si el marcador y la catenella-1 son la misma lazada, has empezado a contar la catenella di svolta, y la fila ya va mal.
-
-<figure class="diagram">
-<img src="/diagrams/strap-bag-guide-count.svg" alt="Tres bordes. Un rectángulo recto mantiene el mismo conteo en ambos extremos. Un abombamiento, más larghezza arriba, significa un maglia ganado, a menudo trabajando en la catenella di svolta. Una pieza que se estrecha hacia arriba significa que se saltó el último maglia. Una nota dice marcar cada diez file y deshacer hasta la última fila que coincidía." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramma. Un borde recto es el mismo conteo en ambos extremos. Un abombamiento o un estrechamiento es un maglia ganado u omitido, normalmente al girar.</figcaption>
-</figure>
-
-### Cómo se ve el borde cuando el conteo se ha desviado
-
-#### Un maglia ganado es un escalón que se convierte en inclinación
-
-1. Puedes ver una fila mala antes de que la pieza sea larga.
-2. Un maglia ganado hace un escalón. La fila nueva sobresale un maglia respecto a la de abajo.
-3. Tras diez de esos, el escalón se convierte en inclinación y la parte superior es más ancha que la base.
-4. Plegando esa pieza, la última fila es más larga que la fila 1.
-5. Las cucituras laterales se fruncen, o estiras el borde corto para igualar y la apertura ondula.
-6. Un telefono que cabía en la catenella di base traqueteará, y los anclajes del tracolla no quedarán en tessuto igual.
-
-#### Un maglia omitido es el escalón contrario
-
-1. Un maglia omitido hace un escalón un maglia hacia dentro desde el borde.
-2. El maglia no trabajado en la fila de abajo sigue visible si miras. Tiene dos lazadas y nada trabajado en ellas.
-3. La parte superior se estrecha.
-4. El telefono se para en la apertura aunque las primeras file fueran lo bastante anchas.
-5. La gente tira. Tirar estira el algodón y no devuelve un maglia.
-
-<div class="warning">
-
-Tirar de una apertura estrecha no devuelve el maglia omitido. El algodón crece, el conteo sigue corto y el telefono sigue parándose.
+Il rigonfiamento rimane in ogni riga sopra.
 
 </div>
 
-#### Cuando el conteo falla, mira primero los extremos
+#### La catena di ritorno è la catena 1 e non conta
 
-1. El centro de la fila rara vez inventa o pierde un maglia en maglia bassa. Los extremos sí.
-2. Cuando el conteo falla por uno, inspecciona el primer y el último maglia antes de volver a contar el centro.
-3. Cuando falla por más de uno, puede que hayas girado a mitad de fila o trabajado dos maglie en una lazada donde no querías aumentar.
-4. Extiende la fila entre los dedos y busca un maglia con dos maglie saliendo de él. Eso es un aumento.
-5. Márcalo, disfai hasta ahí y vuelve a trabajar la fila con un maglia en cada maglia.
+1. [Catena-per-tornire-l'uncinetto/] è il motivo comune per cui un pezzo piatto diventa un trapezio.
+2. Dopo la catenella 1 e il giro, la prima maglia bassa va nella prima maglia della riga appena terminata, quella sul bordo.
+3. La catenella 1 è accanto a quel punto.
+4.
 
-| Qué ves en el borde | Causa habitual | Qué hacer |
+Lavorando con la catenella 1 si aggiunge una maglia e il bordo esce.
+5. Saltare l'ultima maglia della riga sotto, perché è sotto l'uncinetto, togliere una maglia e il bordo va verso l'interno.
+
+#### Segna il primo e l'ultimo punto della riga 1
+
+1. Posiziona un segnapunti nella prima e nell'ultima maglia della riga 1.
+2.
+
+In ogni fila nuova, lavora la prima maglia bassa nella maglia segnata, poi sposta il marcatore sulla maglia appena fatta.
+3. Fai lo stesso alla fine.
+4. Il segnalino non è la catena-1.
+5. Se il marcatore e la cat-1 sono la stessa anellina, hai iniziato a contare la catenella di svolta, e la fila è già sbagliata.
+
+<figure class="diagramma">
+<img src="/diagrams/strap-bag-guide-count.svg" alt="Three edges.
+
+Un rettangolo rettangolo mantiene lo stesso conteggio ad entrambe le estremità. Un rigonfiamento, più largo in alto, indica una maglia guadagnata, spesso lavorando indietro la catenella. Un pezzo che si assottiglia verso l'alto significa che hai saltato l'ultimo punto. Una nota dice di contrassegnare ogni dieci righe e di annullare fino all'ultima riga corrispondente." larghezza="640" altezza="420" caricamento="lazy" decoding="async" />
+<figcaption>Diagramma.
+
+Un bordo dritto ha lo stesso conteggio su entrambe le estremità. Un rigonfiamento o una rastremazione è un punto guadagnato o mancato, solitamente girando.</figcaption>
+</figura>
+
+### Come appare il confine quando il conteggio è andato alla deriva
+
+#### Un punto guadagnato è un passo che diventa un'inclinazione
+
+1. Puoi vedere una riga sbagliata prima che il pezzo sia lungo.
+2. Un punto guadagnato fa un passo.
+
+La nuova riga si distingue di un punto da quella sottostante.
+3. Dopo dieci di questi, il gradino diventa inclinato e la parte superiore è più larga della base.
+4. Piegando quel pezzo, l'ultima riga è più lunga della riga 1.
+5. Raccogli le cuciture laterali o allunga il bordo corto per abbinarlo e gonfiare l'apertura.
+6.
+
+Un telefono che si adatta alla catena di base vibra e gli ancoraggi della maniglia non si adattano allo stesso tessuto.
+
+#### Un punto omesso è il passaggio opposto
+
+1. Un punto saltato fa un passo verso l'interno dal bordo.
+2. La maglia non lavorata sulla riga sottostante è ancora visibile se guardi. Ha due loop e niente ha funzionato su di essi.
+3. La parte superiore si restringe.
+4.
+
+Il telefono si ferma nell'apertura anche se le prime file erano abbastanza larghe.
+5. Le persone lanciano. Tirando si allunga il cotone e non si restituisce un punto.
+
+<div class="avviso">
+
+Tirare un'apertura stretta non restituisce il punto mancato. Il cotone cresce, il conteggio resta breve e il cellulare continua a fermarsi.
+
+</div>
+
+#### Quando il conteggio fallisce, guarda prima gli estremi
+
+1.
+
+Il centro della riga raramente inventa o perde un punto nella maglia bassa. Gli estremi sì.
+2. Quando il conteggio fallisce di uno, ispezionare il primo e l'ultimo punto prima di contare nuovamente il centro.
+3. Quando sbagli di più di un punto, potresti aver girato al centro di una riga o aver lavorato due maglie in un gettato dove non volevi aumentare.
+4.
+
+Allarga la riga tra le dita e cerca una maglia dalla quale escono due maglie. Questo è un aumento.
+5. Segnalo, annulla fino a quel punto e lavora di nuovo la riga con una maglia in ogni maglia.
+
+| Cosa vedi sul bordo | Causa abituale | Cosa fare |
 | --- | --- | --- |
-| Parte superior más ancha que la base | Se ganó un maglia, a menudo en la catenella di svolta | Disfai hasta la última fila que coincidía |
-| Parte superior más estrecha que la base | Se saltó el último maglia | Disfai hasta la última fila que coincidía |
-| Fallo de más de uno | Aumento a mitad de fila, o giro a mitad de fila | Encuentra el maglia doble y rehaz desde ahí |
+| Parte superiore più larga della base | Si vince un punto, spesso nella catena di ritorno | Annulla fino all'ultima riga che corrisponde a |
 
-### Un recuento de file en el que puedes confiar tras dejar el trabajo
+| Parte superiore più stretta della base | Ha saltato l'ultimo punto | Annulla fino all'ultima riga che corrisponde a |
+| Fallimento di più di uno | Alzata a metà fila o svolta a metà fila | Trova il punto doppio e ripeti da lì |
 
-#### Marca cada diez file
+### Un conteggio delle righe su cui puoi fare affidamento dopo aver lasciato il lavoro
 
-1. Setenta y sesenta y seis file son demasiadas para retener en la cabeza entre sesiones.
-2. Marca el borde cada diez file con un trozo corto de filato de desecho en el maglia del borde, o con un marcador de clip.
-3. Escribe el número en la ficha: 10, 20, 30, 40, 50, 60.
-4. Il corpo del telefono necesita entonces 10 file más para llegar a 70.
-5. Il corpo spalla necesita 6 file más tras 60 para llegar a 66, no otro bloque entero de diez.
-6. «Hasta que parezca bastante largo» acaba en la fila donde paraste, y un total impar no se pliega en dos caras iguales.
+#### Segna ogni dieci righe
 
-#### Cuenta el larghezza en la marca y luego decide
+1.
 
-1. En cada marca, cuenta el larghezza una vez.
-2. Si la fila 40 sigue siendo 27, no vuelvas a contar las file 1 a 39.
-3. Si la fila 40 es 28, disfai hasta la fila 30, la última marca correcta, y sigue adelante.
-4. No disminuyas el maglia de más en la fila 41.
+Settantasessantasei righe sono troppe da tenere in testa tra una sessione e l'altra.
+2. Segna il bordo ogni dieci righe con un breve pezzo di filo di scarto nel punto del bordo o con un pennarello a clip.
+3. Scrivi il numero sulla carta: 10, 20, 30, 40, 50, 60.
+4. Il corpo del telefono necessita quindi di altre 10 righe per raggiungere 70.
+5.
 
-<div class="warning">
+Il corpo della spalla ha bisogno di altre 6 righe dopo 60 per raggiungere 66, non un altro intero blocco di dieci.
+6. "Finché non sembra abbastanza lungo" termina nella riga in cui ti sei fermato e un totale dispari non si piega in due facce uguali.
 
-Las file bajo una disminución en la fila 41 siguen anchas. El borde sigue inclinado y el piega no coincidirá.
+#### Conta la larghezza in corrispondenza del segno e poi decidi
+
+1. Ad ogni segno, contare la larghezza una volta.
+2. Se la riga 40 è ancora 27, non contare nuovamente le righe da 1 a 39.
+3.
+
+Se la riga 40 è 28, annulla fino alla riga 30, l'ultimo segno corretto, e continua.
+4. Non diminuire troppo la maglia sul ferro 41.
+
+<div class="avviso">
+
+Le righe sotto una diminuzione nella riga 41 rimangono larghe. Il bordo è ancora inclinato e la piega non combacia.
 
 </div>
 
-#### Mide la longitud plana, no colgando
+#### Misura la lunghezza piatta, non appesa
 
-1. Mide la longitud plana sobre la mesa en las mismas marcas.
-2. El maglia bassa de algodón crece cuando una pieza larga cuelga del regazo, y se acorta otra vez cuando yace plana.
-3. Una medida colgando te hará parar pronto y la custodia plegada quedará poco procustodia.
-4. Las caras del telefono en el ejemplo son unos 7 pulgadas cada una, 35 file a 5 file por pulgada.
-5. Todo el rectángulo en la fila 70 son unos 14 pulgadas planos.
-6. El rectángulo de spalla en la fila 66 son 13,2 pulgadas planos con la misma campione de file.
-7. Si tu pieza plana es mucho más larga en la fila prevista, tu campione de file es más alta que en el ejemplo.
-8. La custodia será más procustodia que los 7 pulgadas o 6,6 pulgadas del ejemplo. Puede valer si el objeto queda bajo la apertura con un poco de gioco.
-9. Anota la longitud plana para planificar el tracolla desde el borsa que tienes.
+1. Misurare la lunghezza piatta sul tavolo in corrispondenza degli stessi segni.
+2.
+
+Il punto più basso del cotone aumenta quando un pezzo lungo pende sulle ginocchia e si accorcia nuovamente quando è piatto.
+3. Una misurazione sospesa ti farà fermare rapidamente e la copertina piegata sarà poco profonda.
+4. Le facce mobili nell'esempio misurano circa 7 pollici ciascuna, 35 righe a 5 righe per pollice.
+5. L'intero rettangolo della riga 70 è piatto di circa 14 pollici.
+6.
+
+Il rettangolo della spalla nella riga 66 è piatto di 13,2 pollici con la stessa tensione della riga.
+7. Se il tuo pezzo piatto è molto più lungo nella riga pianificata, la tensione della riga è maggiore rispetto all'esempio.
+8. La copertura sarà più profonda di 7 pollici o 6,6 pollici nell'esempio. Potrebbe funzionare se l'oggetto entra sotto l'apertura con un po' di gioco.
+9.
+
+Nota la lunghezza piatta per progettare la maniglia della borsa che hai.
 
 <div class="tip">
 
-El conteo de file es un plan. La medida plana sobre la mesa es la longitud que usará el piega. Anota ambas en la ficha.
+Il conteggio delle righe è un piano. La misura piatta sul tavolo è la lunghezza che utilizzerà la piega. Scrivi entrambi sul foglio.
 
 </div>
 
-### Unir una madeja nueva sin un bulto sobre el telefono
+### Unisciti a una nuova matassa senza un grumo sul cellulare
 
-#### Une en el lateral, al inicio de una fila
+#### Unisciti lateralmente, all'inizio della riga
 
-1. Une en el borde lateral, al inicio de una fila, con cola larga.
-2. Un nudo en medio de una cara queda contra el telefono o la portafoglio.
-3. Esconde las colas a lo largo de la cucitura después, no cruzando la apertura donde la cucitura del tracolla debe ptracollar por maglie limpios.
-4. [Esconder extremos](/weaving-in-ends-and-blocking/) cubre por dónde llevar la cola para que no salga.
-5. Si la madeja nueva es visiblemente más gruesa, para y mide la campione en unas file antes de comprometer el resto del rectángulo.
-6. Un parche grueso abomba y la cucitura lateral luchará contra él.
+1. Unisciti al bordo laterale, all'inizio della riga, con una lunga coda.
+2.
 
-#### Una franja cambia de color en el borde
+Un nodo in mezzo a una faccia è contro il tuo cellulare o il tuo portafoglio.
+3. Successivamente infila le code lungo la cucitura, non attraverso l'apertura dove la cucitura della maniglia dovrebbe passare attraverso punti puliti.
+4. [Nascondi estremità](/weaving-in-ends-and-blocking/) spiega dove prendere la coda in modo che non esca.
+5.
 
-1. Una franja es un cambio de color en el borde, no en medio de la futura línea de spalla del tracolla.
-2. [Cambiar color de filato](/changing-yarn-color-crochet/) campione el cambio de lazada.
-3. Mantén el mismo conteo de maglie en la fila del cambio.
-4. Un cambio de color no es motivo para encatenellar de más.
+Se la nuova matassa è visibilmente più spessa, fermati e misura la tensione in alcune righe prima di passare al resto del rettangolo.
+6. Una toppa spessa si gonfia e la cucitura laterale combatte contro di essa.
 
-#### El trabajo zurdo usa los mismos conteos
+#### Una striscia cambia colore sul bordo
 
-1. El uncinetto va en la otra dirección y la cucitura que consideras derecha es el otro borde.
-2. El piega, los totales de file y la longitud del tracolla no se invierten.
-3. [Ganchillo para zurdos](/left-handed-crochet/) cubre la dirección.
-4. Un giro en el tracolla sigue siendo un giro.
+1. Una striscia è un cambiamento di colore sul bordo, non al centro della futura linea della spalla del manico.
+2.
 
-## Come appare una piega fallita e come sistemarla prima di cucire
+[Cambia colore del filo](/changing-yarn-color-crochet/) mostra il cambio del filo.
+3. Mantenere lo stesso conteggio dei punti nella riga di modifica.
+4. Un cambiamento di colore non è un motivo per concatenare troppo.
 
-#### Fija las caras con alfileres antes de cucire
+#### Il lavoro per mancini utilizza gli stessi conteggi
 
-1. Pliega solo cuando el conteo de maglie haya sido el mismo en la primera y la última fila, y el total de file se divida a la mitad.
-2. Fija la fila 1 a la última fila en ambas esquinas y en el centro.
-3. Los alfileres deben coincidir sin estirar ninguna capa.
-4. Si tienes que tirar de una capa para que lleguen los alfileres, las caras tienen longitudes distintas o un borde está inclinado.
+1. L'uncinetto va nella direzione opposta e la cucitura che consideri diritta è l'altro bordo.
+2.
 
-#### Marca la fila de la mitad antes del piega
+La piega, i totali delle righe e la lunghezza della maniglia non vengono invertiti.
+3. [Uncinetto mancino](/left-handed-crochet/) copre la direzione.
+4. Una torsione sulla maniglia è pur sempre una torsione.
 
-1. Marca la fila de la mitad antes de plegar, con un filato suelto en el borde.
-2. En la pieza del telefono es la fila 35.
-3. En la pieza de spalla es la fila 33.
-4. El piega debe quedar sobre ese filato.
-5. Si el piega se ha ido hacia un extremo, una cara es un bolsillo profundo y la otra un flap corto.
-6. El tracolla, cucito en las cucituras laterales de la apertura, quedaría entonces a dos profonditàes distintas, y el borsa cuelga torcido aunque el tracolla sea uniforme.
+## Che aspetto ha una piega fallita e come ripararla prima di cucirla
 
-<figure class="diagram">
-<img src="/diagrams/strap-bag-guide-fold.svg" alt="Tres piegas. Caras iguales coinciden, con el piega en la fila de la mitad, y se pueden cucire. Una cara corta deja el contenido sobresaliendo sobre la apertura; añade file. Una cuña por conteo desviado hace que los bordes no coincidan; disfai. Ejemplo telefono: 70 file, caras de 35. Ejemplo spalla: 66 file, caras de 33." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramma. Caras iguales se pueden cucire. Una cara corta necesita file. Una cuña necesita deshacer el rectángulo hasta el último conteo bueno.</figcaption>
-</figure>
+#### Appuntare le facce prima di cucire
 
-#### El contenido queda por encima de la apertura
+1.
 
-1. Las caras son iguales y el conteo es honesto, pero paraste demasiado pronto.
-2. El objeto más alto sobresale.
-3. Añade file antes de cucire, y suficientes para que la mitad del nuevo total siga cubriendo el objeto más la gioco de la ficha.
-4. No piegas descentrado para ocultar un lado corto.
-5. No cosas una tira aparte arriba para alargar una cara.
+Piegare solo quando il conteggio dei punti è stato lo stesso sulla prima e sull'ultima riga e il totale delle righe è stato dimezzato.
+2. Appunta la riga 1 sull'ultima riga su entrambi gli angoli e al centro.
+3. I perni devono combaciare senza allungare gli strati.
+4. Se è necessario tirare uno strato per raggiungere i perni, le facce hanno lunghezze diverse o un bordo è inclinato.
 
-<div class="warning">
+#### Segna la riga centrale prima della piega
 
-Esa tira extra es otro tessuto. Se estira distinto y la vuelta superior no puede ptracollar limpia por ella.
+1. Segna la riga centrale prima di piegarla, con un filo allentato sul bordo.
+2. Nel pezzo telefono è la riga 35.
+3. Nella spalla è la riga 33.
+4. La piega dovrebbe essere su quel filo.
+5. Se la piega è arrivata a un'estremità, un lato è una tasca profonda e l'altro una patta corta.
+6.
+
+La maniglia, cucita nelle cuciture laterali dell'apertura, sarebbe quindi a due diverse profondità, e la borsa pende storta anche se la maniglia è uniforme.
+
+<figure class="diagramma">
+<img src="/diagrams/strap-bag-guide-fold.svg" alt="Tre pieghe. Le facce uguali coincidono, con la piega nella riga centrale, e possono essere cucite. Una faccia corta lascia il contenuto che sovrasta l'apertura; aggiungi righe.
+
+Un cuneo di conteggio errato provoca una mancata corrispondenza dei bordi; annulla Esempio telefono: 70 righe, facce di 35. Esempio di spalla: 66 righe, facce di 33." larghezza="640" altezza="420" caricamento="lazy" decoding="async" />
+<figcaption>Diagramma. È possibile cucire facce uguali. Una faccia corta ha bisogno di righe. È necessario un cuneo per annullare il rettangolo fino all'ultimo conteggio valido.</figcaption>
+</figura>
+
+#### Il contenuto è sopra l'apertura
+
+1. Le facce sono uguali e il conteggio è onesto, ma ti sei fermato troppo presto.
+2. L'oggetto più alto sporge.
+3. Aggiungi righe prima di cucire, in modo tale che metà del nuovo totale copra ancora l'oggetto più l'allentamento della linguetta.
+4. Non piegare decentrato per nascondere un lato corto.
+5. Non cucire una striscia separata sopra per allungare il viso.
+
+<div class="avviso">
+
+Quella striscia in più è un altro tessuto. Si allunga in modo diverso e l'anello superiore non può attraversarlo in modo pulito.
 
 </div>
 
-#### El borsa es un pozo profundo y el objeto se hunde
+#### La borsa è un pozzo profondo e l'oggetto affonda
 
-1. El rectángulo es más largo que el plan.
-2. Puedes cucire dejando file sobrantes, pero el tessuto extra se amontona dentro de la cucitura lateral y el telefono tiene que empujarlo.
-3. Deshacer las file de más es más limpio.
-4. Para en un total par que siga dividiéndose en dos caras iguales.
+1. Il rettangolo è più lungo del piano.
+2. Puoi cucire lasciando delle righe in più, ma il tessuto in più si accumula all'interno della cucitura laterale e il dispositivo telefono deve spingerlo fuori.
+3.
 
-#### Un lado es más largo, una cuña
+L'annullamento delle righe aggiuntive è più pulito.
+4. Fermati a un totale pari che continua a dividersi in due facce uguali.
 
-1. Los bordes largos no son paralelos. Una regla sobre cada borde largo lo campione.
-2. Es el maglia ganado u omitido de la sección anterior, o un cambio de campione: apretado al ir, suelto al volver, así un borde crece.
-3. Adaptar el lado largo al corto al cucire fija la cuña en el borsa.
-4. La apertura se inclina y un extremo del tracolla queda cucito en tessuto estirado.
-5. Disfai hasta la última marca de diez file donde el larghezza coincidía y sigue desde ahí.
-6. El bloqueo no devuelve una cuña a rectángulo. El algodón en maglia bassa no se comporta como un jersey que puedes fijar con alfileres y que se quede.
+#### Un lato è più lungo, a cuneo
 
-#### Las cucituras laterales se abomban o dejan hueco
+1. I bordi lunghi non sono paralleli. Un righello su ciascun lato lungo lo mostra.
+2. È il punto guadagnato o omesso dalla sezione precedente, oppure un cambiamento di tensione: tesa in andata, allentata in ritorno, così cresce uno spigolo.
+3.
 
-1. Empareja borde de fila con borde de fila.
-2. Para cucitura cosida, un maglia festón en cada par emparejado, lo bastante firme para sujetar y no tan apretado que el lateral se acorte.
-3. Para cucitura de maglia bassa a la campione del ejemplo de 4 maglie y 5 file por pulgada, sigue la proporción de la [guía de custodia para dispositivos](/how-to-crochet-a-device-case/): 4 maglie basse sobre cada 5 bordes de fila emparejados.
-4. Un maglia bassa en cada borde de fila aprieta la cucitura más que el tessuto, el lateral se abomba y la apertura se curva.
-5. Si ves el abombamiento con la cola del filato aún libre, disfai la cucitura y rehazla.
-6. Cuando la cola está tejida en la cucitura, deshacer significa cortar.
+Adattare il lato lungo al lato corto durante la cucitura e fissare la zeppa sulla borsa.
+4. L'apertura è inclinata e un'estremità del manico è cucita in tessuto elasticizzato.
+5. Annulla fino al segno delle ultime dieci righe dove la larghezza si incontra e prosegui da lì.
+6. Il blocco non riporta il cuneo in un rettangolo. Il cotone all'uncinetto singolo non si comporta come un maglione che puoi appuntare e tenerlo fermo.
 
-| Costura | Qué hace a 4 maglie y 5 file por pulgada |
+#### Le cuciture laterali si gonfiano o lasciano uno spazio vuoto
+
+1. Abbina il bordo della riga al bordo della riga.
+2. Per la cucitura, un punto coperta su ogni paio abbinato, abbastanza fermo da reggere e non così stretto da accorciare il lato.
+3.
+
+Per la cucitura a maglie basse in tensione nell'esempio di 4 punti e 5 righe per pollice, segui la proporzione dalla [guida alla custodia del dispositivo](/how-to-crochet-a-device-case/): 4 maglie basse su ogni 5 bordi di righe accoppiate.
+4. Una maglia bassa su ogni bordo della riga stringe la cucitura più del tessuto, dei rigonfiamenti laterali e delle curve di apertura.
+5.
+
+Se vedi il rigonfiamento con l'estremità del filo ancora libera, sciogli la cucitura e rifala.
+6. Quando la coda è intrecciata nella cucitura, annullare significa tagliare.
+
+| Cucito | Ciò che fa 4 punti e 5 righe per pollice |
 | --- | --- |
-| 4 maglie basse sobre cada 5 bordes de fila emparejados | Coincide con el tessuto. El lateral puede quedar plano. |
-| 1 maglia bassa en cada borde de fila | Aprieta la cucitura más que el tessuto. El lateral se abomba y la apertura se curva. |
-| Punto festón muy tirante | Acorta el lateral igual. Firme para sujetar, no para fruncir. |
+| 4 maglie basse ogni 5 bordi della riga pari | Si abbina al tessuto. Il lato può essere lasciato piatto. |
 
-#### Cuenta la vuelta superior antes de cortar el filato
+| 1 maglia bassa in ogni bordo della riga | Stringe più la cucitura che il tessuto. I rigonfiamenti laterali e le curve di apertura. |
+| Punto festone molto stretto | Accorciare il lato allo stesso modo. Fermo da tenere, non da increspare. |
 
-1. Trabaja la vuelta superior solo cuando ambas cucituras estén hechas y la apertura yace plana.
-2. En el borsa de spalla, 27 maglie basse a lo largo de la última fila y 27 a lo largo de la catenella di base son 54.
-3. Cuenta 54 antes de cortar el filato.
-4. La quadro e la X del tracolla atraviesan esta vuelta y la pared detrás.
-5. Un hueco en la cucitura es el sitio que se rompe primero, porque ahí tira el tracolla.
+#### Contare la riga superiore prima di tagliare il filo
 
-| Conteo de apertura en el borsa de spalla | Cosa è successo |
+1. Lavora la riga superiore solo quando entrambe le cuciture sono state completate e l'apertura è piatta.
+2.
+
+Sulla borsa a tracolla, 27 maglie basse lungo l'ultima riga e 27 lungo la catenella di base equivalgono a 54.
+3. Contare 54 prima di tagliare il filo.
+4. La scatola e la X sulla maniglia passano attraverso questo anello e il muro dietro di esso.
+5. Uno spazio nella cucitura è il punto che si rompe per primo, perché è lì che la maniglia tira.
+
+| Conteggio di apertura su borsa a tracolla | Cosa è successo |
 | --- | --- |
-| 53 | Un maglia saltado, a menudo en la cucitura donde el tessuto es grueso y el uncinetto pierde una lazada |
-| 54 | 27 a lo largo de la última fila y 27 a lo largo de la base. Esta es la vuelta. |
-| 55 | Dos maglie en el maglia de la cucitura |
 
-<div class="warning">
+| 53| Un punto saltato, spesso nel cucito in cui il tessuto è spesso e l'uncinetto perde un anello |
+| 54| 27 lungo l'ultima riga e 27 lungo la base. Questo è il ritorno. |
+| 55| Due maglie nel punto di cucitura |
 
-Un maglia saltado en la cucitura es el hueco por el que se arranca el tracolla. Disfai la vuelta y rehazla antes de cucire la caja.
+<div class="avviso">
 
-</div>
-
-#### La apertura del telefono es el doble del larghezza
-
-1. En el cuerpo del telefono la misma unión es 15 en la última fila y 15 en la base, 30 maglie.
-2. Si tu larghezza no es 15 o 27, la vuelta es el doble de tu larghezza, un paso por cada borde.
-3. Cuéntala.
-4. Anótala en la ficha junto al total de file.
-5. Una reparación posterior es mucho más fácil cuando sabes si la apertura era 54 o 30 o tu propio número.
-
-#### Mete las cosas antes de esconder los extremos
-
-1. El telefono o la portafoglio debe entrar sin doblarse y pararse bajo la apertura.
-2. Si no entra, el larghezza omitió el spessore o tu campione era más apretada que en el ejemplo.
-3. Las cucituras no añaden tessuto. El siguiente rectángulo necesita más maglie.
-4. Si entra y sobresale arriba, añade file como arriba, mientras las cucituras aún se puedan rehacer.
-5. Deja los extremos sin esconder hasta hecha esa comprobación.
-6. [Puntos básicos](/basic-crochet-stitches/) es el sitio para ir más despacio si el maglia de cucitura aún te resulta raro.
-7. La cucitura es maglia bassa normal o maglia festón a través de ambas capas. Non è una maglia nuevo.
-
-## La tracolla: una striscia lavorata, mai una catenella nuda
-
-![El tracolla son varios maglie de larghezza, no una sola catenella.](../../assets/articles/strap-bag-strap.jpg "Illustrazione. El tracolla son varios maglie de larghezza, no una sola catenella.")
-
-Un tracolla lleva todo el peso del borsa en dos maglie pequeños, así que tiene que ser tessuto, no catenella. Una catenella desnuda se estira sin límite y el borsa acaba a la altura de la rodilla. Teje una tira estrecha de maglia bassa.
-
-#### Trabaja 4 o 5 maglie basse, cada fila
-
-1. Catenella 5 o 6, maglia bassa en adelante (4 o 5 maglie).
-2. Luego maglia bassa cada fila, girando con cat-1 que no cuenta, hasta que la tira llegue a la longitud calculada.
-3. Cuatro maglie bastan para un borsa ligero.
-4. Cinco es para un telefono que balancea.
-
-### Qué longitud: spalla frente a tracolla incrociata
-
-#### Sobre un spalla
-
-1. El tracolla va en un spalla y el borsa cuelga a la altura de la cadera del mismo lado, unos 26 pulgadas de tracolla en el ejemplo.
-2. Sostén la tira en el spalla y déjala colgar hasta donde quieras la parte superior del borsa.
-3. Luego añade o quita file.
-4. Las 26 pulgadas son un ejemplo de caída, no una medida obligatoria.
-
-#### Cruzado al cuerpo
-
-1. Un tracolla de tracolla incrociata es un bucle alrededor del torso, así que medir spalla-cadera por delante te da solo la mitad.
-2. Ponte la ropa sobre la que lo llevarás.
-3. Sujeta una cinta a la cadera donde debe ir la parte superior del borsa, pásala por el pecho, sobre el spalla opuesto, baja por la espalda y hasta el otro lado del borsa, y mide.
-4. Mide el recorrido de la cinta directamente desde un maglia de fijación previsto, cruzando pecho y spalla opuesto, bajando por la espalda, hasta el otro maglia de fijación.
-5. Ese recorrido es la longitud expuesta del tracolla. Suma el solapamiento cucito dentro del borsa en ambos extremos.
-6. No restes el larghezza del borsa una segunda vez de un recorrido ya medido entre maglie de fijación.
-
-### Cómo tomar esa medida para que el número sea el tracolla que cucis
-
-#### Lleva la ropa sobre la que irá el borsa
-
-1. Una cinta medida sobre una camiseta queda corta cuando un cuello de abrigo estorba.
-2. Una cinta medida sobre un abrigo queda larga en un spalla desnudo.
-3. Párate como caminas.
-4. Medir inclinado sobre una mesa acorta el recorrido delantero y miente sobre la espalda.
-
-#### Toma la longitud de spalla de cadera a spalla
-
-1. Pon un extremo de la cinta donde irá la cucitura lateral en la cadera.
-2. Súbela al spalla y para donde la otra cucitura lateral encontraría el tracolla.
-3. El ejemplo son unos 26 pulgadas, con la parte superior del borsa a la cadera.
-4. Tu distancia spalla-cadera es la tuya.
-5. Si la cinta marca 23 o 30 pulgadas, esa es la longitud expuesta hacia la que trabajas.
-
-#### Suma el solapamiento una vez
-
-1. Suma el solapamiento después de tener la longitud expuesta.
-2. Cada extremo se cuci unos 2,5 cm (una pulgada) dentro del borsa.
-3. Si cortas la cinta a la longitud expuesta y luego cucis 2,5 cm de cada extremo dentro, has usado unos 5 cm y el borsa sube.
-4. Si la cinta ya iba de maglia de fijación a maglia de fijación, los solapamientos son tessuto extra más allá de esa cinta, no parte de ella.
-5. Súmalos una vez.
-6. Sumarlos y además restar el larghezza del borsa es cómo salen tracollas cortas que cortan el cuello.
-
-<div class="warning">
-
-Unos 2,5 cm en cada extremo son unos 5 cm de tracolla que desaparecen dentro del borsa. Si esos centímetros ya formaban parte de la longitud expuesta, el borsa sube y el tracolla corta el cuello.
+Un punto saltato nella cucitura è lo spazio in cui il manico viene strappato. Sciogli il cappio e rifailo prima di cucire la scatola.
 
 </div>
 
-#### La tracolla incrociata es una sola cinta para todo el bucle
+#### L'apertura del telefono è il doppio della larghezza
 
-1. Usa una sola cinta para todo el bucle.
-2. Duplicar la mitad delantera es adivinar. Salta la pendiente del spalla y la longitud de la espalda, y esas dos no son iguales que la delantera.
-3. Empieza en una cucitura lateral, cruza el pecho, ptracolla por el spalla opuesto, baja por la espalda y para en la otra cucitura lateral.
-4. Ese recorrido ya empieza y termina en el borsa.
-5. Restar el larghezza del borsa otra vez quita la distancia entre cucituras por segunda vez.
-6. El borsa queda alto, bajo el brazo, o el tracolla sube al cuello.
-7. La regla es: no restes el larghezza una segunda vez.
+1. Sul corpo del telefono la stessa unione è 15 nell'ultima riga e 15 nella base, 30 punti.
+2. Se la tua larghezza non è 15 o 27, il cappio è il doppio della tua larghezza, un passo per ciascun bordo.
+3. Dillo.
+4. Annotatelo sul foglio accanto al numero totale di righe.
+5. Una riparazione successiva è molto più semplice quando sai se l'apertura era 54 o 30 o il tuo numero.
 
-#### Para cuando la tira plana coincide con la cinta plana
+#### Infila le cose prima di nascondere le estremità
 
-1. Extiende la cinta plana y mídela con una cinta métrica.
-2. No la midas aún puesta en el cuerpo si la métrica tiene que doblarse en el costado. La curva añade longitud que el tracolla no tendrá.
-3. Anota las pulgadas en la ficha, luego trabaja la tira hasta que coincida con la cinta cuando ambas yacen planas y relajadas.
-4. Una tira estrecha a menudo tiene otra campione de file que una campione ancha.
-5. La campione del cuerpo del ejemplo es 5 file por pulgada, y solo es un plan aproximado de cuánto filato puede llevar un tracolla largo.
-6. Un tracolla de maglia bassa llega a más de cien file, y cada fila cede un poco con peso.
-7. No pares porque un contador de file llegó a un número calculado en papel.
-8. Para cuando la tira plana coincide con la cinta plana.
+1. Il cellulare o il portafoglio devono inserirsi senza piegarsi e fermarsi sotto l'apertura.
+2. Se non va bene, la larghezza ha omesso lo spessore oppure la tensione era più stretta rispetto all'esempio.
+3. Le cuciture non aggiungono tessuto. Il prossimo rettangolo ha bisogno di più punti.
+4. Se entra e sporge in alto, aggiungi le righe come sopra, mentre le cuciture possono ancora essere rifatte.
+5.
+
+Lascia le estremità scoperte fino al completamento del controllo.
+6. [Punti di base](/basic-crochet-stitches/) è il posto dove rallentare se cucire ti sembra ancora strano.
+7. La cucitura avviene all'uncinetto singolo o a punto coperta attraverso entrambi gli strati. Non è un punto nuovo.
+
+## Il manico: una striscia intrecciata, mai una catena nuda
+
+![Il manico è largo diversi punti, non una singola catena.](../../../assets/articles/strap-bag-strap.jpg "Illustrazione. Il manico è largo diversi punti, non una singola catena.")
+
+Una maniglia sostiene l'intero peso della borsa in due piccoli punti, quindi deve essere intrecciata, non a catena. Una catena nuda si estende senza limiti e la borsa termina all'altezza del ginocchio. Lavora una stretta striscia di maglia bassa.
+
+#### Lavora 4 o 5 maglie basse per ogni riga
+
+1. Fai 5 o 6 catenelle, maglie basse in poi (4 o 5 maglie).
+2. Poi cuci sotto ogni riga, girando con la catenella 1 che non conta, finché la striscia non raggiunge la lunghezza calcolata.
+3. Quattro punti bastano per una borsa leggera.
+4. Cinque è per un cellulare che oscilla.
+
+### Che lunghezza: spalla vs. tracolla
+
+#### Su una spalla
+
+1.
+
+Il manico va su una spalla e la borsa pende all'altezza dei fianchi sullo stesso lato, nell'esempio a circa 26 pollici di manico.
+2. Tieni la tracolla sulla spalla e lasciala pendere nel punto in cui desideri che si trovi la parte superiore della borsa.
+3. Quindi aggiungi o rimuovi righe.
+4. 26 pollici è un esempio di caduta e non è una misura obbligatoria.
+
+#### Borsa a tracolla
+
+1.
+
+Una tracolla è un anello attorno al busto, quindi misurare la spalla-fianchi davanti ti dà solo la metà.
+2. Indossa i vestiti con cui lo indosserai.
+3. Attacca un nastro al fianco dove dovrebbe andare la parte superiore della borsa, passalo sul petto, sopra la spalla opposta, lungo la schiena e sull'altro lato della borsa, e misura.
+4.
+
+Misurare il percorso del nastro direttamente da un punto di fissaggio previsto, attraverso il petto e la spalla opposta, lungo la schiena, fino all'altro punto di fissaggio.
+5. La corsa corrisponde alla lunghezza esposta della maniglia. Aggiungi la sovrapposizione cucita all'interno della borsa su entrambe le estremità.
+6. Non sottrarre la larghezza della borsa una seconda volta da un percorso già misurato tra i punti di attacco.
+
+### Come prendere la misura in modo che il numero corrisponda al manico che cucirai
+
+#### Porta i vestiti su cui andrà la borsa
+
+1. Un nastro misurato su una maglietta è corto quando il colletto di un cappotto è d'intralcio.
+2. Un nastro misurato sopra un cappotto è lungo su una spalla nuda.
+3. Stai fermo nel modo in cui cammini.
+4. Misurare appoggiandosi ad un tavolo accorcia la corsa anteriore e si adagia sulla schiena.
+
+#### Prendi la lunghezza della spalla dall'anca alla spalla
+
+1. Posiziona un'estremità del nastro nel punto in cui andrà la cucitura laterale sul fianco.
+2. Portalo fino alla spalla e al punto in cui la cucitura dell'altro lato incontra la maniglia.
+3. L'esempio misura circa 26 pollici, con la parte superiore della borsa all'altezza del fianco.
+4. La distanza spalla-fianchi è la tua.
+5.
+
+Se il nastro indica 23 o 30 pollici, quella è la lunghezza esposta su cui stai lavorando.
+
+#### Aggiungi la sovrapposizione una volta
+
+1. Aggiungere la sovrapposizione dopo aver esposto la lunghezza.
+2. Ciascuna estremità è cucita per circa 2,5 cm (un pollice) nella borsa.
+3. Se tagli il nastro fino alla lunghezza esposta e poi cuci 2,5 cm di ciascuna estremità all'interno, avrai utilizzato circa 5 cm e la borsa si solleverà.
+4.
+
+Se il nastro è già passato da un punto di attacco all'altro, le sovrapposizioni sono tessuto extra oltre il nastro, non parte di esso.
+5. Aggiungili una volta.
+6. Aggiungendoli e anche sottraendo la larghezza della borsa si ottengono dei manici corti che tagliano il collo.
+
+<div class="avviso">
+
+Circa 2,5 cm ad ogni estremità ci sono circa 5 cm di manico che scompare all'interno della borsa.
+
+Se quei centimetri facevano già parte della lunghezza esposta, la borsa si alza e il manico taglia il collo.
+
+</div>
+
+#### La tracolla è un unico nastro per l'intero passante
+
+1. Utilizza un unico nastro per l'intero ciclo.
+2. Duplicare la metà anteriore è un'ipotesi. Salta la pendenza della spalla e la lunghezza della schiena, e questi due non sono gli stessi del davanti.
+3.
+
+Inizia da una cucitura laterale, attraverso il petto, sopra la spalla opposta, lungo la schiena e fermati alla cucitura dell'altro lato.
+4. Quel viaggio inizia e finisce già nella borsa.
+5. Sottraendo nuovamente la larghezza della borsa si rimuove la distanza tra le cuciture una seconda volta.
+6. La borsa è posizionata in alto, sotto il braccio, oppure il manico arriva fino al collo.
+7. La regola è: non sottrarre la larghezza una seconda volta.
+
+#### Per quando la striscia piatta corrisponde al nastro piatto
+
+1. Appiattisci il nastro e misuralo con un metro a nastro.
+2. Non misurarlo ancora sul corpo se la misura deve piegarsi lateralmente. La curva aggiunge una lunghezza che la maniglia non avrà.
+3. Registra i pollici sulla scheda, quindi lavora la striscia finché non combacia con il nastro quando entrambi sono distesi e rilassati.
+4.
+
+Una striscia stretta ha spesso una tensione di fila diversa rispetto a un campione largo.
+5. La tensione del corpo nell'esempio è di 5 righe per pollice ed è solo un piano approssimativo della quantità di filo che può contenere un lungo manico.
+6. Una singola maniglia all'uncinetto raggiunge più di cento righe e ogni riga dà un po' di peso.
+7. Non fermarti perché un contafile ha raggiunto un numero calcolato su carta.
+8.
+
+Per quando la striscia piatta corrisponde al nastro piatto.
 
 <div class="tip">
 
-Cinco file por pulgada planifican el filato. No deciden el tracolla. La cinta plana decide el tracolla.
+Cinque righe per pollice pianificano il filo. Non decidono la maniglia. Il nastro piatto decide la maniglia.
 
 </div>
 
-#### Comprueba si la cinta hace un giro mientras la llevas puesta
+#### Controlla se il nastro fa una torsione mentre lo indossi
 
-1. Si la cinta da una vuelta entre las cucituras, el tracolla también girará ahí.
-2. Anota qué cara de la tira debe quedar fuera.
-3. Fija esa cara hacia dentro del borsa al unir los extremos.
-4. Un giro que descubres con ambas cajas cosidas significa deshacer un extremo.
+1. Se il nastro ruota tra le cuciture, anche la maniglia ruoterà lì.
+2. Annotare quale lato della striscia deve essere lasciato fuori.
+3.
 
-#### Mantén el tracolla en 4 o 5 todo el camino
+Appunta quella faccia all'interno della borsa unendo le estremità.
+4. Una svolta che scopri con entrambe le scatole cucite insieme significa annullare un'estremità.
 
-1. Cuatro es el borsa ligero. Cinco es el telefono que balancea.
-2. Cuenta esos maglie al final de cada fila las primeras diez file, luego cada par de pulgadas respecto a la cinta.
-3. Un maglia ganado en una tira de 4 maglie la hace 5, luego 6, y la tira se ensancha en cuña que no yace en el spalla.
-4. Un maglia omitido la estrecha hacia una punta, y una punta corta.
-5. La misma regla de catenella di svolta que el cuerpo: cat-1 no cuenta, y el primer maglia bassa va en el maglia del borde.
-6. En una pieza tan estrecha sientes el error en los dedos antes de verlo, porque la tira deja de apilarse recta.
+#### Mantieni la maniglia completamente su 4 o 5
 
-#### Sustituye una tira que empezó con 2 o 3
+1. Quattro è la borsa leggera. Cinque è il telefono che bilancia.
+2. Conta i punti alla fine di ogni riga per le prime dieci righe, poi ogni paio di pollici dal nastro.
+3.
 
-1. Catenella 5 para 4 maglie basse, o catenella 6 para 5.
-2. Si ya tienes una tira que empezó con 2 o 3 maglie, se enrollará en cordón.
-3. Sustitúyela.
-4. Un cordón es el problema de la catenella desnuda con bordes. Sigue estirándose y sigue cortando el spalla.
+Un punto guadagnato su una striscia da 4 punti fa diventare 5, poi 6, e la striscia si allarga in un cuneo che non poggia sulla spalla.
+4. Un punto saltato lo restringe a un punto e un punto corto.
+5. Stessa catenella sul retro del corpo: 1 catenella non conta, e la prima maglia bassa va nella maglia di vivagno.
+6.
 
-| Ancho de la tira | Qué hace |
+In un pezzo così stretto senti l'errore tra le dita prima di vederlo, perché la striscia smette di impilarsi dritta.
+
+#### Sostituisce una striscia che inizia con 2 o 3
+
+1. Fai 5 catenelle per 4 maglie basse, oppure fai 6 catenelle per 5.
+2. Se hai già una striscia che inizia con 2 o 3 punti, verrà avvolta in un cordoncino.
+3. Sostituirlo.
+4. Una perlina è il problema della catena nuda con spigoli. Continua ad allungarsi e continua a tagliare la spalla.
+
+| Larghezza della striscia | Cosa fa |
 | --- | --- |
-| 2 o 3 maglie basse | Se enrolla en cordón. Se estira y corta. Sustitúyela. |
-| 4 maglie basse | Borsa ligero. Catenella 5. |
-| 5 maglie basse | Telefono que balancea. Catenella 6. |
-| Más larghezza que 5 | Un tracolla de mano, no este tracolla de spalla. |
+| 2 o 3 maglie basse | È avvolto in una corda. Si allunga e taglia. Sostituiscilo. |
+| 4 maglie basse | Borsa leggera. Catena 5. |
+| 5 punti singoli | Bilanciamento del cellulare. Catena 6. |
+| Più largo di 5 | Una maniglia per la mano, non questa maniglia per la spalla. |
 
-## Fissare la tracolla perché regga
+## Fissa la maniglia per tenerla
 
-#### Cuci una caja y una X a través de ambas capas
+#### Cuci una scatola e una X attraverso entrambi gli strati
 
-1. Coloca un extremo del tracolla dentro del borsa en la parte superior de una cucitura lateral, solapando unos 2,5 cm (una pulgada).
-2. Con aguja de lana, cuci una caja alrededor del solapamiento y una X en cruz.
-3. Atraviesa el tracolla, la vuelta superior y la pared del borsa.
-4. Un tracolla sujeto por un solo maglia de esquina arranca ese maglia bassa carga.
-5. La quadro e la X reparten la tracción entre muchos maglie y ambas capas.
+1.
 
-<figure class="diagram">
-<img src="/diagrams/strap-attachment.svg" alt="El extremo del tracolla solapando unos 2,5 cm por dentro del borsa en la cucitura lateral, cucito con quadro e X a través del tracolla y la pared. Un solo maglia de esquina marcado como la versión que se arranca. Lista de prueba: llena el borsa, fija el segundo extremo, cuélgalo un día, vuelve a medir, luego cuci." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramma. La quadro e la X reparten la carga; la longitud final del tracolla se decide después de que haya llevado peso.</figcaption>
-</figure>
+Posiziona un'estremità del manico all'interno della borsa in cima a una cucitura laterale, sovrapponendola di circa 2,5 cm.
+2. Usando un ago da lana, cuci una scatola attorno alla sovrapposizione e una X attraverso di essa.
+3. Passare attraverso la maniglia, l'anello superiore e la parete della borsa.
+4. Una maniglia tenuta da un singolo punto d'angolo strappa quel punto sotto carico.
+5.
 
-## Come appare una tracolla fallita e come correggerla prima di finire
+Il riquadro e la X distribuiscono la trazione tra molti punti ed entrambi gli strati.
 
-La mayoría de fallos del tracolla se ven antes de cucire el segundo extremo. Búscalos mientras un extremo sigue libre. Deshacer una caja es un trabajo corto. Deshacer dos, después de que el algodón se haya estirado, es cómo se abandona un borsa.
+<figure class="diagramma">
+<img src="/diagrams/strap-attachment.svg" alt="L'estremità del manico si sovrappone per circa 2,5 cm all'interno della borsa in corrispondenza della cucitura laterale, scatola e X cucite attraverso il manico e la parete. Un singolo punto d'angolo contrassegnato come versione a strappo.
 
-<figure class="diagram">
-<img src="/diagrams/strap-bag-guide-strap.svg" alt="Un tracolla que aguanta: 4 o 5 maglie basse, cucito con quadro e X sobre unos 2,5 cm de solapamiento. Tres fallos: catenella desnuda que cuelga, un solo maglia de esquina que se arranca, y giro o extremos desiguales que inclinan el borsa. Imbasta el segundo extremo, apoya la base, luego quita file si cuelga bajo y cuci la segunda caja." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramma. Una tira de 4 o 5 maglie cosida con quadro e X aguanta. Una catenella, un solo maglia o un giro, no.</figcaption>
-</figure>
+Elenco dei test: riempire la borsa, appuntare la seconda estremità, appenderla per un giorno, misurare di nuovo, quindi cucire." larghezza="640" altezza="420" caricamento="lazy" decoding="async" />
+<figcaption>Diagramma. La scatola e la X distribuiscono il carico; La lunghezza finale del manico viene decisa dopo che ha sostenuto il peso.</figcaption>
+</figura>
 
-#### Una catenella desnuda, o una tira que se ha enrollado en una
+## Che aspetto ha un handle non riuscito e come risolverlo prima di terminare
 
-1. El tracolla es redondo entre los dedos, no una cinta plana.
-2. Bajo un telefono se alarga el mismo día, y el algodón no vuelve.
-3. No hay nada que bloquear de vuelta a la forma.
-4. Córtalo si está cucito, o déjalo aparte si no, y teje la tira de 4 o 5 maglie.
-5. Cuci el tracolla nuevo.
-6. No encadenes una excampione al cordón viejo para ganar longitud. La excampione también se estira.
+La maggior parte dei guasti alla maniglia si verificano prima di cucire la seconda estremità. Cercali mentre un'estremità è ancora libera. Disimballare una scatola è un lavoro breve. Annullarne due, dopo che il cotone si è allungato, è come abbandonare una borsa.
 
-#### Un solo maglia de esquina
+<figure class="diagramma">
+<img src="/diagrams/strap-bag-guide-strap.svg" alt="Un manico che contiene: 4 o 5 maglie basse, punto scatola e X circa 2,5 cm di sovrapposizione.
 
-1. El maglia de la esquina superior se alarga, luego el filato se parte o el maglia se sale de la fila de abajo.
-2. Ves un hueco y una lazada larga.
-3. La cucitura falló porque la carga cayó en una sola lazada.
-4. Corta solo el filato de cucitura, no el tracolla ni la pared del borsa.
-5. Saca las puntadas de cucitura con la aguja de lana hasta que el solapamiento quede libre.
-6. Comprueba que no cortaste un maglia de la vuelta superior.
-7. Si lo hiciste, trabaja unos maglie basse sobre el hueco para cerrarlo antes de recucire, y vuelve a contar la apertura.
-8. Recuci la caja alrededor de unos 2,5 cm de solapamiento, a través del tracolla, la vuelta superior y la pared detrás de la vuelta.
-9. Luego cruza la caja con una X, a través de las mismas capas.
-10. Espacia las puntadas. Un mucchio de cucitura en un solo hueco es otra vez el fallo de un solo maglia.
+Tre difetti: catena nuda penzolante, strappo di un unico angolo e torsione o estremità irregolari che inclinano la borsa. Imbastire la seconda estremità, sostenere la base, quindi rimuovere le righe se pende in basso e cucire la seconda scatola." larghezza="640" altezza="420" caricamento="lazy" decoding="async" />
+<figcaption>Diagramma. Una striscia da 4 o 5 punti cucita con scatola e prese X.
 
-<div class="warning">
+Una catena, un singolo punto o una torsione, no.</figcaption>
+</figura>
 
-Corta solo el filato de cucitura. Un corte a través de la vuelta superior es un hueco en la apertura donde debe anclarse el tracolla. Cierra ese hueco y vuelve a contar la vuelta antes de recucire.
+#### Una catena nuda o una striscia avvolta in un
 
-</div>
+1. Il manico è rotondo tra le dita, non un nastro piatto.
+2. Sotto un cellulare lo stesso giorno si allunga e il cotone non ritorna.
+3. Non c'è nulla che possa bloccare il ritorno alla forma.
+4. Tagliala se è cucita, altrimenti lasciala da parte e lavora la striscia a diritto con 4 o 5 maglie.
+5. Cuci la nuova maniglia.
+6.
 
-#### El solapamiento es una tira fina
+Non incatenare una prolunga al vecchio cavo per aumentare la lunghezza. Anche l'estensione si allunga.
 
-1. Unos 6 mm de tracolla dentro del borsa hacen una caja minúscula, y la caja minúscula no tiene dónde repartir la tracción.
-2. Alarga el solapamiento a unos 2,5 cm, aunque eso acorte el tracolla expuesto.
-3. Si eso hace colgar el borsa demasiado alto, añade file en el extremo libre en lugar de acortar otra vez el solapamiento.
+#### Punto d'angolo singolo
 
-#### La aguja cogió solo la vuelta superior
+1. La maglia dell'angolo superiore diventa più lunga, poi il filo si rompe o la maglia scivola dalla riga sottostante.
+2. Vedi uno spazio vuoto e un lungo circuito.
+3. La cucitura non è riuscita perché il carico è caduto in un unico anello.
+4. Taglia solo il filo da cucito, non il manico o la parete della borsa.
+5.
 
-1. La vuelta se separa de la pared y el tracolla parece flotar.
-2. La puntada debe ptracollar por la vuelta y la fila de abajo.
-3. Si puedes levantar el tracolla y ver luz entre la vuelta y la pared, la cucitura es demasiado superficial.
-4. Rehazla.
+Tirare fuori i punti di cucitura con l'ago da lana finché la sovrapposizione non risulta chiara.
+6. Controlla di non aver tagliato una maglia dalla riga superiore.
+7. Se lo hai fatto, lavora qualche maglia bassa sopra lo spazio per chiuderlo prima di cucire, e conta di nuovo l'apertura.
+8. Cuci la scatola con una sovrapposizione di 2,5 cm, attraverso la maniglia, l'anello superiore e la parete dietro l'anello.
+9.
 
-#### Un giro
+Quindi attraversa la scatola con una X, attraverso gli stessi livelli.
+10. Distanzia i punti. Molte cuciture in un unico spazio rappresentano ancora una volta un singolo punto fallito.
 
-1. La tira da una vuelta entre las cucituras.
-2. En el spalla corta en espiral. En el borsa, una cara queda hacia fuera.
-3. Disfai el extremo que va mal.
-4. Extiende la tira sobre la mesa y alísala hasta que no haya vuelta.
-5. Fija esa tira plana dentro de la cucitura con la misma cara fuera que anotaste al medir.
-6. Imbasta otra vez.
+<div class="avviso">
 
-#### Extremos a distinta altura
-
-1. Un extremo está en la vuelta superior y el otro unos 2,5 cm abajo en la cucitura lateral.
-2. El borsa se inclina, y el extremo más bajo lleva la carga en maglie de cucitura lateral que no estaban pensados como anclaje.
-3. Iguala la parte superior de ambos solapamientos con la vuelta superior.
-4. La cucitura lateral es la posición horizontal, izquierda o derecha.
-5. No es permiso para cucire un extremo más abajo.
-
-#### Los alfileres no son el soporte
-
-1. Los alfileres de seguridad marcan el sitio. No llevan un borsa cargado.
-2. Cuci el primer extremo con la quadro e la X.
-3. Fija el segundo con alfileres.
-4. Imbasta el segundo con varias ptracolladas de filato de desecho a través del solapamiento.
-5. Comprueba con contenido ligero mientras una mano apoya la base.
-6. Si la caída va mal, saca el hilván, añade o quita file en el extremo libre e imbasta otra vez.
-7. Cuci la caja final solo cuando la longitud sea la que quieres.
-8. Las file se quitan del extremo libre, no del medio.
-9. Una unión en medio del tracolla es un bulto en el spalla y un maglia débil.
-
-#### Ambos extremos ya cucitos, y el borsa ha bajado
-
-1. El algodón bajo peso constante crece, y no se encoge porque lo desees.
-2. Lavar no restaura la longitud.
-3. El calor puede encoger el algodón, y también puede encogerlo de forma desigual, peor que un tracolla simplemente largo.
-4. Disfai una caja como se describe arriba, quita file hasta que la longitud plana coincida con la caída que quieres, y recuci.
-5. La lista de problemas dice lo mismo en una línea.
-6. Este es el orden de los cortes para no cortar el filato del borsa mientras lo haces.
-
-<div class="warning">
-
-El calor de la secadora puede encoger una parte del tracolla de algodón más que otra. El tracolla se retuerce aunque la longitud parezca más cercana. Lava a mano y seca el tracolla plano.
+Tagliare solo il filo da cucito. Un taglio attraverso l'anello superiore è un foro nell'apertura in cui deve essere ancorata la maniglia. Chiudi lo spazio e conta di nuovo il giro prima di ricucire.
 
 </div>
 
-#### El borde del tracolla ya es una cuña
+#### La sovrapposizione è una striscia sottile
 
-1. Cuenta 4 o 5 antes de cucire cualquier extremo.
-2. Si el extremo libre es más larghezza que el cucito, ganaste maglie al avanzar.
-3. Disfai hasta donde el larghezza seguía siendo 4 o 5, y continúa.
-4. Cucir una cuña en la cucitura pone más tessuto en un lado de la caja que en el otro, y la caja se frunce.
+1. Circa 6 mm di maniglia all'interno della borsa formano una piccola scatola e la piccola scatola non ha nessun posto dove distribuire la trazione.
+2. Allungare la sormonta fino a circa 2,5 cm, anche se questo accorcia la maniglia a vista.
+3. Se questo fa sì che il sacchetto penda troppo in alto, aggiungi righe all'estremità libera invece di accorciare nuovamente la sovrapposizione.
 
-#### Mira el borsa de lado mientras imbastas
+#### L'ago ha catturato solo il cappio superiore
 
-1. Los dos maglie de fijación deben quedar nivelados cuando el borsa cuelga.
-2. Si una cucitura está más alta porque el piega estaba descentrado, arregla el cuerpo antes de cucire la segunda caja.
-3. Un tracolla no puede nivelar un cuerpo cuyas caras tienen profonditàes distintas.
+1.
 
-## Regolala dopo che si è allungata, non prima
+Il cappio si separa dal muro e la maniglia sembra fluttuare.
+2. La maglia dovrebbe passare attraverso l'asola e la riga sottostante.
+3. Se riesci a sollevare la maniglia e vedere la luce tra il grembo e il muro, la cucitura è troppo superficiale.
+4. Rifarlo.
 
-1. **Cuci el primer extremo** con la quadro e la X.
-2. **Fija el segundo extremo** dentro de la cucitura lateral opuesta con dos alfileres de seguridad, y comprueba que el tracolla no esté torcido.
-3. **Imbasta el segundo extremo con firmeza antes de probarlo.** No lleves un borsa cargado sujetado solo con alfileres. Haz varias ptracolladas temporales de cucitura sobre el solapamiento, luego comprueba con contenido ligero apoyando la base. Quita el hilván para cambiar la longitud y cuci la quadro e la X final antes del uso normal.
-4. **Vuelve a medir y cuci.** Si ahora cuelga más bajo de lo que querías, quita file antes de cucire el segundo extremo igual que el primero.
+#### Una svolta
 
-Cada fila de un tracolla de maglia bassa cede un poco bajo peso constante, y en más de cien file eso suma pulgadas que el algodón no devuelve. Fijar la longitud al segundo día es lo que mantiene el borsa donde lo quieres.
+1. La striscia fa un giro tra le cuciture.
+2. Tagliare a spirale sulla spalla. Sulla borsa, un lato è rivolto verso l'esterno.
+3. Annulla la fine che sta andando storta.
+4.
+
+Stendere la striscia sul tavolo e lisciarla finché non rimane più alcun cappio.
+5. Appunta la striscia piatta all'interno della cucitura con lo stesso lato rivolto verso l'esterno che hai notato durante la misurazione.
+6. Imbastire nuovamente.
+
+#### Termina a diverse altezze
+
+1. Un'estremità si trova sul polsino superiore e l'altra a circa 2,5 cm più in basso sulla cucitura laterale.
+2.
+
+La borsa si inclina e l'estremità inferiore trasporta il carico nei punti di cucitura laterali che non erano previsti come ancoraggi.
+3. Abbina la parte superiore di entrambe le sovrapposizioni alla riga superiore.
+4. La cucitura laterale è la posizione orizzontale, sinistra o destra.
+5. Non è consentito cucire un'estremità più in basso.
+
+#### I pin non sono il supporto
+
+1. Le spille da balia contrassegnano il sito.
+
+Non portano una borsa carica.
+2. Cuci la prima estremità con la scatola e la X.
+3. Appunta il secondo.
+4. Imbastire il secondo con diversi passaggi di filo di scarto lungo la sovrapposizione.
+5. Controllare con un contenuto leggero mentre una mano sostiene la base.
+6. Se la caduta va male, togliere l'imbastitura, aggiungere o togliere righe all'estremità libera e imbastire nuovamente.
+7.
+
+Cuci la scatola finale solo quando la lunghezza è quella che desideri.
+8. Le righe vengono rimosse dall'estremità libera, non dal centro.
+9. Un'articolazione al centro dell'impugnatura è una protuberanza nella spalla e un punto debole.
+
+#### Entrambe le estremità sono già cucite e la borsa è scesa
+
+1. Il cotone a peso costante cresce e non si restringe perché lo vuoi tu.
+2. Il lavaggio non ripristina la lunghezza.
+3.
+
+Il calore può restringere il cotone e può anche restringersi in modo non uniforme, peggio di un semplice manico lungo.
+4. Annulla una casella come descritto sopra, rimuovi le righe finché la lunghezza piatta non corrisponde al drappeggio desiderato e riattacca.
+5. L'elenco dei problemi dice la stessa cosa su una riga.
+6. Questo è l'ordine dei tagli per non tagliare il filo della borsa mentre lo fai.
+
+<div class="avviso">
+
+Il calore dell'asciugatrice potrebbe restringere una parte del manico di cotone più di un'altra. Il manico si attorciglia anche se la lunghezza sembra più ravvicinata. Lavare e asciugare a mano il manico piatto.
+
+</div>
+
+#### Il bordo del manico è già a cuneo
+
+1. Contare 4 o 5 prima di cucire le estremità.
+2. Se l'estremità libera è più larga dell'estremità cucita, hai guadagnato punti andando avanti.
+3.
+
+Annulla fino al punto in cui la larghezza era ancora 4 o 5 e continua.
+4. Cucindo un cuneo nella cucitura si mette più tessuto su un lato della scatola rispetto all'altro e la scatola si arriccia.
+
+#### Guarda la borsa di lato mentre imbastisci
+
+1. I due punti di fissaggio devono essere a livello quando la borsa è appesa.
+2. Se una cucitura è più alta perché la piega era decentrata, fissa il corpo prima di cucire la seconda scatola.
+
+3. Una maniglia non può livellare un corpo le cui facce hanno profondità diverse.
+
+## Regolalo dopo che si è allungato, non prima
+
+1. **Cuci la prima estremità** con la scatola e la X.
+2. **Fissa la seconda estremità** all'interno della cucitura del lato opposto con due spille da balia e controlla che la maniglia non sia attorcigliata.
+3.
+
+**Imbastire saldamente la seconda estremità prima di provarla.** Non trasportare una borsa carica tenuta in posizione solo con spilli. Effettua diversi passaggi temporanei di cucitura sulla sovrapposizione, quindi controlla con un contenuto leggero che supporti la base. Rimuovere l'imbastitura per modificare la lunghezza e cucire la scatola e la X finale prima del normale utilizzo.
+4.
+
+**Rimisura e cuci.** Se ora risulta più basso di quanto volevi, rimuovi le righe prima di cucire la seconda estremità come la prima.
+
+Ogni riga di un singolo manico all'uncinetto dà un po' sotto il peso costante, e oltre un centinaio di righe aggiunge pollici che il cotone non restituisce. Impostare la lunghezza il secondo giorno è ciò che mantiene la borsa dove vuoi.
 
 <div class="tip">
 
-Llena el borsa, fija el segundo extremo, cuélgalo, vuelve a medir, luego cuci. La longitud que te gustó en la mesa no es la que el algodón conserva.
+Riempi la borsa, appunta la seconda estremità, appendila, misura di nuovo, quindi cuci. La lunghezza che ti è piaciuta sul tavolo non è quella che mantiene il cotone.
 
 </div>
 
 ## Chiusura opzionale
 
-#### Un borsa de spalla lleva un lazo de catenella y un botón
+#### Una borsa a tracolla ha un passante per catena e un bottone
 
-1. Una apertura abierta es rápida de usar, pero un balance fuerte puede echar el contenido.
-2. Para un borsa de spalla, encatenella un lazo en el centro del borde superior trasero.
-3. Cuci un botón en el frente donde llegue con el borsa lleno.
-4. Coloca el botón solo con el contenido dentro, para que el lazo llegue.
+1. Un'apertura aperta è rapida da usare, ma un forte equilibrio potrebbe far fuoriuscire il contenuto.
+2.
 
-#### Una tracolla incrociata para telefono lleva un flap corto
+Per una borsa a tracolla, infila un fiocco al centro del bordo superiore posteriore.
+3. Cuci un bottone sul davanti nel punto in cui arriva con la borsa piena.
+4. Posiziona il pulsante solo con il contenuto all'interno, in modo che il cappio raggiunga.
 
-1. Teje un flap corto sobre los maglie centrales de la apertura trasera, con un lazo de catenella en su última fila, y abótchalo.
-2. Si el flap cubre toda la apertura se convierte en un segundo rectángulo, y el lazo de catenella en su última fila tiene que estirarse por un borde larghezza.
-3. Limítalo a los maglie centrales para que el lazo tenga un recorrido corto al botón.
-4. Cuenta los maglie del flap en cada fila.
-5. Un flap que gana un maglia cada fila se convierte en triángulo y el lazo queda descentrado.
+#### La borsa a tracolla per cellulare ha una patta corta
 
-#### Si el lazo no llega, alarga la catenella
+1. Lavorare un lembo corto sulle maglie centrali dell'apertura posteriore, con un anello di catenella nell'ultima riga, e abbottonarlo.
+2.
 
-1. Si el lazo no llega al botón con el borsa lleno, la catenella es corta. Añade catenellas y vuelve a cucire el lazo.
-2. No subas el botón al centro de la cara delantera para encontrar un lazo corto.
-3. La tracción cae entonces en un maglia del frente, el mismo fallo que un tracolla cucito por una esquina.
-4. Si el lazo llega y luego queda hueco arriba, el lazo es largo. Acórtalo antes de dar el borsa por terminado.
-5. Mide el lazo con el borsa lleno, no vacío.
-6. Un borsa vacío es más fino, y un lazo que parece justo vacío no cerrará sobre un telefono y una portafoglio.
+Se la linguetta copre l'intera apertura, diventa un secondo rettangolo e l'anello di catena nell'ultima fila deve estendersi su un bordo largo.
+3. Limitalo ai punti centrali in modo che il ciclo abbia un percorso breve verso il pulsante.
+4. Conta i punti della pattina in ogni riga.
+5. Un lembo che guadagna un punto per ogni riga diventa un triangolo e il cappio è decentrato.
 
-| Qué hace la parte superior cerrada | Qué cambiar |
+#### Se il cappio non arriva, allunga la catena
+
+1. Se il cappio non raggiunge il bottone con il sacchetto pieno, la catenella è corta. Aggiungi le catenelle e cuci di nuovo il fiocco.
+2. Non sollevare il pulsante al centro della parte anteriore per trovare un anello corto.
+3. La trazione cade quindi in un punto della parte anteriore, lo stesso cedimento di una maniglia cucita attraverso un angolo.
+4. Se l'arco raggiunge e poi rimane cavo in alto, l'arco è lungo.
+
+Accorcialo prima di finire la borsa.
+5. Misurare l'anello con la borsa piena, non vuota.
+6. Una borsa vuota è più sottile e un anello che sembra semplicemente vuoto non si chiude su un cellulare e un portafoglio.
+
+| Cosa fa la parte superiore chiusa? Cosa cambiare |
 | --- | --- |
-| El lazo no llega al botón con el borsa lleno | Añade catenellas. No subas el botón a un solo maglia del frente. |
-| Queda hueco arriba tras enganchar el lazo | El lazo es largo. Acórtalo. |
-| El lazo parece justo solo con el borsa vacío | Mídelo otra vez con el telefono y la portafoglio dentro. |
+| Il fiocco non arriva al bottone con il sacco pieno | Aggiungi catene. Non sollevare il pulsante in un unico punto sul davanti. |
 
-<div class="warning">
+| C'è uno spazio in alto dopo aver agganciato il cappio | Il giro è lungo. Accorcialo. |
+| Il fiocco sembra giusto solo con la borsa vuota | Misuralo di nuovo con il telefono e il portafoglio all'interno. |
 
-El maglia bassa no es impermeable y un borsa no es acolchado. La lluvia y los derrames ptracollan, y un telefono caído no queda protegido. Esto mantiene tus cosas a tu lado, nada más.
+<div class="avviso">
+
+La base non è impermeabile e la borsa non è imbottita. Possono verificarsi piogge e spruzzi d'acqua e un telefono caduto non è protetto. Questo mantiene le tue cose accanto a te, niente di più.
 
 </div>
 
-## Scrivi il corpo piegato prima di fare la tracolla
+## Scrivi il corpo piegato prima di realizzare la maniglia
 
-#### Ejemplo del telefono, luego la prueba de ajuste
+#### Esempio di cellulare, poi il test di adattamento
 
-1. A la campione indicada de cuatro maglie/cinco file por pulgada: catenella 16.
-2. Maglia bassa en la segunda catenella y en adelante (15).
-3. Sigue cat-1, girar, maglia bassa en adelante hasta que setenta file hagan dos caras iguales de treinta y cinco file, unos siete pulgadas de profondità cada una.
-4. Comprueba con tu telefono antes de cucire.
+1. Alla tensione indicata di quattro punti/cinque file per pollice: catena 16.
+2. Maglia bassa nella seconda catenella in poi (15).
+3. Continua la catenella 1, gira, maglie basse in poi fino a quando settanta righe formano due facce uguali di trentacinque righe, profonde circa sette pollici ciascuna.
+4.
 
-#### Ejemplo de spalla, luego la misma prueba de ajuste
+Controlla con il telefono prima di cucire.
 
-1. Catenella 28 para veintisiete maglie basse.
-2. Trabaja sesenta y seis file para dos caras de treinta y tres file, luego prueba tu contenido real.
-3. Corta el filato, pliega con caras iguales y cuci solo ambos lados.
-4. Los totales de setenta y sesenta y seis file sustituyen ejemplos de file impares que no se dividían en caras numeradas iguales.
-5. Haz el tracolla solo después de esta prueba de ajuste.
+#### Esempio di spalla, quindi stesso test di adattamento
 
-## Risoluzione problemi
+1. Catena 28 per ventisette maglie basse.
+2. Lavora sessantasei righe per due facce di trentatré righe, quindi prova il contenuto effettivo.
+3. Taglia il filo, piegalo con lati uguali e cuci solo entrambi i lati.
+4.
 
-**El borsa abomba y las cucituras tensan.** El larghezza del cuerpo omitió el spessore del mucchio. Empieza más larghezza.
+I totali di settanta e sessantasei righe sostituiscono esempi di righe dispari che non si dividono in facce con numero uguale.
+5. Realizzare la maniglia solo dopo aver eseguito questa prova di adattamento.
 
-**El contenido queda por encima del borde superior.** Demasiadas pocas file en el cuerpo.
+## Risoluzione dei problemi
 
-**El tracolla se alargó tras una semana.** Se cosió a la longitud antes de la prueba de uso. Disfai un extremo, quita file y recuci.
+**La borsa si gonfia e le cuciture si deformano.** La larghezza del corpo non tiene conto dello spessore del pelo. Inizia in modo più ampio.
 
-**Se arrancó un extremo del tracolla.** Se cosió atravesando demasiados pocos maglie. Recuci con la quadro e la X a través de ambas capas.
+**Il contenuto è sopra il bordo superiore.** Troppe poche righe nel corpo.
 
-**El tracolla se retuerce en el spalla, o el borsa se inclina.** El tracolla se cosió con un giro, o a distintas alturas en los dos lados. Disfai un extremo y extiéndelo plano.
+**Il manico si è allungato dopo una settimana.** È stato cucito a misura prima del test di usura. Annulla un'estremità, rimuovi le righe e ricuci.
 
-## Cura
+**Un'estremità del manico è stata strappata.** Sono stati cuciti troppi pochi punti. Cuci con la scatola e la X attraverso entrambi gli strati.
 
-#### Lava vacío, seca plano, tracolla recto
+**Il manico si attorciglia sulla spalla, oppure la borsa si inclina.** Il manico è stato cucito con twist, oppure ad altezze diverse sui due lati. Annulla un'estremità e appiattiscila.
 
-1. Vacía el borsa.
-2. Lava a mano en frío y seca plano con el tracolla extendido recto.
-3. No lo cuelgues mojado por el tracolla. Eso es lo que más lo estira.
-4. Fuera de la secadora.
-5. El calor puede encoger el algodón, y un tracolla que se encoge desigual es más difícil de reparar que uno que simplemente creció con peso.
-6. Vuelve a meter el telefono solo cuando el algodón esté seco.
-7. El algodón húmedo contra metal es un problema aparte del estiramiento, y la [guía de custodia para dispositivos](/how-to-crochet-a-device-case/) dice lo mismo sobre marcas en un dispositivo.
+## Fai attenzione
 
-<div class="warning">
+#### Lavare a vuoto, asciugare in piano, maneggiare dritto
 
-Un tracolla mojado colgado para secar se estira más que uno seco bajo un telefono. Déjalo recto sobre una toalla hasta que el algodón esté seco.
+1. Svuotare la borsa.
+2. Lavare a mano in acqua fredda e asciugare in piano con il manico esteso dritto.
+3. Non appenderlo bagnato per la maniglia. Questo è ciò che lo estende di più.
+4. Togliere l'asciugatrice.
+5.
+
+Il calore può restringere il cotone, e un manico che si restringe in modo non uniforme è più difficile da riparare di uno che semplicemente è diventato pesante.
+6. Rimetti il ​​telefono solo quando il cotone è asciutto.
+7. Il cotone bagnato contro il metallo è un problema a parte lo stiramento, e la [guida alla custodia del dispositivo](/how-to-crochet-a-device-case/) dice la stessa cosa sui segni su un dispositivo.
+
+<div class="avviso">
+
+Una maniglia bagnata appesa ad asciugare si allunga più di una asciutta sotto un telefono. Lasciarlo dritto su un asciugamano finché il cotone non sarà asciutto.
 
 </div>
 
 ## Domande frequenti
 
-### ¿Spalla o tracolla incrociata, cuál es más fácil de hacer?
+### A spalla o a tracolla, quale è più semplice da realizzare?
 
-1. Ambos son el mismo trabajo. Solo cambia la longitud del tracolla.
-2. La tracolla incrociata necesita el bucle medido alrededor de tu cuerpo, no una caída desde el spalla.
-3. El cuerpo, la vuelta superior y la quadro e la X no cambian.
-4. Si nunca mediste un bucle en una persona, haz primero la longitud de spalla.
-5. El recorrido de la cinta es más corto, y un error cuesta menos file.
+1. Sono entrambi lo stesso lavoro. Cambia solo la lunghezza del manico.
+2. La tracolla deve essere misurata attorno al corpo e non a una goccia dalla spalla.
+3.
 
-### ¿Puedo hacer el tracolla ajustable?
+Il corpo, l'anello superiore, la scatola e la X non cambiano.
+4. Se non hai mai misurato un anello su una persona, misura prima la lunghezza delle spalle.
+5. Il percorso del nastro è più breve e un errore costa meno righe.
 
-1. No con esta tira simple. Cóselo a la longitud ajustada, por eso importa la prueba de uso.
-2. Una hebilla o un cursor es otra pieza de herraje, y esta página no calcula agujeros para uno.
-3. Añadir ojalillos a lo largo del tracolla cambia el conteo en esas file y pone la carga en los agujeros.
-4. Si necesitas dos longitudes, teje dos tiras y guarda la segunda hasta saber qué caída usas.
-5. No cosas ambas al borsa.
+### Posso rendere la maniglia regolabile?
 
-### ¿Puedo vender lo que hago?
+1. Non con questa semplice striscia. Cucilo alla lunghezza adatta, ecco perché è importante testare l'usura.
+2.
 
-Borsas terminados, sí. No republiques estas instrucciones, y no bordes una marca en un borsa como si la empresa lo hubiera hecho.
+Una fibbia o un cursore è un altro componente hardware e questa pagina non calcola i fori per uno.
+3. L'aggiunta di occhielli lungo la maniglia modifica il conteggio in quelle file e inserisce il carico nei fori.
+4. Se hai bisogno di due lunghezze, lavora due strisce a diritto e conserva la seconda finché non sai quale caduta usare.
+5. Non cucirli entrambi sulla borsa.
 
-### ¿Qué larghezza debe tener el tracolla?
+### Posso vendere ciò che produco?
 
-1. Cuatro maglie basse para un borsa ligero, cinco para un telefono que balancea.
-2. Catenella 5 para cuatro maglie, o catenella 6 para cinco.
-3. Más estrecho que cuatro y la tira se enrolla en cordón que se estira y corta.
-4. Más larghezza que cinco es un tracolla de mano, no un tracolla de spalla, y necesita el tipo de fijación de un [borsa de mercado](/how-to-crochet-a-market-bag/) en lugar de una caja de 2,5 cm en una cucitura lateral.
-5. Cuenta los cuatro o los cinco al final de la fila.
-6. La catenella di svolta no es uno de ellos.
+Borse finite, sì.
 
-### ¿Qué ptracolla si mi campione no es 4 maglie por pulgada?
+Non ripubblicare queste istruzioni e non ricamare un marchio su una borsa come se lo avesse fatto l'azienda.
 
-1. Mantén las medidas en pulgadas y cambia los conteos de maglie.
-2. Un larghezza de spalla de 6,75 pulgadas a 4 maglie por pulgada ha 27 maglie.
-3. A 3,5 maglie por pulgada ese mismo larghezza es otra catenella, y la vuelta superior es el doble del nuevo conteo, no 54.
-4. A 4,5 maglie por pulgada, 27 maglie es más estrecho que 6,75 pulgadas y la portafoglio del ejemplo no cabrá.
-5. La [campione de uncinetto](/crochet-gauge/) es cómo mides la campione.
-6. El ejemplo del telefono, 15 maglie y 70 file, pertenece a un telefono de 3,0 × 6,0 × 0,35 pulgadas a 4 maglie por pulgada.
-7. Otro telefono u otra campione lleva su propia aritmética.
+### Quanto deve essere largo il manico?
 
-### ¿Cómo sé que el piega está en la fila correcta?
+1. Quattro maglie basse per una borsa leggera, cinque per una giostrina oscillante.
+2. Fai 5 catenelle per quattro maglie, oppure catenella 6 per cinque.
+3. Più stretto di quattro e la striscia viene avvolta in una corda che viene allungata e tagliata.
+4.
 
-1. El rectángulo del telefono tiene 70 file, así que el piega es la fila 35.
-2. El rectángulo de spalla tiene 66 file, así que el piega es la fila 33.
-3. Marca esa fila. Fija la fila 1 a la última fila.
-4. Si los alfileres coinciden sin estirar, y el conteo de maglie es el mismo en ambos extremos, el piega es correcto.
-5. Si una cara es corta, añade file hasta que el total siga dividiéndose a la mitad.
-6. Si los bordes se inclinan, disfai hasta la última marca de diez file que tenía el larghezza correcto.
-7. No cosas una cuña esperando que el tracolla la oculte.
+Più largo di cinque è una maniglia per il trasporto, non una maniglia per la spalla, e richiede il tipo di fissaggio di una [borsa del mercato](/how-to-crochet-a-market-bag/) anziché una scatola da 2,5 cm su una cucitura laterale.
+5. Conta i quattro o i cinque alla fine della riga.
+6. La catena posteriore non è una di queste.
 
-### La vuelta de apertura no tiene 54 maglie. ¿Cosa è successo?
+### Cosa succede se la mia tensione non è di 4 punti per pollice?
 
-1. Cincuenta y cuatro es solo el ejemplo de spalla: 27 en la última fila y 27 en la base.
-2. Il corpo del telefono es 15 y 15, es decir 30.
-3. Cualquier otro larghezza se duplica igual.
-4. Un conteo fallado por uno suele ser un maglia omitido o doble en la cucitura, donde el tessuto es grueso.
-5. Disfai la vuelta y rehazla.
-6. La caja del tracolla cuci a través de esta vuelta. Un hueco en la cucitura es donde empieza un tracolla roto.
+1.
 
-| Abertura que contaste | A qué cuerpo pertenece |
+Mantieni le misure in pollici e modifica il conteggio dei punti.
+2. Una larghezza della spalla di 6,75 pollici a 4 punti per pollice equivale a 27 punti.
+3. A 3,5 punti per pollice la stessa larghezza è un'altra catenella e la riga superiore è il doppio del nuovo conteggio, non 54.
+4. A 4,5 punti per pollice, 27 punti sono più stretti di 6,75 pollici e il portafoglio di esempio non si adatta.
+5.
+
+La [misurazione dell'uncinetto](/crochet-gauge/) è il modo in cui misuri il campione.
+6. L'esempio telefono, 15 punti e 70 righe, è per un cellulare 3,0 × 6,0 × 0,35 pollici a 4 punti per pollice.
+7. Un altro cellulare o un altro campione porta la propria aritmetica.
+
+### Come faccio a sapere che la piega è sulla riga corretta?
+
+1. Il rettangolo telefono ha 70 righe, quindi la piega è la riga 35.
+2.
+
+Il rettangolo della spalla ha 66 righe, quindi la piega è la riga 33.
+3. Controlla quella riga. Fissa la riga 1 all'ultima riga.
+4. Se gli spilli combaciano senza allungarsi e il conteggio dei punti è lo stesso su entrambe le estremità, la piega è corretta.
+5. Se una faccia è corta, aggiungi righe finché il totale continua a dimezzarsi.
+6.
+
+Se i bordi sono inclinati, annulla ogni ultimo segno di dieci righe che corrispondevano alla larghezza corretta.
+7. Non cucire un cuneo aspettandoti che il manico lo nasconda.
+
+### La riga di apertura non ha 54 maglie. Quello che è successo?
+
+1. Cinquantaquattro è solo l'esempio della spalla: 27 nell'ultima riga e 27 in basso.
+2. Il corpo del cellulare è 15 e 15, cioè 30.
+3. Qualsiasi altra larghezza viene raddoppiata allo stesso modo.
+4.
+
+Un conteggio mancato per uno è solitamente un punto mancato o doppio nella cucitura, dove il tessuto è spesso.
+5. Annulla la svolta e rifala.
+6. Cuci la scatola della maniglia attraverso questa riga. Uno spazio vuoto nella cucitura è il punto in cui inizia una maniglia rotta.
+
+| Aprendo hai detto | A quale organismo appartiene?
 | --- | --- |
-| 54 | Ejemplo spalla: 27 y 27 |
-| 30 | Ejemplo telefono: 15 y 15 |
-| Uno de menos en cualquiera | Punto omitido o doble en la cucitura gruesa. Disfai la vuelta. |
+| 54| Esempio di spalla: 27 e 27 |
+| 30| Esempio commovente: 15 e 15 |
 
-### ¿Puedo usar filato acrílico?
+| Uno in meno in chiunque | Salta o raddoppia il punto nella cucitura spessa. Annulla il turno. |
 
-1. Puedes hacer tessuto con él.
-2. Esta página planifica algodón worsted liso porque mantiene un maglia más firme y no suelta como un acrílico peludo.
-3. El acrílico también se estira con carga, y no se comporta como el algodón que supone la campione de file.
-4. Si lo usas, haz campione y espera que el tracolla crezca.
-5. No sigas los ejemplos de 70 y 66 file sin medir tus propias file por pulgada.
-6. Un filato con halo que parece suave en una bufanda agarrará un telefono y dejará fibra en un puerto.
+### Posso usare il filato acrilico?
 
-### ¿Puedo forrar el borsa?
+1. Puoi lavorarci a maglia.
+2. In questa pagina è previsto il cotone pettinato semplice perché mantiene una maglia più solida e non perde pelo come un acrilico ispido.
+3. L'acrilico si allunga anche sotto carico e non si comporta come il cotone che comporta tensione della fila.
+4.
 
-1. Un forro de tela cucito es otra habilidad, y no evitará que el tracolla de algodón se estire.
-2. El uncinetto sigue siendo la estructura.
-3. Si forras, cuci el forro a la vuelta superior después de fijar la longitud del tracolla, para no deshacer forro para quitar file del tracolla.
-4. Esta página no da un patrón de forro.
-5. El borsa sigue sin ser impermeable, y sigue sin ser protección contra caídas.
-6. La lluvia ptracolla por el maglia bassa haya o no una capa de tela dentro.
+Se lo usi, crea un campione e attendi che la maniglia cresca.
+5. Non seguire gli esempi di 70 e 66 righe senza misurare le tue righe per pollice.
+6. Un filo aureola che sembra morbido su una sciarpa afferrerà un cellulare e lascerà la fibra in una porta.
 
-### ¿Dónde va el botón?
+### Posso foderare la borsa?
 
-1. En el frente, donde llegue el lazo con el borsa lleno.
-2. Cóselo después de meter el contenido.
-3. Un botón puesto con el borsa vacío queda mal cuando un telefono engrosa el frente.
-4. Si el lazo es corto, alarga la catenella.
-5. Si persigues un lazo corto subiendo el botón una y otra vez, acabas cosiendo el botón a través de un solo maglia que se rompe.
-6. El borsa de spalla usa un lazo de catenella en el centro del borde superior trasero.
-7. La tracolla incrociata para telefono usa un flap corto sobre los maglie centrales, con el lazo en la última fila del flap.
+1. Una fodera in tessuto cucita è un'altra abilità e non impedisce l'allungamento del manico in cotone.
+2. L'uncinetto è ancora la struttura.
+3.
 
-### El tracolla creció después de llevar el borsa. ¿Puedo encogerlo?
+Se sei in fodera, cuci la fodera sulla fila superiore dopo aver impostato la lunghezza del manico, in modo da non slacciare la fodera per rimuovere le file del manico.
+4. Questa pagina non fornisce un modello di fodera.
+5. La borsa non è ancora impermeabile e non è ancora protetta dalle cadute.
+6. La pioggia passa attraverso il punto più basso indipendentemente dal fatto che all'interno sia presente o meno uno strato di tessuto.
 
-1. Disfai un extremo, quita file y recuci la quadro e la X.
-2. Lavar no devuelve esas file a su longitud original.
-3. El calor de la secadora puede encoger el algodón, y una parte más que otra, así el tracolla se retuerce aunque la longitud parezca más cercana.
-4. La sección de cuidado es lavado a mano, secado plano, tracolla recto, y no colgar mojado.
-5. Fija la longitud después de que el borsa haya llevado peso, que es la secuencia de los pasos numerados arriba, en lugar de cucire ambos extremos la primera noche.
+### Dove va il pulsante?
 
-### ¿Puedo cucire el tracolla a las esquinas inferiores?
+1. Sul davanti, dove arriva il passante con la borsa piena.
 
-No. El tracolla se ancla en la parte superior de las cucituras laterales, a través de la vuelta superior y la pared. Cucito en las esquinas inferiores, el borsa se voltea, la apertura mira a la cadera y el contenido se apoya en una cucitura que solo debía cerrar el lateral. El solapamiento va unos 2,5 cm hacia dentro desde arriba, no 2,5 cm hacia arriba desde el piega.
+2. Cucilo dopo aver inserito il contenuto.
+3. Un pulsante acceso con la borsa vuota fa una brutta figura quando il davanti di un cellulare si ispessisce.
+4. Se il cappio è corto, allunga la catena.
+5. Se insegui un breve giro tirando il bottone verso l'alto più e più volte, finirai per cucire il bottone attraverso un unico punto che si rompe.
+6. La borsa a tracolla utilizza un passante per catena al centro del bordo superiore posteriore.
+7.
 
-### ¿Es un patrón para un telefono concreto?
+L'imbracatura telefono utilizza una breve patta sopra i punti centrali, con l'anello sull'ultima fila della patta.
 
-1. Las cifras del telefono trabajado son para un teléfono de 3,0 × 6,0 × 0,35 pulgadas a 4 maglie por pulgada: unos 15 maglie y 70 file.
-2. Mide tu telefono.
-3. Si cualquiera de esas tres dimensiones difiere, o tu campione difiere, recalcula.
-4. Una custodia en el telefono cuenta como spessore.
-5. La diagonal de la caja no es el larghezza.
+### Il manico è cresciuto dopo aver trasportato la borsa. Posso rimpicciolirlo?
 
-### ¿Cuánto filato debo planificar?
+1. Annulla un'estremità, rimuovi le righe e riattacca la scatola e la X.
+2. Il lavaggio non riporta le righe alla loro lunghezza originale.
+3.
 
-1. Pesa una campione, luego pesa el cuerpo cuando el rectángulo esté hecho, y pesa el tracolla por separado, que es para lo que sirve la línea de metraje de esta página.
-2. Más de cien file de una tira de 4 o 5 maglie usa menos filato que el cuerpo, pero más de lo que la gente espera porque las file son cortas y numerosas.
-3. Empieza una madeja nueva en el borde del cuerpo, no en medio del tracolla.
-4. Un nudo en el spalla es un bulto que sentirás cada vez que lleves el borsa.
+Il calore dell'asciugatrice può restringere il cotone, e alcune parti più di altre, quindi il manico si attorciglia anche se la lunghezza sembra più vicina.
+4. La sezione per la cura è lavare a mano, asciugare in piano, maneggiare dritto e non appendere bagnato.
+5. Imposta la lunghezza dopo che il sacchetto è stato pesato, ovvero la sequenza dei passaggi sopra indicati, invece di cucire entrambe le estremità la prima notte.
 
-### ¿Puede llevarlo un niño en tracolla incrociata?
+### Posso cucire la maniglia agli angoli inferiori?
 
-1. Un tracolla de tracolla incrociata es un bucle largo. No lo pongas alrededor del cuello de un niño.
-2. Una longitud de spalla para un niño debe ser lo bastante corta para que no pueda meter el pie en el bucle, y el borsa no debe ser lo único que mantenga un telefono a salvo.
-3. El mismo límite está en el [borsa de cordón](/how-to-crochet-a-drawstring-bag/): un cordón no va alrededor del cuello.
-4. Este borsa tampoco es protección contra caídas. Díselo a quien se lo regales.
+No. La maniglia si fissa nella parte superiore delle cuciture laterali, attraverso il polsino superiore e la parete. Cucita negli angoli inferiori, la borsa si ribalta, l'apertura è rivolta verso i fianchi e il contenuto poggia su una cucitura che avrebbe dovuto chiudere solo il fianco.
 
-### ¿Cuento la catenella di svolta como un maglia?
+La sovrapposizione è di circa 2,5 cm dalla parte superiore, non di 2,5 cm dalla piega.
 
-1. No. El maglia bassa gira con cat-1, y esa catenella es solo altura.
-2. El primer maglia de la fila nueva va en el primer maglia de la fila de abajo.
-3. Trabajar en la catenella-1 es el abombamiento del diagrama de conteo.
-4. Saltarse el último maglia es el estrechamiento.
-5. La página de la [catenella di svolta](/crochet-turning-chain/) es la explicación más larga, y coincide con la regla usada aquí.
+### È uno schema per un cellulare specifico?
 
-### Las dos cucituras laterales tienen longitudes distintas. ¿Debo adaptarlas?
+1. I dati relativi al cellulare utilizzato si riferiscono a un telefono di 3,0 × 6,0 × 0,35 pollici con 4 punti per pollice: circa 15 punti e 70 righe.
+2. Misura il tuo cellulare.
+3. Se una qualsiasi di queste tre dimensioni differisce, o la tua tensione differisce, ricalcola.
+4.
 
-1. Solo si el conteo de maglie sigue siendo el mismo y la diferencia es una o dos file de campione suelta que puedes adaptar sin fruncir.
-2. Una diferencia real de longitud es una cuña por maglie ganados u omitidos.
-3. Adaptar eso en una cucitura fija la inclinación.
-4. Disfai hasta la última fila marcada que tenía el larghezza correcto.
-5. Luego cuci borde de fila con borde de fila.
-6. A 4 maglie y 5 file por pulgada, una cucitura de maglia bassa es 4 maglie sobre cada 5 bordes de fila emparejados, la proporción de la página de custodia para dispositivos.
-7. Un maglia bassa por borde de fila abomba el lateral.
+La custodia del telefono conta come spessore.
+5. La diagonale della scatola non è la larghezza.
 
-### ¿Puedo añadir un bolsillo por fuera?
+### Quanti thread dovrei pianificare?
 
-1. Un bolsillo es otro rectángulo, cucito después de plegar el cuerpo y contar la vuelta de apertura.
-2. Si lo cucis antes de fijar la longitud del tracolla, puede que tengas que deshacerlo para llegar a una cucitura.
-3. Mantén el bolsillo fuera de las cucituras laterales donde ptracolla la quadro e la X.
-4. Un bolsillo que cubre el anclaje roba maglie que el tracolla necesita.
-5. Esta página no da un conteo de maglie para bolsillo.
-6. Mídelo con la misma campione, y cuéntalo igual que el cuerpo.
+1. Pesare un campione, quindi pesare il corpo una volta creato il rettangolo e pesare la maniglia separatamente, a cui serve la linea di metraggio in questa pagina.
+2.
 
-### ¿Y si quiero un borsa que abra con cordón?
+Oltre un centinaio di righe di una striscia da 4 o 5 punti utilizzano meno filo del corpo, ma più di quanto la gente si aspetta perché le righe sono corte e numerose.
+3. Inizia una nuova matassa dal bordo del corpo, non al centro del manico.
+4. Un nodo sulla spalla è un nodulo che sentirai ogni volta che porti la borsa.
 
-1. Esa es otra construcción.
-2. El [borsa de cordón](/how-to-crochet-a-drawstring-bag/) es base redonda, tubo, vuelta de ojalillos y cordón.
-3. El rectángulo plegado de esta página no tiene ojalillos.
-4. Añadir una fila de espacios de catenella arriba de una custodia cosida cambia el conteo de apertura y no es la vuelta de 54 maglie escrita aquí.
-5. Elige un cierre.
-6. Un tracolla y un cordón en el mismo borsa pequeño compiten en el borde superior.
+### Un bambino può portarla su una borsa a tracolla?
 
-## Prossimo passo
+1. La maniglia della tracolla è un anello lungo.
 
-Para el cuerpo de rectángulo plegado con todo detalle, consulta la [guía de custodia para dispositivos](/how-to-crochet-a-device-case/). Para una custodia de telefono sin tracolla, la [custodia de telefono](/how-to-crochet-a-phone-case/). Para un borsa abierto más grande sin cucitura de tracolla, el [tote de granny square](/how-to-crochet-a-granny-square-tote/) o el [borsa de mercado](/how-to-crochet-a-market-bag/).
+Non metterlo al collo di un bambino.
+2. La lunghezza delle spalle di un bambino dovrebbe essere sufficientemente corta da non poter infilare il piede nel passante e la borsa non dovrebbe essere l'unica cosa che tiene al sicuro il cellulare.
+3. Lo stesso limite vale per la [borsa con coulisse](/how-to-crochet-a-drawstring-bag/): la coulisse non va attorno al collo.
+4. Questa borsa non è inoltre una protezione anticaduta.
+
+Dillo a chi lo regali.
+
+### Conto indietro la catenella come un punto?
+
+1. No. La maglia bassa gira con la catenella 1, e quella catenella è appena all'altezza.
+2. La prima maglia della nuova riga va nella prima maglia della riga sottostante.
+3. Lavorare nella catena 1 è il rigonfiamento del diagramma di conteggio.
+4. Saltare l'ultimo punto è la rastremazione.
+5.
+
+La pagina [uncinetto-catena-di-tornitura/] è la spiegazione più lunga e corrisponde alla regola utilizzata qui.
+
+### Le due cuciture laterali hanno lunghezze diverse. Dovrei adattarli?
+
+1. Solo se il conteggio dei punti rimane lo stesso e la differenza è una o due file di tensione allentata che puoi regolare senza arricciare.
+2.
+
+Una differenza di lunghezza reale è un cuneo per i punti vinti o omessi.
+3. Adattarlo ad una cucitura fissa l'inclinazione.
+4. Annulla fino all'ultima riga contrassegnata che aveva la larghezza corretta.
+5. Poi cuci bordo a bordo della fila.
+6. A 4 punti e 5 righe per pollice, una cucitura all'uncinetto singolo è di 4 punti su ogni 5 bordi di righe accoppiati, il rapporto della pagina della manica del dispositivo.
+7.
+
+Un maglia bassa per ogni riga del bordo sporge dal lato.
+
+### Posso aggiungere una tasca esterna?
+
+1. Una tasca è un altro rettangolo, cucito dopo aver piegato il corpo e contato la riga di apertura.
+2. Se lo cuci prima di impostare la lunghezza del manico, potrebbe essere necessario annullarlo per arrivare alla cucitura.
+3. Tieni la tasca fuori dalle cuciture laterali dove passano la scatola e la X.
+4.
+
+Una tasca che copre l'ancoraggio ruba i punti di cui ha bisogno la maniglia.
+5. Questa pagina non fornisce il conteggio dei punti tascabili.
+6. Misuralo con la stessa tensione e contalo come il corpo.
+
+### E se volessi una borsa che si apra con un cordoncino?
+
+1. Questa è un'altra costruzione.
+2. La [borsa con coulisse](/how-to-crochet-a-drawstring-bag/) è composta da base rotonda, tubo, polsino con occhielli e cordoncino.
+3.
+
+Il rettangolo piegato in questa pagina non ha occhielli.
+4. L'aggiunta di una riga di archi di catenelle sopra una copertura cucita cambia il conteggio dell'apertura e non è il giro di 54 maglie scritto qui.
+5. Scegli una chiusura.
+6. Un manico e una coulisse della stessa piccola borsa competono sul bordo superiore.
+
+## Seguente
+
+Per il corpo rettangolare completamente piegato, consulta la [guida alla custodia del dispositivo](/how-to-crochet-a-device-case/). Per una custodia per telefono senza manico, la [custodia per telefono](/how-to-crochet-a-phone-case/). Per una borsa aperta più grande senza maniglia da cucire, la [borsa quadrata della nonna](/how-to-crochet-a-granny-square-tote/) o la [borsa del mercato](/how-to-crochet-a-market-bag/).

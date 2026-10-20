@@ -24,7 +24,7 @@ Trois choses décident si ça fonctionne. La base doit cesser d’augmenter au b
 
 Termes US. La maille serrée US est la branche UK. La branche US est le triple UK. [Abréviations](/crochet-abbreviations-chart/). Les images sont des illustrations. Aucun sac de cette page n’a été crocheté, rempli ni porté. Les pouces sont des estimations au gauge de l’exemple.
 
-![Un sac de marché en coton naturel à côtés en maille et deux anses](../../assets/articles/how-to-crochet-a-market-bag-result.jpg "Illustration. Base solide, maille ouverte, deux anses. Ce n’est pas un test de charge.")
+![Un sac de marché en coton naturel à côtés en maille et deux anses](../../../assets/articles/how-to-crochet-a-market-bag-result.jpg "Illustration. Base solide, maille ouverte, deux anses. Ce n’est pas un test de charge.")
 
 <div class="warning">
 
@@ -50,7 +50,7 @@ Ce sac n’a pas de charge nominale et cette page ne donne pas de limite de poid
 
 ## Fil et crochet
 
-![Fil de coton naturel, un crochet et une aiguille à laine](../../assets/articles/how-to-crochet-a-market-bag-1.jpg "Illustration. Fil, crochet et aiguille.")
+![Fil de coton naturel, un crochet et une aiguille à laine](../../../assets/articles/how-to-crochet-a-market-bag-1.jpg "Illustration. Fil, crochet et aiguille.")
 
 - **Coton worsted lisse.** Toute fibre s’étire sous charge. La maille acrylique tend à rester étirée une fois allée. [Grosseurs de fil](/yarn-weight-chart/).
 - **Crochet G/6 US (4,0 mm)**, ou la taille qui donne le gauge de la base. [Tableau de crochets](/crochet-hook-size-conversion-chart/).
@@ -109,7 +109,7 @@ Pour garder le bord rond plutôt qu’hexagonal, déplacez les augmentations : s
 
 Placez un marqueur dans ce tour. Mesurez la hauteur du côté à partir d’ici.
 
-![Un cercle plat de coton en maille serrée](../../assets/articles/how-to-crochet-a-market-bag-2.jpg "Illustration. La base est en ms solide. Mesurez-la avant de commencer la maille.")
+![Un cercle plat de coton en maille serrée](../../../assets/articles/how-to-crochet-a-market-bag-2.jpg "Illustration. La base est en ms solide. Mesurez-la avant de commencer la maille.")
 
 ## Étape 3 : la maille
 
@@ -163,7 +163,7 @@ Travaillez jusqu’à environ 18 pouces, environ 90 rangs à 5 rangs par pouce. 
 
 Chevauchez chaque extrémité d’anse à l’intérieur de la bande et cousez à travers chacune de ses 8 mailles sur les trois tours de bande, puis revenez dans l’autre sens. Gardez la couture hors de la maille. Une anse cousue dans un espace de maille en l’air tire cet espace en long déchirement.
 
-![Extrémités d’anse cousues sur la bande solide du haut](../../assets/articles/how-to-crochet-a-market-bag-4.jpg "Illustration. Chaque extrémité d’anse couvre plusieurs mailles. Il n’y a pas de chiffre de poids sur ce sac.")
+![Extrémités d’anse cousues sur la bande solide du haut](../../../assets/articles/how-to-crochet-a-market-bag-4.jpg "Illustration. Chaque extrémité d’anse couvre plusieurs mailles. Il n’y a pas de chiffre de poids sur ce sac.")
 
 ## Garder la largeur de l’anse cohérente avec la portée de fixation
 

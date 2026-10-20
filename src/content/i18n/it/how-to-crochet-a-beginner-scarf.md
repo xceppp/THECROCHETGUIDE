@@ -22,12 +22,12 @@ Una prima sciarpa è un rettangolo di [mezza maglia alta](/basic-crochet-stitche
 
 Termini statunitensi. La mezza maglia alta USA corrisponde alla mezza maglia alta UK. [Abbreviazioni](/crochet-abbreviations-chart/). Nessuna sciarpa per questa pagina è stata lavorata e misurata.
 
-![Una sciarpa all’uncinetto color ruggine arrotolata su un tavolo di legno](../../assets/articles/how-to-crochet-a-beginner-scarf-thumb.png)
+![Una sciarpa all’uncinetto color ruggine arrotolata su un tavolo di legno](../../../assets/articles/how-to-crochet-a-beginner-scarf-thumb.png)
 
 
 ## Passo 1: Scegli larghezza e lunghezza con un nastro
 
-![Una sciarpa lunga e stretta all’uncinetto](../../assets/articles/beginner-scarf-illustration.jpg "Illustrazione. Una larghezza, lo stesso numero di punti in ogni riga.")
+![Una sciarpa lunga e stretta all’uncinetto](../../../assets/articles/beginner-scarf-illustration.jpg "Illustrazione. Una larghezza, lo stesso numero di punti in ogni riga.")
 
 Decidi la larghezza che vuoi accanto al cappotto e la lunghezza da un capo all’altro come la indosserai. Otto pollici di larghezza e 60 di lunghezza è l’esempio. Una persona più alta, o chi infila le estremità nel cappotto, ha bisogno di un nastro più lungo, non di una stima più lunga.
 

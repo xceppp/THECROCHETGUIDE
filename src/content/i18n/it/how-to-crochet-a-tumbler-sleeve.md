@@ -24,7 +24,7 @@ Su una borraccia con manico, la copertura è una striscia lavorata in orizzontal
 
 Termini USA. La maglia bassa USA è la maglia bassa UK. [Abbreviazioni](/crochet-abbreviations-chart/). Le immagini sono illustrazioni. Nessuna copertura di questa pagina è stata lavorata né provata su un bicchiere. Il bicchiere dell’esempio è inventato. Non è un marchio nominato.
 
-![Una copertura all’uncinetto color salvia su una borraccia semplice con manico](../../assets/articles/how-to-crochet-a-tumbler-sleeve-result.jpg "Illustrazione. Il manico resta fuori dal tessuto. Non è un adattamento testato.")
+![Una copertura all’uncinetto color salvia su una borraccia semplice con manico](../../../assets/articles/how-to-crochet-a-tumbler-sleeve-result.jpg "Illustrazione. Il manico resta fuori dal tessuto. Non è un adattamento testato.")
 
 
 ## Misura il bicchiere
@@ -60,7 +60,7 @@ La versione precedente di questa pagina moltiplicava la circonferenza del bicchi
 
 ## Filo e uncinetto
 
-![Cotone salvia, un uncinetto, un bottone e una borraccia semplice](../../assets/articles/how-to-crochet-a-tumbler-sleeve-1.jpg "Illustrazione. Cotone, un bottone e un uncinetto.")
+![Cotone salvia, un uncinetto, un bottone e una borraccia semplice](../../../assets/articles/how-to-crochet-a-tumbler-sleeve-1.jpg "Illustrazione. Cotone, un bottone e un uncinetto.")
 
 - **Cotone worsted liscio.** Un bicchiere freddo condensa, e l’acrilico resta umido e odora. [Spessori del filo](/yarn-weight-chart/).
 - **Uncinetto US G/6 (4,0 mm)**, o la misura che ti dà un tessuto compatto. [Tabella uncinetti](/crochet-hook-size-conversion-chart/).
@@ -127,7 +127,7 @@ Conta il bordo inferiore: 35 righe. Il bordo superiore ne ha 39.
 
 La chiusura funziona esattamente come sul [copri-tazza](/crochet-mug-cozy-for-beginners/). Cuci il bottone all’estremo della catenella di base, a metà altezza. All’estremo dell’ultima riga, attacca il filo a metà altezza e lavora a catenella un’asola abbastanza lunga da passare nello spazio tra manico e parete e raggiungere il bottone. Punto bassissimo di ritorno per chiudere l’asola. Mettere l’asola sull’ultima riga permette di ripassare le righe per regolare la vestibilità e rifare l’asola. L’estremo della catenella non si può accorciare.
 
-![La copertura abbottonata con il manico fuori](../../assets/articles/how-to-crochet-a-tumbler-sleeve-5.jpg "Illustrazione. Il manico non è dentro il crochet.")
+![La copertura abbottonata con il manico fuori](../../../assets/articles/how-to-crochet-a-tumbler-sleeve-5.jpg "Illustrazione. Il manico non è dentro il crochet.")
 
 ## Per una borraccia senza manico
 

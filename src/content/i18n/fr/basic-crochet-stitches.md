@@ -18,7 +18,7 @@ Presque tout au crochet, ce sont cinq mailles. Coquilles, bobbles, grappes et pu
 
 Utilisez du worsted medium en couleur unie claire et un crochet 5 mm (H/8). Fil foncé et multicolore cachent la structure que vous devez voir.
 
-![Un échantillon crochet crème montrant les mailles de base à côté d'un crochet](../../assets/articles/basic-crochet-stitches-result.jpg "Illustration. Cinq mailles construisent presque tout — apprenez-les par hauteur.")
+![Un échantillon crochet crème montrant les mailles de base à côté d'un crochet](../../../assets/articles/basic-crochet-stitches-result.jpg "Illustration. Cinq mailles construisent presque tout — apprenez-les par hauteur.")
 ## Les deux mouvements
 
 **Jeté (`yo`)** — enroulez le fil de travail sur le crochet de l'arrière vers l'avant.
@@ -34,7 +34,7 @@ Les cinq mailles ne diffèrent que par le nombre de jetés avant l'insertion, et
 
 ## La chaîne de fondation
 
-![Mains faisant une chaîne de fondation en fil crème](../../assets/articles/basic-crochet-stitches-1.jpg "Illustration. La chaîne de fondation est où commence toute pièce à plat.")
+![Mains faisant une chaîne de fondation en fil crème](../../../assets/articles/basic-crochet-stitches-1.jpg "Illustration. La chaîne de fondation est où commence toute pièce à plat.")
 
 Toute pièce à plat commence par une chaîne. La chaîne commence par un nœud coulant, qui n'est pas une maille et ne compte pas.
 
@@ -83,7 +83,7 @@ Il reste une boucle.
 
 ## 2. Maille serrée (`sc` / ms)
 
-![Gros plan de mailles serrées en formation](../../assets/articles/basic-crochet-stitches-2.jpg "Illustration. Maille serrée — basse, dense, la maille où vivent la plupart des débutants.")
+![Gros plan de mailles serrées en formation](../../../assets/articles/basic-crochet-stitches-2.jpg "Illustration. Maille serrée — basse, dense, la maille où vivent la plupart des débutants.")
 
 Basse, dense et solide. Pour l'amigurumi, les sacs et les torchons.
 
@@ -134,7 +134,7 @@ Vous jetez *avant* d'entrer dans la maille. Ce tour supplémentaire, c'est la ha
 
 ## 4. Bride (`dc` / br)
 
-![Gros plan d'une bride en cours](../../assets/articles/basic-crochet-stitches-3.jpg "Illustration. Bride — jeté d'abord, puis vous fermez les boucles par paires.")
+![Gros plan d'une bride en cours](../../../assets/articles/basic-crochet-stitches-3.jpg "Illustration. Bride — jeté d'abord, puis vous fermez les boucles par paires.")
 
 La maille la plus utilisée : haute, rapide, un peu ouverte.
 

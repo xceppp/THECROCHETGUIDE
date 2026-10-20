@@ -14,7 +14,7 @@ translationOf: "crochet-gauge"
 L’échantillon est le nombre de mailles et de rangées qui tiennent dans une mesure fixe, presque toujours 10 cm (4 pouces). Deux personnes peuvent utiliser le même fil, crochet et instructions et finir séparées de plusieurs centimètres, parce que l’une tient le fil plus serré.
 
 
-![Échantillon d’échantillon crème mesuré avec une règle métallique](../../assets/articles/crochet-gauge-result.jpg "Illustration. Mesurez mailles et rangées sur des pouces, pas en comptant tout l’échantillon.")
+![Échantillon d’échantillon crème mesuré avec une règle métallique](../../../assets/articles/crochet-gauge-result.jpg "Illustration. Mesurez mailles et rangées sur des pouces, pas en comptant tout l’échantillon.")
 ## Lire la ligne d’échantillon
 
 Un modèle dira par exemple :
@@ -39,7 +39,7 @@ Gardez l’échantillon. Épinglez la bande de la pelote. Un échantillon est di
 
 ## Mesurer
 
-![Mains comptant les mailles sur un échantillon avec une règle](../../assets/articles/crochet-gauge-1.jpg "Illustration. Comptez dans le tissu, loin des bords.")
+![Mains comptant les mailles sur un échantillon avec une règle](../../../assets/articles/crochet-gauge-1.jpg "Illustration. Comptez dans le tissu, loin des bords.")
 
 Posez l’échantillon à plat. Ne le tenez pas, ne l’épinglez pas, ne l’étirez pas, ne le lissez pas. Le crochet s’étire d’un centimètre si on le demande, et la mesure devient fausse.
 
@@ -58,7 +58,7 @@ Une fenêtre d’échantillon est une carte rigide ou une plaque métallique ave
 
 ## Ajuster
 
-![Deux échantillons crème comparés avec une règle métallique](../../assets/articles/crochet-gauge-2.jpg "Illustration. Trop de mailles par pouce signifie monter d’une taille de crochet.")
+![Deux échantillons crème comparés avec une règle métallique](../../../assets/articles/crochet-gauge-2.jpg "Illustration. Trop de mailles par pouce signifie monter d’une taille de crochet.")
 
 **Plus de mailles que le modèle en 10 cm** signifie que chaque maille est plus petite. Vous crochetez serré. Montez **d’une taille** de crochet et refaites un échantillon.
 

@@ -22,7 +22,7 @@ Un móvil sin funda se raya en el bolso, y una funda hecha para un modelo más p
 
 La imagen de arriba es una ilustración de esa funda. No es una foto de una muestra tejida y probada. Los conteos más adelante son aritmética a partir de una muestra de ejemplo. Tu hilo no coincidirá con esa muestra hasta que midas la tuya.
 
-![Una funda a crochet burdeos con un móvil en parte dentro, hilo y un ganchillo](../../assets/articles/burgundy-case-front.jpg "Ilustración. La funda está abierta arriba. La cámara queda sobre el hilo, no detrás de un recorte.")
+![Una funda a crochet burdeos con un móvil en parte dentro, hilo y un ganchillo](../../../assets/articles/burgundy-case-front.jpg "Ilustración. La funda está abierta arriba. La cámara queda sobre el hilo, no detrás de un recorte.")
 
 ## Qué vas a hacer
 
@@ -53,7 +53,7 @@ Cada nombre de punto en esta página es EE. UU. Un punto bajo de EE. UU. es el p
 - El móvil que vas a cubrir, o las medidas de abajo si haces la funda de regalo y aún no tienes ese móvil.
 - Opcional: un botón pequeño, solo si añades la solapa al final.
 
-![Hilo, ganchillo, aguja, marcadores, cinta, tijeras y un móvil](../../assets/articles/burgundy-case-materials.jpg "Ilustración. Coloca las herramientas antes de tejer la cadena. El móvil está para comprobar el tejido.")
+![Hilo, ganchillo, aguja, marcadores, cinta, tijeras y un móvil](../../../assets/articles/burgundy-case-materials.jpg "Ilustración. Coloca las herramientas antes de tejer la cadena. El móvil está para comprobar el tejido.")
 
 Un ovillo estándar de worsted sobra para la funda. No hay metraje pesado en esta página, porque no se hizo ni pesó una muestra.
 
@@ -65,7 +65,7 @@ Un hilo super grueso hace pared gruesa. El móvil tiene que entrar dentro, así 
 
 Si quieres un segundo color, cambia de hilo al final de una fila y usa el método de [cambiar color de hilo](/changing-yarn-color-crochet/). Una franja no cambia el conteo de puntos.
 
-![Primer plano de las hebras de hilo burdeos](../../assets/articles/burgundy-case-yarn.jpg "Ilustración. Un worsted liso es más fácil de contar que uno peludo.")
+![Primer plano de las hebras de hilo burdeos](../../../assets/articles/burgundy-case-yarn.jpg "Ilustración. Un worsted liso es más fácil de contar que uno peludo.")
 
 ## Abreviaturas
 
@@ -110,7 +110,7 @@ Haz tu propia muestra:
 6. Cuenta los puntos en 2 pulgadas de ancho, cerca del centro, no en el borde. Divide entre 2. Eso son tus puntos por pulgada.
 7. Cuenta las filas en 2 pulgadas de alto. Divide entre 2. Eso son tus filas por pulgada.
 
-![Un cuadrado de punto bajo burdeos junto a una cinta](../../assets/articles/burgundy-case-swatch-tape.jpg "Ilustración. Cuenta puntos en el centro de tu propia muestra. La cinta de la imagen no es un resultado medido.")
+![Un cuadrado de punto bajo burdeos junto a una cinta](../../../assets/articles/burgundy-case-swatch-tape.jpg "Ilustración. Cuenta puntos en el centro de tu propia muestra. La cinta de la imagen no es un resultado medido.")
 
 Si el tejido se siente suelto y abierto, repite la muestra con un ganchillo más pequeño. Una funda blanda y llena de huecos se estirará de ancho la primera vez que entre el móvil, y luego puede alargarse.
 
@@ -191,7 +191,7 @@ Deja un extremo de unos 8 pulgadas. Usarás extremos para coser, pero un extremo
 2. Pasa un segundo bucle de hilo activo por ese bucle.
 3. Mete el ganchillo en el bucle nuevo y tira del extremo hasta que el bucle quede en el vástago. Debe deslizarse. Si queda un nudo duro, deshazlo.
 
-![Un nudo corredizo en un ganchillo](../../assets/articles/burgundy-case-slipknot.jpg "Ilustración. Un bucle en el ganchillo. Debe deslizarse al tirar del extremo.")
+![Un nudo corredizo en un ganchillo](../../../assets/articles/burgundy-case-slipknot.jpg "Ilustración. Un bucle en el ganchillo. Debe deslizarse al tirar del extremo.")
 
 ## Paso 2: Teje la cadena del ancho
 
@@ -199,7 +199,7 @@ Teje ch el número que anotaste. En el ejemplo trabajado son 17. Mantén las cad
 
 Cuenta las cadenas por la V del frente de cada una. No cuentes el nudo corredizo como cadena, ni el bucle del ganchillo.
 
-![Manos tejiendo una cadena inicial burdeos](../../assets/articles/burgundy-case-chain.jpg "Ilustración. La cadena es una fila de bucles, no un anillo. Cuenta las V, no el bucle del ganchillo.")
+![Manos tejiendo una cadena inicial burdeos](../../../assets/articles/burgundy-case-chain.jpg "Ilustración. La cadena es una fila de bucles, no un anillo. Cuenta las V, no el bucle del ganchillo.")
 
 ![Dónde va el primer punto bajo en una cadena de 17](/diagrams/phone-case-step-1.svg "En el ejemplo, ch 17 y trabaja 16 sc, empezando en la segunda cadena desde el ganchillo.")
 
@@ -215,7 +215,7 @@ En el ejemplo terminas con 16 sc. Cuéntalos. Pon un marcador en el primer punto
 
 Extiende la fila plana. Debería acercarse a 3,9 pulgadas en el ejemplo, o al ancho de tejido que calculaste. Si mide menos de 3,6 pulgadas, deshaz y prueba un ganchillo más grande, o añade puntos con tu muestra real. Si pasa de 4,3 pulgadas y el tejido se ve suelto, prueba un ganchillo más pequeño. No «arregles» una fila estrecha estirándola.
 
-![Ganchillo en un punto de tejido burdeos](../../assets/articles/burgundy-case-first-row.jpg "Ilustración. El ganchillo entra por la parte superior de un punto; luego se tira el hilo para hacer un sc.")
+![Ganchillo en un punto de tejido burdeos](../../../assets/articles/burgundy-case-first-row.jpg "Ilustración. El ganchillo entra por la parte superior de un punto; luego se tira el hilo para hacer un sc.")
 
 ## Paso 4: Repite la misma fila
 
@@ -233,9 +233,9 @@ Sigue hasta el número de filas que calculaste. En el ejemplo son 70 filas. El c
 
 Marca cada fila 10 con un retazo de hilo para no recontar desde la cadena.
 
-![Un rectángulo burdeos plano aún en el ganchillo](../../assets/articles/burgundy-case-halfway.jpg "Ilustración. La pieza sigue siendo un rectángulo plano hasta la última fila. No se une en tubo mientras tejes.")
+![Un rectángulo burdeos plano aún en el ganchillo](../../../assets/articles/burgundy-case-halfway.jpg "Ilustración. La pieza sigue siendo un rectángulo plano hasta la última fila. No se une en tubo mientras tejes.")
 
-![Tejido de punto bajo, fila tras fila](../../assets/articles/burgundy-case-texture.jpg "Ilustración. Cada punto es una V pequeña apilada sobre la fila de abajo. Ese es el tejido de esta funda.")
+![Tejido de punto bajo, fila tras fila](../../../assets/articles/burgundy-case-texture.jpg "Ilustración. Cada punto es una V pequeña apilada sobre la fila de abajo. Ese es el tejido de esta funda.")
 
 ![Filas con el mismo conteo, con el pliegue marcado en el centro](/diagrams/phone-case-step-2.svg "En el ejemplo, cada fila son 16 sc. El pliegue queda entre la fila 35 y la 36 de 70.")
 
@@ -247,7 +247,7 @@ Pliega el rectángulo por la mitad, extremos cortos juntos, con el borde de cade
 
 Si la pieza plegada queda corta, añade filas de a pares para mantener el pliegue en el centro. Si queda larga, deshaz de a pares. Una funda una o dos filas más larga está bien. Una que tapa la cámara no, porque este patrón no tiene agujero para el objetivo.
 
-![Un rectángulo burdeos junto a una cinta](../../assets/articles/burgundy-case-length.jpg "Ilustración. Mide la pieza que hiciste. No copies una medida de una imagen.")
+![Un rectángulo burdeos junto a una cinta](../../../assets/articles/burgundy-case-length.jpg "Ilustración. Mide la pieza que hiciste. No copies una medida de una imagen.")
 
 ## Paso 6: Pliega y cierra los lados
 
@@ -258,9 +258,9 @@ Si la pieza plegada queda corta, añade filas de a pares para mantener el pliegu
 5. Repite en el otro lado con un segundo trozo de hilo. No cosas la base. El pliegue ya está cerrado.
 6. Gira la funda del derecho.
 
-![Dos bordes de tejido burdeos juntos](../../assets/articles/burgundy-case-align.jpg "Ilustración. Alinea los bordes antes de coser. Un borde desplazado deja un lado de la abertura más corto.")
+![Dos bordes de tejido burdeos juntos](../../../assets/articles/burgundy-case-align.jpg "Ilustración. Alinea los bordes antes de coser. Un borde desplazado deja un lado de la abertura más corto.")
 
-![Una aguja uniendo el borde del crochet burdeos](../../assets/articles/burgundy-case-seam.jpg "Ilustración. Cierra el lateral con aguja roma. Toma el bucle exterior, no todo el punto.")
+![Una aguja uniendo el borde del crochet burdeos](../../../assets/articles/burgundy-case-seam.jpg "Ilustración. Cierra el lateral con aguja roma. Toma el bucle exterior, no todo el punto.")
 
 ![Punto festón por los bucles exteriores](/diagrams/whipstitch-outer-loops.svg "El bucle exterior mantiene la costura plana. Coser todo el punto resta ancho que el móvil necesita.")
 
@@ -268,7 +268,7 @@ Si la pieza plegada queda corta, añade filas de a pares para mantener el pliegu
 
 La holgura de costura en la fórmula de ancho era unos 1/4 de pulgada para ambos lados juntos. Si coses a través de todo el punto, quitas más y el móvil puede no entrar. Si no entra después de una costura cuidadosa por bucles exteriores, deshaz las costuras y añade unos puntos de ancho. No fuerces el móvil.
 
-![La base plegada de una funda burdeos](../../assets/articles/burgundy-case-bottom.jpg "Ilustración. La base es el pliegue del rectángulo. No hay costura cruzándola.")
+![La base plegada de una funda burdeos](../../../assets/articles/burgundy-case-bottom.jpg "Ilustración. La base es el pliegue del rectángulo. No hay costura cruzándola.")
 
 ## Paso 7: Acaba la abertura
 
@@ -276,7 +276,7 @@ La última fila que tejiste ya es un borde terminado si el conteo se mantuvo par
 
 No hagas esa vuelta extra muy apretada. Una vuelta tensa estrecha la abertura por debajo del ancho que acabas de comprobar.
 
-![La parte superior abierta de una funda a crochet burdeos](../../assets/articles/burgundy-case-top.jpg "Ilustración. La abertura sigue lo bastante ancha para el móvil. No hay recorte para la cámara.")
+![La parte superior abierta de una funda a crochet burdeos](../../../assets/articles/burgundy-case-top.jpg "Ilustración. La abertura sigue lo bastante ancha para el móvil. No hay recorte para la cámara.")
 
 ## Paso 8: Añade una solapa solo si la quieres
 
@@ -291,7 +291,7 @@ La funda está terminada sin solapa. Una solapa es un trozo corto extra en el fr
 
 Salta este paso si te basta con la abertura libre. Una abertura libre facilita meter y sacar el móvil.
 
-![Una funda burdeos con solapa corta y bucle de hilo](../../assets/articles/burgundy-case-flap.jpg "Ilustración. La solapa es opcional. Cose el botón solo después de meter el móvil y comprobar que la cámara sigue libre.")
+![Una funda burdeos con solapa corta y bucle de hilo](../../../assets/articles/burgundy-case-flap.jpg "Ilustración. La solapa es opcional. Cose el botón solo después de meter el móvil y comprobar que la cámara sigue libre.")
 
 ## Paso 9: Esconde los extremos
 
@@ -358,6 +358,6 @@ Mide el móvil, o parte del cuerpo de Apple de 3,07 × 6,43 × 0,34 pulgadas y c
 
 La funda de las imágenes es una ilustración de esa forma y ese color. El calce sigue dependiendo de tu muestra y del móvil que deslices dentro.
 
-![La parte trasera de una funda a crochet burdeos](../../assets/articles/burgundy-case-back.jpg "Ilustración. La parte trasera es el mismo tejido que el frente. No hay abertura para la cámara en ningún lado.")
+![La parte trasera de una funda a crochet burdeos](../../../assets/articles/burgundy-case-back.jpg "Ilustración. La parte trasera es el mismo tejido que el frente. No hay abertura para la cámara en ningún lado.")
 
-![Una funda burdeos en un escritorio junto a un cuaderno](../../assets/articles/burgundy-case-lifestyle.jpg "Ilustración. La funda terminada es una cubierta blanda. La cámara queda fuera del hilo.")
+![Una funda burdeos en un escritorio junto a un cuaderno](../../../assets/articles/burgundy-case-lifestyle.jpg "Ilustración. La funda terminada es una cubierta blanda. La cámara queda fuera del hilo.")

@@ -32,7 +32,7 @@ El cuerpo del iPhone 18 Pro Max mide **3,07 pulgadas de ancho (78,0 mm)**, **6,4
 
 Términos estadounidenses. El punto bajo de EE. UU. es el punto alto británico. [Abreviaturas](/crochet-abbreviations-chart/).
 
-![Cinco fundas de móvil ilustradas a ganchillo en distintos colores](../../assets/articles/how-to-crochet-a-phone-case-result.jpg "Ilustración. Cinco variantes de color del mismo rectángulo. No es una funda medida en un móvil.")
+![Cinco fundas de móvil ilustradas a ganchillo en distintos colores](../../../assets/articles/how-to-crochet-a-phone-case-result.jpg "Ilustración. Cinco variantes de color del mismo rectángulo. No es una funda medida en un móvil.")
 
 
 ## Cómo se construye la funda
@@ -50,7 +50,7 @@ Lo mismo pasa abajo. El pliegue envuelve el canto inferior, así que cada cara e
 
 ## Hilo y ganchillo
 
-![Un iPhone 18 Pro Max junto a cinta métrica, hilo y ganchillo](../../assets/articles/how-to-crochet-a-phone-case-1.jpg "Ilustración. Mide el móvil que tengas, no uno más pequeño.")
+![Un iPhone 18 Pro Max junto a cinta métrica, hilo y ganchillo](../../../assets/articles/how-to-crochet-a-phone-case-1.jpg "Ilustración. Mide el móvil que tengas, no uno más pequeño.")
 
 - **Algodón worsted liso.** El algodón resbala sobre cristal y marco del móvil. Hilo peludo lo agarra, suelta pelusa en los puertos y hace bolitas por dentro. [Tabla de grosor](/yarn-weight-chart/).
 - **Un ganchillo que dé tejido denso**, a menudo G/6 (4,0 mm) de EE. UU. Baja una talla si ves luz entre puntadas. [Tabla de ganchillos](/crochet-hook-size-conversion-chart/).
@@ -123,7 +123,7 @@ Mete el móvil antes de rematar colas. Debe entrar sin forcejeo y quedarse al in
 
 ## Color
 
-![Unir hilo terracota en el último lazo de una puntada crema](../../assets/articles/how-to-crochet-a-phone-case-4.jpg "Ilustración. Cambio de color en el último lazo para fila limpia.")
+![Unir hilo terracota en el último lazo de una puntada crema](../../../assets/articles/how-to-crochet-a-phone-case-4.jpg "Ilustración. Cambio de color en el último lazo para fila limpia.")
 
 **Liso.** Mejor primera funda. Ves cada puntada que debes contar.
 

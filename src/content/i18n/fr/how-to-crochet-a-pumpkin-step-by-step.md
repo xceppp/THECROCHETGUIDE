@@ -32,7 +32,7 @@ La leçon ici, c'est la forme. Toute boule amigurumi a trois parties : des tours
 
 Si vous savez [travailler en rond](/crochet-in-the-round/) et faire [augmentation et diminution de base](/crochet-increase-decrease/), vous pouvez la réaliser. Termes US. [Abréviations](/crochet-abbreviations-chart/). Les images illustrent la citrouille finie, qui n'a pas été réalisée ici en fil ; aucune taille finie n'est indiquée.
 
-![Une citrouille orange au crochet finie avec côtes verticales et courte tige marron](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-result.jpg "Illustration. La forme visée.")
+![Une citrouille orange au crochet finie avec côtes verticales et courte tige marron](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-result.jpg "Illustration. La forme visée.")
 
 ## Comment la forme se construit
 
@@ -51,7 +51,7 @@ Six augmentations par tour maintient un cercle en sc qui grossit régulièrement
 
 ## Étape 1 : augmenter jusqu'à 36
 
-![Mains crochetenant une sphère orange en rond, les côtés qui remontent](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-1.jpg "Illustration. Augmenter jusqu'à la largeur voulue, puis les côtés se redressent.")
+![Mains crochetenant une sphère orange en rond, les côtés qui remontent](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-1.jpg "Illustration. Augmenter jusqu'à la largeur voulue, puis les côtés se redressent.")
 
 Travaillez en spirale. Marquez la première maille de chaque tour et remontez le marqueur.
 
@@ -87,7 +87,7 @@ Quatre tours réguliers, c'est trapu volontairement. Pour une citrouille plus ro
 
 ## Étape 3 : diminuer et rembourrer
 
-![Une sphère orange au crochet rembourrée et fermée avec une aiguille à laine dans les dernières mailles](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-4.jpg "Illustration. Rembourrez fermement tant que l'ouverture est large.")
+![Une sphère orange au crochet rembourrée et fermée avec une aiguille à laine dans les dernières mailles](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-4.jpg "Illustration. Rembourrez fermement tant que l'ouverture est large.")
 
 **Tour 11 :** (Sc 4, sc2tog) 6 fois. (30)
 
@@ -118,7 +118,7 @@ Rembourrez plus fermement qu'il ne semble nécessaire. Les côtes compriment le 
 
 ## Étape 4 : serrer les côtes
 
-![Un fil enroulé autour d'une boule orange rembourrée et tiré pour former une côte](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-2.jpg "Illustration. Les côtes se serrent de l'extérieur, elles ne se crochètent pas.")
+![Un fil enroulé autour d'une boule orange rembourrée et tiré pour former une côte](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-2.jpg "Illustration. Les côtes se serrent de l'extérieur, elles ne se crochètent pas.")
 
 Enfilez un long fil de la couleur du corps, ou un orange un peu plus foncé, sur une aiguille à laine.
 
@@ -131,7 +131,7 @@ Tirez chaque enroulement assez pour une côte nette, mais pas au point de fronce
 
 ## Étape 5 : la tige
 
-![Un petit tube marron au crochet et une feuille verte à côté d'une aiguille tapisserie](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-3.jpg "Illustration. Tige et feuille optionnelle, faites à part et cousues.")
+![Un petit tube marron au crochet et une feuille verte à côté d'une aiguille tapisserie](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-3.jpg "Illustration. Tige et feuille optionnelle, faites à part et cousues.")
 
 En marron ou vert :
 

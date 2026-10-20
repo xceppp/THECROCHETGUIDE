@@ -22,12 +22,12 @@ Une première écharpe est un rectangle en [demi-bride](/basic-crochet-stitches/
 
 Termes américains. La demi-bride US est la demi-bride UK. [Abréviations](/crochet-abbreviations-chart/). Aucune écharpe pour cette page n’a été crochetée ni mesurée.
 
-![Une écharpe au crochet couleur rouille enroulée sur une table en bois](../../assets/articles/how-to-crochet-a-beginner-scarf-thumb.png)
+![Une écharpe au crochet couleur rouille enroulée sur une table en bois](../../../assets/articles/how-to-crochet-a-beginner-scarf-thumb.png)
 
 
 ## Étape 1 : Choisir largeur et longueur avec un ruban
 
-![Une longue écharpe étroite au crochet](../../assets/articles/beginner-scarf-illustration.jpg "Illustration. Une largeur, le même nombre de mailles à chaque rang.")
+![Une longue écharpe étroite au crochet](../../../assets/articles/beginner-scarf-illustration.jpg "Illustration. Une largeur, le même nombre de mailles à chaque rang.")
 
 Décidez de la largeur voulue contre votre manteau, et de la longue d’un bout à l’autre comme vous la porterez. Huit pouces de large et 60 pouces de long, c’est l’exemple. Une personne plus grande, ou quelqu’un qui rentre les bouts dans le manteau, a besoin d’un ruban plus long, pas d’une estimation plus longue.
 

@@ -24,7 +24,7 @@ Il corpo è facile: un pezzo, nessuna cucitura del collo. L'abilità è il posiz
 
 Terminologia US. [Abbreviazioni](/crochet-abbreviations-chart/). Illustrazioni; nessuna altezza finita indicata.
 
-![Babbo Natale amigurumi principiante finito con cappello rosso](../../assets/articles/crochet-santa-amigurumi-for-beginners-result.jpg "Illustrazione. Aspetto previsto.")
+![Babbo Natale amigurumi principiante finito con cappello rosso](../../../assets/articles/crochet-santa-amigurumi-for-beginners-result.jpg "Illustrazione. Aspetto previsto.")
 
 ## Cosa ti serve
 
@@ -41,7 +41,7 @@ Occhi di sicurezza: non per under tre anni. Nome per la rondella, non l'età. Oc
 
 ## Passo 1: corpo e testa
 
-![Mani che lavorano un tubo di cappello rosso](../../assets/articles/crochet-santa-amigurumi-for-beginners-1.jpg "Illustrazione. A spirale.")
+![Mani che lavorano un tubo di cappello rosso](../../../assets/articles/crochet-santa-amigurumi-for-beginners-1.jpg "Illustrazione. A spirale.")
 
 Rosso. Spirale; segna la prima maglia.
 
@@ -104,7 +104,7 @@ Allontanati prima di cucire.
 
 ## Passo 3: occhi e naso
 
-![Ricamo occhi](../../assets/articles/crochet-santa-amigurumi-for-beginners-3.jpg "Illustrazione. Occhi ricamati.")
+![Ricamo occhi](../../../assets/articles/crochet-santa-amigurumi-for-beginners-3.jpg "Illustrazione. Occhi ricamati.")
 
 **Occhi:** su una maglia, nero, 2–3 passate o nodi francesi, stesso numero.
 

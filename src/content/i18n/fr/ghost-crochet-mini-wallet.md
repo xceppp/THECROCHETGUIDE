@@ -32,7 +32,7 @@ Une carte ID-1 standard, la taille de la plupart des cartes bancaires et permis 
 
 Termes américains. La maille serrée US est le brin double UK. [Abréviations](/crochet-abbreviations-chart/). Les images sont des illustrations. Aucun porte-cartes de cette page n’a été crocheté ni mesuré. Posez une carte sur le tissu avant de coudre.
 
-![Un mini porte-cartes fantôme blanc au crochet avec rabat bouton et une carte dans la poche](../../assets/articles/ghost-crochet-mini-wallet-result.jpg "Illustration. Porte-cartes à rabat blanc avec visage.")
+![Un mini porte-cartes fantôme blanc au crochet avec rabat bouton et une carte dans la poche](../../../assets/articles/ghost-crochet-mini-wallet-result.jpg "Illustration. Porte-cartes à rabat blanc avec visage.")
 
 
 ## Comment le porte-cartes est construit
@@ -56,7 +56,7 @@ Une diminution maille serrée (sc2tog) transforme deux mailles en une. Une au d�
 
 ## Ce qu’il vous faut
 
-![Fil blanc, chute noire, crochet, bouton, aiguille et carte vierge](../../assets/articles/ghost-crochet-mini-wallet-1.jpg "Illustration. Matériaux. La carte sert à vérifier la largeur.")
+![Fil blanc, chute noire, crochet, bouton, aiguille et carte vierge](../../../assets/articles/ghost-crochet-mini-wallet-1.jpg "Illustration. Matériaux. La carte sert à vérifier la largeur.")
 
 - **Coton worsted**, blanc, et une chute de **noir**. Le coton tient mieux la forme d’une poche qu’un acrylique duveteux. [Tableau des grosseurs](/yarn-weight-chart/).
 - **Crochet US G/6 (4,0 mm)**, ou celui qui donne 4 mailles par pouce. [Tableau des crochets](/crochet-hook-size-conversion-chart/).

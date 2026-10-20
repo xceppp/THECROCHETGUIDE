@@ -33,7 +33,7 @@ Cette page applique la méthode à un exemple orange citrouille, avec un bouton 
 
 Termes américains. La maille serrée US est le brin double UK. [Abréviations](/crochet-abbreviations-chart/), et [points de base](/basic-crochet-stitches/) si les rangées sont nouvelles. Les images sont des illustrations. Aucun porte-cartes pour cette page n’a été crocheté ni ajusté sur une carte.
 
-![Gros plan d’un porte-cartes orange au crochet avec fermeture bouton noir et petite appliqué fantôme blanche, devant bougies et citrouilles Halloween](../../assets/articles/halloween-crochet-card-wallet-result.jpg "Illustration. Porte-cartes à rabat avec bouton et fantôme.")
+![Gros plan d’un porte-cartes orange au crochet avec fermeture bouton noir et petite appliqué fantôme blanche, devant bougies et citrouilles Halloween](../../../assets/articles/halloween-crochet-card-wallet-result.jpg "Illustration. Porte-cartes à rabat avec bouton et fantôme.")
 
 
 ## Comment le rectangle devient un porte-cartes
@@ -101,7 +101,7 @@ Le ch 1 ne compte pas comme maille. Comptez toutes les quelques rangées.
 
 **Contrôle à la rangée 24 :** pliez les 12 premières rangées contre les 12 suivantes. Glissez les cartes. Elles doivent entrer à plat et rester juste sous l’ouverture. Si le haut d’une carte dépasse, les deux zones poche ont besoin de rangées en plus. Défaites jusqu’au pli prévu, prolongez le devant, puis un dos aussi profond avant de commencer le rabat. Ajouter des rangées seulement à la fin actuelle allonge le dos, pas le devant. Notez les nouveaux numéros de pli et de début de rabat.
 
-![Mains crochetant un rectangle plat orange en maille serrée qui deviendra le corps et le rabat du porte-cartes](../../assets/articles/halloween-crochet-card-wallet-1.jpg "Illustration. Un grand rectangle. Poche et rabat sont dedans.")
+![Mains crochetant un rectangle plat orange en maille serrée qui deviendra le corps et le rabat du porte-cartes](../../../assets/articles/halloween-crochet-card-wallet-1.jpg "Illustration. Un grand rectangle. Poche et rabat sont dedans.")
 
 ## Étape 3 : le rabat
 
@@ -133,7 +133,7 @@ Pliez les rangées 1 à 12 contre les rangées 13 à 24. Pincez les côtés. Poi
 <figcaption>Mesurez le rectangle à plat avant de coudre. Il doit faire environ 4 pouces de large à l’échantillon d’exemple, sinon la carte n’entrera pas.</figcaption>
 </figure>
 
-![Aiguille à tapisserie en point surjet sur une couture latérale du porte-cartes orange plié, en s’arrêtant sous le rabat](../../assets/articles/halloween-crochet-card-wallet-4.jpg "Illustration. Cousez les côtés de la poche seulement. Arrêtez avant le rabat.")
+![Aiguille à tapisserie en point surjet sur une couture latérale du porte-cartes orange plié, en s’arrêtant sous le rabat](../../../assets/articles/halloween-crochet-card-wallet-4.jpg "Illustration. Cousez les côtés de la poche seulement. Arrêtez avant le rabat.")
 
 ## Étape 5 : le bouton
 
@@ -173,7 +173,7 @@ Glissez les cartes, fermez le rabat, inclinez le porte-cartes.
 
 ## Même poche, autre visage
 
-![Un set de porte-cartes Halloween avec fantôme, citrouille, chauve-souris, araignée et chat disposés sur une table en bois avec citrouilles et bougies](../../assets/articles/halloween-crochet-card-wallet-variations.jpg "Illustration. Même rectangle trois zones, appliqués différents. Pas des échantillons faits.")
+![Un set de porte-cartes Halloween avec fantôme, citrouille, chauve-souris, araignée et chat disposés sur une table en bois avec citrouilles et bougies](../../../assets/articles/halloween-crochet-card-wallet-variations.jpg "Illustration. Même rectangle trois zones, appliqués différents. Pas des échantillons faits.")
 
 | Look | Couleur de base | Idée d’appliqué |
 | --- | --- | --- |

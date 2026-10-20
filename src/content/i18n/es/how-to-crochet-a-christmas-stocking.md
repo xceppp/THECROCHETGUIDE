@@ -15,11 +15,11 @@ Una bolsa de regalo no cuelga de la repisa. Un calcetín sí, y el talón es lo 
 
 Las pulgadas son un ejemplo estimado a partir de una muestra que no se ha tejido para esta página. El calcetín no se ha colgado ni rellenado con lana. El giro de talón que sigue es una secuencia escrita, no un talón que alguien haya tejido para esta página. Si los disminuidos no consumen los puntos en espera, el talón no tendrá la forma del dibujo. Las fotos son ilustraciones, no un calcetín terminado. Mide el regalo más largo que pienses meter dentro y añade vueltas si el ejemplo se queda corto. Términos estadounidenses. El punto bajo de EE. UU. es el punto alto del Reino Unido. [Abreviaturas](/crochet-abbreviations-chart/).
 
-![Un calcetín navideño a ganchillo en worsted con puño doblado](../../assets/articles/how-to-crochet-a-christmas-stocking-result.jpg "Ilustración. Aspecto previsto: puño en relieve, talón y puntera cerrada.")
+![Un calcetín navideño a ganchillo en worsted con puño doblado](../../../assets/articles/how-to-crochet-a-christmas-stocking-result.jpg "Ilustración. Aspecto previsto: puño en relieve, talón y puntera cerrada.")
 
 ## Medir
 
-![Una cinta junto a un regalo pequeño envuelto y la silueta de un calcetín en worsted](../../assets/articles/how-to-crochet-a-christmas-stocking-2.jpg "Ilustración. Mide el regalo. Las pulgadas del ejemplo no son ese regalo.")
+![Una cinta junto a un regalo pequeño envuelto y la silueta de un calcetín en worsted](../../../assets/articles/how-to-crochet-a-christmas-stocking-2.jpg "Ilustración. Mide el regalo. Las pulgadas del ejemplo no son ese regalo.")
 
 Con la muestra de abajo, el ejemplo ronda:
 
@@ -32,7 +32,7 @@ Esos números son aritmética de puntos, no una cinta sobre un calcetín termina
 
 ## Materiales
 
-![Lana worsted en dos colores, ganchillo y aguja de lana](../../assets/articles/how-to-crochet-a-christmas-stocking-1.jpg "Ilustración. El color del puño es opcional. El metraje es una estimación.")
+![Lana worsted en dos colores, ganchillo y aguja de lana](../../../assets/articles/how-to-crochet-a-christmas-stocking-1.jpg "Ilustración. El color del puño es opcional. El metraje es una estimación.")
 
 - Lana worsted. Unos **220 yardas** del color principal y **50 yardas** de un color de puño, estimado para este ejemplo. No se pesó de un calcetín terminado. Un solo color vale: no cortes la lana en el puño. [Grosores de lana](/yarn-weight-chart/).
 - Ganchillo H/8 (5,0 mm) de EE. UU., o el que coincida con la muestra. [Tabla de ganchillos](/crochet-hook-size-conversion-chart/).
@@ -78,7 +78,7 @@ Veintiocho vueltas son unos **5,6 pulgadas**. Añade vueltas antes del talón si
 
 El talón usa la mitad de los puntos. Deja la otra mitad en espera. Esos puntos en espera son el empeine. Pon un marcador en el primero para encontrarlo después.
 
-![Una solapa de talón trabajada a plano sobre la mitad de los puntos del calcetín](../../assets/articles/how-to-crochet-a-christmas-stocking-3.jpg "Ilustración. La solapa son filas sobre 20 puntos. Los otros 20 esperan.")
+![Una solapa de talón trabajada a plano sobre la mitad de los puntos del calcetín](../../../assets/articles/how-to-crochet-a-christmas-stocking-3.jpg "Ilustración. La solapa son filas sobre 20 puntos. Los otros 20 esperan.")
 
 **Fila 1:** Pb en los siguientes 20 puntos. Deja los 20 restantes sin trabajar. Cadeneta 1, girar. (20)
 
@@ -130,7 +130,7 @@ Dobla el pie para que 20 puntos queden arriba y 20 en la suela. Pasa con punto d
 
 Usa **16, luego 14, 12, 10, 8, 6 y 4**. Tras la vuelta que usa 16, cada lado tiene 18 puntos (36 en total). Luego 16 por lado (32), 14 (28), 12 (24), 10 (20), 8 (16) y 6 por lado (12 en total). Trabaja una vuelta lisa tras cada disminución salvo la última. La vuelta que usa 4 termina en **12 puntos**. Para.
 
-![La puntera del calcetín cerrada con aguja](../../assets/articles/how-to-crochet-a-christmas-stocking-4.jpg "Ilustración. Aplana los últimos 12 puntos y cose 6 contra 6.")
+![La puntera del calcetín cerrada con aguja](../../../assets/articles/how-to-crochet-a-christmas-stocking-4.jpg "Ilustración. Aplana los últimos 12 puntos y cose 6 contra 6.")
 
 Aplana la puntera y cose 6 puntos contra 6. Esconde el extremo.
 
@@ -138,7 +138,7 @@ Aplana la puntera y cose 6 puntos contra 6. Esconde el extremo.
 
 Une lana en la parte trasera del puño. Cadena 18 y punto deslizado al puño unos puntos más allá. Si la percha no entra, añade cadenetas. Cose los extremos para que el asa no se salga del relieve.
 
-![Un asa corta de cadeneta en la parte trasera del puño](../../assets/articles/how-to-crochet-a-christmas-stocking-5.jpg "Ilustración. El asa es para colgar. Pruébala en el gancho que usarás.")
+![Un asa corta de cadeneta en la parte trasera del puño](../../../assets/articles/how-to-crochet-a-christmas-stocking-5.jpg "Ilustración. El asa es para colgar. Pruébala en el gancho que usarás.")
 
 ## Errores frecuentes
 

@@ -22,7 +22,7 @@ Un telefono senza cover si graffia in borsa, e una custodia fatta per un modello
 
 L'immagine in alto è un'illustrazione di quella custodia. Non è una foto di un campione lavorato e provato. I conteggi più avanti sono aritmetica da un campione d'esempio. Il tuo filato non corrisponderà a quel campione finché non misuri il tuo.
 
-![Una custodia all'uncinetto bordeaux con un telefono in parte dentro, filato e uncinetto](../../assets/articles/burgundy-case-front.jpg "Illustrazione. La custodia è aperta in alto. La fotocamera sta sopra il filato, non dietro un taglio.")
+![Una custodia all'uncinetto bordeaux con un telefono in parte dentro, filato e uncinetto](../../../assets/articles/burgundy-case-front.jpg "Illustrazione. La custodia è aperta in alto. La fotocamera sta sopra il filato, non dietro un taglio.")
 
 ## Cosa stai realizzando
 
@@ -53,7 +53,7 @@ Ogni nome punto in questa pagina è US. Una maglia bassa US (sc) è il punto cor
 - Il telefono da coprire, o le misure sotto se fai la custodia in regalo senza avere ancora quel telefono.
 - Opzionale: un piccolo bottone, solo se aggiungi la patella alla fine.
 
-![Filato, uncinetto, ago, segnapunti, metro, forbici e un telefono](../../assets/articles/burgundy-case-materials.jpg "Illustrazione. Disponi gli attrezzi prima di avviare la catenella. Il telefono serve a controllare il tessuto.")
+![Filato, uncinetto, ago, segnapunti, metro, forbici e un telefono](../../../assets/articles/burgundy-case-materials.jpg "Illustrazione. Disponi gli attrezzi prima di avviare la catenella. Il telefono serve a controllare il tessuto.")
 
 Un gomitolo standard di worsted supera quanto usa la custodia. Non c'è metraggio pesato in questa pagina, perché non è stato fatto né pesato un campione.
 
@@ -65,7 +65,7 @@ Un filato super bulky ispessisce le pareti. Il telefono deve comunque entrare, q
 
 Se vuoi un secondo colore, cambia filato a fine fila e usa il metodo di [cambio colore](/changing-yarn-color-crochet/). Una riga non cambia il conteggio maglie.
 
-![Primo piano delle torcitature bordeaux](../../assets/articles/burgundy-case-yarn.jpg "Illustrazione. Un worsted liscio è più facile da contare di uno peloso.")
+![Primo piano delle torcitature bordeaux](../../../assets/articles/burgundy-case-yarn.jpg "Illustrazione. Un worsted liscio è più facile da contare di uno peloso.")
 
 ## Abbreviazioni
 
@@ -110,7 +110,7 @@ Fai il tuo campione:
 6. Conta le maglie in 2 pollici di larghezza, vicino al centro, non sul bordo. Dividi per 2. Sono le tue maglie per pollice.
 7. Conta le file in 2 pollici di altezza. Dividi per 2. Sono le tue file per pollice.
 
-![Un quadrato sc bordeaux accanto a un metro](../../assets/articles/burgundy-case-swatch-tape.jpg "Illustrazione. Conta le maglie al centro del tuo campione. Il metro nell'immagine non è un risultato misurato.")
+![Un quadrato sc bordeaux accanto a un metro](../../../assets/articles/burgundy-case-swatch-tape.jpg "Illustrazione. Conta le maglie al centro del tuo campione. Il metro nell'immagine non è un risultato misurato.")
 
 Se il tessuto è morbido e aperto, rifai il campione con un uncinetto più piccolo. Una custodia morbida e bucata si allarga la prima volta che entra il telefono, poi può anche allungarsi.
 
@@ -191,7 +191,7 @@ Lascia un'estremità di circa 8 pollici. Userai le estremità per cucire, ma un'
 2. Tira un secondo anello di filato attivo attraverso quell'anello.
 3. Metti l'uncinetto nel nuovo anello e tira l'estremità finché l'anello sta sul fusto. Deve scorrere. Se è un nodo duro, scioglilo.
 
-![Un nodo scorsoio su un uncinetto](../../assets/articles/burgundy-case-slipknot.jpg "Illustrazione. Un anello sull'uncinetto. Deve scorrere quando tiri l'estremità.")
+![Un nodo scorsoio su un uncinetto](../../../assets/articles/burgundy-case-slipknot.jpg "Illustrazione. Un anello sull'uncinetto. Deve scorrere quando tiri l'estremità.")
 
 ## Passo 2: Avviare la catenella della larghezza
 
@@ -199,7 +199,7 @@ Avvia ch il numero che hai annotato. Nell'esempio lavorato sono 17. Tieni le cat
 
 Conta le catenelle dalla V sul davanti di ciascuna. Non contare il nodo scorsoio come catenella, né il loop sull'uncinetto.
 
-![Mani che avviano una catenella base bordeaux](../../assets/articles/burgundy-case-chain.jpg "Illustrazione. La catenella è una fila di anelli, non un cerchio. Conta le V, non il loop sull'uncinetto.")
+![Mani che avviano una catenella base bordeaux](../../../assets/articles/burgundy-case-chain.jpg "Illustrazione. La catenella è una fila di anelli, non un cerchio. Conta le V, non il loop sull'uncinetto.")
 
 ![Dove va la prima sc in una catenella di 17](/diagrams/phone-case-step-1.svg "Nell'esempio, ch 17 e lavora 16 sc, iniziando nella seconda catenella dall'uncinetto.")
 
@@ -215,7 +215,7 @@ Nell'esempio finisci con 16 sc. Contale. Metti un segnapunto nella prima maglia 
 
 Stendi la fila piatta. Dovrebbe avvicinarsi a 3,9 pollici nell'esempio, o alla larghezza tessuto che hai calcolato. Se misura meno di 3,6 pollici, ripristina e prova un uncinetto più grande, o aggiungi maglie col tuo campione reale. Se supera 4,3 pollici e il tessuto sembra morbido, prova un uncinetto più piccolo. Non «sistemare» una fila stretta stirandola.
 
-![Uncinetto in una maglia di tessuto bordeaux](../../assets/articles/burgundy-case-first-row.jpg "Illustrazione. L'uncinetto passa nella parte superiore di una maglia; poi si tira il filato per fare una sc.")
+![Uncinetto in una maglia di tessuto bordeaux](../../../assets/articles/burgundy-case-first-row.jpg "Illustrazione. L'uncinetto passa nella parte superiore di una maglia; poi si tira il filato per fare una sc.")
 
 ## Passo 4: Ripetere la stessa fila
 
@@ -233,9 +233,9 @@ Continua fino al numero di file calcolato. Nell'esempio sono 70 file. Il contegg
 
 Segna ogni decima fila con un pezzetto di filato così non riconti dalla catenella.
 
-![Un rettangolo bordeaux piatto ancora sull'uncinetto](../../assets/articles/burgundy-case-halfway.jpg "Illustrazione. Il pezzo resta un rettangolo piatto fino all'ultima fila. Non si unisce a tubo mentre lavori.")
+![Un rettangolo bordeaux piatto ancora sull'uncinetto](../../../assets/articles/burgundy-case-halfway.jpg "Illustrazione. Il pezzo resta un rettangolo piatto fino all'ultima fila. Non si unisce a tubo mentre lavori.")
 
-![Tessuto sc, fila dopo fila](../../assets/articles/burgundy-case-texture.jpg "Illustrazione. Ogni maglia è una piccola V impilata sulla fila sotto. È il tessuto di questa custodia.")
+![Tessuto sc, fila dopo fila](../../../assets/articles/burgundy-case-texture.jpg "Illustrazione. Ogni maglia è una piccola V impilata sulla fila sotto. È il tessuto di questa custodia.")
 
 ![File allo stesso conteggio, con la piega segnata al centro](/diagrams/phone-case-step-2.svg "Nell'esempio, ogni fila ha 16 sc. La piega sta tra la fila 35 e la 36 su 70.")
 
@@ -247,7 +247,7 @@ Piega il rettangolo a metà, lati corti insieme, con il bordo catenella contro l
 
 Se il pezzo piegato è corto, aggiungi file a coppie per tenere la piega al centro. Se è lungo, ripristina a coppie. Una custodia di una o due file in più va bene. Una che copre la fotocamera no, perché questo schema non ha apertura per l'obiettivo.
 
-![Un rettangolo bordeaux accanto a un metro](../../assets/articles/burgundy-case-length.jpg "Illustrazione. Misura il pezzo che hai fatto. Non copiare una lunghezza da un'immagine.")
+![Un rettangolo bordeaux accanto a un metro](../../../assets/articles/burgundy-case-length.jpg "Illustrazione. Misura il pezzo che hai fatto. Non copiare una lunghezza da un'immagine.")
 
 ## Passo 6: Piega e cuci i lati
 
@@ -258,9 +258,9 @@ Se il pezzo piegato è corto, aggiungi file a coppie per tenere la piega al cent
 5. Ripeti sull'altro lato con un secondo pezzo di filato. Non cucire il fondo. La piega è già chiusa.
 6. Gira la custodia sul dritto.
 
-![Due bordi di tessuto bordeaux messi insieme](../../assets/articles/burgundy-case-align.jpg "Illustrazione. Allinea i bordi prima di cucire. Un bordo spostato accorcia un lato dell'apertura.")
+![Due bordi di tessuto bordeaux messi insieme](../../../assets/articles/burgundy-case-align.jpg "Illustrazione. Allinea i bordi prima di cucire. Un bordo spostato accorcia un lato dell'apertura.")
 
-![Un ago che unisce il bordo del crochet bordeaux](../../assets/articles/burgundy-case-seam.jpg "Illustrazione. Cuci il lato con ago smussato. Prendi il loop esterno, non tutta la maglia.")
+![Un ago che unisce il bordo del crochet bordeaux](../../../assets/articles/burgundy-case-seam.jpg "Illustrazione. Cuci il lato con ago smussato. Prendi il loop esterno, non tutta la maglia.")
 
 ![Festonato attraverso i loop esterni](/diagrams/whipstitch-outer-loops.svg "Il loop esterno mantiene la cucitura piatta. Cucire tutta la maglia toglie larghezza che il telefono serve.")
 
@@ -268,7 +268,7 @@ Se il pezzo piegato è corto, aggiungi file a coppie per tenere la piega al cent
 
 Il margine cucitura nella formula larghezza era circa 1/4 di pollice per entrambi i lati insieme. Se cuci attraverso tutta la maglia, ne togli di più e il telefono può non entrare. Se non entra dopo un festonato attento sui loop esterni, ripristina le cuciture e aggiungi qualche maglia di larghezza. Non forzare il telefono.
 
-![Il fondo piegato di una custodia bordeaux](../../assets/articles/burgundy-case-bottom.jpg "Illustrazione. Il fondo è la piega del rettangolo. Non c'è cucitura che lo attraversa.")
+![Il fondo piegato di una custodia bordeaux](../../../assets/articles/burgundy-case-bottom.jpg "Illustrazione. Il fondo è la piega del rettangolo. Non c'è cucitura che lo attraversa.")
 
 ## Passo 7: Finire l'apertura
 
@@ -276,7 +276,7 @@ L'ultima fila lavorata è già un bordo finito se il conteggio è rimasto unifor
 
 Non lavorare quel giro extra stretto. Un giro teso restringe l'apertura sotto la larghezza appena controllata.
 
-![La parte superiore aperta di una custodia all'uncinetto bordeaux](../../assets/articles/burgundy-case-top.jpg "Illustrazione. L'apertura resta abbastanza larga per il telefono. Non c'è taglio per la fotocamera.")
+![La parte superiore aperta di una custodia all'uncinetto bordeaux](../../../assets/articles/burgundy-case-top.jpg "Illustrazione. L'apertura resta abbastanza larga per il telefono. Non c'è taglio per la fotocamera.")
 
 ## Passo 8: Aggiungere una patella solo se la vuoi
 
@@ -291,7 +291,7 @@ La custodia è finita senza patella. Una patella è un pezzo corto extra sul dav
 
 Salta questo passo se ti basta l'apertura libera. Un'apertura libera facilita entrare e uscire col telefono.
 
-![Una custodia bordeaux con patella corta e anello di filato](../../assets/articles/burgundy-case-flap.jpg "Illustrazione. La patella è opzionale. Cuci il bottone solo dopo che il telefono è nella custodia e la fotocamera resta libera.")
+![Una custodia bordeaux con patella corta e anello di filato](../../../assets/articles/burgundy-case-flap.jpg "Illustrazione. La patella è opzionale. Cuci il bottone solo dopo che il telefono è nella custodia e la fotocamera resta libera.")
 
 ## Passo 9: Nascondere le estremità
 
@@ -358,6 +358,6 @@ Misura il telefono, o parti dal corpo Apple 3,07 × 6,43 × 0,34 pollici e contr
 
 La custodia nelle immagini è un'illustrazione di quella forma e quel colore. La vestibilità dipende ancora dal tuo campione e dal telefono che infili dentro.
 
-![Il retro di una custodia all'uncinetto bordeaux](../../assets/articles/burgundy-case-back.jpg "Illustrazione. Il retro è lo stesso tessuto del davanti. Non c'è apertura fotocamera su nessun lato.")
+![Il retro di una custodia all'uncinetto bordeaux](../../../assets/articles/burgundy-case-back.jpg "Illustrazione. Il retro è lo stesso tessuto del davanti. Non c'è apertura fotocamera su nessun lato.")
 
-![Una custodia bordeaux su una scrivania accanto a un quaderno](../../assets/articles/burgundy-case-lifestyle.jpg "Illustrazione. La custodia finita è una cover morbida. La fotocamera resta fuori dal filato.")
+![Una custodia bordeaux su una scrivania accanto a un quaderno](../../../assets/articles/burgundy-case-lifestyle.jpg "Illustrazione. La custodia finita è una cover morbida. La fotocamera resta fuori dal filato.")

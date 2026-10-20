@@ -22,7 +22,7 @@ Questa bandana è un triangolo granny: file di ventagli da tre m.a.l. separati d
 
 Termini USA. m.a.l. USA = maglia alta UK. [Abbreviazioni](/crochet-abbreviations-chart/). Illustrazioni. Lato lungo 16 pollici sotto = stop comune per i calcoli, non taglia vestita.
 
-![Bandana traforata crema legata sulla nuca](../../assets/articles/how-to-crochet-a-lace-bandana-result.jpg "Illustrazione. Bandana cotone, lacci sulla nuca.")
+![Bandana traforata crema legata sulla nuca](../../../assets/articles/how-to-crochet-a-lace-bandana-result.jpg "Illustrazione. Bandana cotone, lacci sulla nuca.")
 
 
 ## Costruzione del triangolo
@@ -42,7 +42,7 @@ Profondità 5 pollici con lato 16 impossibile con questo angolo. Punta troppo ba
 
 ## Filo, uncinetto, attrezzi
 
-![Filo crema e uncinetto](../../assets/articles/how-to-crochet-a-lace-bandana-1.jpg "Illustrazione. Cotone DK.")
+![Filo crema e uncinetto](../../../assets/articles/how-to-crochet-a-lace-bandana-1.jpg "Illustrazione. Cotone DK.")
 
 - **Cotone DK.** Ventagli netti. Poco rimbalzo dopo stirata → blocca. Worsted = tovagliolo rigido. [Spessore](/yarn-weight-chart/).
 - **Uncinetto US G/6 (4,0 mm)** o misura che lasci ventagli aperti senza rete. [Tabella](/crochet-hook-size-conversion-chart/).
@@ -65,7 +65,7 @@ Filo dove starà il lato lungo; segna fine triangolo / inizio lacci. Misura = la
 
 Interno: ventagli solo negli spazi cat. Bordi: ventagli nelle maglie.
 
-![Texture granny crema](../../assets/articles/how-to-crochet-a-lace-bandana-2.jpg "Illustrazione texture, non mappa punti.")
+![Texture granny crema](../../../assets/articles/how-to-crochet-a-lace-bandana-2.jpg "Illustrazione texture, non mappa punti.")
 
 ## Triangolo fila per fila
 

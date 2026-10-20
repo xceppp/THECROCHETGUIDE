@@ -24,7 +24,7 @@ draft: false
 
 Trabajar en espiral significa tejer en un círculo continuo en lugar de girar al final de una fila. Cómo cierras el centro, si unes o espiras, y qué tan rápido aumentas deciden si obtienes un gorro, un juguete o un círculo plano.
 
-![Un círculo plano de crochet crema trabajado en espiral con un marcador de puntos](../../assets/articles/crochet-in-the-round-result.jpg "Ilustración. Los círculos empiezan en el centro — anillo mágico o anillo de cadenas — y crecen con aumentos uniformes.")
+![Un círculo plano de crochet crema trabajado en espiral con un marcador de puntos](../../../assets/articles/crochet-in-the-round-result.jpg "Ilustración. Los círculos empiezan en el centro — anillo mágico o anillo de cadenas — y crecen con aumentos uniformes.")
 
 ## No gires
 
@@ -32,7 +32,7 @@ El derecho te mira todo el tiempo, y sigues avanzando en la misma dirección. Ca
 
 ## El anillo mágico
 
-![Manos formando un anillo mágico con hilo crema](../../assets/articles/crochet-in-the-round-1.jpg "Ilustración. El anillo mágico cierra apretado — tira la cola después de la primera vuelta.")
+![Manos formando un anillo mágico con hilo crema](../../../assets/articles/crochet-in-the-round-1.jpg "Ilustración. El anillo mágico cierra apretado — tira la cola después de la primera vuelta.")
 
 El anillo mágico, también llamado círculo mágico o anillo ajustable, es un lazo en el que tejes y luego cierras al tirar. Úsalo cuando el centro debe ser sólido: amigurumi, gorros de copa primero, motivos cerrados.
 
@@ -96,7 +96,7 @@ Marca el primer punto y mueve el marcador cada vuelta. Sirven anilla partida, im
 
 ## ¿Círculo o tubo? Los aumentos deciden
 
-![Un círculo de crochet crema creciendo con aumentos uniformes](../../assets/articles/crochet-in-the-round-2.jpg "Ilustración. Seis aumentos por vuelta mantienen un círculo plano en punto bajo.")
+![Un círculo de crochet crema creciendo con aumentos uniformes](../../../assets/articles/crochet-in-the-round-2.jpg "Ilustración. Seis aumentos por vuelta mantienen un círculo plano en punto bajo.")
 
 **Sigue aumentando** y la tela se mantiene plana. En punto bajo, añade tantos puntos cada vuelta como tenía la primera: 6, luego 12, 18, 24, 30. Después de la vuelta que debe ser 18, para y cuenta. La repetición es un punto bajo, luego dos en el siguiente punto, seis veces: 6 × 3 = 18. **Deja de aumentar** y se convierte en tubo. Un gorro para cuando el círculo plano coincide con la copa, luego trabaja recto para la profundidad. Un cuerpo de juguete es ese tubo, disminuido después. La mecánica está en [aumentos y disminuciones](/crochet-increase-decrease/).
 

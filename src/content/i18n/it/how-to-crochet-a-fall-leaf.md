@@ -24,7 +24,7 @@ Insegna anche una tecnica comune nei motivi: **modellare solo con l'altezza del 
 
 Termini USA. La mb USA corrisponde alla maglia bassa UK, e la m.a.l. USA alla maglia alta UK. [Abbreviazioni](/crochet-abbreviations-chart/). Le immagini illustrano la foglia finita; i pollici dipendono dal campione, misura mentre lavori.
 
-![Una piccola foglia all'uncinetto color ruggine su lino](../../assets/articles/how-to-crochet-a-fall-leaf-result.jpg "Illustrazione. La foglia piatta descritta in questa pagina.")
+![Una piccola foglia all'uncinetto color ruggine su lino](../../../assets/articles/how-to-crochet-a-fall-leaf-result.jpg "Illustrazione. La foglia piatta descritta in questa pagina.")
 
 ## Come funziona la forma
 
@@ -45,7 +45,7 @@ Il campione non cambia la forma, solo la misura. Per un set uniforme, fai una fo
 
 ## La foglia piccola
 
-![Una foglia autunnale in maglia bassa](../../assets/articles/fall-leaf-illustration.jpg "Illustrazione. Una forma appuntita con stelo corto.")
+![Una foglia autunnale in maglia bassa](../../../assets/articles/fall-leaf-illustration.jpg "Illustrazione. Una forma appuntita con stelo corto.")
 
 Lavora lungo un lato della catenella, intorno alla punta e lungo l'altro lato. Non girare.
 

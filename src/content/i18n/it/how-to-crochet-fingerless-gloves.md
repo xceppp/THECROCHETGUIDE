@@ -22,7 +22,7 @@ Un guanto senza dita ha tre parti. Un polsino a coste lavorato piatto e cucito a
 
 Termini USA. La mb USA corrisponde alla maglia bassa UK. [Abbreviazioni](/crochet-abbreviations-chart/). Immagini = illustrazioni. Nessun paio lavorato o indossato. Numeri mano = esempio, non tabella taglie.
 
-![Paio di guanti senza dita color avena](../../assets/articles/how-to-crochet-fingerless-gloves-result.jpg "Illustrazione. Solo apertura pollice, non pollice a tubo.")
+![Paio di guanti senza dita color avena](../../../assets/articles/how-to-crochet-fingerless-gloves-result.jpg "Illustrazione. Solo apertura pollice, non pollice a tubo.")
 
 
 ## Costruzione
@@ -50,7 +50,7 @@ Esempio: −0,5 pollici polso e nocche → 6 e 7 pollici. Mb meno elastico della
 
 ## Filo, uncinetto, campione
 
-![Filo worsted e uncinetto](../../assets/articles/how-to-crochet-fingerless-gloves-1.jpg "Illustrazione.")
+![Filo worsted e uncinetto](../../../assets/articles/how-to-crochet-fingerless-gloves-1.jpg "Illustrazione.")
 
 - **Worsted liscio**, idealmente lana. Lana recupera dopo stirata; cotone poco rimbalzo. Filo peloso nasconde maglie. [Spessore](/yarn-weight-chart/).
 - **Uncinetto US G/6 (4,0 mm)** o campione. [Tabella](/crochet-hook-size-conversion-chart/).

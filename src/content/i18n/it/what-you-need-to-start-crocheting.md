@@ -13,7 +13,7 @@ draft: false
 
 Inizia con un **uncinetto in alluminio da 5 mm, misura US H/8**, e un **acrilico medium worsted in un colore unito chiaro**. Sono tra le cose più economiche in un negozio di manualità, e il colore chiaro è ciò che ti permette di vedere le maglie.
 
-![Un solo uncinetto in alluminio accanto a un gomitolo di filo worsted avorio](../../assets/articles/what-you-need-to-start-crocheting-1.jpg "Illustrazione. Questa è davvero tutta la lista della spesa.")
+![Un solo uncinetto in alluminio accanto a un gomitolo di filo worsted avorio](../../../assets/articles/what-you-need-to-start-crocheting-1.jpg "Illustrazione. Questa è davvero tutta la lista della spesa.")
 
 <div class="tip">
 
@@ -21,7 +21,7 @@ Inizia con un **uncinetto in alluminio da 5 mm, misura US H/8**, e un **acrilico
 
 </div>
 
-![Kit principiante uncinetto in flat lay con uncinetto, filo, ago e segnapunti](../../assets/articles/what-you-need-to-start-crocheting-result.jpg "Illustrazione. Questa è davvero la lista corta della spesa.")
+![Kit principiante uncinetto in flat lay con uncinetto, filo, ago e segnapunti](../../../assets/articles/what-you-need-to-start-crocheting-result.jpg "Illustrazione. Questa è davvero la lista corta della spesa.")
 
 ## L'uncinetto
 
@@ -29,7 +29,7 @@ Un uncinetto da 5 mm è abbastanza grande da vedere le maglie e corrisponde al f
 
 ### Forma della testa
 
-![Due teste di uncinetto affiancate, una con punta affilata conica e una con testa piatta inline](../../assets/articles/what-you-need-to-start-crocheting-2.jpg "Illustrazione. Affilata a sinistra, inline a destra. La maggior parte sviluppa una preferenza ferma entro una settimana.")
+![Due teste di uncinetto affiancate, una con punta affilata conica e una con testa piatta inline](../../../assets/articles/what-you-need-to-start-crocheting-2.jpg "Illustrazione. Affilata a sinistra, inline a destra. La maggior parte sviluppa una preferenza ferma entro una settimana.")
 
 Le teste **affilate** (Boye) hanno punta fine e un collo che si restringe gradualmente. Entrano facilmente nelle maglie strette, e l'anello può scivolare, quindi la misura varia un po'. Le teste **inline** (Susan Bates) sono a filo con l'asta, così le maglie restano più uniformi. La punta più smussata è più difficile da inserire. Compra uno di ciascuno in 5 mm e tieni la forma che preferisci.
 
@@ -58,7 +58,7 @@ Acrilici worsted US comuni: **Red Heart Super Saver** (rigido fino al lavaggio),
 
 ### Filati che rendono l'apprendimento più difficile
 
-![Quattro gomitoli in fila: unito chiaro liscio, molto scuro, multicolore e peloso](../../assets/articles/what-you-need-to-start-crocheting-3.jpg "Illustrazione. Solo il primo ti mostra dove mettere l'uncinetto.")
+![Quattro gomitoli in fila: unito chiaro liscio, molto scuro, multicolore e peloso](../../../assets/articles/what-you-need-to-start-crocheting-3.jpg "Illustrazione. Solo il primo ti mostra dove mettere l'uncinetto.")
 
 Nessuno di questi è un cattivo filo. Sono cattivi maestri. **Nero e colori molto scuri** nascondono le anelle. Tienili per il quinto progetto. **Multicolore e autodegradato** fanno sembrare un errore un cambio di colore. **Chenille e velluto** si sfilacciano, nascondono le maglie e possono arrotolarsi in anelli che non restano piatti. Aspetta che la tensione sia stabile. **Filo peloso** (mohair, bouclé, eyelash, filo grosso tipo coperta) copre le anelle, e le fibre si attaccano quando disfai. **Calza o fingering** è minuscolo e lento. Una sciarpa può diventare un progetto di tre mesi.
 
@@ -93,7 +93,7 @@ Allenta la mano che tensiona il filo. Tensione stretta è ciò che ti fa stringe
 
 Compra presto un **calibro uncinetti**, una piastra metallica con fori. Dà la misura in millimetri quando un uncinetto non è etichettato o la stampa si è consumata. I modelli usano millimetri. Le lettere non sono standard tra i produttori.
 
-![Una piastra calibro, un ago da tapisserie smussato, segnapunti ad anello split e un metro a nastro](../../assets/articles/what-you-need-to-start-crocheting-4.jpg "Illustrazione. Il calibro uncinetti è l'accessorio che vale la pena comprare presto.")
+![Una piastra calibro, un ago da tapisserie smussato, segnapunti ad anello split e un metro a nastro](../../../assets/articles/what-you-need-to-start-crocheting-4.jpg "Illustrazione. Il calibro uncinetti è l'accessorio che vale la pena comprare presto.")
 
 Aggiungi un ago da tapisserie smussato, segnapunti ad anello split e un metro a nastro. Tieni la banda del gomitolo appuntata a un campione, in un sacchetto etichettato con gli avanzi, così una riparazione ha ancora la stessa fibra e lavaggio.
 

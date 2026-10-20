@@ -24,7 +24,7 @@ Tre cose decidono se funziona. La base deve smettere di aumentare al momento giu
 
 Termini USA. La maglia bassa USA è la maglia bassa UK. La maglia alta USA è la tripletta UK. [Abbreviazioni](/crochet-abbreviations-chart/). Le immagini sono illustrazioni. Nessuna borsa di questa pagina è stata lavorata, riempita o portata. I pollici sono stime dal campione dell’esempio.
 
-![Una borsa da mercato in cotone naturale con lati a rete e due manici](../../assets/articles/how-to-crochet-a-market-bag-result.jpg "Illustrazione. Base solida, rete aperta, due manici. Non è un test di carico.")
+![Una borsa da mercato in cotone naturale con lati a rete e due manici](../../../assets/articles/how-to-crochet-a-market-bag-result.jpg "Illustrazione. Base solida, rete aperta, due manici. Non è un test di carico.")
 
 <div class="warning">
 
@@ -50,7 +50,7 @@ Questa borsa non ha carico nominale e questa pagina non indica un limite di peso
 
 ## Filato e uncinetto
 
-![Filato di cotone naturale, uncinetto e ago da lana](../../assets/articles/how-to-crochet-a-market-bag-1.jpg "Illustrazione. Filato, uncinetto e ago.")
+![Filato di cotone naturale, uncinetto e ago da lana](../../../assets/articles/how-to-crochet-a-market-bag-1.jpg "Illustrazione. Filato, uncinetto e ago.")
 
 - **Cotone worsted liscio.** Ogni fibra si allunga sotto carico. La rete acrilica tende a restare allungata. [Spessore filati](/yarn-weight-chart/).
 - **Uncinetto G/6 USA (4,0 mm)**, o la misura che ti dà il campione della base. [Tabella uncinetti](/crochet-hook-size-conversion-chart/).
@@ -109,7 +109,7 @@ Per mantenere il bordo tondo anziché esagonale, sposta gli aumenti: nei giri al
 
 Metti un segnapunto in questo giro. Misura l’altezza del lato da qui.
 
-![Un cerchio piatto di cotone a maglia bassa](../../assets/articles/how-to-crochet-a-market-bag-2.jpg "Illustrazione. La base è maglia bassa solida. Misurala prima di iniziare la rete.")
+![Un cerchio piatto di cotone a maglia bassa](../../../assets/articles/how-to-crochet-a-market-bag-2.jpg "Illustrazione. La base è maglia bassa solida. Misurala prima di iniziare la rete.")
 
 ## Fase 3: la rete
 
@@ -163,7 +163,7 @@ Lavora fino a circa 18 pollici, circa 90 file a 5 file per pollice. Chiudi lasci
 
 Sovrapponi ogni estremità del manico all’interno della fascia e cuci attraverso tutte e 8 le sue maglie su tutti e tre i giri di fascia, poi torna indietro. Tieni la cucitura fuori dalla rete. Un manico cucito in uno spazio cat tira quello spazio in uno strappo lungo.
 
-![Estremità dei manici cucite sulla fascia solida superiore](../../assets/articles/how-to-crochet-a-market-bag-4.jpg "Illustrazione. Ogni estremità del manico copre molti punti. Non c’è un numero di peso su questa borsa.")
+![Estremità dei manici cucite sulla fascia solida superiore](../../../assets/articles/how-to-crochet-a-market-bag-4.jpg "Illustrazione. Ogni estremità del manico copre molti punti. Non c’è un numero di peso su questa borsa.")
 
 ## Mantieni la larghezza del manico coerente con la campata di fissaggio
 

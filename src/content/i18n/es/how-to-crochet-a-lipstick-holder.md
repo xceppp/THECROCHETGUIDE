@@ -230,7 +230,7 @@ La lista completa está en la [tabla de abreviaturas](/crochet-abbreviations-cha
 <figcaption>Diagrama. La cadena que cierra el anillo no es un punto.</figcaption>
 </figure>
 
-![Manos empezando un anillo mágico rosa empolvado](../../assets/articles/lipstick-step-1.jpg "Ilustración. El ganchillo entra en el anillo antes de los seis puntos bajos de la vuelta 1.")
+![Manos empezando un anillo mágico rosa empolvado](../../../assets/articles/lipstick-step-1.jpg "Ilustración. El ganchillo entra en el anillo antes de los seis puntos bajos de la vuelta 1.")
 
 #### Para qué sirve el anillo
 
@@ -265,7 +265,7 @@ Si el anillo es nuevo para ti, practícalo en un retazo antes de contar la vuelt
 <figcaption>Diagrama. La vuelta 1 son seis puntos. La cadena inicial no es uno de ellos.</figcaption>
 </figure>
 
-![Un pequeño disco de crochet rosa empolvado con un marcador](../../assets/articles/lipstick-step-2.jpg "Ilustración. La vuelta 1 cierra en un disco pequeño. El marcador está en el primer punto.")
+![Un pequeño disco de crochet rosa empolvado con un marcador](../../../assets/articles/lipstick-step-2.jpg "Ilustración. La vuelta 1 cierra en un disco pequeño. El marcador está en el primer punto.")
 
 **Vuelta 1:** 6 pb en el anillo mágico. (6 pts)
 
@@ -303,7 +303,7 @@ La cadena del paso 1 es el error que descompensa las vueltas siguientes. No es e
 <figcaption>Diagrama. Dos puntos en cada uno de los seis. El conteo es 12.</figcaption>
 </figure>
 
-![Un círculo plano rosa empolvado aún en el ganchillo](../../assets/articles/lipstick-step-3.jpg "Ilustración. La base se mantiene plana mientras los aumentos la llevan de 6 a 12 puntos.")
+![Un círculo plano rosa empolvado aún en el ganchillo](../../../assets/articles/lipstick-step-3.jpg "Ilustración. La base se mantiene plana mientras los aumentos la llevan de 6 a 12 puntos.")
 
 **Vuelta 2:** 2 pb en cada punto alrededor. (12 pts)
 
@@ -341,7 +341,7 @@ Un círculo plano tiene que ganar puntos al crecer. Un punto en cada punto desde
 <figcaption>Diagrama. Un punto bajo, luego dos en el punto siguiente, seis veces.</figcaption>
 </figure>
 
-![Un círculo plano de crochet rosa empolvado](../../assets/articles/lipstick-base-illustration.jpg "Ilustración. La base redonda, antes de que los lados se levanten.")
+![Un círculo plano de crochet rosa empolvado](../../../assets/articles/lipstick-base-illustration.jpg "Ilustración. La base redonda, antes de que los lados se levanten.")
 
 **Vuelta 3:** (1 pb, aum) x 6. (18 pts)
 
@@ -395,7 +395,7 @@ Si el disco es claramente demasiado pequeño, otra vuelta entera de aumentos pue
 <figcaption>Diagrama. Solo hebra trasera una vuelta. El conteo no cambia.</figcaption>
 </figure>
 
-![Una copa de crochet rosa empolvado con el borde levantado](../../assets/articles/lipstick-step-5.jpg "Ilustración. Una vuelta solo hebra trasera levanta el borde. El conteo de puntos se mantiene.")
+![Una copa de crochet rosa empolvado con el borde levantado](../../../assets/articles/lipstick-step-5.jpg "Ilustración. Una vuelta solo hebra trasera levanta el borde. El conteo de puntos se mantiene.")
 
 La vuelta siguiente es la esquina entre el suelo y la pared.
 
@@ -436,7 +436,7 @@ Después de esta vuelta: el mismo conteo que la base elegida, el tejido empezand
 <figcaption>Diagrama. Mismo conteo cada vuelta. Los lados ganan altura. El ancho se mantiene.</figcaption>
 </figure>
 
-![Un cilindro abierto de crochet rosa empolvado](../../assets/articles/lipstick-tube-illustration.jpg "Ilustración. La funda es un tubo abierto. No lleva relleno dentro.")
+![Un cilindro abierto de crochet rosa empolvado](../../../assets/articles/lipstick-tube-illustration.jpg "Ilustración. La funda es un tubo abierto. No lleva relleno dentro.")
 
 **Vueltas 5 a 20:** 1 pb en cada punto alrededor. (18 pts en cada vuelta)
 
@@ -501,7 +501,7 @@ No rellenes el portarrollos. El labial es lo que lo llena. El relleno y las cola
 <figcaption>Diagrama. Cubre lo bastante para sostener el tubo. Deja la tapa donde lleguen tus dedos.</figcaption>
 </figure>
 
-![Un labial cerrado dentro de una funda corta rosa empolvado](../../assets/articles/lipstick-step-7.jpg "Ilustración. La tapa queda sobre la abertura para poder pellizcarla y sacar el labial.")
+![Un labial cerrado dentro de una funda corta rosa empolvado](../../../assets/articles/lipstick-step-7.jpg "Ilustración. La tapa queda sobre la abertura para poder pellizcarla y sacar el labial.")
 
 #### Para en la vuelta 20 y mira la tapa
 
@@ -533,7 +533,7 @@ La base es crochet, no un vaso rígido. Un hilo blando cederá. Quieres el tubo 
 <figcaption>Diagrama. Si puntos deslizados en el borde, mantén esos puntos flojos.</figcaption>
 </figure>
 
-![Vista desde arriba de la abertura del tubo rosa empolvado](../../assets/articles/lipstick-step-8.jpg "Ilustración. La abertura sigue siendo un círculo completo. Una vuelta apretada de puntos deslizados la encogería.")
+![Vista desde arriba de la abertura del tubo rosa empolvado](../../../assets/articles/lipstick-step-8.jpg "Ilustración. La abertura sigue siendo un círculo completo. Una vuelta apretada de puntos deslizados la encogería.")
 
 #### Remata, o añade una vuelta floja de puntos deslizados
 
@@ -563,7 +563,7 @@ Omite un borde festoneado en una pieza tan pequeña. Los festones apiñan la abe
 <figcaption>Diagrama. Cad 6 da cinco puntos bajos. La cadena de vuelta no es un punto.</figcaption>
 </figure>
 
-![Una tira estrecha de crochet rosa empolvado](../../assets/articles/lipstick-step-9.jpg "Ilustración. La correa es una tira aparte, cinco puntos de ancho, antes de plegarla.")
+![Una tira estrecha de crochet rosa empolvado](../../../assets/articles/lipstick-step-9.jpg "Ilustración. La correa es una tira aparte, cinco puntos de ancho, antes de plegarla.")
 
 #### Por qué la correa es una tira
 
@@ -607,7 +607,7 @@ Una correa aparte puede sustituirse después sin rehacer el tubo. También puede
 <figcaption>Diagrama. El aro va en el pliegue. Ambos extremos se cosen abajo.</figcaption>
 </figure>
 
-![Un cilindro de crochet rosa empolvado con correa plegada y aro metálico](../../assets/articles/lipstick-strap-illustration.jpg "Ilustración. La correa es una tira plegada. El aro va en el pliegue y ambos extremos se cosen a la funda.")
+![Un cilindro de crochet rosa empolvado con correa plegada y aro metálico](../../../assets/articles/lipstick-strap-illustration.jpg "Ilustración. La correa es una tira plegada. El aro va en el pliegue y ambos extremos se cosen a la funda.")
 
 #### Asienta el hardware en el pliegue
 
@@ -653,7 +653,7 @@ No lo cuelgues de un bolso que te importe hasta que la unión se vea sólida. El
 <figcaption>Diagrama. Cinco pétalos, uno en cada punto de un anillo de cinco puntos.</figcaption>
 </figure>
 
-![Una flor de cinco pétalos crema en un cilindro rosa empolvado](../../assets/articles/lipstick-flower-illustration.jpg "Ilustración. Cinco pétalos, cosidos al frente, lejos de la abertura.")
+![Una flor de cinco pétalos crema en un cilindro rosa empolvado](../../../assets/articles/lipstick-flower-illustration.jpg "Ilustración. Cinco pétalos, cosidos al frente, lejos de la abertura.")
 
 #### Elige el contraste
 
@@ -695,7 +695,7 @@ Coloca los pétalos con los dedos. No tires de ellos. Una flor hecha a mano no s
 
 ## Paso 12: Entierra las colas
 
-![Una aguja enterrando una cola de hilo en la funda](../../assets/articles/lipstick-step-12.jpg "Ilustración. Pasa cada cola por los puntos. No la dejes dentro del bolsillo.")
+![Una aguja enterrando una cola de hilo en la funda](../../../assets/articles/lipstick-step-12.jpg "Ilustración. Pasa cada cola por los puntos. No la dejes dentro del bolsillo.")
 
 #### Entierra para que el labial no enganche
 
@@ -719,7 +719,7 @@ Coloca los pétalos con los dedos. No tires de ellos. Una flor hecha a mano no s
 <figcaption>Diagrama. Tapa puesta. La funda es una cubierta, no una segunda tapa.</figcaption>
 </figure>
 
-![Una mano bajando un labial cerrado al portarrollos terminado](../../assets/articles/lipstick-step-13.jpg "Ilustración. La tapa sigue puesta. La funda es una cubierta, no una segunda tapa.")
+![Una mano bajando un labial cerrado al portarrollos terminado](../../../assets/articles/lipstick-step-13.jpg "Ilustración. La tapa sigue puesta. La funda es una cubierta, no una segunda tapa.")
 
 #### Mete y saca el tubo cerrado
 
@@ -764,15 +764,15 @@ Estos dibujos muestran ese arreglo. Son ilustraciones de la forma, no fotografí
 
 </div>
 
-![El portarrollos terminado de frente, con flor y aro](../../assets/articles/lipstick-result-front.jpg "Ilustración. Flor al frente, bajo la abertura. El aro va en una correa corta al lateral.")
+![El portarrollos terminado de frente, con flor y aro](../../../assets/articles/lipstick-result-front.jpg "Ilustración. Flor al frente, bajo la abertura. El aro va en una correa corta al lateral.")
 
-![La abertura superior del portarrollos, con la flor bajo el borde](../../assets/articles/lipstick-result-opening.jpg "Ilustración. La boca sigue abierta. La flor está en la pared, no cruzando la abertura.")
+![La abertura superior del portarrollos, con la flor bajo el borde](../../../assets/articles/lipstick-result-opening.jpg "Ilustración. La boca sigue abierta. La flor está en la pared, no cruzando la abertura.")
 
-![El portarrollos colgando del aro, abertura hacia arriba](../../assets/articles/lipstick-result-hang2.jpg "Ilustración. La correa está arriba, así la funda cuelga con la abertura arriba.")
+![El portarrollos colgando del aro, abertura hacia arriba](../../../assets/articles/lipstick-result-hang2.jpg "Ilustración. La correa está arriba, así la funda cuelga con la abertura arriba.")
 
-![La correa cosida al lateral de la funda](../../assets/articles/lipstick-result-side.jpg "Ilustración. La tira plegada está cosida por fuera. El aro va en el pliegue.")
+![La correa cosida al lateral de la funda](../../../assets/articles/lipstick-result-side.jpg "Ilustración. La tira plegada está cosida por fuera. El aro va en el pliegue.")
 
-![Cinco pétalos crema cosidos en la funda rosa](../../assets/articles/lipstick-result-flower.jpg "Ilustración. Cinco pétalos. La flor está cosida y la abertura queda libre.")
+![Cinco pétalos crema cosidos en la funda rosa](../../../assets/articles/lipstick-result-flower.jpg "Ilustración. Cinco pétalos. La flor está cosida y la abertura queda libre.")
 
 <div class="warning">
 

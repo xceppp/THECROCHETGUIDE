@@ -17,7 +17,7 @@ Les modèles crochet sont de l'abréviation. La ligne ci-dessous est un rang ent
 
 > **Row 4:** Ch 3 (does not count as a st), *2 dc in next st, sk 1 st, rep from * across, turn. (24 sts)
 
-![Un modèle crochet imprimé à côté de fil et d'un crochet sur un bureau](../../assets/articles/how-to-read-a-crochet-pattern-result.jpg "Illustration. Lisez matériaux et notes d'échantillon avant la première ligne de mailles.")
+![Un modèle crochet imprimé à côté de fil et d'un crochet sur un bureau](../../../assets/articles/how-to-read-a-crochet-pattern-result.jpg "Illustration. Lisez matériaux et notes d'échantillon avant la première ligne de mailles.")
 
 ## Matériaux, crochet et échantillon
 
@@ -49,7 +49,7 @@ Les noms US et UK sont décalés d'un cran. Une maille serrée US est une bride 
 
 ## Lire une seule ligne
 
-![Un doigt pointant des abréviations sur un modèle crochet papier](../../assets/articles/how-to-read-a-crochet-pattern-1.jpg "Illustration. Une ligne de modèle est une recette — abréviations, comptes et ponctuation.")
+![Un doigt pointant des abréviations sur un modèle crochet papier](../../../assets/articles/how-to-read-a-crochet-pattern-1.jpg "Illustration. Une ligne de modèle est une recette — abréviations, comptes et ponctuation.")
 
 Le rang d'exemple, dans l'ordre :
 
@@ -68,7 +68,7 @@ Une ligne, développée. Le rang d'exemple part de 24 mailles, et sa chaîne-3 n
 
 ## Comptez vos mailles
 
-![Un doigt comptant des mailles sur un échantillon crème à côté d'un modèle imprimé](../../assets/articles/how-to-read-a-crochet-pattern-2.jpg "Illustration. Comptez après chaque rang ou tour jusqu'à ce que les chiffres restent.")
+![Un doigt comptant des mailles sur un échantillon crème à côté d'un modèle imprimé](../../../assets/articles/how-to-read-a-crochet-pattern-2.jpg "Illustration. Comptez après chaque rang ou tour jusqu'à ce que les chiffres restent.")
 
 <figure class="diagram">
 <img src="/diagrams/count-stitches.svg" alt="Diagramme de quatre V au sommet de mailles numérotées 1 à 4, et une boucle encore sur le crochet marquée comme non maille." width="640" height="420" loading="lazy" decoding="async" />

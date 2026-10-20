@@ -24,7 +24,7 @@ El cuerpo es fácil: una pieza, sin costura de cuello. La habilidad es la coloca
 
 Términos estadounidenses. [Abreviaturas](/crochet-abbreviations-chart/). Imágenes ilustradas; no se da altura acabada.
 
-![Papá Noel amigurumi para principiantes terminado con gorro rojo](../../assets/articles/crochet-santa-amigurumi-for-beginners-result.jpg "Ilustración. Aspecto previsto.")
+![Papá Noel amigurumi para principiantes terminado con gorro rojo](../../../assets/articles/crochet-santa-amigurumi-for-beginners-result.jpg "Ilustración. Aspecto previsto.")
 
 ## Qué necesitas
 
@@ -41,7 +41,7 @@ Los ojos de seguridad no son seguros para menores de tres años. El nombre se re
 
 ## Paso 1: cuerpo y cabeza en una pieza
 
-![Manos tejiendo un tubo de gorro rojo de Papá Noel](../../assets/articles/crochet-santa-amigurumi-for-beginners-1.jpg "Ilustración. Piezas en espiral.")
+![Manos tejiendo un tubo de gorro rojo de Papá Noel](../../../assets/articles/crochet-santa-amigurumi-for-beginners-1.jpg "Ilustración. Piezas en espiral.")
 
 Rojo. Espiral; marca el primer punto de cada vuelta.
 
@@ -106,7 +106,7 @@ Aléjate unos metros antes de coser.
 
 ## Paso 3: ojos y nariz
 
-![Bordando ojos en Papá Noel](../../assets/articles/crochet-santa-amigurumi-for-beginners-3.jpg "Ilustración. Ojos bordados simples.")
+![Bordando ojos en Papá Noel](../../../assets/articles/crochet-santa-amigurumi-for-beginners-3.jpg "Ilustración. Ojos bordados simples.")
 
 **Ojos.** Borda cada uno sobre un solo punto en negro, dos o tres vueltas, o nudo francés. Mismo número en ambos.
 

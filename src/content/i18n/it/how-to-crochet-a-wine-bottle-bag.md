@@ -24,7 +24,7 @@ Il modello è semplice ma alto, e due errori sono comuni. La base piatta non agg
 
 Termini USA. La mb USA corrisponde alla maglia bassa UK. [Abbreviazioni](/crochet-abbreviations-chart/). Immagini = illustrazioni. Nessuna custodia qui è stata lavorata o provata su bottiglia. Misure bottiglia = esempio inventato.
 
-![Custodia verde salvia a coulisse intorno a bottiglia liscia](../../assets/articles/how-to-crochet-a-wine-bottle-bag-result.jpg "Illustrazione. Tubo e cordino. Vestibilità non testata su bottiglia reale.")
+![Custodia verde salvia a coulisse intorno a bottiglia liscia](../../../assets/articles/how-to-crochet-a-wine-bottle-bag-result.jpg "Illustrazione. Tubo e cordino. Vestibilità non testata su bottiglia reale.")
 
 
 ## Misura la bottiglia
@@ -49,7 +49,7 @@ Aggiungi circa mezzo pollice di margine alla circonferenza. Vetro forzato nel la
 
 ## Filo e uncinetto
 
-![Cotone salvia, uncinetto e bottiglia liscia](../../assets/articles/how-to-crochet-a-wine-bottle-bag-1.jpg "Illustrazione. Filo e uncinetto.")
+![Cotone salvia, uncinetto e bottiglia liscia](../../../assets/articles/how-to-crochet-a-wine-bottle-bag-1.jpg "Illustrazione. Filo e uncinetto.")
 
 - **Cotone worsted lisco.** Bottiglia fredda = condensa; il cotone regge meglio dell'acrilico. [Spessore filati](/yarn-weight-chart/).
 - **Uncinetto US G/6 (4,0 mm)**, o misura per tessuto compatto. [Tabella uncinetti](/crochet-hook-size-conversion-chart/).

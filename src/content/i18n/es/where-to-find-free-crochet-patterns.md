@@ -14,11 +14,11 @@ Si buscas dónde encontrar patrones de crochet gratis, la respuesta útil es una
 
 **Cada enlace externo de esta página va al editor.** Este sitio no copia sus instrucciones. La [tabla de abreviaturas](/crochet-abbreviations-chart/) está aquí cuando un patrón usa un término que aún no conoces.
 
-![Portátil y tableta junto a hilo y gancho en un escritorio](../../assets/articles/where-to-find-free-crochet-patterns-result.jpg "Ilustración. Empieza con bibliotecas de confianza — luego comprueba que el patrón siga abriendo.")
+![Portátil y tableta junto a hilo y gancho en un escritorio](../../../assets/articles/where-to-find-free-crochet-patterns-result.jpg "Ilustración. Empieza con bibliotecas de confianza — luego comprueba que el patrón siga abriendo.")
 
 ## Las mejores bases de datos de patrones gratis
 
-![Portátil abierto junto a un patrón impreso, hilo y gancho](../../assets/articles/where-to-find-free-crochet-patterns-2.jpg "Ilustración. Empieza con bibliotecas conocidas, luego verifica que la página del patrón siga abriendo.")
+![Portátil abierto junto a un patrón impreso, hilo y gancho](../../../assets/articles/where-to-find-free-crochet-patterns-2.jpg "Ilustración. Empieza con bibliotecas conocidas, luego verifica que la página del patrón siga abriendo.")
 
 Usa la tabla para elegir un punto de partida. «Volumen» describe la biblioteca, no es una puntuación. Los números cambian. Donde un sitio publica una cifra, es suya e incluye lo que ellos cuenten.
 
@@ -55,7 +55,7 @@ Los patrones gratis bastan para tejer años. Pagar vale cuando una prenda está 
 
 ## Qué debe incluir una página de patrón
 
-![Cuaderno con lista de proyectos junto a hilo y gancho](../../assets/articles/where-to-find-free-crochet-patterns-1.jpg "Ilustración. Materiales claros, calibre y fotos ganan a una portada bonita sola.")
+![Cuaderno con lista de proyectos junto a hilo y gancho](../../../assets/articles/where-to-find-free-crochet-patterns-1.jpg "Ilustración. Materiales claros, calibre y fotos ganan a una portada bonita sola.")
 
 Un patrón al que le falten varios de estos desperdiciará el hilo.
 

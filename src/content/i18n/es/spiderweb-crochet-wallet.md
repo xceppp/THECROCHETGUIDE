@@ -385,7 +385,7 @@ A spoke that starts on a ring is a chord, not a radius, and the later rings will
 <figcaption>Diagram. The flap loses one stitch at each end of every row until it comes to a point.</figcaption>
 </figure>
 
-![The black pointed flap before any embroidery](../../assets/articles/spiderweb-crochet-wallet-flap.jpg "Illustration.")
+![The black pointed flap before any embroidery](../../../assets/articles/spiderweb-crochet-wallet-flap.jpg "Illustration.")
 
 Use black.
 
@@ -405,7 +405,7 @@ Use black.
 
 ### Step 2: the point, one decrease row at a time
 
-![Both ends decrease on every flap row until the tip is one stitch.](../../assets/articles/spider-step-2.jpg "Illustration. Both ends decrease on every flap row until the tip is one stitch.")
+![Both ends decrease on every flap row until the tip is one stitch.](../../../assets/articles/spider-step-2.jpg "Illustration. Both ends decrease on every flap row until the tip is one stitch.")
 
 <figure class="diagram">
 <img src="/diagrams/spider-step-point.svg" alt="Rows 27 to 34 each lose one stitch at both ends: 15, 13, 11, 9, 7, 5, 3, then 1." width="480" height="244" loading="lazy" decoding="async" />
@@ -448,7 +448,7 @@ Do not fix an even row by decreasing twice at one end on the next row. The point
 
 ### Step 3: the button loop
 
-![The chain loop starts at the point and returns to that same stitch.](../../assets/articles/spider-step-3.jpg "Illustration. The chain loop starts at the point and returns to that same stitch.")
+![The chain loop starts at the point and returns to that same stitch.](../../../assets/articles/spider-step-3.jpg "Illustration. The chain loop starts at the point and returns to that same stitch.")
 
 <figure class="diagram">
 <img src="/diagrams/spider-step-loop.svg" alt="Chain from the point and slip stitch back into the same stitch. The button should pass with a little push." width="480" height="244" loading="lazy" decoding="async" />
@@ -475,7 +475,7 @@ The flap edges will be a little bumpy where each row decreases. A round of slip 
 
 ### Step 4: mark the five spoke ends
 
-![A black pointed flap with white lines from the tip and a small purple spider](../../assets/articles/spiderweb-flap-illustration.jpg "Illustration. The lines start at the point. The rings go on after the spokes.")
+![A black pointed flap with white lines from the tip and a small purple spider](../../../assets/articles/spiderweb-flap-illustration.jpg "Illustration. The lines start at the point. The rings go on after the spokes.")
 
 <figure class="diagram">
 <img src="/diagrams/spiderweb-wallet-web.svg" alt="Diagram. The closed flap with five white spokes running from the point at row 34 to row 27 at stitches 2, 5, 8, 11, and 14, and three rings at rows 29, 31, and 33, each made of four segments that dip toward the point. A purple spider sits between the rings at rows 29 and 31 on the fourth spoke." width="480" height="684" loading="lazy" decoding="async" />
@@ -525,7 +525,7 @@ The flap edges will be a little bumpy where each row decreases. A round of slip 
 <figcaption>Diagram. Two tiny balls and eight stitched legs.</figcaption>
 </figure>
 
-![The purple spider on the right side of the web, with the loop and button at the point](../../assets/articles/spiderweb-crochet-wallet-spider.jpg "Illustration. The pattern uses five spokes.")
+![The purple spider on the right side of the web, with the loop and button at the point](../../../assets/articles/spiderweb-crochet-wallet-spider.jpg "Illustration. The pattern uses five spokes.")
 
 Use purple. A hook one size smaller than the wallet hook makes a tighter ball. If you do not have one, use the same hook and keep the stitches snug.
 
@@ -563,7 +563,7 @@ Use purple. A hook one size smaller than the wallet hook makes a tighter ball. I
 
 ### Step 6: fold, seam the sides, then mark the button
 
-![Close the flap with cards inside, then mark where the loop lands.](../../assets/articles/spider-step-6.jpg "Illustration. Close the flap with cards inside, then mark where the loop lands.")
+![Close the flap with cards inside, then mark where the loop lands.](../../../assets/articles/spider-step-6.jpg "Illustration. Close the flap with cards inside, then mark where the loop lands.")
 
 <figure class="diagram">
 <img src="/diagrams/spiderweb-wallet-closure.svg" alt="The flap ends in a chain-8 loop. With cards inside, close the flap without stretching it and mark where the loop lands on the front wall. Remove the cards and sew the button through the front wall only." width="480" height="1240" loading="lazy" decoding="async" />

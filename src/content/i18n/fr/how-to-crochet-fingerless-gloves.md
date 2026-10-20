@@ -22,7 +22,7 @@ Une mitaine sans doigts, c'est trois parties. Un poignet côtelé travaillé à 
 
 Termes US. La ms US est la ms UK. [Abréviations](/crochet-abbreviations-chart/). Images = illustrations. Aucune paire ici n'a été crochetée ni portée. Les chiffres main = exemple pour l'arithmétique, pas un tableau de tailles.
 
-![Paire de mitaines sans doigts couleur avoine](../../assets/articles/how-to-crochet-fingerless-gloves-result.jpg "Illustration. Ouverture pouce seulement, pas de pouce monté.")
+![Paire de mitaines sans doigts couleur avoine](../../../assets/articles/how-to-crochet-fingerless-gloves-result.jpg "Illustration. Ouverture pouce seulement, pas de pouce monté.")
 
 
 ## Construction
@@ -50,7 +50,7 @@ Exemple : −0,5 po poignet et jointures → 6 po et 7 po. Ms moins élastique q
 
 ## Fil, crochet, échantillon
 
-![Fil worsted et crochet](../../assets/articles/how-to-crochet-fingerless-gloves-1.jpg "Illustration.")
+![Fil worsted et crochet](../../../assets/articles/how-to-crochet-fingerless-gloves-1.jpg "Illustration.")
 
 - **Worsted lisse**, idéalement laine. Laine reprend après étirement ; coton peu de ressort. Fil flou cache les mailles. [Grosseurs](/yarn-weight-chart/).
 - **Crochet US G/6 (4,0 mm)** ou taille échantillon. [Tableau](/crochet-hook-size-conversion-chart/).

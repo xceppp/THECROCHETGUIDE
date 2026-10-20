@@ -24,7 +24,7 @@ draft: false
 
 Lavorare in tondo significa lavorare all'uncinetto in un cerchio continuo invece di girare a fine riga. Come chiudi il centro, se unisci o spiraleggi, e quanto velocemente aumenti decidono se ottieni berretto, giocattolo o cerchio piatto.
 
-![Un cerchio piatto uncinetto crema lavorato in tondo con segnapunto](../../assets/articles/crochet-in-the-round-result.jpg "Illustrazione. I cerchi iniziano al centro — anello magico o anello a catenella — poi crescono con aumenti uniformi.")
+![Un cerchio piatto uncinetto crema lavorato in tondo con segnapunto](../../../assets/articles/crochet-in-the-round-result.jpg "Illustrazione. I cerchi iniziano al centro — anello magico o anello a catenella — poi crescono con aumenti uniformi.")
 
 ## Non girare
 
@@ -32,7 +32,7 @@ Il diritto ti guarda sempre, e continui nella stessa direzione. Ogni giro è un 
 
 ## L'anello magico
 
-![Mani che formano anello magico con filo crema](../../assets/articles/crochet-in-the-round-1.jpg "Illustrazione. L'anello magico chiude stretto — tira la coda dopo il primo giro.")
+![Mani che formano anello magico con filo crema](../../../assets/articles/crochet-in-the-round-1.jpg "Illustrazione. L'anello magico chiude stretto — tira la coda dopo il primo giro.")
 
 L'anello magico, anche cerchio magico o anello regolabile, è un anello in cui lavori e poi chiudi tirando. Usalo quando il centro deve essere solido: amigurumi, berretti calotta prima, motivi chiusi.
 
@@ -96,7 +96,7 @@ Segna la prima maglia e sposta il segnapunto ogni giro. Anello split, spilla da 
 
 ## Cerchio o tubo? Gli aumenti decidono
 
-![Cerchio uncinetto crema in crescita con aumenti uniformi](../../assets/articles/crochet-in-the-round-2.jpg "Illustrazione. Sei aumenti per giro mantengono un cerchio piatto in maglia bassa.")
+![Cerchio uncinetto crema in crescita con aumenti uniformi](../../../assets/articles/crochet-in-the-round-2.jpg "Illustrazione. Sei aumenti per giro mantengono un cerchio piatto in maglia bassa.")
 
 **Continua ad aumentare** e il tessuto resta piatto. In maglia bassa, aggiungi tante maglie ogni giro quante ne aveva il primo: 6, poi 12, 18, 24, 30. Dopo il giro che dovrebbe essere 18, ferma e conta. La ripetizione è una maglia bassa, poi due nella maglia successiva, sei volte: 6 × 3 = 18. **Smetti di aumentare** e diventa un tubo. Un berretto si ferma quando il cerchio piatto coincide con la calotta, poi lavora dritto per la profondità. Un corpo giocattolo è quel tubo, diminuito dopo. La meccanica è in [aumenti e diminuzioni](/crochet-increase-decrease/).
 

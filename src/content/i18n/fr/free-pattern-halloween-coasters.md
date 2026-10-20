@@ -37,7 +37,7 @@ Un sous-verre n’a qu’un travail : rester plat sous une tasse. Le sous-verre 
 
 Termes américains. La maille serrée US est le brin double UK. Le brin double US est la bride UK. [Abréviations](/crochet-abbreviations-chart/).
 
-![Quatre sous-verres Halloween au crochet : toile d’araignée, fantôme, citrouille et carré chat noir](../../assets/articles/free-pattern-halloween-coasters-thumb.png)
+![Quatre sous-verres Halloween au crochet : toile d’araignée, fantôme, citrouille et carré chat noir](../../../assets/articles/free-pattern-halloween-coasters-thumb.png)
 
 
 ## Pourquoi un cercle plat ajoute six mailles par tour
@@ -70,7 +70,7 @@ Mesurez la base du mug que vous utiliserez. Le sous-verre doit être plus large,
 
 ## Le disque citrouille, tour par tour
 
-![Un cercle orange avec tige et un petit granny square](../../assets/articles/halloween-coaster-illustration.jpg "Illustration. Cercle plat pour la citrouille, et un granny square à côté.")
+![Un cercle orange avec tige et un petit granny square](../../../assets/articles/halloween-coaster-illustration.jpg "Illustration. Cercle plat pour la citrouille, et un granny square à côté.")
 
 Travaillez en spirale : ne fermez pas les tours. Mettez le marqueur dans la première maille de chaque tour et remontez-le. [Travail en rond](/crochet-in-the-round/) couvre la spirale et l’anneau magique.
 

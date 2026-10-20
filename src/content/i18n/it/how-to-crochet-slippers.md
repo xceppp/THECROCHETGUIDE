@@ -24,7 +24,7 @@ La forma è tipo zoccolo: suola piatta, punta sopra le dita e parete bassa intor
 
 Termini USA. La mb USA corrisponde alla maglia bassa UK. [Abbreviazioni](/crochet-abbreviations-chart/). Le immagini sono illustrazioni. Nessun paio di questa pagina è stato lavorato o indossato. Le misure d'esempio sono inventate per mostrare i calcoli.
 
-![Un paio di pantofole semplici con punta e linguetta del tallone](../../assets/articles/how-to-crochet-slippers-result.jpg "Illustrazione. Suola piatta, punta e tallone.")
+![Un paio di pantofole semplici con punta e linguetta del tallone](../../../assets/articles/how-to-crochet-slippers-result.jpg "Illustrazione. Suola piatta, punta e tallone.")
 
 <div class="warning">
 
@@ -52,7 +52,7 @@ Il piede d'esempio è lungo 9 pollici, largo 3,5 e 6 sopra il collo.
 
 ## Filo e uncinetto
 
-![Filo worsted, uncinetto e metro](../../assets/articles/how-to-crochet-slippers-1.jpg "Illustrazione. Filo e attrezzi. La suola scivola comunque.")
+![Filo worsted, uncinetto e metro](../../../assets/articles/how-to-crochet-slippers-1.jpg "Illustrazione. Filo e attrezzi. La suola scivola comunque.")
 
 - **Filo worsted.** Lana o misto lana: più caldo. Cotone: lavaggio più facile, più fresco. Entrambi scivolano sui pavimenti duri. [Spessore filati](/yarn-weight-chart/).
 - **Uncinetto US G/6 (4,0 mm)**, o la misura che dà tessuto denso. Un uncinetto più grande fa una suola molle. [Tabella uncinetti](/crochet-hook-size-conversion-chart/).
@@ -112,7 +112,7 @@ Catenella 25.
 2. Passa un filo lungo il bordo a catenella della punta. Arriccialo finché sta sulle 14 maglie della punta del piede, poi cuci. Le pieghe lasciano spazio alle dita.
 3. L'ultima fila della punta resta aperta. È il bordo del collo del piede.
 
-![Punta cucita a un'estremità di suola rettangolare](../../assets/articles/how-to-crochet-slippers-3.jpg "Illustrazione. L'estremità segnata è la punta del piede. L'ultima fila della punta resta aperta.")
+![Punta cucita a un'estremità di suola rettangolare](../../../assets/articles/how-to-crochet-slippers-3.jpg "Illustrazione. L'estremità segnata è la punta del piede. L'ultima fila della punta resta aperta.")
 
 **Controllo:** Infila il piede. Le dita devono stare sotto la punta senza stringerla. Se non ci stanno, servono più maglie. Se cade larga, ce ne sono troppe.
 
@@ -126,7 +126,7 @@ Catenella 27.
 
 **Cucitura:** Trova il centro del bordo a catenella. Fissalo al centro dell'estremità del tallone. Cuci 14 maglie sul lato del tallone, poi 6 maglie su ciascun lato sulle ultime 8 file della suola. La parete si alza intorno al tallone. Il bordo superiore resta aperto.
 
-![Breve linguetta del tallone sull'estremità non segnata della suola](../../assets/articles/how-to-crochet-slippers-4.jpg "Illustration. Il tallone è l'estremità non segnata.")
+![Breve linguetta del tallone sull'estremità non segnata della suola](../../../assets/articles/how-to-crochet-slippers-4.jpg "Illustration. Il tallone è l'estremità non segnata.")
 
 ## Fase 4: finitura
 

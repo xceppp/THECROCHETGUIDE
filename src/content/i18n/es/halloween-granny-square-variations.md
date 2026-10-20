@@ -26,7 +26,7 @@ Si nunca has cambiado de color de forma limpia, lee primero [Cómo cambiar de co
 
 Términos estadounidenses en todo el texto. Las vueltas son las del granny square estándar. Las imágenes son ilustraciones del acabado; trata los repartos de color como un plan que puedes adaptar a tu hilo.
 
-![Un juego de granny squares de Halloween terminados en colores caramelo de maíz, naranja y oscuros de temporada](../../assets/articles/halloween-granny-square-variations-result.jpg "Ilustración. El acabado hacia el que apuntan estas variaciones de color.")
+![Un juego de granny squares de Halloween terminados en colores caramelo de maíz, naranja y oscuros de temporada](../../../assets/articles/halloween-granny-square-variations-result.jpg "Ilustración. El acabado hacia el que apuntan estas variaciones de color.")
 
 ## Empezar cada vuelta de granny de forma consistente
 
@@ -42,7 +42,7 @@ Abreviaturas: [tabla](/crochet-abbreviations-chart/). El granny clásico usa gru
 
 ## Paso 1: movimiento clásico de granny (un color)
 
-![Un gancho trabajando un grupo de tres puntos altos en el espacio de cadena de un granny square naranja](../../assets/articles/halloween-granny-square-variations-1.jpg "Ilustración. Paso 1 — los grupos van en los huecos, nunca en la cima de los puntos.")
+![Un gancho trabajando un grupo de tres puntos altos en el espacio de cadena de un granny square naranja](../../../assets/articles/halloween-granny-square-variations-1.jpg "Ilustración. Paso 1 — los grupos van en los huecos, nunca en la cima de los puntos.")
 
 **Vuelta 1.** 4 cadenas, unir para formar un anillo (o anillo mágico). 3 cadenas (cuentan como pa), 2 pa en el anillo, 2 cadenas, *3 pa en el anillo, 2 cadenas; repetir desde * dos veces más, unir a la tercera cadena inicial. (4 grupos, 4 espacios de esquina)
 
@@ -64,7 +64,7 @@ Cuenta antes de cambiar de color. Un lado con pocos grupos es mucho más fácil 
 
 ## Paso 2: anillos caramelo de maíz
 
-![Un granny square plano en vueltas concéntricas de amarillo, naranja y blanco](../../assets/articles/halloween-granny-square-variations-2.jpg "Ilustración. Paso 2 — caramelo de maíz desde el centro: amarillo, luego naranja, luego blanco.")
+![Un granny square plano en vueltas concéntricas de amarillo, naranja y blanco](../../../assets/articles/halloween-granny-square-variations-2.jpg "Ilustración. Paso 2 — caramelo de maíz desde el centro: amarillo, luego naranja, luego blanco.")
 
 Trabaja cada vuelta en un color distinto: amarillo dorado en el centro, luego naranja calabaza, luego blanco suave (o crema) en las vueltas exteriores.
 
@@ -90,7 +90,7 @@ Si las uniones forman una línea diagonal en el cuadrado, empieza cada color nue
 
 ## Paso 3: centro tenebroso, borde tranquilo
 
-![Un granny square con centro negro oscuro y vueltas exteriores naranja calabaza brillante](../../assets/articles/halloween-granny-square-variations-4.jpg "Ilustración. Paso 3 — centro oscuro, borde claro. Las vueltas exteriores ocultan retales.")
+![Un granny square con centro negro oscuro y vueltas exteriores naranja calabaza brillante](../../../assets/articles/halloween-granny-square-variations-4.jpg "Ilustración. Paso 3 — centro oscuro, borde claro. Las vueltas exteriores ocultan retales.")
 
 Mantén las vueltas 1–2 en negro, luego pasa a naranja o morado en las exteriores. El centro oscuro se lee como un vacío; los anillos claros evitan que una manta parezca un agujero en la tela.
 
@@ -102,7 +102,7 @@ Esta variación perdona retales porque las vueltas exteriores usan más metraje.
 
 ## Paso 4: unir cuadrados en un juego
 
-![Dos granny squares sujetados borde con borde mientras una aguja los une punto a punto](../../assets/articles/halloween-granny-square-variations-3.jpg "Ilustración. Paso 4 — iguala los dos bordes punto a punto o las esquinas se desplazarán.")
+![Dos granny squares sujetados borde con borde mientras una aguja los une punto a punto](../../../assets/articles/halloween-granny-square-variations-3.jpg "Ilustración. Paso 4 — iguala los dos bordes punto a punto o las esquinas se desplazarán.")
 
 Bloquea cada cuadrado a la misma medida antes de unir — ver [rematar extremos y bloqueo](/weaving-in-ends-and-blocking/). Une con punto deslizado o punto festón en negro para que las costuras desaparezcan en el color más oscuro.
 

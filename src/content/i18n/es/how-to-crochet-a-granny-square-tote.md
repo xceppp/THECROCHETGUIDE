@@ -41,7 +41,7 @@ El bolso es plano. No tiene base, así que un objeto voluminoso le quita altura.
 
 ## Materiales
 
-![Algodón worsted, un gancho y una aguja de lana](../../assets/articles/how-to-crochet-a-granny-square-tote-1.jpg "Ilustración. Algodón worsted y herramientas.")
+![Algodón worsted, un gancho y una aguja de lana](../../../assets/articles/how-to-crochet-a-granny-square-tote-1.jpg "Ilustración. Algodón worsted y herramientas.")
 
 - **Algodón worsted.** Da racimos nítidos y una tela firme. Todo hilo se alarga cuando un bolso cargado cuelga de él, y el algodón no vuelve a su sitio una vez estirado. Por eso las asas son en punto bajo, no en cadeneta, y el bolso no debe sobrecargarse. [Grosores de hilo](/yarn-weight-chart/).
 - **Gancho H/8 EE.UU. (5,0 mm)**, o el gancho que te dé ocho cuadrados iguales. [Tabla de ganchos](/crochet-hook-size-conversion-chart/).
@@ -53,7 +53,7 @@ Para estimar hilo, pesa tu primer cuadrado terminado y multiplica por ocho. Lueg
 
 La cad 3 inicial cuenta como punto alto. Los racimos van en espacios de cadeneta, nunca en la cima de los puntos. El centro es un anillo de cadeneta. Ver [trabajar en espiral](/crochet-in-the-round/).
 
-![Un granny square terminado junto a un gancho](../../assets/articles/how-to-crochet-a-granny-square-tote-2.jpg "Ilustración. Un granny square con borde extra. No es el cuadrado de 4 vueltas de esta página. Mide el cuadrado que hagas.")
+![Un granny square terminado junto a un gancho](../../../assets/articles/how-to-crochet-a-granny-square-tote-2.jpg "Ilustración. Un granny square con borde extra. No es el cuadrado de 4 vueltas de esta página. Mide el cuadrado que hagas.")
 
 ### Paso 1: vuelta 1, cuatro racimos en el anillo
 
@@ -180,7 +180,7 @@ Donde la costura larga cruza la costura corta en el centro, se encuentran cuatro
 
 ### Paso 7: tres costuras, y deja la parte superior abierta
 
-![Ocho granny squares en dos paneles con una asa en cada uno](../../assets/articles/tote-panels-illustration.jpg "Ilustración. Dos paneles de cuatro cuadrados, y una asa en cada panel.")
+![Ocho granny squares en dos paneles con una asa en cada uno](../../../assets/articles/tote-panels-illustration.jpg "Ilustración. Dos paneles de cuatro cuadrados, y una asa en cada panel.")
 
 <figure class="diagram">
 <img src="/diagrams/tote-step-bag-seams.svg" alt="Frente y revés con derechos juntos. 38 bajando un lado, 38 a lo largo de la base, 38 subiendo el otro lado. Deja la parte superior abierta." width="480" height="322" loading="lazy" decoding="async" />

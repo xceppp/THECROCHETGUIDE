@@ -30,9 +30,9 @@ La parte all'uncinetto di un fiocco di neve sono tre giri brevi. Ciò che decide
 
 Il lavoro è [lavoro a cerchio](/crochet-in-the-round/) ordinario, con le maglie volutamente distanziate. La misura finale dipende da filo e blocco; i pollici qui sono indicativi, non un risultato misurato. Le immagini illustrano la forma prevista.
 
-![Mani che lavorano un fiocco bianco a filo sottile con uncinetto in acciaio](../../assets/articles/how-to-crochet-a-snowflake-1.jpg "Illustrazione. L'uncinetto è veloce. Il blocco decide l'aspetto.")
+![Mani che lavorano un fiocco bianco a filo sottile con uncinetto in acciaio](../../../assets/articles/how-to-crochet-a-snowflake-1.jpg "Illustrazione. L'uncinetto è veloce. Il blocco decide l'aspetto.")
 
-![Fiocco di neve bianco finito con punte rigide aperte](../../assets/articles/how-to-crochet-a-snowflake-result.jpg "Illustrazione. Punte piatte dopo l'irrigidimento.")
+![Fiocco di neve bianco finito con punte rigide aperte](../../../assets/articles/how-to-crochet-a-snowflake-result.jpg "Illustrazione. Punte piatte dopo l'irrigidimento.")
 
 ## Cosa ti serve
 
@@ -47,7 +47,7 @@ Abbreviazioni in termini USA.
 
 I fiocchi veri hanno simmetria a sei, per come si incastrano le molecole d'acqua nel ghiaccio. Esistono fiocchi a otto punte e stanno bene. Sei si legge subito come fiocco. Cinque sembra fiore o stella marina. Lavora multipli di sei e la forma fa gran parte del lavoro.
 
-![Motivo a filo bianco con cinque anelli di catenelle da un anello centrale chiuso](../../assets/articles/how-to-crochet-a-snowflake-4.jpg "Illustrazione. Stessa costruzione con cinque anelli invece di sei. Nessuno lo chiamerebbe fiocco; ecco perché il conteggio viene prima.")
+![Motivo a filo bianco con cinque anelli di catenelle da un anello centrale chiuso](../../../assets/articles/how-to-crochet-a-snowflake-4.jpg "Illustrazione. Stessa costruzione con cinque anelli invece di sei. Nessuno lo chiamerebbe fiocco; ecco perché il conteggio viene prima.")
 
 ## Tre giri
 
@@ -92,7 +92,7 @@ Tutti e quattro funzionano e falliscono in modo diverso. Se il fiocco conta, irr
 
 ## Blocco
 
-![Fiocco bianco bagnato fissato in piano su tavola in schiuma](../../assets/articles/how-to-crochet-a-snowflake-3.jpg "Illustrazione. Ogni punta fissata, tirata a piena lunghezza, fino a completamente asciutto.")
+![Fiocco bianco bagnato fissato in piano su tavola in schiuma](../../../assets/articles/how-to-crochet-a-snowflake-3.jpg "Illustrazione. Ogni punta fissata, tirata a piena lunghezza, fino a completamente asciutto.")
 
 1. Immergi finché la soluzione attraversa il filo, non solo la superficie.
 2. Strizza delicatamente. Non torcere, o i bracci asciugano storti.

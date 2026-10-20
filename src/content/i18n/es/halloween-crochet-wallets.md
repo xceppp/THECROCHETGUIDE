@@ -35,7 +35,7 @@ These five were sized on paper against a standard bank card, and each one uses a
 
 ## Pick a pattern
 
-![Five small Halloween crochet wallets in a row](../../assets/articles/halloween-wallets-set-illustration.jpg "Illustration. The five wallets in this set.")
+![Five small Halloween crochet wallets in a row](../../../assets/articles/halloween-wallets-set-illustration.jpg "Illustration. The five wallets in this set.")
 
 #### Black cat
 

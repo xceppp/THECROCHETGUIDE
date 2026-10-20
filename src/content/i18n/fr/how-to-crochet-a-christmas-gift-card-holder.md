@@ -24,7 +24,7 @@ La plupart des cartes cadeau aux États-Unis suivent le format ID-1 des cartes b
 
 Termes américains. La maille serrée US est la bride UK. [Abréviations](/crochet-abbreviations-chart/). Les images sont des illustrations. Aucune poche de cette page n’a été crochetée ni ajustée sur une carte.
 
-![Une poche verte au crochet avec une carte vierge et une branche de pin](../../assets/articles/how-to-crochet-a-christmas-gift-card-holder-result.jpg "Illustration. Poche verte avec bord rouge et carte vierge. Ce n’est pas une poche ajustée sur une carte.")
+![Une poche verte au crochet avec une carte vierge et une branche de pin](../../../assets/articles/how-to-crochet-a-christmas-gift-card-holder-result.jpg "Illustration. Poche verte avec bord rouge et carte vierge. Ce n’est pas une poche ajustée sur une carte.")
 
 
 ## Comment la poche est construite
@@ -48,7 +48,7 @@ Seize mailles à 4 par pouce font 4 pouces. Les coutures latérales au point sur
 
 ## Fil et crochet
 
-![Fil vert et rouge, crochet et carte vierge](../../assets/articles/how-to-crochet-a-christmas-gift-card-holder-1.jpg "Illustration. La carte sert à vérifier la taille.")
+![Fil vert et rouge, crochet et carte vierge](../../../assets/articles/how-to-crochet-a-christmas-gift-card-holder-1.jpg "Illustration. La carte sert à vérifier la taille.")
 
 - **Coton worsted** en vert, et un reste de rouge. Le coton garde la poche plate. Un fil duveteux accroche la face lisse de la carte. [Grosseurs de laine](/yarn-weight-chart/).
 - **Crochet US G/6 (4,0 mm)**, ou la taille qui donne 4 mailles par pouce. [Tableau de crochets](/crochet-hook-size-conversion-chart/).

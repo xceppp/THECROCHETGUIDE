@@ -22,7 +22,7 @@ Un corpo verde bosco, una fascia bordeaux e una sottile tracolla all’uncinetto
 
 Le misure sotto sono calcolate dalla tensione dei punti, non da un campione finito. Le immagini illustrano quella costruzione. Misura il tuo telefono, nella cover che usi ogni giorno, e prova la custodia con quel telefono prima di cucire il hardware.
 
-![Custodia uncinetto verde bosco con fascia bordeaux, telefono all’apertura e tracolla verde su moschettoni dorati lisci](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-result.jpg "Illustrazione. Custodia verde bosco, fascia bordeaux bassa sul corpo, tracolla all’uncinetto.")
+![Custodia uncinetto verde bosco con fascia bordeaux, telefono all’apertura e tracolla verde su moschettoni dorati lisci](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-result.jpg "Illustrazione. Custodia verde bosco, fascia bordeaux bassa sul corpo, tracolla all’uncinetto.")
 
 <div class="warning">
 
@@ -48,7 +48,7 @@ La busta di esempio usata per i calcoli è un telefono con cover di circa **16,5
 
 ## Materiali
 
-![Filato cotone verde bosco e bordeaux, uncinetto, ago, forbici, metro, due anelli a D lisci e due moschettoni girevoli](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-1.jpg "Illustrazione. Entrambi i filati hanno lo stesso spessore. Gli anelli sono anelli a D lisci.")
+![Filato cotone verde bosco e bordeaux, uncinetto, ago, forbici, metro, due anelli a D lisci e due moschettoni girevoli](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-1.jpg "Illustrazione. Entrambi i filati hanno lo stesso spessore. Gli anelli sono anelli a D lisci.")
 
 - **100–150 g di cotone worsted** in totale. Verde bosco è il colore principale. Bordeaux è la fascia. Compra un gomitolo in più se la tracolla sarà lunga. È una stima d’acquisto, non un peso preso da una custodia finita.
 - **Uncinetto 3,5 mm**, o quello che ti dà la tensione in cotone compatto.
@@ -92,7 +92,7 @@ Con verde bosco e uncinetto 3,5 mm, lavora un quadrato a maglia bassa di almeno 
 
 Più di 20 punti in 10 cm significa tessuto stretto: sali di una misura di uncinetto. Meno di 20 significa morbido: scendi di una misura. Controlla anche che un telefono scivoli in un tubo lavorato a quella tensione. Un tessuto rigido può rispettare il conteggio e restare scomodo.
 
-![Campione maglia bassa verde bosco con righello, uncinetto e filato bordeaux vicino](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-2.jpg "Illustrazione. Misura i punti, non il righello nella foto.")
+![Campione maglia bassa verde bosco con righello, uncinetto e filato bordeaux vicino](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-2.jpg "Illustrazione. Misura i punti, non il righello nella foto.")
 
 **Controllo.** Registra i punti per 10 cm. Se non sono 20, ridimensiona la catenella con la formula nella sezione misure prima di seguire i conteggi del modello.
 
@@ -100,7 +100,7 @@ Più di 20 punti in 10 cm significa tessuto stretto: sali di una misura di uncin
 
 Catenella 21 in verde bosco. Segna la prima catenella per ritrovarla. La catenella deve restare piatta. Una catenella troppo stretta fa arricciare l’ovale.
 
-![Catenella di base verde bosco su uncinetto](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-3.jpg "Illustrazione. La catenella è l’inizio dell’ovale, non una tracolla.")
+![Catenella di base verde bosco su uncinetto](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-3.jpg "Illustrazione. La catenella è l’inizio dell’ovale, non una tracolla.")
 
 ## Fase 4 — Ovale, giro 1
 
@@ -112,7 +112,7 @@ Lavori intorno a entrambi i lati della catenella così il fondo è un pezzo solo
 
 Metti il marcatore nel primo punto. Con questo metodo, una catenella iniziale N dà 2N punti. Catenella 21 dà 42. Catenella 19 dà 38. Catenella 23 dà 46.
 
-![Ovale verde bosco a maglia bassa con marcatore a un’estremità](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-4.jpg "Illustrazione. I punti seguono l’ovale. È un giro, non un cerchio dal centro.")
+![Ovale verde bosco a maglia bassa con marcatore a un’estremità](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-4.jpg "Illustrazione. I punti seguono l’ovale. È un giro, non un cerchio dal centro.")
 
 <img src="/diagrams/fgb-phone-oval.svg" alt="Giro 1 dell’ovale. Venti maglie basse sul primo lato, tre all’estremità lontana, diciannove al ritorno, due all’estremità vicina. Totale scritto: 42." width="480" height="420" loading="lazy" decoding="async" />
 
@@ -128,7 +128,7 @@ I giri successivi non aumentano. Un punto in più qui allarga la custodia a ogni
 
 Appoggia l’ovale accanto al cartone del telefono. Al campione del modello l’ovale misura circa **10,5 cm (4,1 in)** da punta a punta. È una base stretta e arrotondata, non una scatola piatta, perché non aggiungerai giri di aumento.
 
-![Base ovale verde con marcatori alle estremità arrotondate e metro accanto](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-5.jpg "Illustrazione. Confronta l’ovale con il cartone del telefono, non con il metro nella foto.")
+![Base ovale verde con marcatori alle estremità arrotondate e metro accanto](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-5.jpg "Illustrazione. Confronta l’ovale con il cartone del telefono, non con il metro nella foto.")
 
 **Errore comune.** Contare i nodi della catenella invece delle coroncine dei punti. Conta le V appena lavorate.
 
@@ -140,7 +140,7 @@ Appoggia l’ovale accanto al cartone del telefono. Al campione del modello l’
 
 Sono 11 giri di parete, circa **5,5 cm (2,2 in)** al campione del modello. Ogni giro ha ancora **42 sc**.
 
-![Breve tubo uncinetto verde bosco con lati dritti e uncinetto sul bordo](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-6.jpg "Illustrazione. Le pareti salgono dritte. Nessun bordo né aumenti.")
+![Breve tubo uncinetto verde bosco con lati dritti e uncinetto sul bordo](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-6.jpg "Illustrazione. Le pareti salgono dritte. Nessun bordo né aumenti.")
 
 **Controllo.** Il tubo non deve allargarsi. Se succede, stai lavorando due volte il punto segnato o aggiungendo un punto dove sale la spirale. Conta 42 e togli il punto extra ora.
 
@@ -152,7 +152,7 @@ Sull’**ultimo filo sull’uncinetto dell’ultima sc del giro 12**, passa il f
 
 La spirale crea un piccolo gradino al cambio colore. Mettilo sul retro, vicino a una piega laterale. Un [cambio colore senza scalino](/changing-yarn-color-crochet/) è opzionale. In ogni caso, conta 42 prima e dopo l’unione.
 
-![Custodia verde con fascia bordeaux bassa sul corpo e punti verdi sopra](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-7.jpg "Illustrazione. La fascia sono i giri 13–17, bassa sulla custodia, non una banda sul bordo.")
+![Custodia verde con fascia bordeaux bassa sul corpo e punti verdi sopra](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-7.jpg "Illustrazione. La fascia sono i giri 13–17, bassa sulla custodia, non una banda sul bordo.")
 
 <img src="/diagrams/fgb-phone-color.svg" alt="Mappa colori. Giri 2–12 verdi in basso, giri 13–17 fascia bordeaux, giri 18–40 tratta verde più lunga sopra. Ogni giro 42 maglie basse." width="480" height="640" loading="lazy" decoding="async" />
 
@@ -166,7 +166,7 @@ Sull’ultimo filo sull’uncinetto dell’ultimo punto bordeaux del giro 17, ri
 
 Prova il telefono nella custodia prima di chiudere. Se il bordo non lascia circa 1 cm sopra il telefono, aggiungi giri verdi dopo il giro 40. Se ti serve una custodia più corta, fermati solo **dopo** i giri bordeaux, e lascia spazio sopra il telefono.
 
-![Custodia più alta verde bosco con fascia bordeaux nel terzo inferiore](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-8.jpg "Illustrazione. La maggior parte dell’altezza è la sezione verde sopra la fascia.")
+![Custodia più alta verde bosco con fascia bordeaux nel terzo inferiore](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-8.jpg "Illustrazione. La maggior parte dell’altezza è la sezione verde sopra la fascia.")
 
 **Controllo.** 42 punti. Lati dritti. Una fascia bordeaux, con più verde sopra che sotto.
 
@@ -176,7 +176,7 @@ Dopo il giro 40, maglia bassissima nel punto sc successivo per ammorbidire lo sc
 
 Taglia il filo, lascia circa 15 cm (6 in) e passa la coda. Infila dentro attraverso 5–6 gambe di punti, poi torna indietro. Taglia solo quando la coda resta ferma. Fai scorrere il telefono più volte. Il bordo non deve impigliare.
 
-![Ago da lana sul bordo della custodia verde, fascia bordeaux sotto](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-9.jpg "Illustrazione. Infila la coda dentro il bordo.")
+![Ago da lana sul bordo della custodia verde, fascia bordeaux sotto](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-9.jpg "Illustrazione. Infila la coda dentro il bordo.")
 
 ## Fase 10 — Due linguette
 
@@ -188,7 +188,7 @@ Al campione del modello una linguetta misura circa **3 cm di larghezza e 5 cm di
 
 <img src="/diagrams/fgb-phone-tab.svg" alt="Linguetta 6 maglie basse di larghezza e 10 righe di lunghezza, piegata a metà intorno a anello a D con cinque righe per lato, poi cucita." width="480" height="360" loading="lazy" decoding="async" />
 
-![Due linguette verdi a maglia bassa, ciascuna in un anello a D dorato liscio, con ago](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-10.jpg "Illustrazione. Piega la striscia con il lato dritto dell’anello a D dentro, poi cuci gli strati.")
+![Due linguette verdi a maglia bassa, ciascuna in un anello a D dorato liscio, con ago](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-10.jpg "Illustrazione. Piega la striscia con il lato dritto dell’anello a D dentro, poi cuci gli strati.")
 
 **Controllo.** L’anello non può uscire dalla piega. Fai la seconda linguetta prima di cucirne una alla custodia.
 
@@ -208,7 +208,7 @@ Lavora finché la striscia misura **115–125 cm (45–49 in)** per lunghezza a 
 
 Una linea opzionale di maglie basseissime bordeaux al centro è solo decorazione. Non tirarla. Infila le estremità in entrambe le direzioni.
 
-![Lunga striscia stretta verde all’uncinetto con sottile linea bordeaux al centro](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-11.jpg "Illustrazione. La tracolla è larga 6 maglie basse. Misura la lunghezza finita sulla tua striscia.")
+![Lunga striscia stretta verde all’uncinetto con sottile linea bordeaux al centro](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-11.jpg "Illustrazione. La tracolla è larga 6 maglie basse. Misura la lunghezza finita sulla tua striscia.")
 
 <div class="warning">
 
@@ -220,11 +220,11 @@ Una tracolla di cotone a 6 punti è per una custodia telefono. Non è una tracol
 
 Passa **3–4 cm (circa 3,8 cm)** di ciascuna estremità della tracolla intorno alla barra di un moschettone girevole. Piega indietro e cuci almeno due righe sulla sovrapposizione, più i bordi. Il moschettone deve girare e la piega non deve uscire. Se preferisci saltare i moschettoni, cuci le estremità della tracolla nelle linguette con la stessa ampia sovrapposizione.
 
-![Estremità verde della tracolla su moschettone liscio, accanto alla custodia mentre si cuce l’altro lato](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-12.jpg "Illustrazione. Cuci l’estremità della tracolla intorno alla barra del moschettone prima di agganciarla all’anello.")
+![Estremità verde della tracolla su moschettone liscio, accanto alla custodia mentre si cuce l’altro lato](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-12.jpg "Illustrazione. Cuci l’estremità della tracolla intorno alla barra del moschettone prima di agganciarla all’anello.")
 
 Aggancia i moschettoni agli anelli a D. Metti il telefono, nella cover abituale, dentro. Il bordo deve lasciare **1–2 cm** sopra il telefono. Scuoti delicatamente la custodia sopra un divano, non un pavimento duro. Indossala, siediti, piegati. Regola la lunghezza della tracolla se la custodia colpisce il fianco.
 
-![Custodia verde finita con telefono all’apertura e tracolla su hardware dorato liscio](../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-13.jpg "Illustrazione. Apertura superiore, una fascia bordeaux, tracolla su entrambi i lati.")
+![Custodia verde finita con telefono all’apertura e tracolla su hardware dorato liscio](../../../assets/articles/forest-green-burgundy-crochet-crossbody-phone-holder-13.jpg "Illustrazione. Apertura superiore, una fascia bordeaux, tracolla su entrambi i lati.")
 
 Pulizia a macchia con acqua fresca e poco detergente delicato. Asciuga in piano e rimetti in forma. Niente asciugatrice, niente stiratura sull’hardware. Se la finitura del metallo può ossidarsi, togli anelli e moschettoni prima di bagnare la custodia.
 

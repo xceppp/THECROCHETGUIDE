@@ -37,7 +37,7 @@ Un sottobicchiere ha un solo compito: restare piatto sotto una tazza. Il sottobi
 
 Termini americani. La maglia bassa USA è la maglia bassa UK. La maglia alta lunga USA è la maglia alta UK. [Abbreviazioni](/crochet-abbreviations-chart/).
 
-![Quattro sottobicchieri Halloween all’uncinetto: ragnatela, fantasma, zucca intagliata e quadrato gatto nero](../../assets/articles/free-pattern-halloween-coasters-thumb.png)
+![Quattro sottobicchieri Halloween all’uncinetto: ragnatela, fantasma, zucca intagliata e quadrato gatto nero](../../../assets/articles/free-pattern-halloween-coasters-thumb.png)
 
 
 ## Perché un cerchio piatto aggiunge sei maglie a giro
@@ -70,7 +70,7 @@ Misura la base della tazza che userai. Il sottobicchiere deve essere più largo 
 
 ## Il disco zucca, giro per giro
 
-![Un cerchio arancione con picciolo e un piccolo granny square](../../assets/articles/halloween-coaster-illustration.jpg "Illustrazione. Cerchio piatto per la zucca e granny square accanto.")
+![Un cerchio arancione con picciolo e un piccolo granny square](../../../assets/articles/halloween-coaster-illustration.jpg "Illustrazione. Cerchio piatto per la zucca e granny square accanto.")
 
 Lavora a spirale: non unire i giri. Metti il segnapunti nella prima maglia di ogni giro e spostalo. [Lavorare a tondo](/crochet-in-the-round/) copre spirale e anello magico.
 

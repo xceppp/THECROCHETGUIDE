@@ -20,7 +20,7 @@ glance:
 
 El bolso pequeño de la foto de inspiración tiene una idea muy simple: franjas horizontales amplias en tonos tierra, un borde superior crema limpio, un botón de madera central y una bandolera estrecha de ganchillo enganchada a cada lado. Mantiene el móvil al alcance y parece un accesorio hecho a mano a propósito. Este tutorial desarrolla ese aspecto en un **bolso bandolera para móvil de dos paneles**, construido con punto bajo estadounidense básico. Es una interpretación instructiva original de la fotografía, no una reproducción del patrón exacto ni de los conteos de una pieza que no hemos visto.
 
-![Un bolso para móvil a rayas crema y terracota con botón de madera y bandolera fina](../../assets/articles/stripe-bag-hero.jpg "Ilustración. Solapa crema, botón de madera, rayas terracota y crema. La imagen no es un recuento de las filas de la muestra.")
+![Un bolso para móvil a rayas crema y terracota con botón de madera y bandolera fina](../../../assets/articles/stripe-bag-hero.jpg "Ilustración. Solapa crema, botón de madera, rayas terracota y crema. La imagen no es un recuento de las filas de la muestra.")
 
 El proyecto empieza con una muestra de tensión, luego dos paneles a rayas iguales. El panel trasero continúa en una solapa crema corta; el delantero termina en la abertura. Los paneles se unen por los lados y la base. Un botón real pasa por un ojal reforzado en la solapa, y unas pestañas de ganchillo sujetan dos anillas para una bandolera desmontable. Explicamos qué hacer si tu móvil es más grande, más estrecho, lleva funda gruesa o difiere un poco del ejemplo. **Los números de abajo son una muestra calculada, no medidas comprobadas en físico.** Comprueba el ajuste mientras trabajas, sobre todo antes de colocar el hardware.
 
@@ -54,7 +54,7 @@ La inspiración de color es **terracota cálida o óxido canela** con **crema na
 
 ## Materiales y herramientas
 
-![Hilo terracota y crema, ganchillo, anillas, mosquetones y botón de madera](../../assets/articles/stripe-bag-materials.jpg "Ilustración. Ambos hilos son del mismo grosor. La cinta de la foto no es una longitud medida.")
+![Hilo terracota y crema, ganchillo, anillas, mosquetones y botón de madera](../../../assets/articles/stripe-bag-materials.jpg "Ilustración. Ambos hilos son del mismo grosor. La cinta de la foto no es una longitud medida.")
 
 - **Hilo principal A:** Terracota/óxido, algodón worsted liso o mezcla algodón resistente, unos 55–85 m (60–93 yd) para la muestra; compra más si agrandas o alargas la bandolera.
 - **Hilo contrast B:** Marfil/crema cálido del **mismo grosor y familia de fibra**, unos 35–60 m (38–66 yd), más extra para un acento opcional en la bandolera.
@@ -115,7 +115,7 @@ Recorta dos rectángulos de papel a las dimensiones de panel que propones. Pega 
 
 ## Paso 2 — Haz muestra, no adivines
 
-![Muestra de punto bajo en terracota](../../assets/articles/stripe-bag-swatch.jpg "Ilustración. Cuenta puntos en el centro de tu propia muestra. La tensión de ejemplo es 16 sc y 18 filas en 10 cm.")
+![Muestra de punto bajo en terracota](../../../assets/articles/stripe-bag-swatch.jpg "Ilustración. Cuenta puntos en el centro de tu propia muestra. La tensión de ejemplo es 16 sc y 18 filas en 10 cm.")
 
 Empieza con el ganchillo y el hilo que quieras usar y teje un rectángulo de práctica de más de 10 cm de ancho. Encadena unos 25, haz 24 sc empezando en la segunda cadena del ganchillo, ch 1 y gira, y sigue hasta que la muestra mida al menos 13 cm de alto. **No** cuentes la cadena de vuelta en el conteo de puntos. Trabaja sc bajo las dos hebras salvo que el patrón diga lo contrario. Deja reposar la muestra; si el rótulo del hilo lo permite, lávala y séchala como tratarás el bolso terminado.
 
@@ -167,13 +167,13 @@ Esta tabla es **el mapa de color exacto de la muestra**. En un bolso redimension
 
 ### Un cambio de color limpio en el borde
 
-![Hilo crema unido al final de una fila terracota](../../assets/articles/stripe-bag-color-change.jpg "Ilustración. Termina el último punto del color viejo con el hilo nuevo, luego ch 1 y gira.")
+![Hilo crema unido al final de una fila terracota](../../../assets/articles/stripe-bag-color-change.jpg "Ilustración. Termina el último punto del color viejo con el hilo nuevo, luego ch 1 y gira.")
 
 En el **último punto de la fila final de un color**, mete el ganchillo y saca un lazo con el color viejo. Hebra sobre con el **color nuevo** y ciérralo en los dos lazos. Ch 1 con el color nuevo y gira. Mantén el conteo de puntos. Deja colas de 12–15 cm para rematar y evita llevar el contraste mucho por los bordes laterales, donde podría asomar en la costura. Para rayas limpias, corta y vuelve a unir en cada cambio.
 
 ## Paso 4 — Teje el panel delantero
 
-![Manos haciendo la cadena base terracota](../../assets/articles/stripe-bag-chain.jpg "Ilustración. En la muestra encadena 18, luego 17 sc desde la segunda cadena.")
+![Manos haciendo la cadena base terracota](../../../assets/articles/stripe-bag-chain.jpg "Ilustración. En la muestra encadena 18, luego 17 sc desde la segunda cadena.")
 
 **Base (A):** Ch 18.
 
@@ -201,7 +201,7 @@ En el **último punto de la fila final de un color**, mete el ganchillo y saca u
 
 Al final de cada fila cuenta las 17 V; trabajar en la cadena de vuelta añade un punto, y saltarse el primer o último sc quita uno. Si el rectángulo se ensancha o estrecha, corrígelo antes de la siguiente raya. El borde superior crema debe quedar recto. Marca cada esquina superior con un marcador removible para alinear costuras.
 
-![Panel plano a rayas, crema arriba](../../assets/articles/stripe-bag-front-panel.jpg "Ilustración. El orden de rayas de la muestra empieza en terracota y termina en crema. Tu panel debe ser más alto que esta imagen.")
+![Panel plano a rayas, crema arriba](../../../assets/articles/stripe-bag-front-panel.jpg "Ilustración. El orden de rayas de la muestra empieza en terracota y termina en crema. Tu panel debe ser más alto que esta imagen.")
 
 ### Comprueba el panel delantero antes de seguir
 
@@ -215,7 +215,7 @@ Trabaja **el panel trasero igual que el delantero en las Filas 1–34**, con el 
 
 **Fila 38 (fila del ojal, B):** 7 sc, **ch 3, salta 3 puntos**, luego 7 sc en los siete puntos finales. Quedan **14 sc más un puente de ch-3** sobre los tres puntos saltados. Ch 1 y gira. Marca el centro del ojal.
 
-![Ojal de ganchillo en crema](../../assets/articles/stripe-bag-buttonhole.jpg "Ilustración. El ojal es un espacio de cadena, no un punto cortado. Prueba el botón real antes de coser.")
+![Ojal de ganchillo en crema](../../../assets/articles/stripe-bag-buttonhole.jpg "Ilustración. El ojal es un espacio de cadena, no un punto cortado. Prueba el botón real antes de coser.")
 
 ![Ojal contado en 17 puntos](/diagrams/stripe-bag-buttonhole.svg "Fila 38: 7 sc, ch 3, salta 3, 7 sc. Fila 39 vuelve a 17 sc.")
 
@@ -237,7 +237,7 @@ Coloca los paneles con **revés hacia dentro y derecho hacia fuera**, rayas alin
 
 En la muestra, con hilo A o un hilo neutro y aguja tapizera, sobrehilado o puntada de colchón **costura lateral izquierda, base y costura lateral derecha** usando unos 0,5 cm de borde en cada costura. Mantén la costura uniforme, algo flexible y fuerte; no aprietes el tejido en un tubo estrecho. **No cierres la abertura superior ni la solapa crema.** Una costura continua es cómoda, pero tres costuras cerradas por separado también valen.
 
-![Manos cosiendo ganchillo a rayas con aguja tapizera](../../assets/articles/stripe-bag-seam.jpg "Ilustración. Cose a través de ambas capas. Mantén las rayas alineadas y la abertura abierta.")
+![Manos cosiendo ganchillo a rayas con aguja tapizera](../../../assets/articles/stripe-bag-seam.jpg "Ilustración. Cose a través de ambas capas. Mantén las rayas alineadas y la abertura abierta.")
 
 Como los bordes de ganchillo varían, no impongas un número fijo de pasadas; coloca puntos de forma uniforme a través de ambos paneles cada pocos milímetros, cogiendo lazos fuertes sin partir el hilo. Añade un segundo refuerzo en las dos esquinas superiores, donde se concentra la tracción. Remata las colas en profundidad en varias direcciones. Revisa huecos en las esquinas de la base por donde podría asomar el móvil.
 
@@ -259,7 +259,7 @@ Con hilo fuerte a juego o hilo bien retorcido, cose el botón con varias pasadas
 
 ## Paso 9 — Pestañas reforzadas para la bandolera
 
-![Pestaña terracota plegada por una anilla metálica](../../assets/articles/stripe-bag-tab.jpg "Ilustración. La anilla va en una pestaña plegada cosida en el lateral superior, no en un solo punto suelto.")
+![Pestaña terracota plegada por una anilla metálica](../../../assets/articles/stripe-bag-tab.jpg "Ilustración. La anilla va en una pestaña plegada cosida en el lateral superior, no en un solo punto suelto.")
 
 No enganches mosquetones metálicos en un solo sc suelto ni solo en el borde crema superior. La bandolera tira hacia abajo al moverte, así que **pestañas reforzadas y anillas firmes son imprescindibles**.
 
@@ -275,7 +275,7 @@ La foto muestra una bandolera fina color óxido unida a mosquetones a cada lado.
 
 **Exterior de ganchillo:** Con A, **ch 5**, sc en la segunda cadena del ganchillo y en cada una (**4 sc**). Ch 1, gira. Sigue filas de **4 sc** hasta la longitud deseada. Mantén el conteo de filas y tensión firmes. El ancho terminado es unos 2,5 cm a la tensión de ejemplo, aunque puede variar. Remata las colas con seguridad.
 
-![Bandolera estrecha terracota junto a cinta tejida](../../assets/articles/stripe-bag-strap.jpg "Ilustración. La tira de ganchillo es la cubierta. La cinta sin elasticidad limita el estiramiento. La resistencia no está probada.")
+![Bandolera estrecha terracota junto a cinta tejida](../../../assets/articles/stripe-bag-strap.jpg "Ilustración. La tira de ganchillo es la cubierta. La cinta sin elasticidad limita el estiramiento. La resistencia no está probada.")
 
 **Medir la longitud:** Para estimar la caída, usa una cinta como bandolera de prueba desde una esquina superior del bolso sobre el hombro opuesto y de vuelta a la otra esquina. En muchos adultos, la *longitud total entre mosquetones* puede rondar 100–130 cm, pero cuerpo y gusto varían mucho. **Mídete a ti mismo** en lugar de tratar ese rango como universal; incluye la longitud de los mosquetones y los extremos doblados. En usuarios jóvenes, mide para ellos y valora si una bandolera es apropiada.
 

@@ -31,7 +31,7 @@ Una funda de taza es una tira de punto bajo que envuelve la taza de un lado del 
 
 Términos estadounidenses. El punto bajo de EE. UU. es el punto alto del Reino Unido. **pb** = `sc`, **mb** = `hdc`, **pa** = `dc`. [Abreviaturas](/crochet-abbreviations-chart/). Si tu [punto bajo](/basic-crochet-stitches/) es uniforme, estás listo. Las imágenes son ilustraciones. No se tejió ni probó ninguna funda en una taza para esta página. La taza de 10 pulgadas de abajo es un ejemplo para la aritmética.
 
-![Una funda de taza a crochet hecha a mano en crema y salvia envuelta en una taza de cerámica con cierre de botón de madera](../../assets/articles/crochet-mug-cozy-for-beginners-result.jpg "Ilustración. Muestra una franja con textura y una solapa redonda con botón. Esta página usa punto bajo liso con un lazo de cadenas.")
+![Una funda de taza a crochet hecha a mano en crema y salvia envuelta en una taza de cerámica con cierre de botón de madera](../../../assets/articles/crochet-mug-cozy-for-beginners-result.jpg "Ilustración. Muestra una franja con textura y una solapa redonda con botón. Esta página usa punto bajo liso con un lazo de cadenas.")
 
 
 ## Cómo se construye la funda
@@ -49,7 +49,7 @@ También cambia las rayas. Un cambio de color al inicio de una fila hace una ray
 
 ## Mide la taza
 
-![Una cinta métrica alrededor de una taza de cerámica junto a un rectángulo de funda a crochet](../../assets/articles/crochet-mug-cozy-for-beginners-1.jpg "Ilustración. La taza es el patrón. Mide antes de encadenar.")
+![Una cinta métrica alrededor de una taza de cerámica junto a un rectángulo de funda a crochet](../../../assets/articles/crochet-mug-cozy-for-beginners-1.jpg "Ilustración. La taza es el patrón. Mide antes de encadenar.")
 
 Anota cuatro cosas:
 
@@ -81,7 +81,7 @@ Haz una muestra en punto bajo y mide en ambas direcciones. [Muestra](/crochet-ga
 
 ## Etapa 1: encadena la altura
 
-![Manos encadenando la base para la altura de una funda de taza](../../assets/articles/crochet-mug-cozy-for-beginners-2.jpg "Ilustración. Encadena la altura de la funda, no el contorno de la taza.")
+![Manos encadenando la base para la altura de una funda de taza](../../../assets/articles/crochet-mug-cozy-for-beginners-2.jpg "Ilustración. Encadena la altura de la funda, no el contorno de la taza.")
 
 Cadena 13.
 
@@ -96,7 +96,7 @@ Cadena 13.
 
 ## Etapa 2: filas alrededor de la taza
 
-![Un rectángulo creciente de punto bajo para funda de taza contra una taza](../../assets/articles/crochet-mug-cozy-for-beginners-3.jpg "Ilustración. Enrolla la tira mientras crece hasta que los extremos lleguen a los lados del asa.")
+![Un rectángulo creciente de punto bajo para funda de taza contra una taza](../../../assets/articles/crochet-mug-cozy-for-beginners-3.jpg "Ilustración. Enrolla la tira mientras crece hasta que los extremos lleguen a los lados del asa.")
 
 **Fila 2 en adelante:** Pb en cada punto. Cad 1, girar. (12)
 
@@ -123,7 +123,7 @@ Enrolla la tira en la taza cada 10 filas. Para cuando los dos lados cortos quede
 <figcaption>El lazo pasa por el hueco entre el asa y la pared. Es la única forma de cruzar.</figcaption>
 </figure>
 
-![Cosiendo un botón de madera en la solapa de una funda de taza a crochet](../../assets/articles/crochet-mug-cozy-for-beginners-4.jpg "Ilustración. El botón va en el extremo de la cadena base. El lazo de cadenas va en la última fila.")
+![Cosiendo un botón de madera en la solapa de una funda de taza a crochet](../../../assets/articles/crochet-mug-cozy-for-beginners-4.jpg "Ilustración. El botón va en el extremo de la cadena base. El lazo de cadenas va en la última fila.")
 
 1. **Botón.** En el extremo de la cadena base, cose el botón a media altura, unos medio centímetro desde el borde. Pasa por varios puntos de la funda, no por un solo hilo.
 2. **Lazo.** Pon la funda en la taza. En el extremo de la última fila, une el hilo a media altura, entre los puntos 6 y 7 de los 12. Encadena hasta que la cadena pase por el hueco del asa y llegue alrededor del botón. Punto deslizado de vuelta en el mismo sitio para cerrar el lazo, y remata.

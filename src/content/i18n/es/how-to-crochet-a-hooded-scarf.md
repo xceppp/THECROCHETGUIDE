@@ -30,7 +30,7 @@ Coloca la capucha de referencia de lado, plegada por el centro trasero. Mide **D
 
 ## El pliegue y los tres bordes
 
-![Una bufanda de crochet con capucha en el centro](../../assets/articles/hooded-scarf-illustration.jpg "Ilustración. La capucha queda en el centro de la bufanda.")
+![Una bufanda de crochet con capucha en el centro](../../../assets/articles/hooded-scarf-illustration.jpg "Ilustración. La capucha queda en el centro de la bufanda.")
 
 Sea W el ancho del rectángulo en dirección de puntos e H su alto en dirección de filas. Elige W = 2D. Pliega W por la mitad juntando los dos bordes cortos de longitud H. La pieza plegada mide D de profundidad y H de alto. El pliegue es el centro trasero.
 

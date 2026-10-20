@@ -22,7 +22,7 @@ Uno scaldorecchie è una striscia a coste unita in anello. La catenella iniziale
 
 Termini statunitensi. La maglia bassa US è la maglia alta UK. La costa è maglia bassa solo nel filo posteriore. [Abbreviazioni](/crochet-abbreviations-chart/). Le immagini sono illustrazioni. Questa fascia non è stata indossata.
 
-![Uno scaldorecchie all'uncinetto color avena](../../assets/articles/how-to-crochet-an-ear-warmer-result.jpg "Illustrazione. Un anello largo a coste.")
+![Uno scaldorecchie all'uncinetto color avena](../../../assets/articles/how-to-crochet-an-ear-warmer-result.jpg "Illustrazione. Un anello largo a coste.")
 
 
 ## Passo 1: Misura la testa, poi decidi l'ampiezza
@@ -48,7 +48,7 @@ Dodici maglie a 3,5 per pollice sono 12 ÷ 3,5 = circa **3,4 pollici** di larghe
 
 Filato worsted che si allungherà un po' dopo l'unione. [Spessori filato](/yarn-weight-chart/). L'uncinetto dell'esempio è US H/8 (5,0 mm) solo se coincide con il tuo campione. Ago da lana, forbici, metro. Nessun metraggio pesato.
 
-![Filato worsted, uncinetto e metro a nastro](../../assets/articles/how-to-crochet-an-ear-warmer-1.jpg "Illustrazione. Il metraggio non è una fascia pesata.")
+![Filato worsted, uncinetto e metro a nastro](../../../assets/articles/how-to-crochet-an-ear-warmer-1.jpg "Illustrazione. Il metraggio non è una fascia pesata.")
 
 ## Passo 3: A coste finché la striscia rilassata coincide col metro
 
@@ -72,11 +72,11 @@ Catenella 13.
 <figcaption>Ogni fila dalla 2 va solo nel filo posteriore. I fili anteriori non lavorati diventano le coste.</figcaption>
 </figure>
 
-![Maglia bassa nel filo posteriore in lana color avena](../../assets/articles/how-to-crochet-an-ear-warmer-2.jpg "Illustrazione. La costa è il filo posteriore. La striscia resta piatta.")
+![Maglia bassa nel filo posteriore in lana color avena](../../../assets/articles/how-to-crochet-an-ear-warmer-2.jpg "Illustrazione. La costa è il filo posteriore. La striscia resta piatta.")
 
 Ripeti la fila 2 finché la striscia, distesa rilassata, coincide con la lunghezza scelta al passo 1. Non tirarla fino a 70 file per eguagliare l'esempio. Se il tuo campione file è 3,5 e hai scelto 20 pollici, 70 file è quell'aritmetica. Altrimenti fermati al metro.
 
-![La fascia piatta accanto a un metro a nastro](../../assets/articles/how-to-crochet-an-ear-warmer-3.jpg "Illustrazione. Misura la striscia rilassata. Non tirarla fino all'esempio.")
+![La fascia piatta accanto a un metro a nastro](../../../assets/articles/how-to-crochet-an-ear-warmer-3.jpg "Illustrazione. Misura la striscia rilassata. Non tirarla fino all'esempio.")
 
 Controllo: la striscia è ancora larga 12 maglie, o il tuo conteggio più ampio. Una maglia in più sul bordo rende un lato più lungo dell'altro, e la cucitura non starà piatta.
 
@@ -89,7 +89,7 @@ Stendi la striscia piatta. I due capi corti devono guardare nella stessa direzio
 <figcaption>Allinea i capi, poi cuci. Una torsione è un capo capovolto, non un conteggio basso di file.</figcaption>
 </figure>
 
-![I capi corti cuciti in anello](../../assets/articles/how-to-crochet-an-ear-warmer-4.jpg "Illustrazione. Cuci i capi corti. Non torcere la fascia.")
+![I capi corti cuciti in anello](../../../assets/articles/how-to-crochet-an-ear-warmer-4.jpg "Illustrazione. Cuci i capi corti. Non torcere la fascia.")
 
 Indossa l'anello prima di nascondere le estremità. Questa pagina non può dirti che resterà al posto quando guardi in basso. Può dirti cosa cambiare: se la fascia è larga, la striscia era lunga; se non entra, la striscia era corta o il taglio di ampiezza era troppo profondo. Apri la cucitura e aggiungi o togli file. Nascondere le estremità nella cucitura, invece che attraverso le coste, evita che si leggano come una striscia.
 
@@ -97,7 +97,7 @@ Un davanti incrociato, dove i capi si sovrappongono a X, consuma un po' di lungh
 
 La cucitura può stare sulla nuca così il rilievo non è sulla fronte. È preferenza di comfort, non vestibilità provata.
 
-![Lo scaldorecchie accanto a un berretto](../../assets/articles/how-to-crochet-an-ear-warmer-5.jpg "Illustrazione. Il berretto è un progetto a parte, non parte di questa fascia.")
+![Lo scaldorecchie accanto a un berretto](../../../assets/articles/how-to-crochet-an-ear-warmer-5.jpg "Illustrazione. Il berretto è un progetto a parte, non parte di questa fascia.")
 
 ## Allineare i due capi corti maglia per maglia
 

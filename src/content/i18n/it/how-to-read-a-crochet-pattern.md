@@ -17,7 +17,7 @@ Gli schemi uncinetto sono abbreviazioni. La riga sotto è un'intera riga, e il r
 
 > **Row 4:** Ch 3 (does not count as a st), *2 dc in next st, sk 1 st, rep from * across, turn. (24 sts)
 
-![Uno schema uncinetto stampato accanto a filo e uncinetto su una scrivania](../../assets/articles/how-to-read-a-crochet-pattern-result.jpg "Illustrazione. Leggi materiali e note campione prima della prima riga di maglie.")
+![Uno schema uncinetto stampato accanto a filo e uncinetto su una scrivania](../../../assets/articles/how-to-read-a-crochet-pattern-result.jpg "Illustrazione. Leggi materiali e note campione prima della prima riga di maglie.")
 
 ## Materiali, uncinetto e campione
 
@@ -49,7 +49,7 @@ I nomi US e UK sono spostati di uno. Una maglia bassa US è una maglia alta UK. 
 
 ## Leggere una sola riga
 
-![Un dito che indica abbreviazioni su carta schema uncinetto](../../assets/articles/how-to-read-a-crochet-pattern-1.jpg "Illustrazione. Una riga di schema è una ricetta — abbreviazioni, conteggi e punteggiatura.")
+![Un dito che indica abbreviazioni su carta schema uncinetto](../../../assets/articles/how-to-read-a-crochet-pattern-1.jpg "Illustrazione. Una riga di schema è una ricetta — abbreviazioni, conteggi e punteggiatura.")
 
 La riga di esempio, in ordine:
 
@@ -68,7 +68,7 @@ Una riga, espansa. La riga di esempio parte da 24 maglie, e la catenella-3 non c
 
 ## Conta le maglie
 
-![Un dito conta maglie su campione crema accanto a schema stampato](../../assets/articles/how-to-read-a-crochet-pattern-2.jpg "Illustrazione. Conta dopo ogni riga o giro finché i numeri non restano.")
+![Un dito conta maglie su campione crema accanto a schema stampato](../../../assets/articles/how-to-read-a-crochet-pattern-2.jpg "Illustrazione. Conta dopo ogni riga o giro finché i numeri non restano.")
 
 <figure class="diagram">
 <img src="/diagrams/count-stitches.svg" alt="Diagramma di quattro V numerate 1–4 e anello ancora sull'uncinetto marcato come non maglia." width="640" height="420" loading="lazy" decoding="async" />

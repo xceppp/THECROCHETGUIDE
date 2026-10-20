@@ -22,7 +22,7 @@ Esta guía apunta a tutoriales existentes, no a un patrón nuevo. Elige el proye
 
 </div>
 
-![Crochet holiday gifts: a holly ornament, a red mug cozy with a tree, a gingerbread keychain, and a green snowflake pouch](../../assets/articles/crochet-christmas-gift-ideas-thumb.png)
+![Crochet holiday gifts: a holly ornament, a red mug cozy with a tree, a gingerbread keychain, and a green snowflake pouch](../../../assets/articles/crochet-christmas-gift-ideas-thumb.png)
 
 ## Si tienes una tarde
 
@@ -217,243 +217,243 @@ No metas el tutorial de [Santa](/crochet-santa-amigurumi-for-beginners/) la mism
 | Fin de semana | Gorro, orejeras, guantes, funda, bolsa botella, extremos antes del lunes | Medida de cabeza u objeto antes del primer punto. No empezar domingo noche |
 | Desde octubre | Gnomo, árbol, bufanda, capucha, manta, pantuflas | Muestra lavada, varias partes o rectángulo largo. Empezar en diciembre = sin terminar |
 
-## One evening: choose, measure, and finish each small gift
+## Una tarde: elige, mide y termina cada regalo pequeño
 
-#### Gift card holder
+#### Portatarjetas
 
-1. Choose this when the person is hard to size and you still want the gift to be crochet rather than only a card in an envelope.
-2. The linked tutorial is a flat pocket for one ID-1 card, 3.370 by 2.125 inches, folded off center so the card stays easy to pull out.
-3. You do not need their hand size.
-4. You need a gift card of that standard size, which is the same size as a bank card.
-5. Measure the card you will enclose if you are unsure it is ID-1.
-6. Work the pocket from that tutorial, sew it as that page describes, and weave the ends.
-7. It is finished when a card slides in and comes out without catching a tail.
-8. There is no stiffener and no overnight wait.
+1. Elígelo cuando cuesta medir a la persona y aun quieres que el regalo sea ganchillo, no solo tarjeta en sobre.
+2. El tutorial enlazado es bolsillo plano para una tarjeta ID-1, 3,370 × 2,125 pulgadas, plegado descentrado para sacar la tarjeta con facilidad.
+3. No necesitas talla de mano.
+4. Necesitas tarjeta regalo de ese tamaño estándar, igual que tarjeta bancaria.
+5. Mide la tarjeta que meterás si dudas que sea ID-1.
+6. Trabaja el bolsillo según ese tutorial, cose como describe y remata extremos.
+7. Terminado cuando la tarjeta entra y sale sin enganchar colas.
+8. Sin endurecedor ni espera de noche.
 
-#### Mug cozy
+#### Cozy de taza
 
-1. Choose this when you can borrow the mug or an identical one.
-2. The tutorial is a strip worked sideways, with a loop that passes inside the handle and one button.
-3. If you guess the mug from memory, the strip will not meet.
-4. Measure the height you want covered and the distance around.
-5. Take the handle into account the way that page tells you, because the loop has to pass inside the handle rather than sit on top of it.
-6. Finish by sewing the button where the closed strip lands on that mug, not where it landed on a water glass you used as a stand-in.
-7. A flower from the flower tutorial can be sewn on after the button is placed, so the flower does not cover the buttonhole or the loop.
+1. Elígelo si puedes pedir la taza o una idéntica.
+2. El tutorial es tira trabajada de lado, con lazo que pasa dentro del asa y un botón.
+3. Si adivinas la taza de memoria, la tira no se encontrará.
+4. Mide altura a cubrir y contorno.
+5. Ten en cuenta el asa como indica esa página: el lazo debe pasar dentro, no encima.
+6. Termina cosiendo el botón donde la tira cerrada cae en esa taza, no donde cayó en un vaso sustituto.
+7. Una flor del tutorial de flor puede coserse después del botón, sin tapar ojal ni lazo.
 
-#### Snowflake
+#### Copo de nieve
 
-1. Choose this when you want a tree ornament and you can give it a day to dry.
-2. This page's note is three rounds, then stiffening.
-3. The tutorial builds a six-point snowflake from a center ring and then stiffens and blocks it so it hangs flat instead of curling.
-4. Schedule the crochet on one evening and the drying as the next step on the calendar.
-5. It is not finished when the last stitch is fastened.
-6. It is finished when it is dry, flat, and has a hanger that will not pull out.
-7. Keep it away from a lit candle, as the yarn page says for any crochet.
-8. A stiffened piece softens if it gets wet. Say that on the care card.
+1. Elígelo para adorno de árbol si puedes darle un día de secado.
+2. Nota de esta página: tres vueltas y endurecido.
+3. El tutorial construye copo de seis puntas desde anillo central, endurece y bloquea para colgar plano.
+4. Programa ganchillo una tarde y secado como paso siguiente en el calendario.
+5. No está terminado al último punto.
+6. Terminado cuando está seco, plano y con colgante que no se salga.
+7. Mantén lejos de vela encendida, como dice la página de hilo para cualquier ganchillo.
+8. Pieza endurecida se ablanda si se moja. Dilo en la tarjeta de cuidado.
 
 #### Scrunchie
 
-1. Choose this when you do not know a clothing size.
-2. The tutorial sizes the strip from a hair elastic, about twice the elastic's length, then seams the strip around the elastic and gathers it.
-3. Buy or borrow the elastic first.
-4. Do not crochet a strip and hope an elastic from a drawer will match.
-5. Finish by checking that the elastic still stretches after the seam, and that the seam is not a lump that will sit against the head.
-6. Weave the ends into the gathered fabric so they do not poke.
+1. Elígelo si no conoces talla de ropa.
+2. El tutorial mide la tira desde goma del pelo, unos dos veces su longitud, cose la tira alrededor y fruncir.
+3. Compra o pide la goma primero.
+4. No tejas tira y esperes que una goma del cajón encaje.
+5. Termina comprobando que la goma sigue elástica tras la costura y que la costura no hace bulto en la cabeza.
+6. Remata extremos en el tejido fruncido para que no pinchan.
 
-#### Simple flower
+#### Flor simple
 
-1. Choose this as an add-on, not as the only gift, unless you are sewing it to a wrapped present the person already wants.
-2. The tutorial is a flat five-petal flower.
-3. It includes a leaf made in one pass down a chain.
-4. Sew it to the mug cozy or to a plain gift.
-5. Do not sew it over a button, a loop, or a drawstring.
-6. Finish means the sewing thread is secure and the flower lies flat.
-7. A flower with a loose center will come off in a bag.
+1. Elígela como extra, no como único regalo, salvo cosida a un paquete que la persona ya quiera.
+2. Tutorial: flor plana de cinco pétalos.
+3. Incluye hoja en un paso bajando por cadena.
+4. Cósela al cozy o a regalo liso.
+5. No la cosas sobre botón, lazo o cordón.
+6. Terminado = hilo de costura firme y flor plana.
+7. Flor con centro suelto se cae en la bolsa.
 
-#### Fall leaf
+#### Hoja otoñal
 
-1. Choose this when you want a small appliqué and you have read that the stitch count is on paper, not from a finished leaf.
-2. The tutorial works the leaf around both sides of a chain and shapes it by stitch height, in two sizes.
-3. Pick one size before you chain, and follow that size's counts on that page.
-4. Do not average them.
-5. Finish by sewing it to something that can take a few stitches: a plain gift bag, the corner of a scarf you already made from the scarf tutorial, or a card.
-6. Do not sew it to a stretchy hat brim if you have not checked that the leaf buckles when the brim stretches.
+1. Elígela para apliqué pequeño si leíste que el conteo está en papel, no de hoja terminada.
+2. Tutorial trabaja la hoja a ambos lados de cadena y la forma por altura de punto, dos tallas.
+3. Elige talla antes de cadena y sigue conteos de esa talla en esa página.
+4. No promedios.
+5. Termina cosiéndola a algo que aguante puntadas: bolsa regalo lisa, esquina de bufanda ya hecha, o tarjeta.
+6. No la cosas a ala elástica de gorro sin comprobar si se frunce al estirar.
 
-#### Halloween coasters
+#### Posavasos Halloween
 
-1. They are on this list because a flat pumpkin disc and a granny set are fast, and because December still has people who want something for a table.
-2. They are not a hot pad.
-3. Choose them when a coaster is actually useful, and say on the care card that they are not for a hot pan.
-4. The tutorial keeps the disc flat with its own increase plan.
-5. If your disc bowls or ruffles, follow that page's fix.
-6. Do not add rounds until it looks big enough and then gift a warped circle.
-7. Finish by weaving ends and laying the set flat.
-8. A coaster that curls will not sit under a glass.
+1. Están en la lista porque disco calabaza plano y set granny son rápidos, y en diciembre aún hay quien quiere algo para mesa.
+2. No son salvamanteles.
+3. Elígelos si un posavasos es útil de verdad, y di en la tarjeta que no son para sartén caliente.
+4. El tutorial mantiene el disco plano con su plan de aumentos.
+5. Si el disco se abomba o ondula, sigue arreglo de esa página.
+6. No añadas vueltas hasta que parezca grande y regales círculo deforme.
+7. Termina rematando y dejando el set plano.
+8. Posavasos que se enrolla no sostiene vaso.
 
-#### Ornaments page
+#### Página de adornos
 
-1. The [ornament ideas](/easy-crochet-christmas-ornaments/) page lists fifteen shapes and writes one flat star in full.
-2. Use that star if you want a written pattern tonight.
-3. Use the links on that page for a tree or a snowflake rather than inventing either one here.
-4. Choose the star when you want one hanging gift with counts already written.
-5. Measure nothing on a body.
-6. Do plan a hanger and, if you stiffen it, a drying day.
-7. Fifteen ideas are a menu. One finished star is a gift.
-8. Do not start three shapes on December 23.
+1. [Ideas de adornos](/easy-crochet-christmas-ornaments/) lista quince formas y escribe una estrella plana completa.
+2. Usa esa estrella si quieres patrón escrito esta noche.
+3. Usa enlaces de esa página para árbol o copo, no los inventes aquí.
+4. Elige estrella para un regalo colgante con conteos ya escritos.
+5. No midas cuerpo.
+6. Planifica colgante y, si endureces, día de secado.
+7. Quince ideas son menú. Una estrella terminada es regalo.
+8. No empieces tres formas el 23 de diciembre.
 
-| Evening gift | What you must have first | Finished means |
+| Regalo de una tarde | Qué necesitas antes | Terminado significa |
 | --- | --- | --- |
-| Gift card holder | An ID-1 card, 3.370 by 2.125 in | Card slides in and out, ends woven. No overnight wait |
-| Mug cozy | The real mug, handle included | Button lands on that mug. Loop passes inside the handle |
-| Snowflake | A free day after the three rounds | Dry, flat, hanger will not pull out |
-| Scrunchie | The hair elastic, before you chain | Elastic still stretches. Seam is not a lump |
-| Flower or leaf | Something to sew it to | Thread secure, clear of buttons, loops, and drawstrings |
-| Coasters | A table use, and the care-card limit | Flat set. Not a hot pad |
+| Portatarjetas | Tarjeta ID-1, 3,370 × 2,125 in | Tarjeta entra y sale, extremos rematados. Sin noche de espera |
+| Cozy taza | Taza real, asa incluida | Botón cae en esa taza. Lazo pasa dentro del asa |
+| Copo | Día libre tras tres vueltas | Seco, plano, colgante firme |
+| Scrunchie | Goma del pelo antes de cadena | Goma sigue elástica. Costura sin bulto |
+| Flor u hoja | Algo donde coserla | Hilo firme, lejos de botones, lazos y cordones |
+| Posavasos | Uso en mesa y límite en tarjeta | Set plano. No salvamanteles |
 
-## A weekend: measure first, then the bulky or the fitted piece
+## Fin de semana: mide primero, luego la pieza gruesa o ajustada
 
-#### Chunky beanie
+#### Gorro grueso
 
-1. Choose this when you can measure a head or a hat they already wear, and when you can use bulky yarn so the weekend is enough.
-2. The tutorial uses a sideways ribbed brim and shows how to pick up the body evenly so the hat does not flare.
-3. Lay their hat flat, measure across the brim, and double it.
-4. That is the relaxed size, including the ease they already like.
-5. Take that number to the beanie page and use it as the target.
-6. Do not start the brim at a random chain and try it on if they are the person you are hiding the gift from.
-7. Finish by weaving the brim's ends and checking that the pick-up did not flare.
-8. A flared first inch will not block out into a fitted hat.
-9. Blocking is not a resize.
+1. Elígelo si puedes medir cabeza o gorro que ya use, y usar hilo bulky para que el fin de semana alcance.
+2. El tutorial usa ala acanalada de lado y muestra cómo recoger el cuerpo uniforme para que no abra.
+3. Extiende su gorro, mide el ala y duplica.
+4. Esa es talla relajada, con la holgura que ya le gusta.
+5. Lleva ese número a la página del gorro como objetivo.
+6. No empieces el ala con cadena al azar y pruebes si es la persona a la que sorprendes.
+7. Termina rematando extremos del ala y comprobando que la recogida no abrió.
+8. Primer centímetro abierto no se bloquea en gorro ajustado.
+9. Bloquear no redimensiona.
 
-#### Ear warmer
+#### Orejeras
 
-1. Choose this when you do not know the hat size and you still want something for a head.
-2. The tutorial is a ribbed band.
-3. The chain is the width and the rows are the circumference.
-4. You still size it from a head, but the stretch of ribbing forgives more than a fitted beanie does.
-5. If you cannot measure anything, this is the headwear option this page allows, not the beanie.
-6. Finish when the band meets in a join that does not twist, and when it slides on without a gap at the back.
-7. A twisted join is a new row, not a tug.
+1. Elígelas si no conoces talla de gorro y aun quieres algo para la cabeza.
+2. Tutorial: banda acanalada.
+3. La cadena es ancho y las filas contorno.
+4. Aún se mide desde cabeza, pero la elasticidad del canalé perdona más que gorro ajustado.
+5. Si no puedes medir nada, esta es la opción de cabeza que permite esta página, no el gorro.
+6. Termina cuando la banda se une sin torcer y entra sin hueco atrás.
+7. Unión torcida es fila nueva, no tirón.
 
-#### Fingerless gloves
+#### Guantes sin dedos
 
-1. Choose this when you can measure a hand or a glove that fits, and when you can make two the same way.
-2. The tutorial sizes from the wrist, the knuckles, and the thumb.
-3. This page's rule is the one to keep while you follow those counts: measure first, and with the thumb gap opposite the round join, both gloves are worked the same.
-4. You do not mirror a second glove into a different pattern.
-5. Lay a glove that fits them flat, measure across the palm, and double it.
-6. Then open the glove tutorial and use its wrist, knuckle, and thumb measurements as far as you can take them from that owned glove.
-7. If the owned glove will not give you the thumb length, do not guess.
-8. Switch to an ear warmer or a scrunchie.
-9. Finish by weaving ends on both gloves and checking that the thumb gap is opposite the join on each.
-10. A gap that drifted toward the join will sit in the wrong place on the hand.
+1. Elígelos si puedes medir mano o guante que le quede, y hacer dos igual.
+2. El tutorial mide desde muñeca, nudillos y pulgar.
+3. Regla de esta página: medir primero; con hueco de pulgar opuesto a la unión del espiral, ambos guantes se trabajan igual.
+4. No reflejes el segundo guante en otro patrón.
+5. Extiende guante que le quede, mide palma y duplica.
+6. Abre tutorial de guantes y usa medidas de muñeca, nudillo y pulgar del guante prestado.
+7. Si el guante no da longitud de pulgar, no adivines.
+8. Cambia a orejeras o scrunchie.
+9. Termina rematando ambos guantes y comprobando hueco de pulgar opuesto a unión en cada uno.
+10. Hueco desplazado hacia la unión quedará mal en la mano.
 
-#### Book or e-reader sleeve
+#### Funda libro o e-reader
 
-1. The [device case](/how-to-crochet-a-device-case/) tutorial is one method per shape: a folded flat sleeve for a laptop, a book, or a tablet, or a round pouch for something small.
-2. For a weekend gift, choose the flat sleeve and only if you can measure the device, ideally in the case they already use.
-3. Width and thickness both matter.
-4. A sleeve planned from a bare tablet will not take that tablet in a thick case.
-5. Write the measurements down before you chain.
-6. Finish when the device slides in with the case on, the fold does not gap at the sides, and the ends are woven.
-7. A sleeve that only fits the bare device is not the gift you measured for.
+1. Tutorial [funda dispositivo](/how-to-crochet-a-device-case/): método por forma — funda plana plegada para portátil, libro o tablet, o bolsa redonda para algo pequeño.
+2. Para regalo de fin de semana, elige funda plana solo si puedes medir el aparato, idealmente en la funda que ya use.
+3. Ancho y grosor importan.
+4. Funda planificada desde tablet desnuda no entrará con funda gruesa.
+5. Anota medidas antes de cadena.
+6. Termina cuando el aparato entra con funda, el pliegue no abre a los lados y extremos rematados.
+7. Funda que solo encaja desnudo no es el regalo que mediste.
 
-#### Wine bottle bag
+#### Bolsa botella de vino
 
-1. Choose this when you have the bottle.
-2. The tutorial uses that bottle as the form: base, sides, and cord planned from it, with a handle so you never lift the bottle by the cord.
-3. Do not substitute a similar bottle from the shop if the one you will give is a different shape.
-4. Finish by putting the real bottle in, closing the drawstring, and lifting by the handle.
-5. If the only way to carry it is the cord, the handle is not finished.
-6. Weave the ends so they cannot fall into the bottle neck.
+1. Elígela cuando tienes la botella.
+2. El tutorial usa esa botella como molde: base, lados y cordón planificados, con asa para no levantar por el cordón.
+3. No sustituyas botella parecida de tienda si la de regalo es otra forma.
+4. Termina metiendo botella real, cerrando cordón y levantando por el asa.
+5. Si solo puedes llevarla por el cordón, el asa no está terminada.
+6. Remata extremos para que no caigan al cuello de la botella.
 
 <div class="warning">
 
-Measure before the first chain on every weekend project. A beanie without a doubled brim number, gloves without a palm, a sleeve without thickness, and a bottle bag without that bottle are guesses. A guess is a gift that does not fit.
+Mide antes del primer punto en cada proyecto de fin de semana. Gorro sin ala duplicada, guantes sin palma, funda sin grosor y bolsa botella sin esa botella son suposiciones. Suposición = regalo que no encaja.
 
 </div>
 
-## From October: long pieces and pieces with parts
+## Desde octubre: piezas largas y con partes
 
-#### Gnome
+#### Gnomo
 
-1. Choose this when you can start early and you want a stuffed figure rather than a garment.
-2. The tutorial is four pieces: a body worked from the top down to a flat base, a tall hat, a nose, and a beard.
-3. The hat length is what makes it read as a gnome, and on that page the hat comes down to the nose.
-4. The base is weighted before it is closed.
-5. Schedule the body, the hat, the nose, and the beard as separate sittings if your ten-row timing says one sitting will not hold.
-6. Finish means the weight is in, the opening is closed, the hat sits at the length that page describes, and there are no loose ends a child could pull.
-7. Do not add buttons or plastic eyes that can come off.
-8. Follow that page for how the face is made.
-9. This page is not a second gnome pattern.
+1. Elígelo si puedes empezar pronto y quieres figura rellena, no prenda.
+2. Tutorial: cuatro piezas — cuerpo de arriba abajo a base plana, gorro alto, nariz y barba.
+3. La longitud del gorro lo hace leerse como gnomo; en esa página el gorro baja hasta la nariz.
+4. La base se pesa antes de cerrar.
+5. Programa cuerpo, gorro, nariz y barba en sesiones separadas si tu tiempo de diez filas no cabe en una.
+6. Terminado = peso dentro, cierre hecho, gorro a la longitud de esa página, sin extremos sueltos que un niño tire.
+7. Sin botones ni ojos de plástico desprendibles.
+8. Sigue esa página para la cara.
+9. Esta página no es un segundo patrón de gnomo.
 
-#### Christmas tree
+#### Árbol de Navidad
 
-1. Choose a tree when you want a decoration and you have read that it is a cone, not a blanket.
-2. The tutorial includes a standing cone worked from the tip, a flat triangle, and stacked rounds.
-3. Pick one of those three before you chain, and follow that shape's counts on that page.
-4. A standing tree needs a flat base and weight if that page calls for them, or it will not stand.
-5. A flat triangle is the one to choose if you want an ornament rather than a table piece.
-6. Do not start the cone and switch to the triangle in the same yarn without reading the second set of counts.
-7. Finish the standing one only when it stands on its own.
-8. Finish the flat one when it lies flat and has a hanger.
+1. Elige árbol para decoración si leíste que es cono, no manta.
+2. Tutorial: cono de pie desde punta, triángulo plano y vueltas apiladas.
+3. Elige una de las tres antes de cadena y sigue conteos de esa forma en esa página.
+4. Cono de pie necesita base plana y peso si esa página lo pide, o no se sostiene.
+5. Triángulo plano si quieres adorno, no pieza de mesa.
+6. No empieces cono y cambies a triángulo en mismo hilo sin leer segundo conteo.
+7. Termina el de pie solo cuando se sostiene solo.
+8. Termina el plano cuando yace plano y tiene colgante.
 
-#### Beginner scarf
+#### Bufanda principiante
 
-1. Choose this when the person will actually wear a scarf and you can start with enough time to swatch.
-2. The tutorial plans a half double crochet scarf from your swatch.
-3. Width is the stitch count. Length is the rows.
-4. Swatch before you trust the width.
-5. If the swatch is wider than you thought, a scarf at the same tension will be heavier and longer in yarn than you bought.
-6. Buy after the swatch, not before.
-7. Finish by weaving every end.
-8. A long scarf with a tail at each color change is not done.
-9. Block only if the weaving-ends page's reasons apply.
-10. Blocking will not turn a too-narrow swatch into the width you wanted.
+1. Elígela si la persona usará bufanda y tienes tiempo para muestra.
+2. Tutorial planifica bufanda en media punto alto desde tu muestra.
+3. Ancho = conteo de puntos. Largo = filas.
+4. Muestra antes de confiar en ancho.
+5. Muestra más ancha de lo pensado = bufanda más pesada y más hilo del comprado.
+6. Compra tras muestra, no antes.
+7. Termina rematando cada extremo.
+8. Bufanda larga con cola en cada cambio de color no está hecha.
+9. Bloquea solo si aplica la página de remates.
+10. Bloquear no ensancha muestra estrecha.
 
-#### Hooded scarf
+#### Bufanda con capucha
 
-1. Choose this only if October is still honest.
-2. The tutorial explains how a hood is folded from a rectangle, and a 12-inch panel will not fit an adult head.
-3. Read that limit before you chain.
-4. Measure, or follow that page's adult dimensions, and do not shrink the panel to save yarn.
-5. This is a long project. Put it on the calendar in weeks, not in evenings.
-6. Finish when the hood fold matches that page, the scarf ends are even, and the ends are woven.
-7. A hood that is short because the panel was shortened will not become a hood in the wash.
+1. Elígela solo si octubre aún es honesto.
+2. Tutorial explica capucha plegada desde rectángulo; panel de 12 pulgadas no cabe en cabeza adulta.
+3. Lee ese límite antes de cadena.
+4. Mide o sigue dimensiones adultas de esa página; no acortes panel para ahorrar hilo.
+5. Proyecto largo. Ponlo en calendario en semanas, no en tardes.
+6. Termina cuando pliegue de capucha coincide con esa página, extremos de bufanda parejos y rematados.
+7. Capucha corta por panel acortado no se convierte en capucha al lavar.
 
-#### Baby blanket
+#### Manta de bebé
 
-1. Choose this when you can wash a swatch and wait for it to dry before you buy the rest of the yarn.
-2. The tutorial is a plain half double crochet rectangle from that washed swatch.
-3. No buttons and no appliqués.
-4. A baby blanket with buttons or ties is a hazard, which is why this page says no.
-5. Finish when the rectangle is the size the washed gauge predicts, the ends are woven, and the care card copies the yarn label.
-6. Do not sew on the fall leaf, the flower, or a gnome.
-7. Plain is the gift.
+1. Elígela si puedes lavar muestra y esperar secado antes de comprar resto del hilo.
+2. Tutorial: rectángulo liso en media punto alto desde muestra lavada.
+3. Sin botones ni apliqués.
+4. Manta con botones o lazos es riesgo; por eso esta página dice no.
+5. Termina cuando rectángulo tiene tamaño que predice jauge lavada, extremos rematados y tarjeta copia etiqueta.
+6. No cosas hoja, flor ni gnomo.
+7. Liso es el regalo.
 
-#### Slippers
+#### Pantuflas
 
-1. Choose these only if you can measure the foot, including over the top of the foot, or if you accept that they are hard to make as a surprise.
-2. The tutorial is a sole, a toe cap wide enough to go over the toes, and a heel wall.
-3. A sole that is pure yarn is slippery on wood floors.
-4. Read the finishing notes on that page before you gift them, and put the slip warning on the care card.
-5. Inside shoe length, heel to toe, is close to foot length, with a little extra room in the shoe.
-6. It does not replace the instep measurement.
-7. If you cannot get the instep, pick another gift.
-8. Finish when both slippers match and the sole warning is written down.
-9. Do not promise they are safe on stairs or on a hard floor.
+1. Elígelas solo si puedes medir pie, incluido empeine, o aceptas que son difíciles como sorpresa.
+2. Tutorial: suela, puntera ancha sobre dedos y pared de talón.
+3. Suela solo de hilo resbala en madera.
+4. Lee notas finales antes de regalar; pon aviso de resbalón en tarjeta.
+5. Longitud interior de zapato ≈ pie, con holgura extra.
+6. No sustituye medida de empeine.
+7. Sin empeine, elige otro regalo.
+8. Termina con pareja igual y aviso escrito.
+9. No prometas seguridad en escaleras o suelo duro.
 
-| October project | Parts or limit already on its page | Do not gift it when |
+| Proyecto de octubre | Partes o límite en su página | No regalar cuando |
 | --- | --- | --- |
-| Gnome | Four pieces. Hat comes down to the nose. Base weighted before it is closed | Loose ends, buttons, or plastic eyes a child could pull off |
-| Tree | Standing cone, flat triangle, or stacked rounds. Pick one | The standing tree will not stand, or the flat one has no hanger |
-| Scarf | Half double crochet from your swatch | Ends still hanging at each color change |
-| Hooded scarf | A 12-inch panel will not fit an adult head | The panel was shortened to save yarn |
-| Baby blanket | Plain half double crochet from a washed swatch | Buttons, ties, a leaf, a flower, or a gnome sewn on |
-| Slippers | Sole, toe cap, heel wall. Instep only the foot can give | No instep measurement, or no slip warning on the card |
+| Gnomo | Cuatro piezas. Gorro hasta nariz. Base pesada antes de cerrar | Extremos sueltos, botones u ojos que un niño quite |
+| Árbol | Cono de pie, triángulo plano o vueltas apiladas. Elige uno | Cono no se sostiene, o plano sin colgante |
+| Bufanda | Media punto alto desde muestra | Extremos colgando en cada cambio de color |
+| Bufanda capucha | Panel 12 in no cabe en cabeza adulta | Panel acortado para ahorrar hilo |
+| Manta bebé | Rectángulo liso desde muestra lavada | Botones, lazos, hoja, flor o gnomo cosidos |
+| Pantuflas | Suela, puntera, talón. Empeine solo lo da el pie | Sin empeine o sin aviso de resbalón |
 
-## People who do not want another hat
+## Personas que no quieren otro gorro (más opciones)
 
-A hat is the default crochet gift, and a lot of people already own one. Choose from this list when the person has said so, or when you have never seen them in a hat.
+Un gorro es el regalo a ganchillo por defecto crochet gift, and a lot of people already own one. Choose from this list when the person has said so, or when you have never seen them in a hat.
 
 #### Drawstring bag, makeup pouch, or pumpkin zipper pouch
 
@@ -501,7 +501,7 @@ A hat is the default crochet gift, and a lot of people already own one. Choose f
 8. A cozy gifted with a cheerful note about reheating soup is a dangerous note.
 9. Write the limit instead.
 
-## Measure without asking
+## Medir sin preguntar (repaso)
 
 <figure class="diagram">
 <img src="/diagrams/christmas-gifts-guide-measure.svg" alt="Four measurements from owned objects: a hat laid flat and doubled, a phone measured in its case including thickness, a glove measured across the palm and doubled, and a shoe measured inside from heel to toe." width="640" height="420" loading="lazy" decoding="async" />
@@ -572,7 +572,7 @@ If you cannot measure anything, pick a project that does not need a body or a de
 | The actual bottle | That bottle, not a similar one | Wine bottle bag |
 | The actual bowl | That bowl | Bowl cozy, with the heat limit on the card |
 
-## Finish so it can be wrapped
+## Terminar para poder envolver
 
 <figure class="diagram">
 <img src="/diagrams/christmas-gifts-guide-finish.svg" alt="Four finishing steps: weave every end, let stiffener or a washed swatch dry, write a care card, and keep the ball band pinned to a spare strand." width="640" height="420" loading="lazy" decoding="async" />
@@ -624,7 +624,7 @@ Keep the ball band yourself, pinned to a leftover length of yarn, so you can rep
 7. If the check fails, you still have a tutorial to return to.
 8. Wrapping a failure does not turn it into a fit.
 
-## What not to promise, and what not to stack
+## Qué no prometer y qué no apilar
 
 #### Limits you do not get to invent
 
@@ -644,7 +644,7 @@ Keep the ball band yourself, pinned to a leftover length of yarn, so you can rep
 6. If you want to change a stitch, you are no longer following the linked tutorial, and this page does not contain a replacement pattern for you to follow instead.
 7. Choose a different linked tutorial whose size and skill match the time you have.
 
-## Read the linked page once before you buy anything
+## Lee la página enlazada una vez antes de comprar
 
 Sit down with the tutorial and a blank card. You are not starting the project. You are finding out whether it is the project.
 
@@ -683,7 +683,7 @@ Sit down with the tutorial and a blank card. You are not starting the project. Y
 8. If the notions, the blanks, and the drying day do not fit, choose again.
 9. Re-reading the same page will not create a measurement you do not have.
 
-## When the plan slips, switch on purpose
+## Cuando el plan se retrasa, cambia a propósito
 
 A slipped plan is a project that still has rows left on the day you needed it finished. Switching is allowed. Panicking into a new, unmeasured project is not.
 
@@ -728,7 +728,7 @@ Write the switch down so you do not restart the failed project at midnight. One 
 | Sleeve will not take the device | Remeasure in the case, including thickness, or switch | Add random rounds |
 | Snowflake still wet | Give something else, or give it the next day | Tissue it and call it dry |
 
-## Which finishing method belongs to which gift
+## Qué método de acabado corresponde a qué regalo
 
 These are different operations. Using the wrong one wastes the day you saved for finishing.
 
@@ -783,7 +783,7 @@ These are different operations. Using the wrong one wastes the day you saved for
 3. Do not run that test.
 4. The pages do not claim the objects are safe for it.
 
-## The morning you wrap
+## La mañana en que envuelves
 
 #### What stays home, what goes in the box
 
@@ -825,7 +825,7 @@ If the check fails, you do not wrap it. You either fix it from the linked tutori
 3. If two yarns were used, name both.
 4. If you sewed a flower to a cozy, say the flower is sewn on and should not be tugged off to use the yarn.
 
-## Pairs that stay one gift, and piles that become three
+## Parejas que siguen siendo un regalo, y pilas que son tres
 
 #### Combinations that stay one gift
 
@@ -852,7 +852,7 @@ If the check fails, you do not wrap it. You either fix it from the linked tutori
 5. If you want the box to look fuller, add the care card, the spare-yarn note you kept at home, and a finished small piece you already checked.
 6. Do not add a half-done second tutorial.
 
-## Buy yarn after you know the tutorial, not before
+## Compra hilo después de conocer el tutorial, no antes
 
 The shop is where Christmas crochet goes wrong, because the skein is prettier than the calendar.
 
@@ -882,7 +882,7 @@ The shop is where Christmas crochet goes wrong, because the skein is prettier th
 5. You do not need to ask the clerk to guess a hat size.
 6. You need your doubled brim measurement, or your decision to switch to an ear warmer because you do not have it.
 
-## A single gift, followed all the way to the box
+## Un solo regalo, de punta a punta hasta la caja
 
 Pick one line and stay with it. Here is what staying looks like for three different windows, without adding stitches this page does not own.
 
@@ -930,24 +930,24 @@ Any other project on this page can be followed the same way: one tutorial, one m
 
 </div>
 
-## Frequently asked
+## Preguntas frecuentes
 
-### Which of these is the best first Christmas project?
+### Cuál es el mejor primer proyecto navideño?
 
 The gift card holder or the flat star on the ornament page. Both are small, and both tell you quickly whether your tension will cooperate.
 
-### Can I sell these?
+### Puedo venderlos?
 
 The tutorials explain techniques and original project notes for this site. Selling a finished object you made is ordinary. Copying another designer's published pattern is not, and this page does not grant that.
 
-### How do I know an evening project will actually fit in an evening?
+### Cómo sé que un proyecto de una tarde cabe en una tarde?
 
 1. Time ten rows, or one repeat, in your yarn.
 2. Multiply by the amount of crochet on the linked page, then add sewing and end-weaving.
 3. If stiffener is involved, add a drying day that is not part of the evening.
 4. The gift card holder can end when the sewing ends. The snowflake cannot.
 
-### I only have evenings, and the beanie is a weekend project. Can I still make it?
+### Solo tengo tardes y el gorro es de fin de semana. Puedo hacerlo igual?
 
 1. Split the weekend method across evenings, and keep the measurement.
 2. Evening one is the swatch and the brim.
@@ -955,64 +955,64 @@ The tutorials explain techniques and original project notes for this site. Selli
 4. Do not start on the night before you need it.
 5. Bulky yarn is faster than worsted, and it is still not instant.
 
-### What if I cannot measure the person at all?
+### Y si no puedo medir a la persona?
 
 1. Use the scrunchie, the flat star or another ornament on the ornament page, the gift card holder, or the ear warmer.
 2. Skip slippers, because the instep measurement only the foot can give.
 3. Skip a phone sleeve if you would be guessing the phone.
 
-### The snowflake is crocheted and still curly. Is it done?
+### El copo está tejido y aún rizado. Está hecho?
 
 1. No. The tutorial stiffens and blocks it so it hangs flat.
 2. Give it the drying time.
 3. A damp snowflake boxed overnight will dry in the shape of the box.
 
-### Can I give the bowl cozy as a hot pad?
+### Puedo regalar el cozy de cuenco como salvamanteles?
 
 1. No. It is cotton planned from a bowl.
 2. It is not a hot pad, and it is not claimed as microwave-safe.
 3. Do not microwave it.
 4. Write that on the care card.
 
-### Can I start the hooded scarf in December?
+### Puedo empezar la bufanda con capucha en diciembre?
 
 1. Only if your ten-row timing says the remaining days are enough.
 2. Only if you have already read that a 12-inch panel will not fit an adult head.
 3. The hood is a long rectangle folded into a hood.
 4. Starting late is how it becomes a scarf with no hood.
 
-### Can I make the gnome and the Santa in one week?
+### Puedo hacer gnomo y Santa en una semana?
 
 1. No. Santa is a separate technique page for that shape.
 2. The gnome is four pieces.
 3. A blanket in the same week is a third project.
 4. Pick one.
 
-### What goes on the care card?
+### Qué va en la tarjeta de cuidado?
 
 The fiber from the label, how to wash it, and what the object is not. Keep the ball band at home, pinned to a spare strand, for a later repair.
 
-### The mug cozy will not close. What do I check?
+### El cozy de taza no cierra. Qué reviso?
 
 1. The mug, not a stand-in glass.
 2. The strip is worked sideways and the loop has to pass inside the handle.
 3. Measure that mug and follow the cozy tutorial again.
 4. Do not move the button so far that the fabric strains.
 
-### Can I sew the flower onto the beanie?
+### Puedo coser la flor en el gorro?
 
 1. Sew it only where the fabric does not have to stretch across the flower.
 2. A brim that stretches will buckle a stiff flower.
 3. The mug cozy, after the button is placed, is the combination this page already allows.
 4. Keep the flower off the button and off the handle loop.
 
-### Is the market bag a grocery tote I can promise will hold a full shop?
+### La bolsa de mercado aguanta la compra completa?
 
 1. No. The tutorial is not load-rated.
 2. Give it to someone who already carries a market bag, and say so on the card.
 3. Weave the ends at the handles.
 
-### Which gift needs no body measurement and no drying time?
+### Qué regalo no pide medida corporal ni secado?
 
 1. The gift card holder, if you have an ID-1 card and you weave the ends in the same sitting.
 2. The scrunchie needs an elastic, not a body measurement, and it does not need stiffener.

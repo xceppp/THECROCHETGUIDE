@@ -31,7 +31,7 @@ Solo algodón. El acrílico puede derretirse y quemarse. No uses hilo metálico,
 
 ## Paso 1: Mide tres sitios del bol
 
-![Una cinta tendida sobre un bol liso](../../assets/articles/how-to-crochet-a-bowl-cozy-2.jpg "Ilustración. Mide tu bol. Las marcas del dibujo no son el tamaño del ejemplo.")
+![Una cinta tendida sobre un bol liso](../../../assets/articles/how-to-crochet-a-bowl-cozy-2.jpg "Ilustración. Mide tu bol. Las marcas del dibujo no son el tamaño del ejemplo.")
 
 Anota tres medidas en pulgadas, no dos:
 
@@ -70,7 +70,7 @@ Punto de control antes del cuadrado real: puedes decir tus puntos por pulgada y 
 
 ## Materiales
 
-![Hilo de algodón crema, un gancho y un bol liso](../../assets/articles/how-to-crochet-a-bowl-cozy-1.jpg "Ilustración. Solo algodón. El metraje no es de un cubrebol pesado.")
+![Hilo de algodón crema, un gancho y un bol liso](../../../assets/articles/how-to-crochet-a-bowl-cozy-1.jpg "Ilustración. Solo algodón. El metraje no es de un cubrebol pesado.")
 
 - **Algodón** worsted. Lee la etiqueta. Si dice acrílico, mezcla, metálico o no dice algodón, úsalo en otro proyecto. El acrílico puede derretirse. El hilo metálico puede calentarse. La lana puede chamuscarse. [Grosores de hilo](/yarn-weight-chart/).
 - El gancho que te dio la muestra. El gancho del ejemplo es G/6 EE.UU. (4,0 mm) solo si ese gancho te da de verdad 4 puntos bajos por pulgada.
@@ -108,7 +108,7 @@ Haz el segundo cuadrado con el mismo conteo. Si sale más ancho, cambió la tens
 
 ## Paso 4: Une para que los lados no se ondulen
 
-![Dos cuadrados crema apilados, bordes alineados](../../assets/articles/how-to-crochet-a-bowl-cozy-3.jpg "Ilustración. Ambos cuadrados necesitan el mismo conteo antes de la unión.")
+![Dos cuadrados crema apilados, bordes alineados](../../../assets/articles/how-to-crochet-a-bowl-cozy-3.jpg "Ilustración. Ambos cuadrados necesitan el mismo conteo antes de la unión.")
 
 Mantén los cuadrados juntos, revés hacia dentro si distingues un revés. Une el algodón en una esquina. Punto bajo atravesando ambas capas.
 
@@ -144,11 +144,11 @@ En el ejemplo, un pellizco de 2 pulgadas da 12 − 2 − 2 = **8 pulgadas** de c
 
 Cose primero dos esquinas opuestas, coloca el bol y ajusta las otras dos. Si el bol no baja, los pellizcos son demasiado largos. Saca uno. Si el borde queda por encima del tejido, los pellizcos son demasiado cortos o el cuadrado era pequeño antes de coser. Acortar un pellizco devuelve centro. No añade hilo a un cuadrado que nunca fue lo bastante alto. En ese caso, deshaz los pellizcos y añade filas.
 
-![Una esquina pellizcada y cosida para que el lado se levante](../../assets/articles/how-to-crochet-a-bowl-cozy-4.jpg "Ilustración. La longitud del pellizco sale de tu bol. Dos pulgadas es el ejemplo que falla la pared de 3 pulgadas.")
+![Una esquina pellizcada y cosida para que el lado se levante](../../../assets/articles/how-to-crochet-a-bowl-cozy-4.jpg "Ilustración. La longitud del pellizco sale de tu bol. Dos pulgadas es el ejemplo que falla la pared de 3 pulgadas.")
 
 El fondo debe seguir lo bastante ancho para la base que mediste en el paso 1.
 
-![El cubrebol en una mesa con un bol liso dentro](../../assets/articles/how-to-crochet-a-bowl-cozy-5.jpg "Ilustración. Soporte de mesa en el dibujo. El comportamiento con calor no se probó.")
+![El cubrebol en una mesa con un bol liso dentro](../../../assets/articles/how-to-crochet-a-bowl-cozy-5.jpg "Ilustración. Soporte de mesa en el dibujo. El comportamiento con calor no se probó.")
 
 ## Calor
 

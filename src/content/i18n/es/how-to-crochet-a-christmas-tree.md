@@ -25,7 +25,7 @@ El cono de pie se trabaja de punta abajo; la base plana va al final. Empezar aba
 
 Términos estadounidenses. [Abreviaturas](/crochet-abbreviations-chart/). Ilustraciones; sin tamaño acabado.
 
-![Árbol de Navidad verde de ganchillo de pie sobre mesa de madera](../../assets/articles/how-to-crochet-a-christmas-tree-result.jpg "Ilustración. Aspecto previsto.")
+![Árbol de Navidad verde de ganchillo de pie sobre mesa de madera](../../../assets/articles/how-to-crochet-a-christmas-tree-result.jpg "Ilustración. Aspecto previsto.")
 
 ## Cuál quieres
 
@@ -53,7 +53,7 @@ Un círculo plano de sc quiere ~seis puntos nuevos por vuelta. Menos, y el borde
 
 ## Método 1: cono escalonado
 
-![Manos tejiendo cono verde en espiral](../../assets/articles/how-to-crochet-a-christmas-tree-1.jpg "Ilustración. Espiral; marca cada vuelta.")
+![Manos tejiendo cono verde en espiral](../../../assets/articles/how-to-crochet-a-christmas-tree-1.jpg "Ilustración. Espiral; marca cada vuelta.")
 
 Espiral desde la punta.
 
@@ -121,13 +121,13 @@ Tres círculos planos como [calabaza](/how-to-crochet-a-pumpkin-step-by-step/) v
 
 ## Que se sostenga
 
-![Árbol verde siendo rellenado](../../assets/articles/how-to-crochet-a-christmas-tree-2.jpg "Ilustración. Relleno firme y peso en base.")
+![Árbol verde siendo rellenado](../../../assets/articles/how-to-crochet-a-christmas-tree-2.jpg "Ilustración. Relleno firme y peso en base.")
 
 Peso abajo centrado antes de cerrar. Base plana (vuelta BLO). Mitad inferior firme. Desplaza aumentos para evitar costura que inclina.
 
 ## Decorar
 
-![Cosiendo tronco marrón](../../assets/articles/how-to-crochet-a-christmas-tree-3.jpg "Ilustración. Decora con forma estable.")
+![Cosiendo tronco marrón](../../../assets/articles/how-to-crochet-a-christmas-tree-3.jpg "Ilustración. Decora con forma estable.")
 
 Nudos franceses contrastantes = adornos ordenados. Cuentas/botones = riesgo para niños; borda. Estrella plana en punta. Seis adornos bastan.
 

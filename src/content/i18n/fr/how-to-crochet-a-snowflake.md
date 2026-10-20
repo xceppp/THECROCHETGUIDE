@@ -30,9 +30,9 @@ La partie crochet d'un flocon, ce sont trois courts tours. Ce qui décide s'il r
 
 Le crochet est du [travail en rond](/crochet-in-the-round/) ordinaire, avec des mailles volontairement espacées. La taille finie dépend du fil et du blocage ; les pouces ici sont indicatifs, pas un résultat mesuré. Les images illustrent la forme visée.
 
-![Mains travaillant un flocon blanc au fil fin avec crochet acier](../../assets/articles/how-to-crochet-a-snowflake-1.jpg "Illustration. Le crochet va vite. Le blocage décide du rendu.")
+![Mains travaillant un flocon blanc au fil fin avec crochet acier](../../../assets/articles/how-to-crochet-a-snowflake-1.jpg "Illustration. Le crochet va vite. Le blocage décide du rendu.")
 
-![Flocon blanc fini aux pointes rigides ouvertes](../../assets/articles/how-to-crochet-a-snowflake-result.jpg "Illustration. Pointes plates après rigidification.")
+![Flocon blanc fini aux pointes rigides ouvertes](../../../assets/articles/how-to-crochet-a-snowflake-result.jpg "Illustration. Pointes plates après rigidification.")
 
 ## Matériel
 
@@ -47,7 +47,7 @@ Abréviations en termes US.
 
 Les vrais flocons ont une symétrie d'ordre six, liée à la glace. Des flocons crochet à huit branches existent et passent bien. Six se lit flocon tout de suite. Cinq, fleur ou étoile de mer. Travaillez par multiples de six et la forme fait une grande part du travail.
 
-![Motif fil blanc à cinq boucles de chaînes depuis un anneau central fermé](../../assets/articles/how-to-crochet-a-snowflake-4.jpg "Illustration. Même construction avec cinq boucles au lieu de six. Personne n'appellerait ça un flocon ; d'où l'importance du compte.")
+![Motif fil blanc à cinq boucles de chaînes depuis un anneau central fermé](../../../assets/articles/how-to-crochet-a-snowflake-4.jpg "Illustration. Même construction avec cinq boucles au lieu de six. Personne n'appellerait ça un flocon ; d'où l'importance du compte.")
 
 ## Trois tours
 
@@ -92,7 +92,7 @@ Les quatre marchent et échouent différemment. Si le flocon compte, rigidifiant
 
 ## Blocage
 
-![Flocon blanc humide épinglé à plat sur planche mousse](../../assets/articles/how-to-crochet-a-snowflake-3.jpg "Illustration. Chaque pointe épinglée, tirée en longueur, jusqu'à sec complet.")
+![Flocon blanc humide épinglé à plat sur planche mousse](../../../assets/articles/how-to-crochet-a-snowflake-3.jpg "Illustration. Chaque pointe épinglée, tirée en longueur, jusqu'à sec complet.")
 
 1. Trempez jusqu'à saturation du fil, pas seulement la surface.
 2. Pressez doucement. Ne tordez pas, ou les bras sèchent tordus.

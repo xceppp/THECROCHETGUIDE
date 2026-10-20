@@ -26,7 +26,7 @@ Si vous n’avez jamais changé de couleur proprement, lisez d’abord [Changer 
 
 Termes américains partout. Les tours sont ceux du granny square standard. Les images illustrent le rendu fini ; traitez les plans de couleur comme un guide que vous pouvez adapter à votre fil.
 
-![Un jeu de granny squares Halloween finis en bonbon maïs, orange et couleurs sombres de saison](../../assets/articles/halloween-granny-square-variations-result.jpg "Illustration. Le rendu visé par ces variations de couleur.")
+![Un jeu de granny squares Halloween finis en bonbon maïs, orange et couleurs sombres de saison](../../../assets/articles/halloween-granny-square-variations-result.jpg "Illustration. Le rendu visé par ces variations de couleur.")
 
 ## Démarrer chaque tour de granny de façon cohérente
 
@@ -42,7 +42,7 @@ Abréviations : [tableau](/crochet-abbreviations-chart/). Le granny classique ut
 
 ## Étape 1 : mouvement granny classique (une couleur)
 
-![Un crochet travaillant un groupe de trois brins doubles dans l’espace de chaînettes d’un granny square orange](../../assets/articles/halloween-granny-square-variations-1.jpg "Illustration. Étape 1 — les groupes vont dans les espaces, jamais sur le sommet des mailles.")
+![Un crochet travaillant un groupe de trois brins doubles dans l’espace de chaînettes d’un granny square orange](../../../assets/articles/halloween-granny-square-variations-1.jpg "Illustration. Étape 1 — les groupes vont dans les espaces, jamais sur le sommet des mailles.")
 
 **Rnd 1.** Ch 4, joindre pour former un anneau (ou anneau magique). Ch 3 (compte comme br), 2 br dans l’anneau, ch 2, *3 br dans l’anneau, ch 2 ; répéter de * deux fois de plus, joindre au sommet du ch-3 de départ. (4 groupes, 4 espaces de coin)
 
@@ -64,7 +64,7 @@ Comptez avant de changer de couleur. Un côté avec trop peu de groupes est bien
 
 ## Étape 2 : anneaux bonbon maïs
 
-![Un granny square plat en tours concentriques jaune, orange et blanc](../../assets/articles/halloween-granny-square-variations-2.jpg "Illustration. Étape 2 — bonbon maïs du centre vers l’extérieur : jaune, puis orange, puis blanc.")
+![Un granny square plat en tours concentriques jaune, orange et blanc](../../../assets/articles/halloween-granny-square-variations-2.jpg "Illustration. Étape 2 — bonbon maïs du centre vers l’extérieur : jaune, puis orange, puis blanc.")
 
 Travaillez chaque tour dans une couleur différente : jaune doré au centre, puis orange citrouille, puis blanc doux (ou crème) sur les tours extérieurs.
 
@@ -90,7 +90,7 @@ Si les jointures forment une diagonale sur le carré, commencez chaque nouvelle 
 
 ## Étape 3 : centre sombre, bord calme
 
-![Un granny square avec centre noir profond et tours extérieures orange citrouille vif](../../assets/articles/halloween-granny-square-variations-4.jpg "Illustration. Étape 3 — centre sombre, bord clair. Les tours extérieures absorbent les chutes.")
+![Un granny square avec centre noir profond et tours extérieures orange citrouille vif](../../../assets/articles/halloween-granny-square-variations-4.jpg "Illustration. Étape 3 — centre sombre, bord clair. Les tours extérieures absorbent les chutes.")
 
 Gardez les tours 1–2 en noir, puis passez à l’orange ou au violet sur les tours extérieurs. Le centre sombre se lit comme un vide ; les anneaux clairs empêchent une couverture de ressembler à un trou dans le tissu.
 
@@ -102,7 +102,7 @@ Cette variation pardonne les chutes car les tours extérieures utilisent le plus
 
 ## Étape 4 : joindre les carrés en jeu
 
-![Deux granny squares tenus bord à bord pendant qu’une aiguille les joint maille par maille](../../assets/articles/halloween-granny-square-variations-3.jpg "Illustration. Étape 4 — alignez les deux bords maille par maille ou les coins dériveront.")
+![Deux granny squares tenus bord à bord pendant qu’une aiguille les joint maille par maille](../../../assets/articles/halloween-granny-square-variations-3.jpg "Illustration. Étape 4 — alignez les deux bords maille par maille ou les coins dériveront.")
 
 Bloquez chaque carré à la même mesure avant de joindre — voir [cacher les fils et bloquer](/weaving-in-ends-and-blocking/). Joignez en maille coulée ou point surjet en noir pour que les coutures disparaissent dans la couleur la plus sombre.
 

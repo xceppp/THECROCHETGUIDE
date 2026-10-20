@@ -31,7 +31,7 @@ Un manchon de tasse est une bande de mailles serrées qui entoure la tasse d’u
 
 Termes américains. La maille serrée US est la bride UK. **ms** = `sc`, **m.b.** = `hdc`, **br** = `dc`. [Abréviations](/crochet-abbreviations-chart/). Si votre [maille serrée](/basic-crochet-stitches/) est régulière, vous êtes prêt. Les images sont des illustrations. Aucun manchon pour cette page n’a été crocheté ni essayé sur une tasse. La tasse de 10 pouces ci-dessous sert d’exemple pour le calcul.
 
-![Un manchon de tasse au crochet fait main en crème et sauge autour d’une tasse en céramique avec fermeture à bouton en bois](../../assets/articles/crochet-mug-cozy-for-beginners-result.jpg "Illustration. Elle montre une bande texturée et un rabat rond avec bouton. Cette page travaille des ms simples avec une boucle en mailles en l’air.")
+![Un manchon de tasse au crochet fait main en crème et sauge autour d’une tasse en céramique avec fermeture à bouton en bois](../../../assets/articles/crochet-mug-cozy-for-beginners-result.jpg "Illustration. Elle montre une bande texturée et un rabat rond avec bouton. Cette page travaille des ms simples avec une boucle en mailles en l’air.")
 
 
 ## Comment le manchon est construit
@@ -49,7 +49,7 @@ Cela change aussi les rayures. Un changement de couleur au début d’un rang fa
 
 ## Mesurer la tasse
 
-![Un ruban autour d’une tasse en céramique à côté d’un rectangle de manchon au crochet](../../assets/articles/crochet-mug-cozy-for-beginners-1.jpg "Illustration. La tasse est le modèle. Mesurez avant de chaîner.")
+![Un ruban autour d’une tasse en céramique à côté d’un rectangle de manchon au crochet](../../../assets/articles/crochet-mug-cozy-for-beginners-1.jpg "Illustration. La tasse est le modèle. Mesurez avant de chaîner.")
 
 Notez quatre choses :
 
@@ -81,7 +81,7 @@ Tricotez un échantillon en ms et mesurez dans les deux sens. [Échantillon](/cr
 
 ## Étape 1 : chaîner la hauteur
 
-![Mains qui chaînent la fondation pour la hauteur d’un manchon de tasse](../../assets/articles/crochet-mug-cozy-for-beginners-2.jpg "Illustration. Chaînez la hauteur du manchon, pas le tour de la tasse.")
+![Mains qui chaînent la fondation pour la hauteur d’un manchon de tasse](../../../assets/articles/crochet-mug-cozy-for-beginners-2.jpg "Illustration. Chaînez la hauteur du manchon, pas le tour de la tasse.")
 
 Chaîne 13.
 
@@ -96,7 +96,7 @@ Chaîne 13.
 
 ## Étape 2 : rangs autour de la tasse
 
-![Un rectangle de ms qui grandit pour un manchon de tasse tenu contre une tasse](../../assets/articles/crochet-mug-cozy-for-beginners-3.jpg "Illustration. Enroulez la bande au fur et à mesure jusqu’à ce que les extrémités atteignent les côtés de l’anse.")
+![Un rectangle de ms qui grandit pour un manchon de tasse tenu contre une tasse](../../../assets/articles/crochet-mug-cozy-for-beginners-3.jpg "Illustration. Enroulez la bande au fur et à mesure jusqu’à ce que les extrémités atteignent les côtés de l’anse.")
 
 **Rang 2 et suivants :** Ms dans chaque maille. Ch 1, tourner. (12)
 
@@ -123,7 +123,7 @@ Enroulez la bande sur la tasse tous les 10 rangs. Arrêtez quand les deux petits
 <figcaption>La boucle passe dans le jeu entre l’anse et la paroi. C’est le seul chemin.</figcaption>
 </figure>
 
-![Coudre un bouton en bois sur le rabat d’un manchon de tasse au crochet](../../assets/articles/crochet-mug-cozy-for-beginners-4.jpg "Illustration. Le bouton va à l’extrémité de la chaîne de fond. La boucle en mailles en l’air va au dernier rang.")
+![Coudre un bouton en bois sur le rabat d’un manchon de tasse au crochet](../../../assets/articles/crochet-mug-cozy-for-beginners-4.jpg "Illustration. Le bouton va à l’extrémité de la chaîne de fond. La boucle en mailles en l’air va au dernier rang.")
 
 1. **Bouton.** À l’extrémité de la chaîne de fond, cousez le bouton à mi-hauteur, environ un demi-pouce du bord. Passez à travers plusieurs mailles du manchon, pas un seul brin.
 2. **Boucle.** Mettez le manchon sur la tasse. À l’extrémité du dernier rang, joignez le fil à mi-hauteur, entre les mailles 6 et 7 sur 12. Chaînez jusqu’à ce que la chaîne passe dans le jeu de l’anse et atteigne le bouton. Maille coulée au même endroit pour fermer la boucle, et coupez le fil.

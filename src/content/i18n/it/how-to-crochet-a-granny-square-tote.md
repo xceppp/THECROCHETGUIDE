@@ -41,7 +41,7 @@ La borsa è piatta. Non ha base, quindi un oggetto voluminoso le toglie altezza.
 
 ## Materiali
 
-![Cotone worsted, uncinetto e ago da lana](../../assets/articles/how-to-crochet-a-granny-square-tote-1.jpg "Illustrazione. Cotone worsted e strumenti.")
+![Cotone worsted, uncinetto e ago da lana](../../../assets/articles/how-to-crochet-a-granny-square-tote-1.jpg "Illustrazione. Cotone worsted e strumenti.")
 
 - **Cotone worsted.** Dà grappoli netti e un tessuto fermo. Ogni filo si allunga quando una borsa carica vi pende, e il cotone non torna indietro una volta stirato. Ecco perché i manici sono a maglia bassa, non a catenella, e la borsa non va sovraccaricata. [Spessori del filo](/yarn-weight-chart/).
 - **Uncinetto H/8 USA (5,0 mm)**, o l’uncinetto che ti dia otto quadrati uguali. [Tabella uncinetti](/crochet-hook-size-conversion-chart/).
@@ -53,7 +53,7 @@ Per stimare il filo, pesa il primo quadrato finito e moltiplica per otto. Poi pe
 
 La cat 3 iniziale conta come maglia alta. I grappoli vanno negli spazi di catenella, mai sulla cima dei punti. Il centro è un anello di catenella. Vedi [lavorare a tondo](/crochet-in-the-round/).
 
-![Un granny square finito accanto a un uncinetto](../../assets/articles/how-to-crochet-a-granny-square-tote-2.jpg "Illustrazione. Un granny square con bordo extra. Non è il quadrato a 4 giri di questa pagina. Misura il quadrato che fai.")
+![Un granny square finito accanto a un uncinetto](../../../assets/articles/how-to-crochet-a-granny-square-tote-2.jpg "Illustrazione. Un granny square con bordo extra. Non è il quadrato a 4 giri di questa pagina. Misura il quadrato che fai.")
 
 ### Passo 1: giro 1, quattro grappoli nell’anello
 
@@ -180,7 +180,7 @@ Dove la cucitura lunga incrocia quella corta al centro, si incontrano quattro an
 
 ### Passo 7: tre cuciture, e lascia la parte superiore aperta
 
-![Otto granny square in due pannelli con un manico ciascuno](../../assets/articles/tote-panels-illustration.jpg "Illustrazione. Due pannelli da quattro quadrati, e un manico su ogni pannello.")
+![Otto granny square in due pannelli con un manico ciascuno](../../../assets/articles/tote-panels-illustration.jpg "Illustrazione. Due pannelli da quattro quadrati, e un manico su ogni pannello.")
 
 <figure class="diagram">
 <img src="/diagrams/tote-step-bag-seams.svg" alt="Davanti e dietro con diritti insieme. 38 giù un lato, 38 lungo il fondo, 38 su l’altro lato. Lascia la parte superiore aperta." width="480" height="322" loading="lazy" decoding="async" />

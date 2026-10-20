@@ -170,13 +170,13 @@ Una muestra suelta copiada para 70 filas hace una funda que se estira alrededor 
 4. El punto bajo de EE. UU. es el punto bajo.
 5. Un patrón del Reino Unido que dice punto alto y significa el punto bajo no coincidirá con estos conteos si sigues el nombre del Reino Unido con un punto alto de EE. UU., que es el punto alto largo.
 
-![Un bolso de hombro de ganchillo rosa polvo con asa larga](../../assets/articles/how-to-crochet-a-strap-bag-thumb.png)
+![Un bolso de hombro de ganchillo rosa polvo con asa larga](../../../assets/articles/how-to-crochet-a-strap-bag-thumb.png)
 
 ## El cuerpo: un rectángulo plegado, a medida de lo que llevas
 
-![El cuerpo es un rectángulo plegado una vez. El asa es una tira aparte.](../../assets/articles/strap-bag-body.jpg "Ilustración. El cuerpo es un rectángulo plegado una vez. El asa es una tira aparte.")
+![El cuerpo es un rectángulo plegado una vez. El asa es una tira aparte.](../../../assets/articles/strap-bag-body.jpg "Ilustración. El cuerpo es un rectángulo plegado una vez. El asa es una tira aparte.")
 
-![Un bolso de ganchillo plegado con asa ancha](../../assets/articles/strap-bag-illustration.jpg "Ilustración. El asa es una tira tejida cosida al bolso.")
+![Un bolso de ganchillo plegado con asa ancha](../../../assets/articles/strap-bag-illustration.jpg "Ilustración. El asa es una tira tejida cosida al bolso.")
 
 El cuerpo es un rectángulo de punto bajo plegado por la mitad y cosido por los lados, abierto arriba, con una vuelta alrededor de la abertura para reforzarla. Ese método completo, medir el contenido, sumar el grosor del montón al ancho y mantener el conteo honesto en muchas filas, es el método de funda plegada de la [guía de funda para dispositivos](/how-to-crochet-a-device-case/). Teje el cuerpo al tamaño que necesites.
 
@@ -467,7 +467,7 @@ Un punto saltado en la costura es el hueco por el que se arranca el asa. Deshaz 
 
 ## El asa: una tira tejida, nunca una cadena desnuda
 
-![El asa son varios puntos de ancho, no una sola cadena.](../../assets/articles/strap-bag-strap.jpg "Ilustración. El asa son varios puntos de ancho, no una sola cadena.")
+![El asa son varios puntos de ancho, no una sola cadena.](../../../assets/articles/strap-bag-strap.jpg "Ilustración. El asa son varios puntos de ancho, no una sola cadena.")
 
 Un asa lleva todo el peso del bolso en dos puntos pequeños, así que tiene que ser tejido, no cadena. Una cadena desnuda se estira sin límite y el bolso acaba a la altura de la rodilla. Teje una tira estrecha de punto bajo.
 

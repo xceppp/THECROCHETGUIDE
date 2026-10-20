@@ -22,7 +22,7 @@ Un guante sin dedos tiene tres partes. Un puño acanalado se trabaja plano y se 
 
 Términos EE. UU. El punto bajo EE. UU. es el punto bajo UK. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Ningún par de esta página fue tejido ni usado. Los números de mano abajo describen una mano de ejemplo para dar valores a la aritmética. No son tabla de tallas.
 
-![Un par de guantes sin dedos color avena](../../assets/articles/how-to-crochet-fingerless-gloves-result.jpg "Ilustración. Dibuja un pulgar corto. Esta página solo hace apertura de pulgar, no dedalera ajustada.")
+![Un par de guantes sin dedos color avena](../../../assets/articles/how-to-crochet-fingerless-gloves-result.jpg "Ilustración. Dibuja un pulgar corto. Esta página solo hace apertura de pulgar, no dedalera ajustada.")
 
 
 ## Cómo se construye el guante
@@ -52,7 +52,7 @@ El ejemplo resta medio pulgada a muñeca y nudillos para que el guante se quede 
 
 ## Hilo, gancho y tensión
 
-![Hilo worsted y gancho para un par de guantes](../../assets/articles/how-to-crochet-fingerless-gloves-1.jpg "Ilustración. Hilo worsted y gancho.")
+![Hilo worsted y gancho para un par de guantes](../../../assets/articles/how-to-crochet-fingerless-gloves-1.jpg "Ilustración. Hilo worsted y gancho.")
 
 - **Hilo worsted liso**, idealmente con algo de lana. La lana recupera tras estirarse. El algodón tiene poco rebote; un guante de algodón que va bien por la mañana puede quedar flojo por la tarde. Hilo peludo oculta los puntos que debes contar. [Grosores de hilo](/yarn-weight-chart/).
 - **Gancho G/6 (4,0 mm) EE. UU.** como punto de partida, o el que coincida con tu muestra. [Tabla de ganchos](/crochet-hook-size-conversion-chart/).

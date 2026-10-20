@@ -24,7 +24,7 @@ draft: false
 
 Travailler en rond, c'est crocheter en cercle continu au lieu de tourner en fin de rangée. Comment vous fermez le centre, si vous joignez ou spiralez, et la vitesse des augmentations décident si vous obtenez un bonnet, un jouet ou un cercle plat.
 
-![Un cercle plat crochet crème travaillé en rond avec un marqueur](../../assets/articles/crochet-in-the-round-result.jpg "Illustration. Les cercles commencent au centre — anneau magique ou anneau de chaîne — puis grandissent avec des augmentations régulières.")
+![Un cercle plat crochet crème travaillé en rond avec un marqueur](../../../assets/articles/crochet-in-the-round-result.jpg "Illustration. Les cercles commencent au centre — anneau magique ou anneau de chaîne — puis grandissent avec des augmentations régulières.")
 
 ## Ne pas tourner
 
@@ -32,7 +32,7 @@ L'endroit vous fait face tout le temps, et vous avancez toujours dans le même s
 
 ## L'anneau magique
 
-![Mains formant un anneau magique avec fil crème](../../assets/articles/crochet-in-the-round-1.jpg "Illustration. L'anneau magique se ferme serré — tirez la queue après le premier tour.")
+![Mains formant un anneau magique avec fil crème](../../../assets/articles/crochet-in-the-round-1.jpg "Illustration. L'anneau magique se ferme serré — tirez la queue après le premier tour.")
 
 L'anneau magique, aussi appelé cercle magique ou anneau ajustable, est une boucle dans laquelle vous crochetez puis que vous fermez en tirant. Utilisez-le quand le centre doit être solide : amigurumi, bonnets calotte d'abord, motifs fermés.
 
@@ -96,7 +96,7 @@ Marquez la première maille et déplacez le marqueur à chaque tour. Anneau bris
 
 ## Cercle ou tube ? Les augmentations décident
 
-![Un cercle crochet crème qui grandit avec des augmentations régulières](../../assets/articles/crochet-in-the-round-2.jpg "Illustration. Six augmentations par tour gardent un cercle plat en maille serrée.")
+![Un cercle crochet crème qui grandit avec des augmentations régulières](../../../assets/articles/crochet-in-the-round-2.jpg "Illustration. Six augmentations par tour gardent un cercle plat en maille serrée.")
 
 **Continuez d'augmenter** et le tissu reste plat. En maille serrée, ajoutez autant de mailles à chaque tour que le premier tour : 6, puis 12, 18, 24, 30. Après le tour qui devrait être 18, arrêtez-vous et comptez. La répétition est une maille serrée, puis deux dans la maille suivante, six fois : 6 × 3 = 18. **Arrêtez d'augmenter** et ça devient un tube. Un bonnet s'arrête quand le cercle plat égale la calotte, puis travaille droit pour la profondeur. Un corps de jouet est ce tube, diminué ensuite. La mécanique est dans [augmentations et diminutions](/crochet-increase-decrease/).
 

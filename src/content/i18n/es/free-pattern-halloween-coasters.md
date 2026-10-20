@@ -37,7 +37,7 @@ Un posavasos tiene un trabajo: quedar plano bajo una taza. El posavasos calabaza
 
 Términos estadounidenses. El punto bajo de EE. UU. es el punto bajo británico. El punto alto de EE. UU. es el punto alto británico. [Abreviaturas](/crochet-abbreviations-chart/).
 
-![Cuatro posavasos de crochet de Halloween: telaraña, fantasma, jack-o'-lantern y cuadrado de gato negro](../../assets/articles/free-pattern-halloween-coasters-thumb.png)
+![Cuatro posavasos de crochet de Halloween: telaraña, fantasma, jack-o'-lantern y cuadrado de gato negro](../../../assets/articles/free-pattern-halloween-coasters-thumb.png)
 
 
 ## Por qué un círculo plano suma seis puntos por vuelta
@@ -70,7 +70,7 @@ Mide la base de la taza que usarás. El posavasos debe ser más ancho que eso po
 
 ## El disco calabaza, vuelta a vuelta
 
-![Círculo naranja con tallo y un granny square pequeño](../../assets/articles/halloween-coaster-illustration.jpg "Ilustración. Círculo plano para la calabaza y un granny square al lado.")
+![Círculo naranja con tallo y un granny square pequeño](../../../assets/articles/halloween-coaster-illustration.jpg "Ilustración. Círculo plano para la calabaza y un granny square al lado.")
 
 Trabaja en espiral: no cierres vueltas. Pon el marcador en el primer punto de cada vuelta y súbelo al avanzar. [Trabajar en espiral](/crochet-in-the-round/) cubre la espiral y el anillo mágico.
 

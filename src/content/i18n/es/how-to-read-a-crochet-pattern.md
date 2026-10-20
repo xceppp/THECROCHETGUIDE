@@ -17,7 +17,7 @@ Los patrones de crochet son abreviatura. La línea de abajo es una fila entera, 
 
 > **Fila 4:** Ch 3 (does not count as a st), *2 dc in next st, sk 1 st, rep from * across, turn. (24 sts)
 
-![Un patrón de crochet impreso junto a hilo y un gancho sobre un escritorio](../../assets/articles/how-to-read-a-crochet-pattern-result.jpg "Ilustración. Lee materiales y notas de muestra antes de la primera línea de puntos.")
+![Un patrón de crochet impreso junto a hilo y un gancho sobre un escritorio](../../../assets/articles/how-to-read-a-crochet-pattern-result.jpg "Ilustración. Lee materiales y notas de muestra antes de la primera línea de puntos.")
 
 ## Materiales, gancho y muestra
 
@@ -49,7 +49,7 @@ Los nombres EE. UU. y Reino Unido están desplazados uno. Un single crochet esta
 
 ## Leer una sola línea
 
-![Un dedo señalando abreviaturas de un patrón de crochet en papel](../../assets/articles/how-to-read-a-crochet-pattern-1.jpg "Ilustración. Una línea de patrón es una receta: abreviaturas, conteos y puntuación.")
+![Un dedo señalando abreviaturas de un patrón de crochet en papel](../../../assets/articles/how-to-read-a-crochet-pattern-1.jpg "Ilustración. Una línea de patrón es una receta: abreviaturas, conteos y puntuación.")
 
 La fila de ejemplo, en orden:
 
@@ -68,7 +68,7 @@ Una línea, expandida. La fila de ejemplo empieza en 24 puntos, y su cadena-3 no
 
 ## Cuenta tus puntos
 
-![Un dedo contando puntos en una muestra crema junto a un patrón impreso](../../assets/articles/how-to-read-a-crochet-pattern-2.jpg "Ilustración. Cuenta después de cada fila o vuelta hasta que los números se te queden.")
+![Un dedo contando puntos en una muestra crema junto a un patrón impreso](../../../assets/articles/how-to-read-a-crochet-pattern-2.jpg "Ilustración. Cuenta después de cada fila o vuelta hasta que los números se te queden.")
 
 <figure class="diagram">
 <img src="/diagrams/count-stitches.svg" alt="Diagrama de cuatro V en la parte superior de cadenas numeradas 1 a 4, y un lazo aún en el gancho marcado como no punto." width="640" height="420" loading="lazy" decoding="async" />

@@ -22,7 +22,7 @@ Una orejera es una tira en relieve unida en un bucle. La cadena inicial es el an
 
 Términos estadounidenses. El punto bajo de EE. UU. es el medio punto alto del Reino Unido. El relieve es punto bajo solo en la hebra trasera. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Esta banda no se ha usado.
 
-![Una orejera de ganchillo color avena](../../assets/articles/how-to-crochet-an-ear-warmer-result.jpg "Ilustración. Un bucle ancho en relieve.")
+![Una orejera de ganchillo color avena](../../../assets/articles/how-to-crochet-an-ear-warmer-result.jpg "Ilustración. Un bucle ancho en relieve.")
 
 
 ## Paso 1: Mide la cabeza y decide la holgura
@@ -48,7 +48,7 @@ Doce puntos a 3,5 por pulgada son 12 ÷ 3,5 = unos **3,4 pulgadas** de ancho. Es
 
 Lana worsted que estire un poco después de unirla. [Grosores de lana](/yarn-weight-chart/). El ganchillo del ejemplo es H/8 (5,0 mm) de EE. UU. solo si coincide con tu muestra. Aguja de lana, tijeras, cinta. Sin metraje pesado.
 
-![Lana worsted, un ganchillo y una cinta métrica](../../assets/articles/how-to-crochet-an-ear-warmer-1.jpg "Ilustración. El metraje no es una banda pesada.")
+![Lana worsted, un ganchillo y una cinta métrica](../../../assets/articles/how-to-crochet-an-ear-warmer-1.jpg "Ilustración. El metraje no es una banda pesada.")
 
 ## Paso 3: Teje en relieve hasta que la tira relajada coincida con la cinta
 
@@ -72,11 +72,11 @@ Cadena 13.
 <figcaption>Cada vuelta desde la 2 va solo en la hebra trasera. Las hebras delanteras sin tejer forman el relieve.</figcaption>
 </figure>
 
-![Punto bajo en hebra trasera en lana color avena](../../assets/articles/how-to-crochet-an-ear-warmer-2.jpg "Ilustración. El relieve es la hebra trasera. La tira sigue plana.")
+![Punto bajo en hebra trasera en lana color avena](../../../assets/articles/how-to-crochet-an-ear-warmer-2.jpg "Ilustración. El relieve es la hebra trasera. La tira sigue plana.")
 
 Repite la vuelta 2 hasta que la tira, tendida relajada, coincida con la longitud que elegiste en el paso 1. No la estires hasta 70 vueltas para igualar el ejemplo. Si tu gauge de vueltas es 3,5 y elegiste 20 pulgadas, 70 vueltas es esa aritmética. Si no, para en la cinta.
 
-![La banda plana junto a una cinta métrica](../../assets/articles/how-to-crochet-an-ear-warmer-3.jpg "Ilustración. Mide la tira relajada. No la estires hasta el ejemplo.")
+![La banda plana junto a una cinta métrica](../../../assets/articles/how-to-crochet-an-ear-warmer-3.jpg "Ilustración. Mide la tira relajada. No la estires hasta el ejemplo.")
 
 Control: la tira sigue teniendo 12 puntos de ancho, o tu cuenta más ancha. Un punto de más en el borde hace un lado más largo que el otro, y la costura no quedará plana.
 
@@ -89,7 +89,7 @@ Extiende la tira plana. Los dos extremos cortos deben mirar en la misma direcci�
 <figcaption>Iguala los extremos y cose. Un giro es un extremo volteado, no un recuento corto de vueltas.</figcaption>
 </figure>
 
-![Los extremos cortos cosidos en un bucle](../../assets/articles/how-to-crochet-an-ear-warmer-4.jpg "Ilustración. Cose los extremos cortos. No tuerzas la banda.")
+![Los extremos cortos cosidos en un bucle](../../../assets/articles/how-to-crochet-an-ear-warmer-4.jpg "Ilustración. Cose los extremos cortos. No tuerzas la banda.")
 
 Ponte el bucle antes de esconder los extremos. Esta página no puede decirte que se quedará en su sitio cuando mires hacia abajo. Sí puede decirte qué cambiar: si la banda queda suelta, la tira era larga; si no entra, la tira era corta o el recorte de holgura era demasiado grande. Abre la costura y añade o quita vueltas. Esconder los extremos en la costura, en lugar de cruzar el relieve, evita que se lean como una franja.
 
@@ -97,7 +97,7 @@ Un frente cruzado, donde los extremos se superponen en X, consume algo de longit
 
 La costura puede ir en la nuca para que el bulto no quede en la frente. Es preferencia de comodidad, no un ajuste probado.
 
-![La orejera junto a un gorro](../../assets/articles/how-to-crochet-an-ear-warmer-5.jpg "Ilustración. El gorro es un proyecto aparte, no forma parte de esta banda.")
+![La orejera junto a un gorro](../../../assets/articles/how-to-crochet-an-ear-warmer-5.jpg "Ilustración. El gorro es un proyecto aparte, no forma parte de esta banda.")
 
 ## Iguala los dos extremos cortos punto a punto
 

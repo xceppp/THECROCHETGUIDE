@@ -15,9 +15,9 @@ Aproximadamente una persona de cada diez es zurda, y la mayoría de los tutorial
 
 Hoy puedes hacerlo mejor. Aquí cómo seguir cualquier patrón, diagrama o video con la mano izquierda sin traducir nada a mano.
 
-![Dos pares de manos reflejándose, una tejiendo crochet con la izquierda y otra con la derecha](../../assets/articles/left-handed-crochet-1.jpg "Ilustración. Los mismos puntos, la misma tela, dirección de avance opuesta.")
+![Dos pares de manos reflejándose, una tejiendo crochet con la izquierda y otra con la derecha](../../../assets/articles/left-handed-crochet-1.jpg "Ilustración. Los mismos puntos, la misma tela, dirección de avance opuesta.")
 
-![Una mano izquierda tejiendo una muestra crema con un gancho de aluminio](../../assets/articles/left-handed-crochet-result.jpg "Ilustración. Los mismos puntos, dirección de avance opuesta.")
+![Una mano izquierda tejiendo una muestra crema con un gancho de aluminio](../../../assets/articles/left-handed-crochet-result.jpg "Ilustración. Los mismos puntos, dirección de avance opuesta.")
 
 ## La buena noticia primero
 
@@ -29,7 +29,7 @@ Solo hay tres diferencias reales, y las tres son mecánicas.
 
 Los diestros trabajan una fila de derecha a izquierda. Tú trabajas de izquierda a derecha.
 
-![Una mano izquierda trabajando una fila de crochet de izquierda a derecha sobre la tela](../../assets/articles/left-handed-crochet-2.jpg "Ilustración. Los puntos terminados de la fila quedan a la izquierda del gancho, y la tela por trabajar se extiende hacia la derecha.")
+![Una mano izquierda trabajando una fila de crochet de izquierda a derecha sobre la tela](../../../assets/articles/left-handed-crochet-2.jpg "Ilustración. Los puntos terminados de la fila quedan a la izquierda del gancho, y la tela por trabajar se extiende hacia la derecha.")
 
 Ese es todo el cambio para trabajo plano en filas. Cadena, girar, trabajar de vuelta al otro lado. Tus puntos son idénticos, tu tela es idéntica y tu pieza terminada es idéntica.
 
@@ -102,7 +102,7 @@ Pero no te obligues. Si se siente mal después de unas sesiones, cambia. Trabaja
 
 **Los ganchos son simétricos.** Los ganchos estándar de aluminio y plástico funcionan igual en cualquier mano, no hay nada especial que comprar. La excepción son algunos mangos ergonómicos con reposo para el pulgar diseñado para un agarre concreto — comprueba que el reposo sea simétrico, o usa un gancho liso.
 
-![Un gancho de aluminio simple sostenido en la mano izquierda, trabajando una muestra de hilo marfil](../../assets/articles/left-handed-crochet-4.jpg "Ilustración. Un gancho normal de estantería. Las dos manos trabajan igual — solo cambia cuál sostiene el gancho.")
+![Un gancho de aluminio simple sostenido en la mano izquierda, trabajando una muestra de hilo marfil](../../../assets/articles/left-handed-crochet-4.jpg "Ilustración. Un gancho normal de estantería. Las dos manos trabajan igual — solo cambia cuál sostiene el gancho.")
 
 **El remate y las uniones no se ven afectados.** Punto festón, uniones con punto deslizado y esconder extremos no tienen lateralidad.
 

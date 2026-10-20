@@ -170,13 +170,13 @@ Un échantillon lâche copié pour 70 rangs fait une pochette qui s’étire aut
 4. Le ms US est le point bas.
 5. Un modèle UK qui dit br et signifie le point bas ne correspondra pas à ces nombres si vous suivez le nom UK avec un br US, qui est la maille haute.
 
-![Un sac à bandoulière au crochet rose poussière avec longue sangle](../../assets/articles/how-to-crochet-a-strap-bag-thumb.png)
+![Un sac à bandoulière au crochet rose poussière avec longue sangle](../../../assets/articles/how-to-crochet-a-strap-bag-thumb.png)
 
 ## Le corps : un rectangle plié, dimensionné à ce que vous portez
 
-![Le corps est un rectangle plié une fois. La sangle est une bande séparée.](../../assets/articles/strap-bag-body.jpg "Illustration. Le corps est un rectangle plié une fois. La sangle est une bande séparée.")
+![Le corps est un rectangle plié une fois. La sangle est une bande séparée.](../../../assets/articles/strap-bag-body.jpg "Illustration. Le corps est un rectangle plié une fois. La sangle est une bande séparée.")
 
-![Un sac au crochet plié avec large sangle](../../assets/articles/strap-bag-illustration.jpg "Illustration. La sangle est une bande crochetée cousue au sac.")
+![Un sac au crochet plié avec large sangle](../../../assets/articles/strap-bag-illustration.jpg "Illustration. La sangle est une bande crochetée cousue au sac.")
 
 Le corps est un rectangle en ms plié en deux et cousu sur les côtés, ouvert en haut, avec un tour autour de l’ouverture pour le raidir. Cette méthode complète, mesurer le contenu, ajouter l’épaisseur de la pile à la largeur et garder le nombre de mailles honnête sur de nombreux rangs, est la méthode pochette pliée du [guide pochette appareil](/how-to-crochet-a-device-case/). Travaillez le corps à la taille dont vous avez besoin.
 
@@ -199,7 +199,7 @@ Le corps est un rectangle en ms plié en deux et cousu sur les côtés, ouvert e
 
 ## Comment compter les points dans un long rectangle
 
-Le corps du téléphone est de 15 mailles pour 70 rangs. Le corps de l'épaule comporte 27 mailles pour 66 rangs. N'importe lequel est suffisamment long pour qu'un point supplémentaire, répété, devienne un coin que vous ne pouvez pas plier en carré. Compter est une habitude à chaque rangée, pas une vérification à la fin.
+Le corps du téléphone est de 15 mailles pour 70 rangs. Le corps de l'épaule comporte 27 mailles pour 66 rangs. N'importe lequel est suffisamment long pour qu'un point supplémentaire, répété, devienne un coin que vous ne pouvez pas plier en carré. Compter est une habitude à chaque rang, pas une vérification à la fin.
 
 ### La première ligne est celle qui définit la largeur
 
@@ -210,7 +210,7 @@ Le corps du téléphone est de 15 mailles pour 70 rangs. Le corps de l'épaule c
 3. La chaîne à côté du crochet est volontairement sautée. Ce n'est pas un point et ne fait pas partie de la largeur.
 4.
 
-Si vous travaillez dessus, la rangée 1 est d'un point plus large que le plan, et chaque rangée suivante copie cette largeur à moins que vous ne le remarquiez.
+Si vous travaillez dessus, la rang 1 est d'un point plus large que le plan, et chaque rang suivante copie cette largeur à moins que vous ne le remarquiez.
 
 | Compter la ligne 1 | Que s'est-il passé |
 | --- | --- |
@@ -233,9 +233,9 @@ Si le décompte est manquant, regardez l’extrémité du crochet. C'est là que
 
 <div class="avertissement">
 
-Une diminution dans la rangée 2 renvoie le nombre et laisse un renflement dans le coin, là où la poignée tirera.
+Une diminution dans la rang 2 renvoie le nombre et laisse un renflement dans le coin, là où la poignée tirera.
 
-Le renflement reste dans chaque rangée ci-dessus.
+Le renflement reste dans chaque rang ci-dessus.
 
 </div>
 
@@ -277,7 +277,7 @@ Une règle droite a le même nombre aux deux extrémités. Un renflement ou un c
 
 La nouvelle ligne se démarque d'un point de celle du dessous.
 3. Après dix étapes, la marche devient une pente et le sommet est plus large que la base.
-4. En pliant cette pièce, la dernière rangée est plus longue que la rangée 1.
+4. En pliant cette pièce, la dernière rang est plus longue que la rang 1.
 5. Rassemblez les coutures latérales ou étirez le bord court pour qu'il corresponde et gonfle l'ouverture.
 6.
 
@@ -324,14 +324,14 @@ Le centre du rang invente ou perd rarement un point en ms. Les extrêmes oui.
 
 1.
 
-Soixante-soixante-seize rangées, c’est trop pour tenir en tête entre les sessions.
+Soixante-soixante-seize rangs, c’est trop pour tenir en tête entre les sessions.
 2. Marquez le bord tous les dix rangs avec un petit morceau de fil de rebut au niveau du bord ou avec un marqueur à pince.
 3. Écrivez le numéro sur la carte : 10, 20, 30, 40, 50, 60.
-4. Le corps du téléphone a alors besoin de 10 rangées supplémentaires pour atteindre 70.
+4. Le corps du téléphone a alors besoin de 10 rangs supplémentaires pour atteindre 70.
 5.
 
-Le corps de l'épaule a besoin de 6 rangées supplémentaires après 60 pour atteindre 66, pas d'un autre bloc entier de dix.
-6. "Jusqu'à ce que cela semble assez long" se termine dans la rangée où vous vous êtes arrêté, et un total impair ne se plie pas en deux faces égales.
+Le corps de l'épaule a besoin de 6 rangs supplémentaires après 60 pour atteindre 66, pas d'un autre bloc entier de dix.
+6. "Jusqu'à ce que cela semble assez long" se termine dans la rang où vous vous êtes arrêté, et un total impair ne se plie pas en deux faces égales.
 
 #### Comptez la largeur au niveau de la marque puis décidez
 
@@ -339,7 +339,7 @@ Le corps de l'épaule a besoin de 6 rangées supplémentaires après 60 pour att
 2. Si la ligne 40 est toujours 27, ne comptez pas à nouveau les lignes 1 à 39.
 3.
 
-Si la rangée 40 est 28, annulez jusqu'à la rangée 30, la dernière marque correcte, et continuez.
+Si la rang 40 est 28, annulez jusqu'à la rang 30, la dernière marque correcte, et continuez.
 4. Ne pas trop diminuer la maille au rang 41.
 
 <div class="avertissement">
@@ -355,11 +355,11 @@ Les rangs sous une diminution du rang 41 restent larges. Le bord est toujours in
 
 Le ms du coton augmente lorsqu'un long morceau pend sur les genoux et se raccourcit à nouveau lorsqu'il repose à plat.
 3. Une mesure suspendue vous fera arrêter rapidement et la couverture pliée sera peu profonde.
-4. Les faces téléphones dans l'exemple mesurent environ 7 pouces chacune, 35 rangées à 5 rangées par pouce.
-5. Le rectangle entier de la rangée 70 mesure environ 14 pouces à plat.
+4. Les faces téléphones dans l'exemple mesurent environ 7 pouces chacune, 35 rangs à 5 rangs par pouce.
+5. Le rectangle entier de la rang 70 mesure environ 14 pouces à plat.
 6.
 
-Le rectangle d'épaule de la rangée 66 mesure 13,2 pouces à plat avec la même tension de rangée.
+Le rectangle d'épaule de la rang 66 mesure 13,2 pouces à plat avec la même tension de rang.
 7. Si votre pièce plate est beaucoup plus longue dans le rang prévu, votre tension de rang est plus élevée que dans l'exemple.
 8. La couverture sera plus profonde que les 7 pouces ou 6,6 pouces de l’exemple. Cela peut fonctionner si l'objet passe sous l'ouverture avec un peu de jeu.
 9.
@@ -416,10 +416,10 @@ Pliez uniquement lorsque le nombre de points est le même sur le premier et le d
 3. Les épingles doivent correspondre sans étirer aucune couche.
 4. Si vous devez tirer une couche pour atteindre les épingles, les faces sont de longueurs différentes ou un bord est incliné.
 
-#### Marquez la rangée du milieu avant le pli
+#### Marquez la rang du milieu avant le pli
 
-1. Marquez la rangée du milieu avant de plier, avec un fil lâche sur le bord.
-2. Dans la pièce téléphone, c'est la rangée 35.
+1. Marquez la rang du milieu avant de plier, avec un fil lâche sur le bord.
+2. Dans la pièce téléphone, c'est la rang 35.
 3. Pour l'épaule, c'est le rang 33.
 4. Le pli doit être sur ce fil.
 5. Si le pli atteint une extrémité, un côté est une poche profonde et l'autre un rabat court.
@@ -428,7 +428,7 @@ Pliez uniquement lorsque le nombre de points est le même sur le premier et le d
 La poignée, cousue dans les coutures latérales de l'ouverture, se trouverait alors à deux profondeurs différentes, et le sac pend de travers même si la poignée est uniforme.
 
 <figure class="diagramme">
-<img src="/diagrams/strap-bag-guide-fold.svg" alt="Trois plis. Les faces égales coïncident, avec le pli de la rangée du milieu, et peuvent être cousues. Une face courte laisse le contenu surplombant l'ouverture ; ajoutez des rangées.
+<img src="/diagrams/strap-bag-guide-fold.svg" alt="Trois plis. Les faces égales coïncident, avec le pli de la rang du milieu, et peuvent être cousues. Une face courte laisse le contenu surplombant l'ouverture ; ajoutez des rangs.
 
 Un coin d'erreur de comptage entraîne une inadéquation des bords ; annuler Exemple téléphone : 70 lignes, faces de 35. Exemple d'épaule : 66 lignes, faces de 33." width="640" height="420" chargement="lazy" decoding="async" />
 <figcaption>Diagramme. Des visages égaux peuvent être cousus. Un visage court a besoin de lignes. Un coin doit défaire le rectangle jusqu'au dernier bon compte.</figcaption>
@@ -438,7 +438,7 @@ Un coin d'erreur de comptage entraîne une inadéquation des bords ; annuler Ex
 
 1. Les visages sont égaux et le décompte est honnête, mais vous vous êtes arrêté trop tôt.
 2. L’objet le plus haut dépasse.
-3. Ajoutez des rangées avant de coudre, et suffisamment pour que la moitié du nouveau total recouvre toujours l'objet plus le jeu de la languette.
+3. Ajoutez des rangs avant de coudre, et suffisamment pour que la moitié du nouveau total recouvre toujours l'objet plus le jeu de la languette.
 4. Ne pliez pas de manière excentrée pour cacher un côté court.
 5. Ne cousez pas de bande séparée sur le dessus pour allonger un visage.
 
@@ -451,7 +451,7 @@ Cette bande supplémentaire est un autre tissu. Il s'étire différemment et la 
 #### Le sac est un puits profond et l'objet coule
 
 1. Le rectangle est plus long que le plan.
-2. Vous pouvez coudre en laissant des rangées supplémentaires, mais le tissu supplémentaire se regroupe à l'intérieur de la couture latérale et le téléphone doit le repousser.
+2. Vous pouvez coudre en laissant des rangs supplémentaires, mais le tissu supplémentaire se regroupe à l'intérieur de la couture latérale et le téléphone doit le repousser.
 3.
 
 Supprimer des lignes supplémentaires est plus propre.
@@ -465,16 +465,16 @@ Supprimer des lignes supplémentaires est plus propre.
 
 Adaptez le côté long au côté court lors de la couture et fixez la cale sur le sac.
 4. L'ouverture est inclinée et une extrémité de la poignée est cousue en tissu tendu.
-5. Annulez jusqu'à la dernière marque des dix rangées où la largeur se rencontre et continuez à partir de là.
+5. Annulez jusqu'à la dernière marque des dix rangs où la largeur se rencontre et continuez à partir de là.
 6. Le blocage ne ramène pas un coin à un rectangle. Le coton au crochet simple ne se comporte pas comme un pull que vous pouvez épingler et le faire rester en place.
 
 #### Les coutures latérales sont bombées ou laissent un espace
 
-1. Faites correspondre le bord de la rangée avec le bord de la rangée.
+1. Faites correspondre le bord de la rang avec le bord de la rang.
 2. Pour la couture cousue, faites un point de feston sur chaque paire assortie, suffisamment ferme pour tenir et pas si serré que le côté soit raccourci.
 3.
 
-Pour coudre une ms sous tension dans l'exemple de 4 points et 5 rangs par pouce, suivez la proportion du [guide du boîtier de l'appareil] (/comment-crocheter-un-étui-de-l'appareil//) : 4 ms sur tous les 5 bords de rangs appariés.
+Pour coudre une ms sous tension dans l'exemple de 4 points et 5 rangs par pouce, suivez la proportion du [guide pochette appareil](/how-to-crochet-a-device-case/) : 4 ms sur tous les 5 bords de rangs appariés.
 4. Un crochet simple sur chaque bord de rang resserre davantage la couture que le tissu, les renflements latéraux et les courbes d'ouverture.
 5.
 
@@ -488,9 +488,9 @@ Si vous voyez le renflement avec la queue du fil encore libre, défaites la cout
 | 1 ms dans chaque bord de rang | Il resserre davantage la couture que le tissu. Les renflements latéraux et les courbes d'ouverture. |
 | Point de feston très serré | Raccourcissez le côté de la même manière. Ferme à tenir, pas à froncer. |
 
-#### Comptez la rangée du haut avant de couper le fil
+#### Comptez la rang du haut avant de couper le fil
 
-1. Tricoter la rangée du haut uniquement lorsque les deux coutures sont terminées et que l'ouverture est à plat.
+1. Tricoter la rang du haut uniquement lorsque les deux coutures sont terminées et que l'ouverture est à plat.
 2.
 
 Sur le sac bandoulière, 27 ms le long du dernier rang et 27 le long de la maille de base équivalent à 54.
@@ -502,7 +502,7 @@ Sur le sac bandoulière, 27 ms le long du dernier rang et 27 le long de la maill
 | --- | --- |
 
 | 53 | Un point sauté, souvent en couture où le tissu est épais et le crochet manque une boucle |
-| 54 | 27 le long de la dernière rangée et 27 le long de la base. C'est le retour. |
+| 54 | 27 le long de la dernière rang et 27 le long de la base. C'est le retour. |
 | 55 | Deux points au point de couture |
 
 <div class="avertissement">
@@ -533,7 +533,7 @@ Laissez les extrémités visibles jusqu'à ce que cette vérification soit effec
 
 ## Le manche : une bande tressée, jamais une chaîne nue
 
-![La poignée a plusieurs points de large, pas une seule chaîne.](../../assets/articles/strap-bag-strap.jpg "Illustration. La poignée a plusieurs points de large, pas une seule chaîne.")
+![La poignée a plusieurs points de large, pas une seule chaîne.](../../../assets/articles/strap-bag-strap.jpg "Illustration. La poignée a plusieurs points de large, pas une seule chaîne.")
 
 Une anse porte tout le poids du sac en deux petits points, il doit donc être tissé et non en chaîne. Une chaîne nue s'étire sans limite et le sac se termine à hauteur des genoux. Tricoter une étroite bande de ms.
 
@@ -625,8 +625,8 @@ Commencez par une couture latérale, sur la poitrine, par-dessus l'épaule oppos
 3. Enregistrez les pouces sur la fiche, puis travaillez la bande jusqu'à ce qu'elle corresponde à la bande lorsque les deux sont à plat et détendus.
 4.
 
-Une bande étroite a souvent une tension de rangée différente de celle d'un échantillon large.
-5. La tension du corps dans l'exemple est de 5 rangées par pouce et ne constitue qu'un plan approximatif de la quantité de fil qu'un long manche peut contenir.
+Une bande étroite a souvent une tension de rang différente de celle d'un échantillon large.
+5. La tension du corps dans l'exemple est de 5 rangs par pouce et ne constitue qu'un plan approximatif de la quantité de fil qu'un long manche peut contenir.
 6. Une seule poignée au crochet atteint plus d'une centaine de rangs, et chaque rang donne un peu de poids.
 7. Ne vous arrêtez pas parce qu'un compteur de lignes a atteint un nombre calculé sur papier.
 8.
@@ -635,7 +635,7 @@ Pour quand la bande plate correspond au ruban plat.
 
 <div class="astuce">
 
-Cinq rangées par pouce planifient le fil. Ils ne décident pas de la poignée. Le ruban plat décide de la poignée.
+Cinq rangs par pouce planifient le fil. Ils ne décident pas de la poignée. Le ruban plat décide de la poignée.
 
 </div>
 
@@ -651,7 +651,7 @@ Cinq rangées par pouce planifient le fil. Ils ne décident pas de la poignée. 
 #### Gardez la poignée à 4 ou 5 jusqu'au bout
 
 1. Quatre est le sac léger. Cinq est le téléphone qui équilibre.
-2. Comptez ces points à la fin de chaque rangée pour les dix premières rangées, puis tous les deux pouces à partir du ruban.
+2. Comptez ces points à la fin de chaque rang pour les dix premières rangs, puis tous les deux pouces à partir du ruban.
 3.
 
 Un point gagné sur une bande à 4 points en fait 5, puis 6, et la bande s'élargit en un coin qui ne repose pas sur l'épaule.
@@ -747,7 +747,7 @@ Coupez uniquement le fil à coudre. Une coupure dans la boucle supérieure est u
 
 1. Environ 6 mm de poignée à l'intérieur du sac forment une petite boîte, et la petite boîte n'a nulle part où répartir la traction.
 2. Allongez le chevauchement jusqu'à environ 2,5 cm, même si cela raccourcit la poignée exposée.
-3. Si le sac pende trop haut, ajoutez des rangées à l'extrémité libre au lieu de raccourcir à nouveau le chevauchement.
+3. Si le sac pende trop haut, ajoutez des rangs à l'extrémité libre au lieu de raccourcir à nouveau le chevauchement.
 
 #### L'aiguille n'a attrapé que la boucle supérieure
 
@@ -775,7 +775,7 @@ La boucle se sépare du mur et la poignée semble flotter.
 2.
 
 Le sac s'incline et l'extrémité inférieure supporte la charge au niveau des points de couture latéraux qui ne sont pas destinés à servir d'ancrage.
-3. Faites correspondre le haut des deux chevauchements avec la rangée du haut.
+3. Faites correspondre le haut des deux chevauchements avec la rang du haut.
 4. La couture latérale est la position horizontale, à gauche ou à droite.
 5. Il n'est pas permis de coudre une extrémité plus bas.
 
@@ -792,7 +792,7 @@ Ils ne portent pas de sac chargé.
 7.
 
 Cousez la boîte finale uniquement lorsque la longueur correspond à celle souhaitée.
-8. Les rangées sont supprimées à partir de l’extrémité libre et non du milieu.
+8. Les rangs sont supprimées à partir de l’extrémité libre et non du milieu.
 9. Une articulation au milieu du manche est une bosse au niveau de l’épaule et un point faible.
 
 #### Les deux extrémités sont déjà cousues et le sac est tombé
@@ -802,7 +802,7 @@ Cousez la boîte finale uniquement lorsque la longueur correspond à celle souha
 3.
 
 La chaleur peut rétrécir le coton, mais elle peut également rétrécir de manière inégale, pire qu'un simple long manche.
-4. Défaites une case comme décrit ci-dessus, supprimez les rangées jusqu'à ce que la longueur à plat corresponde au drap souhaité, puis recoupez.
+4. Défaites une case comme décrit ci-dessus, supprimez les rangs jusqu'à ce que la longueur à plat corresponde au drap souhaité, puis recoupez.
 5. La liste des problèmes dit la même chose sur une seule ligne.
 6. Voici l'ordre des coupes pour ne pas couper le fil du sac pendant que vous le faites.
 
@@ -839,7 +839,7 @@ Annulez là où la largeur était encore de 4 ou 5 et continuez.
 
 **Remesurez et cousez.** S'il pend maintenant plus bas que vous le souhaitiez, retirez les rangs avant de coudre la deuxième extrémité de la même manière que la première.
 
-Chaque rangée d'une seule poignée au crochet donne un peu sous un poids constant, et plus d'une centaine de rangées ajoutent des pouces que le coton ne rend pas. C'est en réglant la longueur le deuxième jour que vous maintiendrez le sac là où vous le souhaitez.
+Chaque rang d'une seule poignée au crochet donne un peu sous un poids constant, et plus d'une centaine de rangs ajoutent des pouces que le coton ne rend pas. C'est en réglant la longueur le deuxième jour que vous maintiendrez le sac là où vous le souhaitez.
 
 <div class="astuce">
 
@@ -863,10 +863,10 @@ Pour un sac à bandoulière, attachez un nœud au centre du bord supérieur arri
 1. Tricoter un petit rabat sur les mailles centrales de l'ouverture dos, avec une boucle de chaînette dans son dernier rang, et boutonner.
 2.
 
-Si le rabat couvre toute l'ouverture, il devient un deuxième rectangle et la boucle de chaîne de sa dernière rangée doit s'étendre sur un large bord.
+Si le rabat couvre toute l'ouverture, il devient un deuxième rectangle et la boucle de chaîne de sa dernière rang doit s'étendre sur un large bord.
 3. Limitez-le aux points centraux afin que la boucle ait un chemin court vers le bouton.
-4. Comptez les points de rabat dans chaque rangée.
-5. Un rabat qui gagne un point à chaque rangée devient un triangle et la boucle est décentrée.
+4. Comptez les points de rabat dans chaque rang.
+5. Un rabat qui gagne un point à chaque rang devient un triangle et la boucle est décentrée.
 
 #### Si la boucle n'atteint pas, allongez la chaîne
 
@@ -896,7 +896,7 @@ La base n'est pas étanche et le sac n'est pas rembourré. La pluie et les déve
 
 #### Exemple de téléphone portable, puis le test d'ajustement
 
-1. À la tension indiquée de quatre points/cinq rangées par pouce : chaîne 16.
+1. À la tension indiquée de quatre points/cinq rangs par pouce : chaîne 16.
 2. Crochetez une ms dans la deuxième chaîne et au-delà (15).
 3. Continuez la chaîne 1, tournez, faites une ms jusqu'à ce que soixante-dix rangs forment deux faces égales de trente-cinq rangs, d'environ sept pouces de profondeur chacune.
 4.
@@ -906,7 +906,7 @@ Vérifiez avec votre téléphone avant de coudre.
 #### Exemple d'épaule, puis même test d'ajustement
 
 1. Chaînez 28 pour vingt-sept ms.
-2. Travaillez soixante-six rangées pour deux faces de trente-trois rangées, puis testez votre contenu réel.
+2. Travaillez soixante-six rangs pour deux faces de trente-trois rangs, puis testez votre contenu réel.
 3. Coupez le fil, pliez avec des côtés égaux et cousez uniquement les deux côtés.
 4.
 
@@ -919,7 +919,7 @@ Les totaux de soixante-dix et soixante-six lignes remplacent les exemples de lig
 
 **Le contenu se trouve au-dessus de la bordure supérieure.** Trop peu de lignes dans le corps.
 
-**La poignée s'est allongée au bout d'une semaine.** Elle a été cousue à longueur avant les tests d'usure. Défaites une extrémité, supprimez les rangées et recoupez.
+**La poignée s'est allongée au bout d'une semaine.** Elle a été cousue à longueur avant les tests d'usure. Défaites une extrémité, supprimez les rangs et recoupez.
 
 **Une extrémité de la poignée a été arrachée.** Elle a été cousue avec trop peu de points. Cousez avec la boîte et le X à travers les deux couches.
 
@@ -963,7 +963,7 @@ Le corps, la boucle supérieure, la boîte et le X ne changent pas.
 2.
 
 Une boucle ou un curseur est un autre élément matériel, et cette page ne calcule pas les trous pour un seul.
-3. L'ajout d'œillets le long de la poignée modifie le nombre de rangées et place la charge dans les trous.
+3. L'ajout d'œillets le long de la poignée modifie le nombre de rangs et place la charge dans les trous.
 4. Si vous avez besoin de deux longueurs, tricotez deux bandes et conservez la seconde jusqu'à ce que vous sachiez quelle chute utiliser.
 5. Ne cousez pas les deux au sac.
 
@@ -980,8 +980,8 @@ Ne republiez pas ces instructions et ne brodez pas de marque sur un sac comme si
 3. Plus étroit que quatre et la bande est enroulée en cordon qui est étiré et coupé.
 4.
 
-Plus large que cinq est une poignée de transport, pas une poignée d'épaule, et nécessite le type de fixation d'un [sac de marché](/comment-crocheter-un-sac-de-marché/) plutôt qu'une boîte de 2,5 cm sur une couture latérale.
-5. Comptez les quatre ou cinq à la fin de la rangée.
+Plus large que cinq est une poignée de transport, pas une poignée d'épaule, et nécessite le type de fixation d'un [sac de marché](/how-to-crochet-a-market-bag/) plutôt qu'une boîte de 2,5 cm sur une couture latérale.
+5. Comptez les quatre ou cinq à la fin de la rang.
 6. La chaîne arrière n’en fait pas partie.
 
 ### Que faire si ma tension n'est pas de 4 points par pouce ?
@@ -990,7 +990,7 @@ Plus large que cinq est une poignée de transport, pas une poignée d'épaule, e
 
 Conservez les mesures en pouces et modifiez le nombre de points.
 2. Une largeur d'épaule de 6,75 pouces à 4 points par pouce équivaut à 27 points.
-3. À 3,5 points par pouce, cette même largeur est une autre chaîne, et la rangée du haut correspond au double du nouveau nombre, et non à 54.
+3. À 3,5 points par pouce, cette même largeur est une autre chaîne, et la rang du haut correspond au double du nouveau nombre, et non à 54.
 4. À 4,5 points par pouce, 27 points sont plus étroits que 6,75 pouces et l'exemple de portefeuille ne conviendra pas.
 5.
 
@@ -1003,25 +1003,25 @@ La [jauge de crochet](/crochet-gauge/) est la façon dont vous mesurez l'échant
 1. Le rectangle téléphone comporte 70 lignes, le pli est donc la ligne 35.
 2.
 
-Le rectangle d'épaule comporte 66 rangées, le pli est donc la rangée 33.
+Le rectangle d'épaule comporte 66 rangs, le pli est donc la rang 33.
 3. Vérifiez cette ligne. Épinglez la ligne 1 à la dernière ligne.
 4. Si les épingles correspondent sans s'étirer et que le nombre de points est le même aux deux extrémités, le pli est correct.
 5. Si un visage est court, ajoutez des lignes jusqu'à ce que le total continue à être divisé par deux.
 6.
 
-Si les bords sont inclinés, défaites chaque dernière marque de dix rangées ayant la bonne largeur.
+Si les bords sont inclinés, défaites chaque dernière marque de dix rangs ayant la bonne largeur.
 7. Ne cousez pas une cale en espérant que la poignée la cache.
 
 ### Le premier rang ne comporte pas 54 mailles. Ce qui s'est passé?
 
-1. Cinquante-quatre n’est qu’un exemple d’épaule : 27 dans la dernière rangée et 27 en bas.
+1. Cinquante-quatre n’est qu’un exemple d’épaule : 27 dans la dernière rang et 27 en bas.
 2. Le corps du téléphone est 15 et 15, soit 30.
 3. Toute autre largeur est doublée de la même manière.
 4.
 
 Un compte manqué par un est généralement un point manqué ou double dans la couture, là où le tissu est épais.
 5. Annulez le tour et refaites-le.
-6. Manipulez la couture de la boîte sur cette rangée. Un espace dans la couture est l’endroit où commence une poignée cassée.
+6. Manipulez la couture de la boîte sur cette rang. Un espace dans la couture est l’endroit où commence une poignée cassée.
 
 | Ouverture vous avez dit | À quel corps appartient-il ?
 | --- | --- |
@@ -1034,11 +1034,11 @@ Un compte manqué par un est généralement un point manqué ou double dans la c
 
 1. Vous pouvez faire du tricot avec.
 2. Cette page prévoit du coton peigné uni car il maintient un tricot plus ferme et ne perd pas ses poils comme un acrylique hirsute.
-3. L'acrylique s'étire également sous charge et ne se comporte pas comme le coton, ce qui implique une tension des rangées.
+3. L'acrylique s'étire également sous charge et ne se comporte pas comme le coton, ce qui implique une tension des rangs.
 4.
 
 Si vous l'utilisez, faites un échantillon et attendez que le manche grandisse.
-5. Ne suivez pas les exemples de 70 et 66 rangées sans mesurer vos propres rangées par pouce.
+5. Ne suivez pas les exemples de 70 et 66 rangs sans mesurer vos propres rangs par pouce.
 6. Un fil halo qui semble doux sur une écharpe attrapera un téléphone et laissera la fibre dans un port.
 
 ### Puis-je doubler le sac ?
@@ -1047,7 +1047,7 @@ Si vous l'utilisez, faites un échantillon et attendez que le manche grandisse.
 2. Le crochet reste la structure.
 3.
 
-En cas de doublure, cousez la doublure sur la rangée supérieure après avoir réglé la longueur de la poignée, afin de ne pas défaire la doublure pour retirer les rangées de la poignée.
+En cas de doublure, cousez la doublure sur la rang supérieure après avoir réglé la longueur de la poignée, afin de ne pas défaire la doublure pour retirer les rangs de la poignée.
 4. Cette page ne donne pas de motif de doublure.
 5. Le sac n’est toujours pas étanche et ne protège toujours pas contre les chutes.
 6. La pluie passe par le ms, qu’il y ait ou non une couche de tissu à l’intérieur.
@@ -1063,11 +1063,11 @@ En cas de doublure, cousez la doublure sur la rangée supérieure après avoir r
 6. Le sac à bandoulière utilise une boucle de chaîne au centre du bord supérieur arrière.
 7.
 
-Le harnais téléphone utilise un rabat court sur les points centraux, avec la boucle sur la dernière rangée du rabat.
+Le harnais téléphone utilise un rabat court sur les points centraux, avec la boucle sur la dernière rang du rabat.
 
 ### La poignée a grandi après avoir porté le sac. Puis-je le réduire ?
 
-1. Défaites une extrémité, supprimez des rangées et rattachez la boîte et le X.
+1. Défaites une extrémité, supprimez des rangs et rattachez la boîte et le X.
 2. Le lavage ne ramène pas ces lignes à leur longueur d'origine.
 3.
 
@@ -1106,7 +1106,7 @@ Plus d'une centaine de rangs d'une bande de 4 ou 5 points utilisent moins de fil
 
 Ne le mettez pas autour du cou d'un enfant.
 2. La longueur des épaules d'un enfant doit être suffisamment courte pour qu'il ne puisse pas passer son pied dans la boucle, et le sac ne doit pas être le seul élément qui protège un téléphone portable.
-3. La même limite s'applique au [sac à cordon](/comment-crocheter-un-sac-à-cordon/) : un cordon ne passe pas autour du cou.
+3. La même limite s'applique au [sac à cordon](/how-to-crochet-a-drawstring-bag/) : un cordon ne passe pas autour du cou.
 4. Ce sac n’est pas non plus une protection contre les chutes.
 
 Dites-le à celui à qui vous le donnez.
@@ -1119,7 +1119,7 @@ Dites-le à celui à qui vous le donnez.
 4. Sauter le dernier point est le cône.
 5.
 
-La page [crochet-turning-chain/] est l'explication la plus longue et correspond à la règle utilisée ici.
+La page [chaîne de tour](/crochet-turning-chain/) est l'explication la plus longue et correspond à la règle utilisée ici.
 
 ### Les deux coutures latérales sont de longueurs différentes. Dois-je les adapter ?
 
@@ -1130,7 +1130,7 @@ Une véritable différence de longueur est un coin pour les points gagnés ou om
 3. Adaptez-le en une couture qui corrige l'inclinaison.
 4. Annulez jusqu'à la dernière ligne marquée qui avait la bonne largeur.
 5. Cousez ensuite bord de rang à bord de rang.
-6. À 4 points et 5 rangs par pouce, une seule couture au crochet représente 4 points sur tous les 5 bords de rangées appariés, le rapport de la page de la manche de l'appareil.
+6. À 4 points et 5 rangs par pouce, une seule couture au crochet représente 4 points sur tous les 5 bords de rangs appariés, le rapport de la page de la manche de l'appareil.
 7.
 
 Un seul crochet par rang fait gonfler le côté.
@@ -1149,14 +1149,14 @@ Une poche qui recouvre l'ancre vole les points dont la poignée a besoin.
 ### Et si je veux un sac qui s'ouvre avec un cordon ?
 
 1. C'est une autre construction.
-2. Le [sac à cordon](/comment-crocheter-un-sac-à-cordon/) est composé d'une base ronde, d'un tube, d'une manchette à œillets et d'un cordon de serrage.
+2. Le [sac à cordon](/how-to-crochet-a-drawstring-bag/) est composé d'une base ronde, d'un tube, d'une manchette à œillets et d'un cordon de serrage.
 3.
 
 Le rectangle plié sur cette page ne comporte pas d'oeillets.
-4. L'ajout d'une rangée d'arceaux au-dessus d'une couverture cousue modifie le nombre d'ouvertures et ce n'est pas le tour de 54 mailles écrit ici.
+4. L'ajout d'une rang d'arceaux au-dessus d'une couverture cousue modifie le nombre d'ouvertures et ce n'est pas le tour de 54 mailles écrit ici.
 5. Choisissez une fermeture.
 6. Une poignée et un cordon de serrage sur le même petit sac rivalisent sur le bord supérieur.
 
 ## Suivant
 
-Pour le corps rectangulaire entièrement plié, voir [guide du boîtier de l'appareil](/how-to-crochet-a-device-case/). Pour une coque de téléphone sans poignée, la [coque de téléphone](/comment-crocheter-une-étui-de-téléphone/). Pour un sac ouvert plus grand sans couture de poignée, le [sac fourre-tout carré grand-mère](/comment-crocheter-un-sac-grand-mère-carré/) ou le [sac de marché](/comment-crocheter-un-sac-de-marché/).
+Pour le corps rectangulaire entièrement plié, voir [guide du boîtier de l'appareil](/how-to-crochet-a-device-case/). Pour une coque de téléphone sans poignée, la [coque de téléphone](/how-to-crochet-a-phone-case/). Pour un sac ouvert plus grand sans couture de poignée, le [sac fourre-tout carré grand-mère](/how-to-crochet-a-granny-square-tote/) ou le [sac de marché](/how-to-crochet-a-market-bag/).

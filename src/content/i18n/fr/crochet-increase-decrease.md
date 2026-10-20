@@ -15,10 +15,10 @@ draft: false
 Bonnets, jouets, vêtements, cercles, tout ce qui n'est pas un rectangle : vous ajoutez des mailles par endroits et vous en retirez par d'autres. Les deux mouvements fonctionnent pareil à chaque hauteur de maille.
 
 
-![Une pièce crochet crème montrant augmentations et diminutions qui forment le tissu](../../assets/articles/crochet-increase-decrease-result.jpg "Illustration. Les augmentations ajoutent des mailles ; les diminutions les retirent — toute la forme, c'est cela.")
+![Une pièce crochet crème montrant augmentations et diminutions qui forment le tissu](../../../assets/articles/crochet-increase-decrease-result.jpg "Illustration. Les augmentations ajoutent des mailles ; les diminutions les retirent — toute la forme, c'est cela.")
 ## Augmenter
 
-![Gros plan d'une augmentation, deux mailles dans une](../../assets/articles/crochet-increase-decrease-1.jpg "Illustration. Deux mailles dans une maille = une augmentation.")
+![Gros plan d'une augmentation, deux mailles dans une](../../../assets/articles/crochet-increase-decrease-1.jpg "Illustration. Deux mailles dans une maille = une augmentation.")
 
 **Une augmentation, c'est deux mailles travaillées au même endroit.** La maille en plus élargit le tissu.
 
@@ -31,7 +31,7 @@ Votre compte a monté d'un. C'est pareil pour maille serrée, demi-bride, bride 
 
 ## Diminuer
 
-![Gros plan d'une diminution joignant deux mailles](../../assets/articles/crochet-increase-decrease-2.jpg "Illustration. sc2tog tire deux mailles en une.")
+![Gros plan d'une diminution joignant deux mailles](../../../assets/articles/crochet-increase-decrease-2.jpg "Illustration. sc2tog tire deux mailles en une.")
 
 **Une diminution transforme deux mailles en une.** Vous travaillez chaque maille jusqu'à l'avant-dernière étape, laissez ces boucles sur le crochet, et fermez-les ensemble.
 

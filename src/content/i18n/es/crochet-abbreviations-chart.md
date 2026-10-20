@@ -20,11 +20,11 @@ Una línea como `2 hdc in next st, sk 1, rep from *` es la abreviatura habitual 
 
 </div>
 
-![Una tarjeta de referencia de abreviaturas de crochet junto a hilo y un gancho](../../assets/articles/crochet-abbreviations-chart-result.jpg "Ilustración. Mantén esta tabla a la vista hasta que las abreviaturas comunes se te queden.")
+![Una tarjeta de referencia de abreviaturas de crochet junto a hilo y un gancho](../../../assets/articles/crochet-abbreviations-chart-result.jpg "Ilustración. Mantén esta tabla a la vista hasta que las abreviaturas comunes se te queden.")
 
 ## Los puntos
 
-![Tela de crochet crema junto a una nota pequeña de referencia de puntos](../../assets/articles/crochet-abbreviations-chart-1.jpg "Ilustración. Las mismas abreviaturas aparecen en casi todo patrón estadounidense.")
+![Tela de crochet crema junto a una nota pequeña de referencia de puntos](../../../assets/articles/crochet-abbreviations-chart-1.jpg "Ilustración. Las mismas abreviaturas aparecen en casi todo patrón estadounidense.")
 
 | Abreviatura | Punto | En palabras sencillas |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ Los diseñadores los definen distinto. Una nota de puntos especiales en el patr�
 
 ## Términos EE. UU. frente a Reino Unido: el que atrapa a todos
 
-![Muestra densa de punto bajo junto a tela más alta de punto alto](../../assets/articles/crochet-abbreviations-chart-2.jpg "Ilustración. EE. UU. y Reino Unido reutilizan las mismas letras para alturas distintas.")
+![Muestra densa de punto bajo junto a tela más alta de punto alto](../../../assets/articles/crochet-abbreviations-chart-2.jpg "Ilustración. EE. UU. y Reino Unido reutilizan las mismas letras para alturas distintas.")
 
 Los nombres están desplazados uno. Lo que EE. UU. llama single crochet (`sc`), Reino Unido lo llama double crochet (`dc`). Un `dc` británico es el punto bajo y denso. Un `dc` estadounidense es el alto.
 

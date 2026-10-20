@@ -15,7 +15,7 @@ Il supporto dell’albero sta sul pavimento e i regali finiscono sul tappeto int
 
 Termini statunitensi. La maglia alta USA è la tripla UK. [Abbreviazioni](/crochet-abbreviations-chart/). Le foto illustrano la taglia di esempio. Questa gonna non è stata provata in lana né messa sotto un albero. Ogni pollice e ogni iarda sotto è una stima dalla campione indicata. La fila 24 misura circa 33 pollici in larghezza secondo la campione in punti e circa 36 pollici secondo la stima di altezza fila. Nessun numero è stato misurato su una gonna finita, e questa pagina non promette che il cerchio resterà piatto sotto un albero. Misura il supporto che hai e lo spazio libero sul pavimento intorno prima di decidere l’ultima fila.
 
-![Un cerchio verde scuro all’uncinetto con fessura e buco centrale](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-result.jpg "Illustrazione. Aspetto previsto: cerchio piatto, fessura e apertura centrale. Non posizionato sotto un albero.")
+![Un cerchio verde scuro all’uncinetto con fessura e buco centrale](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-result.jpg "Illustrazione. Aspetto previsto: cerchio piatto, fessura e apertura centrale. Non posizionato sotto un albero.")
 
 <div class="warning">
 
@@ -29,7 +29,7 @@ Un cerchio lavorato avanti e indietro in file di maglie alte. Le estremità di f
 
 ## Misura l’albero, non la foto
 
-![Un metro su un supporto e sul pavimento intorno](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-2.jpg "Illustrazione. Misura supporto e pavimento. La foto non è il tuo albero.")
+![Un metro su un supporto e sul pavimento intorno](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-2.jpg "Illustrazione. Misura supporto e pavimento. La foto non è il tuo albero.")
 
 Tre misure, in pollici:
 
@@ -41,7 +41,7 @@ Esempio di partenza: apertura centrale di **circa 4 pollici** di larghezza e dia
 
 ## Materiali
 
-![Lana worsted verde scuro e uncinetto](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-1.jpg "Illustrazione. Il metraggio è una stima di pianificazione per il diametro di esempio, non una gonna pesata.")
+![Lana worsted verde scuro e uncinetto](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-1.jpg "Illustrazione. Il metraggio è una stima di pianificazione per il diametro di esempio, non una gonna pesata.")
 
 - Lana worsted tinta unita. Circa **800 iarde** per l’esempio da 36 pollici. È una stima d’acquisto dal conteggio punti alla campione sotto, non una gonna pesata. Un diametro maggiore richiede più lana. [Spessore lana](/yarn-weight-chart/).
 - Uncinetto USA H/8 (5,0 mm), o quello che rispetta la campione. [Tabella uncinetti](/crochet-hook-size-conversion-chart/).
@@ -67,7 +67,7 @@ La cat. 2 non conta. Il primo e l’ultimo punto vero sono la fessura. Saltarne 
 
 ## Costruire il cerchio
 
-![File di maglie alte che crescono da una catenella centrale corta](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-3.jpg "Illustrazione. Le estremità di fila restano aperte. Quel bordo aperto è la fessura.")
+![File di maglie alte che crescono da una catenella centrale corta](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-3.jpg "Illustrazione. Le estremità di fila restano aperte. Quel bordo aperto è la fessura.")
 
 Non unire la fessura.
 
@@ -101,7 +101,7 @@ Unisci nuovo filo su un bordo della fessura, non a metà fila.
 
 ## Bordino e lacci
 
-![Bordino a maglia bassa e lacci a catenella lungo la fessura](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-4.jpg "Illustrazione. I lacci sono catenelle lungo la fessura. Posizionali sul tuo supporto, non dal disegno.")
+![Bordino a maglia bassa e lacci a catenella lungo la fessura](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-4.jpg "Illustrazione. I lacci sono catenelle lungo la fessura. Posizionali sul tuo supporto, non dal disegno.")
 
 Lavora maglia bassa su una fessura, intorno all’orlo esterno, giù l’altra fessura e intorno all’apertura centrale. Fai 3 mb in ogni angolo esterno. Tieni il bordino morbido. Un bordino stretto restringe il buco e ondula l’orlo.
 
@@ -109,7 +109,7 @@ Lavora maglia bassa su una fessura, intorno all’orlo esterno, giù l’altra f
 
 Nascondi le estremità dopo che la gonna è stata stesa piatta. Se cupola, sistema gli aumenti prima di seppellire le code.
 
-![Il cerchio steso sul pavimento, fessura chiusa con i lacci](../../assets/articles/how-to-crochet-a-christmas-tree-skirt-5.jpg "Illustrazione. Steso sul pavimento per misurare. Non fotografato sotto un albero.")
+![Il cerchio steso sul pavimento, fessura chiusa con i lacci](../../../assets/articles/how-to-crochet-a-christmas-tree-skirt-5.jpg "Illustrazione. Steso sul pavimento per misurare. Non fotografato sotto un albero.")
 
 ## Un diametro diverso
 

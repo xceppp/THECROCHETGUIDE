@@ -17,7 +17,7 @@ Un granny square es el mismo movimiento una y otra vez: grupos de tres puntos al
 
 Términos estadounidenses en todo el texto. Las vueltas son las del granny estándar. Las imágenes ilustran el acabado; trata los repartos de color como un plan que puedes cambiar según tu hilo.
 
-![Un juego de granny squares navideños en rojo, verde y crema](../../assets/articles/christmas-granny-square-variations-result.jpg "Ilustración. El acabado hacia el que apuntan estas variaciones de color.")
+![Un juego de granny squares navideños en rojo, verde y crema](../../../assets/articles/christmas-granny-square-variations-result.jpg "Ilustración. El acabado hacia el que apuntan estas variaciones de color.")
 
 ## Empezar cada vuelta de granny de forma consistente
 
@@ -33,7 +33,7 @@ Abreviaturas estadounidenses en todo el texto.
 
 ## El cuadrado clásico, un color
 
-![Ganchillo trabajando un grupo granny en hilo de temporada](../../assets/articles/christmas-granny-square-variations-1.jpg "Ilustración. Los grupos van en los huecos, nunca en la cima de los puntos.")
+![Ganchillo trabajando un grupo granny en hilo de temporada](../../../assets/articles/christmas-granny-square-variations-1.jpg "Ilustración. Los grupos van en los huecos, nunca en la cima de los puntos.")
 
 **Vuelta 1.** Anillo mágico, luego 3 cadenas (cuentan como el primer pa), 2 pa en el anillo, 2 cadenas. (3 pa en el anillo, 2 cadenas) tres veces. Une al tercer punto de la cadena inicial. Cuatro grupos, cuatro esquinas de 2 cadenas.
 
@@ -63,7 +63,7 @@ Hay un conteo fácil de verificar. Cuenta los grupos a lo largo de un lado, incl
 
 ## Variación 1: anillos tipo bastón
 
-![Granny con centro crema y vueltas exteriores rojas](../../assets/articles/christmas-granny-square-variations-2.jpg "Ilustración. Cambia de color entre vueltas para anillos tipo bastón.")
+![Granny con centro crema y vueltas exteriores rojas](../../../assets/articles/christmas-granny-square-variations-2.jpg "Ilustración. Cambia de color entre vueltas para anillos tipo bastón.")
 
 Cambia de color por vuelta, alternando rojo y blanco, cada color una o dos vueltas. Mantén las bandas uniformes hacia fuera. Bandas desiguales parecen error.
 

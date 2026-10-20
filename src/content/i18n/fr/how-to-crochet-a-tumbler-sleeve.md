@@ -24,7 +24,7 @@ Pour un gobelet avec poignée, la gaine est une bande travaillée en sens horizo
 
 Termes US. La maille serrée US est la double crochet UK. [Abréviations](/crochet-abbreviations-chart/). Les images sont des illustrations. Aucune gaine de cette page n’a été crochetée ni essayée sur un gobelet. Le gobelet de l’exemple est inventé. Ce n’est pas une marque nommée.
 
-![Une gaine crochetée couleur sauge sur un gobelet simple avec poignée](../../assets/articles/how-to-crochet-a-tumbler-sleeve-result.jpg "Illustration. La poignée reste à l’extérieur du tissu. Pas un ajustement testé.")
+![Une gaine crochetée couleur sauge sur un gobelet simple avec poignée](../../../assets/articles/how-to-crochet-a-tumbler-sleeve-result.jpg "Illustration. La poignée reste à l’extérieur du tissu. Pas un ajustement testé.")
 
 
 ## Mesurez le gobelet
@@ -60,7 +60,7 @@ L’ancienne version de cette page multipliait le tour du gobelet par la jauge e
 
 ## Fil et crochet
 
-![Coton sauge, un crochet, un bouton et un gobelet simple](../../assets/articles/how-to-crochet-a-tumbler-sleeve-1.jpg "Illustration. Coton, un bouton et un crochet.")
+![Coton sauge, un crochet, un bouton et un gobelet simple](../../../assets/articles/how-to-crochet-a-tumbler-sleeve-1.jpg "Illustration. Coton, un bouton et un crochet.")
 
 - **Coton worsted lisse.** Un gobelet froid transpire, et l’acrylique reste humide et sent. [Grosseurs de laine](/yarn-weight-chart/).
 - **Crochet US G/6 (4,0 mm)**, ou la taille qui donne un tissu ferme. [Tableau de crochets](/crochet-hook-size-conversion-chart/).
@@ -127,7 +127,7 @@ Comptez le bord inférieur : 35 rangs. Le bord supérieur en a 39.
 
 La fermeture fonctionne exactement comme sur le [cache-tasse](/crochet-mug-cozy-for-beginners/). Cousez le bouton à l’extrémité de la chaîne de fondation, à mi-hauteur. À l’extrémité du dernier rang, attachez le fil à mi-hauteur et chaînez une boucle assez longue pour passer dans l’écart entre la poignée et la paroi et atteindre le bouton. Slip stitch de retour pour fermer la boucle. Mettre la boucle sur le dernier rang permet de retirer des rangs pour ajuster l’ajustement et refaire la boucle. L’extrémité de la chaîne ne peut pas être raccourcie.
 
-![La gaine boutonnée, poignée à l’extérieur](../../assets/articles/how-to-crochet-a-tumbler-sleeve-5.jpg "Illustration. La poignée n’est pas à l’intérieur du crochet.")
+![La gaine boutonnée, poignée à l’extérieur](../../../assets/articles/how-to-crochet-a-tumbler-sleeve-5.jpg "Illustration. La poignée n’est pas à l’intérieur du crochet.")
 
 ## Pour un gobelet sans poignée
 

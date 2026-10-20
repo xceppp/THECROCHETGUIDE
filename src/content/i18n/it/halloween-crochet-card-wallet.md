@@ -33,7 +33,7 @@ Questa pagina lavora il metodo con un esempio arancione zucca, bottone nero e un
 
 Termini americani. La maglia bassa USA è la maglia bassa UK. [Abbreviazioni](/crochet-abbreviations-chart/) e [punti base](/basic-crochet-stitches/) se le file sono nuove. Le immagini sono illustrazioni. Nessun portafoglio di questa pagina è stato lavorato o provato su una carta.
 
-![Primo piano di un portafoglio carte arancione zucca con chiusura a bottone nero e piccolo appliqué fantasma bianco, davanti a candele e zucche Halloween](../../assets/articles/halloween-crochet-card-wallet-result.jpg "Illustrazione. Portafoglio a patta con bottone e fantasma.")
+![Primo piano di un portafoglio carte arancione zucca con chiusura a bottone nero e piccolo appliqué fantasma bianco, davanti a candele e zucche Halloween](../../../assets/articles/halloween-crochet-card-wallet-result.jpg "Illustrazione. Portafoglio a patta con bottone e fantasma.")
 
 
 ## Come il rettangolo diventa un portafoglio
@@ -101,7 +101,7 @@ La cat 1 non conta come maglia. Conta ogni poche file.
 
 **Checkpoint alla fila 24:** piega le prime 12 file sulle successive 12. Fai scivolare le carte. Devono entrare piatte e stare appena dentro l’apertura. Se si vede la parte alta di una carta, entrambe le zone tasca servono più file. Torna alla piega pianificata, allunga il davanti, poi lavora un retro altrettanto profondo prima della patta. Aggiungere file solo alla fine allunga il retro, non il davanti. Annota i nuovi numeri di piega e inizio patta.
 
-![Mani che lavorano un rettangolo piatto arancione in maglia bassa che diventerà corpo e patta del portafoglio](../../assets/articles/halloween-crochet-card-wallet-1.jpg "Illustrazione. Un rettangolo alto. Tasca e patta sono entrambe dentro.")
+![Mani che lavorano un rettangolo piatto arancione in maglia bassa che diventerà corpo e patta del portafoglio](../../../assets/articles/halloween-crochet-card-wallet-1.jpg "Illustrazione. Un rettangolo alto. Tasca e patta sono entrambe dentro.")
 
 ## Fase 3: la patta
 
@@ -133,7 +133,7 @@ Piega le file 1–12 sulle file 13–24. Fissa i lati con clip. Punto sopra su e
 <figcaption>Misura il rettangolo piatto prima di cucire. Al campione di esempio deve essere circa 4 pollici larghi, altrimenti la carta non entra.</figcaption>
 </figure>
 
-![Ago da lana che fa punto sopra su una cucitura laterale del portafoglio arancione piegato, fermandosi sotto la patta](../../assets/articles/halloween-crochet-card-wallet-4.jpg "Illustrazione. Cuci solo i lati della tasca. Fermati prima della patta.")
+![Ago da lana che fa punto sopra su una cucitura laterale del portafoglio arancione piegato, fermandosi sotto la patta](../../../assets/articles/halloween-crochet-card-wallet-4.jpg "Illustrazione. Cuci solo i lati della tasca. Fermati prima della patta.")
 
 ## Fase 5: il bottone
 
@@ -173,7 +173,7 @@ Fai scivolare le carte, chiudi la patta e capovolgi il portafoglio.
 
 ## Stessa tasca, faccia diversa
 
-![Serie di portafogli carte Halloween con fantasma, zucca, pipistrello, ragno e gatto su un tavolo con zucche e candele](../../assets/articles/halloween-crochet-card-wallet-variations.jpg "Illustrazione. Stesso rettangolo a tre zone, appliqué diversi. Non campioni lavorati.")
+![Serie di portafogli carte Halloween con fantasma, zucca, pipistrello, ragno e gatto su un tavolo con zucche e candele](../../../assets/articles/halloween-crochet-card-wallet-variations.jpg "Illustrazione. Stesso rettangolo a tre zone, appliqué diversi. Non campioni lavorati.")
 
 | Look | Colore base | Idea appliqué |
 | --- | --- | --- |

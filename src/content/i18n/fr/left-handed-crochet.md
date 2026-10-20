@@ -15,9 +15,9 @@ Environ une personne sur dix est gauchère, et la plupart des tutoriels crochet 
 
 Vous pouvez faire mieux aujourd'hui. Voici comment suivre n'importe quel modèle, diagramme ou vidéo en gaucher sans rien traduire à la main.
 
-![Deux paires de mains se reflétant, l'une crochetant gaucher et l'autre droitier](../../assets/articles/left-handed-crochet-1.jpg "Illustration. Mêmes mailles, même tissu, direction de travail opposée.")
+![Deux paires de mains se reflétant, l'une crochetant gaucher et l'autre droitier](../../../assets/articles/left-handed-crochet-1.jpg "Illustration. Mêmes mailles, même tissu, direction de travail opposée.")
 
-![Une main gauche crochetant un échantillon crème avec un crochet aluminium](../../assets/articles/left-handed-crochet-result.jpg "Illustration. Mêmes mailles, direction de travail opposée.")
+![Une main gauche crochetant un échantillon crème avec un crochet aluminium](../../../assets/articles/left-handed-crochet-result.jpg "Illustration. Mêmes mailles, direction de travail opposée.")
 
 ## La bonne nouvelle d'abord
 
@@ -29,7 +29,7 @@ Il n'y a que trois vraies différences, toutes mécaniques.
 
 Les droitiers travaillent une rangée de droite à gauche. Vous, de gauche à droite.
 
-![Une main gauche travaillant une rangée de crochet de gauche à droite sur le tissu](../../assets/articles/left-handed-crochet-2.jpg "Illustration. Les mailles finies de la rangée sont à gauche du crochet, et le tissu restant à travailler part à droite.")
+![Une main gauche travaillant une rangée de crochet de gauche à droite sur le tissu](../../../assets/articles/left-handed-crochet-2.jpg "Illustration. Les mailles finies de la rangée sont à gauche du crochet, et le tissu restant à travailler part à droite.")
 
 C'est tout le changement pour le travail à plat en rangées. Chaînette, tourner, revenir dans l'autre sens. Vos mailles sont identiques, votre tissu est identique, votre pièce finie est identique.
 
@@ -102,7 +102,7 @@ Mais ne vous forcez pas. Si ça ne va pas après quelques sessions, changez. Tra
 
 **Les crochets sont symétriques.** Aluminium et plastique standard fonctionnent pareil dans les deux mains, rien de spécial à acheter. Exception : certains manches ergonomiques avec repose-pouce asymétrique — vérifiez que le repos est symétrique, ou utilisez un crochet simple.
 
-![Un crochet aluminium simple tenu dans la main gauche, travaillant un échantillon de fil ivoire](../../assets/articles/left-handed-crochet-4.jpg "Illustration. Un crochet ordinaire en magasin. Les deux mains travaillent dans tous les cas — seul change celui qui tient le crochet.")
+![Un crochet aluminium simple tenu dans la main gauche, travaillant un échantillon de fil ivoire](../../../assets/articles/left-handed-crochet-4.jpg "Illustration. Un crochet ordinaire en magasin. Les deux mains travaillent dans tous les cas — seul change celui qui tient le crochet.")
 
 **Assemblage et joins inchangés.** Point serré, joins en maille coulée et rentrage des fils n'ont pas de latéralité.
 

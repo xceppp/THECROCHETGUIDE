@@ -24,7 +24,7 @@ Dos construcciones cubren casi todo lo bastante pequeño para llevarlo.
 
 Términos estadounidenses. El punto bajo de EE. UU. es el punto alto del Reino Unido. Consulta la [tabla de abreviaturas](/crochet-abbreviations-chart/) si un término es nuevo. Los tamaños se calculan con una muestra de ejemplo, no con una pieza terminada, así que haz muestra primero y prueba el aparato antes de cerrar costuras. Ninguno de estos conteos promete nada sobre tu hilo.
 
-![Un estuche de solapa a crochet color beige cerrado con botón de madera](../../assets/articles/how-to-crochet-a-device-case-thumb.png)
+![Un estuche de solapa a crochet color beige cerrado con botón de madera](../../../assets/articles/how-to-crochet-a-device-case-thumb.png)
 
 ## Qué construcción necesita tu dispositivo
 
@@ -149,7 +149,7 @@ Cincuenta y tres puntos son 13,1 pulgadas de ancho a 4 puntos por pulgada. A 3,5
 
 ## Método 1: funda plegada para dispositivos planos
 
-![Un dispositivo plano recibe un rectángulo plegado y una solapa.](../../assets/articles/device-case-sleeve.jpg "Ilustración. Un dispositivo plano recibe un rectángulo plegado y una solapa.")
+![Un dispositivo plano recibe un rectángulo plegado y una solapa.](../../../assets/articles/device-case-sleeve.jpg "Ilustración. Un dispositivo plano recibe un rectángulo plegado y una solapa.")
 
 Un estuche plano es un solo rectángulo, doblado por la mitad, cerrado por ambos lados, abierto arriba. El conteo de puntos fija el ancho de la abertura. El conteo de filas, doblado, fija qué tan hondo queda el aparato. El pliegue es el fondo.
 
@@ -424,7 +424,7 @@ Las costuras no añaden tejido. Una costura más apretada quita holgura. Si el a
 
 Un objeto pequeño y voluminoso quiere un fondo redondo cerrado y un tubo recto, no un pliegue. Seis puntos en un anillo mágico crecen en un círculo plano. Cuando el círculo es bastante ancho para rodear el objeto, dejas de aumentar y las paredes suben solas.
 
-![Una bolsa redonda pequeña a crochet con solapa de botón junto a un estuche de auriculares](../../assets/articles/how-to-crochet-an-earbud-pouch-result.jpg "Ilustración. Bolsa redonda con solapa de botón, a medida de un estuche de carga.")
+![Una bolsa redonda pequeña a crochet con solapa de botón junto a un estuche de auriculares](../../../assets/articles/how-to-crochet-an-earbud-pouch-result.jpg "Ilustración. Bolsa redonda con solapa de botón, a medida de un estuche de carga.")
 
 ### Calcula el tubo por el perímetro, no por el ancho
 

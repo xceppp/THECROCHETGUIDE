@@ -21,7 +21,7 @@ Chaque pays et marque a son nom pour la même épaisseur. Ce que les Américains
 </div>
 
 
-![Pelotes de la dentelle fine au bulky alignées par taille](../../assets/articles/yarn-weight-chart-result.jpg "Illustration. Les catégories indiquent l’épaisseur — pas la qualité de marque.")
+![Pelotes de la dentelle fine au bulky alignées par taille](../../../assets/articles/yarn-weight-chart-result.jpg "Illustration. Les catégories indiquent l’épaisseur — pas la qualité de marque.")
 ## Le tableau
 
 L’échantillon ci-dessous est en maille serrée sur 10 cm (4 pouces), comme le Craft Yarn Council exprime l’échantillon crochet par grosseur. Catégories, noms, crochets et échantillons suivent le système standard du Council.
@@ -41,7 +41,7 @@ L’échantillon ci-dessous est en maille serrée sur 10 cm (4 pouces), comme le
 
 Les plages de crochet sont des points de départ. Apprenez en catégorie 4, worsted : couvertures, bonnets, écharpes, amigurumi, lavettes. La dentelle est un mauvais premier fil car on ne voit pas les mailles. Le DK est la grosseur la plus utile pour les vêtements. Une couverture super fine engage plusieurs mois, et le super bulky coûte cher en taille couverture.
 
-![Fil fingering fin à côté du worsted pour comparaison](../../assets/articles/yarn-weight-chart-1.jpg "Illustration. Les fils plus fins demandent plus de mailles et en général un crochet plus petit.")
+![Fil fingering fin à côté du worsted pour comparaison](../../../assets/articles/yarn-weight-chart-1.jpg "Illustration. Les fils plus fins demandent plus de mailles et en général un crochet plus petit.")
 
 <div class="tip">
 
@@ -51,7 +51,7 @@ Les plages de crochet sont des points de départ. Apprenez en catégorie 4, wors
 
 ## Substituer un fil à un autre
 
-![Quatre gâteaux de laine crème du fin au bulky](../../assets/articles/yarn-weight-chart-2.jpg "Illustration. Accordez d’abord l’épaisseur — puis vérifiez le métrage et la fibre.")
+![Quatre gâteaux de laine crème du fin au bulky](../../../assets/articles/yarn-weight-chart-2.jpg "Illustration. Accordez d’abord l’épaisseur — puis vérifiez le métrage et la fibre.")
 
 Le fil nommé dans un modèle est souvent discontinué. Accordez ceci, dans l’ordre.
 

@@ -32,7 +32,7 @@ La lezione qui è la forma. Ogni pallina amigurumi ha tre parti: giri di aumento
 
 Se sai lavorare [a spirale](/crochet-in-the-round/) e fare [aumento e diminuzione base](/crochet-increase-decrease/), puoi farla. Terminologia US. [Abbreviazioni](/crochet-abbreviations-chart/). Le immagini illustrano la zucca finita, che qui non è stata realizzata in filato, quindi non è indicata una misura finita.
 
-![Una zucca arancione all'uncinetto finita con scanalature verticali e gambo marrone corto](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-result.jpg "Illustrazione. La forma prevista.")
+![Una zucca arancione all'uncinetto finita con scanalature verticali e gambo marrone corto](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-result.jpg "Illustrazione. La forma prevista.")
 
 ## Come funziona la forma
 
@@ -51,7 +51,7 @@ Sei aumenti a giro mantengono un cerchio a maglia bassa che cresce in modo unifo
 
 ## Passo 1: aumentare fino a 36
 
-![Mani che lavorano una sfera arancione a spirale, i lati che si curvano verso l'alto](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-1.jpg "Illustrazione. Aumenta finché il cerchio è abbastanza largo, poi i lati si alzano.")
+![Mani che lavorano una sfera arancione a spirale, i lati che si curvano verso l'alto](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-1.jpg "Illustrazione. Aumenta finché il cerchio è abbastanza largo, poi i lati si alzano.")
 
 Lavora a spirale. Segna il primo punto di ogni giro e sposta il segnapunti.
 
@@ -87,7 +87,7 @@ Quattro giri uniformi è schiacciato apposta. Per una zucca più rotonda, lavora
 
 ## Passo 3: diminuire e imbottire
 
-![Una sfera arancione all'uncinetto imbottita e chiusa con ago da lana negli ultimi punti](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-4.jpg "Illustrazione. Imbottisci con decisione mentre l'apertura è ancora ampia.")
+![Una sfera arancione all'uncinetto imbottita e chiusa con ago da lana negli ultimi punti](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-4.jpg "Illustrazione. Imbottisci con decisione mentre l'apertura è ancora ampia.")
 
 **Giro 11:** (Sc 4, sc2tog) 6 volte. (30)
 
@@ -118,7 +118,7 @@ Imbottisci più del necessario. Le scanalature comprimono il corpo. Una zucca po
 
 ## Passo 4: stringere le scanalature
 
-![Un filo avvolto intorno a una pallina arancione imbottita e tirato per formare una scanalatura](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-2.jpg "Illustrazione. Le scanalature si stringono dall'esterno, non si lavorano all'uncinetto.")
+![Un filo avvolto intorno a una pallina arancione imbottita e tirato per formare una scanalatura](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-2.jpg "Illustrazione. Le scanalature si stringono dall'esterno, non si lavorano all'uncinetto.")
 
 Infila un filo lungo del colore del corpo, o un arancione leggermente più scuro, su un ago da lana.
 
@@ -131,7 +131,7 @@ Tira ogni avvolgimento abbastanza da vedere una scanalatura netta, ma non così 
 
 ## Passo 5: il gambo
 
-![Un piccolo tubo marrone all'uncinetto e una foglia verde accanto a un ago da arazzo](../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-3.jpg "Illustrazione. Gambo e foglia opzionale, fatti a parte e cuciti.")
+![Un piccolo tubo marrone all'uncinetto e una foglia verde accanto a un ago da arazzo](../../../assets/articles/how-to-crochet-a-pumpkin-step-by-step-3.jpg "Illustrazione. Gambo e foglia opzionale, fatti a parte e cuciti.")
 
 Con marrone o verde:
 

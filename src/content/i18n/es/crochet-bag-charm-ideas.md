@@ -18,7 +18,7 @@ Abajo hay 12 formas que valen la pena con restos de algodón worsted. Solo el co
 
 Términos estadounidenses. Las fotos son ilustraciones. El corazón no se ha probado físicamente.
 
-![Un grupo de colgantes pequeños a ganchillo sobre lino](../../assets/articles/crochet-bag-charm-ideas-result.jpg "Ilustración. Conjunto de ideas de colgantes. Solo el patrón del corazón está escrito completo en esta página.")
+![Un grupo de colgantes pequeños a ganchillo sobre lino](../../../assets/articles/crochet-bag-charm-ideas-result.jpg "Ilustración. Conjunto de ideas de colgantes. Solo el patrón del corazón está escrito completo en esta página.")
 
 ## Reglas comunes
 
@@ -29,7 +29,7 @@ Términos estadounidenses. Las fotos son ilustraciones. El corazón no se ha pro
 
 Cose el lazo a una parte sólida del colgante, pasa el hilo tres veces por la cadena y engancha la anilla después. No tejas alrededor del metal.
 
-![Cuatro colgantes pequeños: fresa, corazón, margarita, calabaza](../../assets/articles/crochet-bag-charm-ideas-1.jpg "Ilustración. Recortes de cuatro ideas. Los patrones, excepto el corazón, no están en esta página.")
+![Cuatro colgantes pequeños: fresa, corazón, margarita, calabaza](../../../assets/articles/crochet-bag-charm-ideas-1.jpg "Ilustración. Recortes de cuatro ideas. Los patrones, excepto el corazón, no están en esta página.")
 
 ## Las doce
 
@@ -61,7 +61,7 @@ Cose el lazo a una parte sólida del colgante, pasa el hilo tres veces por la ca
 
 Trabaja en filas. La cadeneta 1 al final de una fila no cuenta como punto.
 
-![Manos trabajando un corazón rosa pequeño](../../assets/articles/crochet-bag-charm-ideas-2.jpg "Ilustración. El corazón son filas de punto bajo, partidas en dos lóbulos arriba.")
+![Manos trabajando un corazón rosa pequeño](../../../assets/articles/crochet-bag-charm-ideas-2.jpg "Ilustración. El corazón son filas de punto bajo, partidas en dos lóbulos arriba.")
 
 Cadena 2.
 
@@ -102,13 +102,13 @@ A 4 pb por pulgada, 8 puntos son unos 5 cm de ancho, un poco más con borde. Par
 
 Cadena 12 para el colgante. Cose ambos extremos entre los lóbulos, en el reverso, para que la punta cuelgue abajo.
 
-![Corazón pequeño en anilla de latón](../../assets/articles/crochet-bag-charm-ideas-3.jpg "Ilustración. La anilla pasa por cadena cosida. No está tejida en el corazón.")
+![Corazón pequeño en anilla de latón](../../../assets/articles/crochet-bag-charm-ideas-3.jpg "Ilustración. La anilla pasa por cadena cosida. No está tejida en el corazón.")
 
 ## En el bolso
 
 Un colgante en una cremallera basta. Tres en el mismo tirador se enredan. Si quieres un juego, usa anillas separadas en hardware distinto.
 
-![Colgantes colgando de un bolso de mano](../../assets/articles/crochet-bag-charm-ideas-4.jpg "Ilustración. Anillas separadas. La foto es idea de estilo, no doce patrones terminados.")
+![Colgantes colgando de un bolso de mano](../../../assets/articles/crochet-bag-charm-ideas-4.jpg "Ilustración. Anillas separadas. La foto es idea de estilo, no doce patrones terminados.")
 
 ## Termina un corazón antes de hacer un juego
 

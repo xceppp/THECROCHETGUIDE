@@ -15,10 +15,10 @@ draft: false
 Gorros, juguetes, prendas, círculos, cualquier cosa que no sea un rectángulo: añades puntos en unos sitios y los quitas en otros. Los dos movimientos funcionan igual en cualquier altura de punto.
 
 
-![Una pieza de crochet crema mostrando aumentos y disminuciones que dan forma a la tela](../../assets/articles/crochet-increase-decrease-result.jpg "Ilustración. Los aumentos añaden puntos; las disminuciones los quitan — toda la forma es eso.")
+![Una pieza de crochet crema mostrando aumentos y disminuciones que dan forma a la tela](../../../assets/articles/crochet-increase-decrease-result.jpg "Ilustración. Los aumentos añaden puntos; las disminuciones los quitan — toda la forma es eso.")
 ## Aumentos
 
-![Primer plano de un aumento de crochet, dos puntos en uno](../../assets/articles/crochet-increase-decrease-1.jpg "Ilustración. Dos puntos en un punto = un aumento.")
+![Primer plano de un aumento de crochet, dos puntos en uno](../../../assets/articles/crochet-increase-decrease-1.jpg "Ilustración. Dos puntos en un punto = un aumento.")
 
 **Un aumento es dos puntos trabajados en el mismo sitio.** El punto extra ensancha la tela.
 
@@ -31,7 +31,7 @@ Tu conteo subió uno. Es igual para punto bajo, medio punto alto, punto alto y t
 
 ## Disminuciones
 
-![Primer plano de una disminución de crochet uniendo dos puntos](../../assets/articles/crochet-increase-decrease-2.jpg "Ilustración. sc2tog junta dos puntos en uno.")
+![Primer plano de una disminución de crochet uniendo dos puntos](../../../assets/articles/crochet-increase-decrease-2.jpg "Ilustración. sc2tog junta dos puntos en uno.")
 
 **Una disminución convierte dos puntos en uno.** Trabajas cada punto hasta el último paso, dejas esos lazos en el gancho y los cierras juntos.
 

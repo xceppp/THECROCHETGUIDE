@@ -24,7 +24,7 @@ La mayoría de tarjetas regalo en EE. UU. siguen el tamaño ID-1 de las tarjetas
 
 Términos estadounidenses. El punto bajo de EE. UU. es el punto alto del Reino Unido. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Ningún bolsillo de esta página se tejió ni se probó con una tarjeta.
 
-![Un bolsillo verde a ganchillo con una tarjeta en blanco y una rama de pino](../../assets/articles/how-to-crochet-a-christmas-gift-card-holder-result.jpg "Ilustración. Bolsillo verde con borde rojo y tarjeta en blanco. No es un bolsillo probado con tarjeta.")
+![Un bolsillo verde a ganchillo con una tarjeta en blanco y una rama de pino](../../../assets/articles/how-to-crochet-a-christmas-gift-card-holder-result.jpg "Ilustración. Bolsillo verde con borde rojo y tarjeta en blanco. No es un bolsillo probado con tarjeta.")
 
 
 ## Cómo se construye el bolsillo
@@ -48,7 +48,7 @@ Dieciséis puntos a 4 por pulgada son 4 pulgadas. Las costuras laterales a punto
 
 ## Lana y ganchillo
 
-![Lana verde y roja, ganchillo y tarjeta en blanco](../../assets/articles/how-to-crochet-a-christmas-gift-card-holder-1.jpg "Ilustración. La tarjeta sirve para comprobar el tamaño.")
+![Lana verde y roja, ganchillo y tarjeta en blanco](../../../assets/articles/how-to-crochet-a-christmas-gift-card-holder-1.jpg "Ilustración. La tarjeta sirve para comprobar el tamaño.")
 
 - **Algodón worsted** en verde y un resto de rojo. El algodón mantiene el bolsillo plano. La lana afelpada engancha la cara lisa de la tarjeta. [Grosores de lana](/yarn-weight-chart/).
 - **Ganchillo G/6 (4,0 mm) de EE. UU.**, o el tamaño que dé 4 puntos por pulgada. [Tabla de ganchillos](/crochet-hook-size-conversion-chart/).

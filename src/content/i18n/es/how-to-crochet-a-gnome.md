@@ -25,7 +25,7 @@ Dirección: el gnomo es más ancho abajo que arriba y debe estar de pie. El cuer
 
 Términos estadounidenses. [Abreviaturas](/crochet-abbreviations-chart/). Ilustraciones; tamaño según hilo, ganchillo y relleno.
 
-![Gnomo navideño de ganchillo terminado con gorro alto y barba](../../assets/articles/how-to-crochet-a-gnome-result.jpg "Ilustración. Aspecto previsto.")
+![Gnomo navideño de ganchillo terminado con gorro alto y barba](../../../assets/articles/how-to-crochet-a-gnome-result.jpg "Ilustración. Aspecto previsto.")
 
 ## Cómo encaja
 
@@ -44,7 +44,7 @@ Términos estadounidenses. [Abreviaturas](/crochet-abbreviations-chart/). Ilustr
 
 ## Paso 1: cuerpo, de arriba abajo
 
-![Manos tejiendo cuerpo redondo de gnomo en espiral](../../assets/articles/how-to-crochet-a-gnome-1.jpg "Ilustración. Cuerpo en espiral.")
+![Manos tejiendo cuerpo redondo de gnomo en espiral](../../../assets/articles/how-to-crochet-a-gnome-1.jpg "Ilustración. Cuerpo en espiral.")
 
 Color cuerpo. Espiral; marca cada vuelta.
 
@@ -147,7 +147,7 @@ Hebras al doble del largo deseado; pliegue por puntos con gancho. Arco invertido
 
 ## Paso 6: montaje
 
-![Cosiendo gorro puntiagudo al gnomo](../../assets/articles/how-to-crochet-a-gnome-2.jpg "Ilustración. Gorro al final.")
+![Cosiendo gorro puntiagudo al gnomo](../../../assets/articles/how-to-crochet-a-gnome-2.jpg "Ilustración. Gorro al final.")
 
 1. **Barba** primero. 2. **Nariz** centrada sobre la barba. 3. **Gorro** hasta que el ala toque la nariz; pinza todo el contorno, mira desde lejos, cose el ala.
 

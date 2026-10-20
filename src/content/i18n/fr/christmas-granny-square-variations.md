@@ -17,7 +17,7 @@ Un granny square, c’est le même geste encore et encore : groupes de trois bri
 
 Termes américains partout. Les tours sont ceux du granny standard. Les images illustrent le rendu ; traitez les couleurs comme un plan adaptable à votre fil.
 
-![Un set de granny squares de Noël rouge vert crème](../../assets/articles/christmas-granny-square-variations-result.jpg "Illustration. Le rendu visé par ces variations de couleur.")
+![Un set de granny squares de Noël rouge vert crème](../../../assets/articles/christmas-granny-square-variations-result.jpg "Illustration. Le rendu visé par ces variations de couleur.")
 
 ## Commencer chaque tour de granny de façon cohérente
 
@@ -33,7 +33,7 @@ Abréviations US partout.
 
 ## Le carré classique, une couleur
 
-![Crochet travaillant un groupe granny en fil de saison](../../assets/articles/christmas-granny-square-variations-1.jpg "Illustration. Les groupes vont dans les espaces, jamais sur le sommet des mailles.")
+![Crochet travaillant un groupe granny en fil de saison](../../../assets/articles/christmas-granny-square-variations-1.jpg "Illustration. Les groupes vont dans les espaces, jamais sur le sommet des mailles.")
 
 **Tour 1.** Anneau magique, ch 3 (première bride), 2 brides dans l’anneau, ch 2. (3 brides dans l’anneau, ch 2) trois fois. Joindre au sommet de la ch-3 de départ. Quatre groupes, quatre coins ch-2.
 
@@ -63,7 +63,7 @@ Comptez les groupes le long d’un côté, moitié de coin incluse. Tour 3 en a 
 
 ## Variation 1 : anneaux canne à sucre
 
-![Granny centre crème et tours extérieurs rouges](../../assets/articles/christmas-granny-square-variations-2.jpg "Illustration. Changez de couleur entre les tours pour des anneaux canne à sucre.")
+![Granny centre crème et tours extérieurs rouges](../../../assets/articles/christmas-granny-square-variations-2.jpg "Illustration. Changez de couleur entre les tours pour des anneaux canne à sucre.")
 
 Changez de couleur par tour, rouge et blanc alternés, une ou deux tours par couleur. Bandes régulières vers l’extérieur. Des bandes inégales lisent comme une erreur.
 

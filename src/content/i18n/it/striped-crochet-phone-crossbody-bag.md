@@ -20,7 +20,7 @@ glance:
 
 La borsetta nella foto d’ispirazione ha un’idea molto semplice: ampie righe orizzontali in toni terra, bordo superiore crema pulito, bottone di legno centrale e sottile tracolla all’uncinetto agganciata ai lati. Tiene il telefono a portata di mano e sembra un accessorio fatto a mano voluto. Questo tutorial sviluppa quel look in una **borsa a tracolla per telefono a due pannelli**, costruita con la maglia bassa US di base. È un’interpretazione didattica originale della foto, non una riproduzione dello schema esatto o dei conteggi di un pezzo che non abbiamo visto.
 
-![Una borsa telefono a righe crema e terracotta con bottone di legno e tracolla sottile](../../assets/articles/stripe-bag-hero.jpg "Illustrazione. Patte crema, bottone di legno, righe terracotta e crema. L’immagine non conta le file del campione.")
+![Una borsa telefono a righe crema e terracotta con bottone di legno e tracolla sottile](../../../assets/articles/stripe-bag-hero.jpg "Illustrazione. Patte crema, bottone di legno, righe terracotta e crema. L’immagine non conta le file del campione.")
 
 Il progetto inizia con un campione, poi due pannelli a righe uguali. Il pannello posteriore continua in una patte crema corta; quello anteriore termina all’apertura. I pannelli si uniscono ai lati e sul fondo. Un bottone vero passa in un’asola rinforzata nella patte, e linguette all’uncinetto tengono due anelli per una tracolla staccabile. Spieghiamo cosa fare se il telefono è più grande, più stretto, in una cover spessa o leggermente diverso dall’esempio. **I numeri sotto sono un campione calcolato, non misure testate fisicamente.** Controlla la vestibilità mentre lavori, soprattutto prima di montare l’hardware.
 
@@ -54,7 +54,7 @@ L’ispirazione colore è **terracotta calda o ruggine cannella** con **crema na
 
 ## Materiali e attrezzi
 
-![Filato terracotta e crema, uncinetto, anelli, moschettoni e bottone di legno](../../assets/articles/stripe-bag-materials.jpg "Illustrazione. Entrambi i filati sono dello stesso peso. Il nastro in foto non è una lunghezza misurata.")
+![Filato terracotta e crema, uncinetto, anelli, moschettoni e bottone di legno](../../../assets/articles/stripe-bag-materials.jpg "Illustrazione. Entrambi i filati sono dello stesso peso. Il nastro in foto non è una lunghezza misurata.")
 
 - **Filato principale A:** Terracotta/ruggine, cotone worsted liscio o misto cotone robusto, circa 55–85 m (60–93 yd) per il campione; compra di più se ingrandisci o allunghi la tracolla.
 - **Filato contrasto B:** Avorio/crema caldo dello **stesso peso e famiglia di fibra**, circa 35–60 m (38–66 yd), più extra per accento opzionale sulla tracolla.
@@ -115,7 +115,7 @@ Ritaglia due rettangoli di carta alle dimensioni pannello proposte. Nastri o cli
 
 ## Passo 2 — Fai un campione, non indovinare
 
-![Campione mb in terracotta](../../assets/articles/stripe-bag-swatch.jpg "Illustrazione. Conta i punti al centro del tuo campione. Campione tipo: 16 sc e 18 file su 10 cm.")
+![Campione mb in terracotta](../../../assets/articles/stripe-bag-swatch.jpg "Illustrazione. Conta i punti al centro del tuo campione. Campione tipo: 16 sc e 18 file su 10 cm.")
 
 Inizia con uncinetto e filato scelti e lavora un rettangolo di prova più largo di 10 cm. Avvia circa 25 ch, fai 24 sc dalla 2a ch, ch 1 e gira, fino ad almeno 13 cm di altezza. **Non** contare la catenella di giro nel conteggio punti. Lavora sc sotto entrambi i fili salvo diversa indicazione. Lascia riposare; se l’etichetta lo consente, lava e asciuga come tratterai la borsa finita.
 
@@ -167,13 +167,13 @@ Questa tabella è **la mappa colore esatta del campione**. Su borsa ridimensiona
 
 ### Cambio colore pulito al bordo
 
-![Filato crema unito a fine fila terracotta](../../assets/articles/stripe-bag-color-change.jpg "Illustrazione. Termina l’ultima maglia del colore vecchio con il filato nuovo, poi ch 1 e gira.")
+![Filato crema unito a fine fila terracotta](../../../assets/articles/stripe-bag-color-change.jpg "Illustrazione. Termina l’ultima maglia del colore vecchio con il filato nuovo, poi ch 1 e gira.")
 
 Sull’**ultima maglia dell’ultima fila di un colore**, inserisci uncinetto e tira anello con colore vecchio. Gettato con **colore nuovo** e chiudi su entrambi gli anelli. Ch 1 nel colore nuovo e gira. Mantieni il conteggio maglie. Lascia code 12–15 cm da nascondere ed evita di portare il contrasto lungo i bordi laterali dove potrebbe comparire in cucitura. Per righe pulite, taglia e riunisci a ogni transizione.
 
 ## Passo 4 — Lavora il pannello anteriore
 
-![Mani che avviano catenella base terracotta](../../assets/articles/stripe-bag-chain.jpg "Illustrazione. Nel campione avvia 18 ch, poi 17 sc dalla 2a ch.")
+![Mani che avviano catenella base terracotta](../../../assets/articles/stripe-bag-chain.jpg "Illustrazione. Nel campione avvia 18 ch, poi 17 sc dalla 2a ch.")
 
 **Base (A):** Ch 18.
 
@@ -201,7 +201,7 @@ Sull’**ultima maglia dell’ultima fila di un colore**, inserisci uncinetto e 
 
 A fine ogni fila conta le 17 V; lavorare nella catenella di giro aggiunge una maglia, saltare il primo o ultimo sc ne toglie una. Se il rettangolo si allarga o restringe, correggi prima della riga successiva. Il bordo superiore crema deve essere dritto. Segna ogni angolo superiore con marcatore removibile per allineare le cuciture.
 
-![Pannello piatto a righe, crema in alto](../../assets/articles/stripe-bag-front-panel.jpg "Illustrazione. L’ordine righe del campione inizia in terracotta e finisce in crema. Il tuo pannello deve essere più alto di questa immagine.")
+![Pannello piatto a righe, crema in alto](../../../assets/articles/stripe-bag-front-panel.jpg "Illustrazione. L’ordine righe del campione inizia in terracotta e finisce in crema. Il tuo pannello deve essere più alto di questa immagine.")
 
 ### Controlla il pannello anteriore prima di proseguire
 
@@ -215,7 +215,7 @@ Lavora **il pannello posteriore come l’anteriore per le File 1–34**, con ste
 
 **Fila 38 (fila asola, B):** 7 sc, **ch 3, salta 3 maglie**, poi 7 sc nelle ultime sette maglie. Hai **14 sc più un ponte ch-3** sulle tre posizioni saltate. Ch 1 e gira. Segna il centro asola.
 
-![Asola all’uncinetto in crema](../../assets/articles/stripe-bag-buttonhole.jpg "Illustrazione. Il foro è spazio di catenelle, non maglia tagliata. Prova il bottone vero prima di cucire.")
+![Asola all’uncinetto in crema](../../../assets/articles/stripe-bag-buttonhole.jpg "Illustrazione. Il foro è spazio di catenelle, non maglia tagliata. Prova il bottone vero prima di cucire.")
 
 ![Asola contata su 17 maglie](/diagrams/stripe-bag-buttonhole.svg "Fila 38: 7 sc, ch 3, salta 3, 7 sc. Fila 39 torna a 17 sc.")
 
@@ -237,7 +237,7 @@ Appoggia i pannelli con **rovescio verso l’interno e diritto verso l’esterno
 
 Per il campione, con filato A o neutro e ago da tapestry, sopracucitura o punto materasso **cucitura sinistra, fondo, cucitura destra** usando circa 0,5 cm di bordo per cucitura. Mantieni cucitura uniforme, un po’ flessibile e solida; non stringere il tessuto in un tubo stretto. **Non chiudere l’apertura superiore né la patte crema.** Una cucitura continua è comoda; anche tre cuciture separate ben fissate vanno bene.
 
-![Mani che cuciono uncinetto a righe con ago da tapestry](../../assets/articles/stripe-bag-seam.jpg "Illustrazione. Cuci attraverso entrambi gli strati. Mantieni le righe allineate e l’apertura aperta.")
+![Mani che cuciono uncinetto a righe con ago da tapestry](../../../assets/articles/stripe-bag-seam.jpg "Illustrazione. Cuci attraverso entrambi gli strati. Mantieni le righe allineate e l’apertura aperta.")
 
 I bordi all’uncinetto variano: non imporre un numero arbitrario di passate; posiziona punti uniformemente attraverso entrambi i pannelli ogni pochi millimetri, prendendo anelli solidi senza spezzare il filato. Aggiungi un secondo passaggio di rinforzo ai due angoli superiori, dove si concentra la trazione. Nascondi le code in profondità in più direzioni. Controlla spazi agli angoli del fondo dove potrebbe sporgere il telefono.
 
@@ -259,7 +259,7 @@ Con filo robusto abbinato o filato ben ritorto, cuci il bottone con più passate
 
 ## Passo 9 — Linguette rinforzate per la tracolla
 
-![Linguetta terracotta piegata in anello metallico](../../assets/articles/stripe-bag-tab.jpg "Illustrazione. L’anello sta in una linguetta piegata cucita sul lato superiore, non in una sola maglia sciolta.")
+![Linguetta terracotta piegata in anello metallico](../../../assets/articles/stripe-bag-tab.jpg "Illustrazione. L’anello sta in una linguetta piegata cucita sul lato superiore, non in una sola maglia sciolta.")
 
 Non agganciare moschettoni metallici in una sola sc sciolta o solo sul bordo crema superiore. La tracolla tira verso il basso quando ti muovi: **linguette rinforzate e anelli solidi sono essenziali**.
 
@@ -275,7 +275,7 @@ La foto mostra una tracolla sottile color ruggine collegata a moschettoni ai lat
 
 **Esterno uncinetto:** Con A, **ch 5**, sc nella 2a ch e su ogni ch (**4 sc**). Ch 1, gira. Continua file da **4 sc** fino alla lunghezza desiderata. Mantieni conteggio file e tensione ferma. Larghezza finita circa 2,5 cm alla tensione esempio, può variare. Nascondi le code solidamente.
 
-![Tracolla stretta terracotta accanto a nastro tessuto](../../assets/articles/stripe-bag-strap.jpg "Illustrazione. La striscia uncinetto è la copertura. Il nastro non elastico limita l’allungamento. Resistenza non testata.")
+![Tracolla stretta terracotta accanto a nastro tessuto](../../../assets/articles/stripe-bag-strap.jpg "Illustrazione. La striscia uncinetto è la copertura. Il nastro non elastico limita l’allungamento. Resistenza non testata.")
 
 **Dimensionare la lunghezza:** Per stimare la caduta, usa un metro come tracolla prova da un angolo superiore della borsa sopra la spalla opposta fino all’altro angolo. Per molti adulti, la *lunghezza totale tra moschettoni* può essere circa 100–130 cm, ma corporatura e gusto variano. **Misura su te stesso** invece di trattare quell’intervallo come universale; includi lunghezza moschettoni e estremità piegate. Per utenti giovani, misura per loro e valuta se una tracolla è appropriata.
 

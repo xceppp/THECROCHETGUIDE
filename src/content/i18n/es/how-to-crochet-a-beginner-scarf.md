@@ -22,12 +22,12 @@ Una primera bufanda es un rectángulo de [medio punto](/basic-crochet-stitches/)
 
 Términos estadounidenses. El medio punto de EE. UU. es el medio punto alto del Reino Unido. [Abreviaturas](/crochet-abbreviations-chart/). No se tejió ni midió ninguna bufanda para esta página.
 
-![Una bufanda de ganchillo color óxido enrollada sobre una mesa de madera](../../assets/articles/how-to-crochet-a-beginner-scarf-thumb.png)
+![Una bufanda de ganchillo color óxido enrollada sobre una mesa de madera](../../../assets/articles/how-to-crochet-a-beginner-scarf-thumb.png)
 
 
 ## Paso 1: Elige ancho y largo con una cinta
 
-![Una bufanda larga y estrecha de ganchillo](../../assets/articles/beginner-scarf-illustration.jpg "Ilustración. Un ancho, el mismo número de puntos en cada vuelta.")
+![Una bufanda larga y estrecha de ganchillo](../../../assets/articles/beginner-scarf-illustration.jpg "Ilustración. Un ancho, el mismo número de puntos en cada vuelta.")
 
 Decide el ancho que quieres junto al abrigo y el largo de un extremo al otro como la usarás. Ocho pulgadas de ancho y 60 pulgadas de largo es el ejemplo. Una persona más alta, o quien mete los extremos en el abrigo, necesita una cinta más larga, no una suposición más larga.
 

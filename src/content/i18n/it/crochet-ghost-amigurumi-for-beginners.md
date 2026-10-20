@@ -32,7 +32,7 @@ Questa pagina offre due risposte. Il **fantasma appeso** imbottisce solo la test
 
 Se l'anello magico è incerto, inizia con [lavoro a spirale](/crochet-in-the-round/). Terminologia US. [Abbreviazioni](/crochet-abbreviations-chart/). Immagini: fantasma finito illustrato, non realizzato qui; dimensione da filato, uncinetto e imbottitura.
 
-![Fantasma bianco all'uncinetto finito con orlo ondulato e due occhi ricamati semplici](../../assets/articles/crochet-ghost-amigurumi-for-beginners-result.jpg "Illustrazione. Aspetto previsto.")
+![Fantasma bianco all'uncinetto finito con orlo ondulato e due occhi ricamati semplici](../../../assets/articles/crochet-ghost-amigurumi-for-beginners-result.jpg "Illustrazione. Aspetto previsto.")
 
 ## Due versioni
 
@@ -49,7 +49,7 @@ Se l'anello magico è incerto, inizia con [lavoro a spirale](/crochet-in-the-rou
 
 ## Passo 1: testa e corpo (entrambe)
 
-![Mani che lavorano una cupola bianca arrotondata a spirale](../../assets/articles/crochet-ghost-amigurumi-for-beginners-1.jpg "Illustrazione. Testa e corpo in un pezzo, dall'alto.")
+![Mani che lavorano una cupola bianca arrotondata a spirale](../../../assets/articles/crochet-ghost-amigurumi-for-beginners-1.jpg "Illustrazione. Testa e corpo in un pezzo, dall'alto.")
 
 Inizia in cima alla testa e scendi a spirale. Segna il primo punto di ogni giro.
 
@@ -76,7 +76,7 @@ In un giro uniforme il conteggio resta 30. Se è cresciuto, probabilmente hai la
 
 ## Passo 2: il viso
 
-![Ago che ricama un occhio ovale nero su bianco](../../assets/articles/crochet-ghost-amigurumi-for-beginners-3.jpg "Illustrazione. Occhi ricamati, non plastica.")
+![Ago che ricama un occhio ovale nero su bianco](../../../assets/articles/crochet-ghost-amigurumi-for-beginners-3.jpg "Illustrazione. Occhi ricamati, non plastica.")
 
 Ricama due piccoli ovali a punto satin o due nodi francesi, ~4 punti distanti sul giro segnato. Filo più sottile del corpo o gli occhi pesano. Bocca minuscola opzionale. Seppellisci le estremità.
 

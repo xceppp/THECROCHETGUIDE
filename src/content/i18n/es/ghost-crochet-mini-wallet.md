@@ -32,7 +32,7 @@ Una tarjeta ID-1 estándar, el tamaño de la mayoría de tarjetas bancarias y li
 
 Términos estadounidenses. El punto bajo de EE. UU. es el punto bajo británico. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Ningún monedero de esta página fue tejido ni medido. Coloca una tarjeta sobre la tela antes de coser.
 
-![Un mini monedero fantasma blanco en crochet con solapa de botón y una tarjeta en el bolsillo](../../assets/articles/ghost-crochet-mini-wallet-result.jpg "Ilustración. Monedero de solapa blanco con cara.")
+![Un mini monedero fantasma blanco en crochet con solapa de botón y una tarjeta en el bolsillo](../../../assets/articles/ghost-crochet-mini-wallet-result.jpg "Ilustración. Monedero de solapa blanco con cara.")
 
 
 ## Cómo se construye el monedero
@@ -56,7 +56,7 @@ Una disminución de punto bajo (sc2tog) convierte dos puntos en uno. Una al inic
 
 ## Qué necesitas
 
-![Hilo blanco, retazo negro, gancho, botón, aguja y tarjeta en blanco](../../assets/articles/ghost-crochet-mini-wallet-1.jpg "Ilustración. Materiales. La tarjeta sirve para comprobar el ancho.")
+![Hilo blanco, retazo negro, gancho, botón, aguja y tarjeta en blanco](../../../assets/articles/ghost-crochet-mini-wallet-1.jpg "Ilustración. Materiales. La tarjeta sirve para comprobar el ancho.")
 
 - **Algodón worsted**, blanco, y un retazo de **negro**. El algodón mantiene mejor la forma del bolsillo que un acrílico lanoso. [Tabla de grosor](/yarn-weight-chart/).
 - **Gancho G/6 (4,0 mm) de EE. UU.**, o el que te dé 4 puntos por pulgada. [Tabla de ganchos](/crochet-hook-size-conversion-chart/).

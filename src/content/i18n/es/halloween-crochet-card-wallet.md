@@ -33,7 +33,7 @@ Esta página trabaja el método con un ejemplo en naranja calabaza, con un botó
 
 Términos estadounidenses. El punto bajo de EE. UU. es el punto bajo británico. [Abreviaturas](/crochet-abbreviations-chart/) y [puntos básicos](/basic-crochet-stitches/) si las filas son nuevas para ti. Las imágenes son ilustraciones. Ningún monedero de esta página fue tejido ni probado con una tarjeta.
 
-![Primer plano de un monedero de tarjetas naranja calabaza en crochet con cierre de botón negro y una pequeña aplicación de fantasma blanco, delante de velas y calabazas de Halloween](../../assets/articles/halloween-crochet-card-wallet-result.jpg "Ilustración. Monedero de solapa con botón y fantasma.")
+![Primer plano de un monedero de tarjetas naranja calabaza en crochet con cierre de botón negro y una pequeña aplicación de fantasma blanco, delante de velas y calabazas de Halloween](../../../assets/articles/halloween-crochet-card-wallet-result.jpg "Ilustración. Monedero de solapa con botón y fantasma.")
 
 
 ## Cómo el rectángulo se convierte en monedero
@@ -101,7 +101,7 @@ La cadena 1 no cuenta como punto. Cuenta cada pocas filas.
 
 **Control en la fila 24:** pliega las primeras 12 filas contra las siguientes 12. Desliza las tarjetas. Deben entrar planas y quedar justo dentro de la abertura. Si se ve la parte superior de una tarjeta, ambas zonas del bolsillo necesitan más filas. Deshaz hasta el pliegue planeado, alarga el frente y trabaja una espalda igual de profunda antes de empezar la solapa. Añadir filas solo al final alarga la espalda, no el frente. Anota los números nuevos de pliegue e inicio de solapa.
 
-![Manos tejiendo un rectángulo plano naranja en punto bajo que será el cuerpo y la solapa del monedero](../../assets/articles/halloween-crochet-card-wallet-1.jpg "Ilustración. Un rectángulo alto. El bolsillo y la solapa están dentro.")
+![Manos tejiendo un rectángulo plano naranja en punto bajo que será el cuerpo y la solapa del monedero](../../../assets/articles/halloween-crochet-card-wallet-1.jpg "Ilustración. Un rectángulo alto. El bolsillo y la solapa están dentro.")
 
 ## Etapa 3: la solapa
 
@@ -133,7 +133,7 @@ Pliega las filas 1 a 12 contra las 13 a 24. Sujeta los lados. Puntada de festón
 <figcaption>Mide el rectángulo plano antes de coser. Debe medir unos 4 pulgadas de ancho a la tensión de ejemplo, o la tarjeta no entrará.</figcaption>
 </figure>
 
-![Aguja de tapicería cosiendo a puntada de festón un lateral del monedero naranja plegado, parando bajo la solapa](../../assets/articles/halloween-crochet-card-wallet-4.jpg "Ilustración. Cose solo los lados del bolsillo. Para antes de la solapa.")
+![Aguja de tapicería cosiendo a puntada de festón un lateral del monedero naranja plegado, parando bajo la solapa](../../../assets/articles/halloween-crochet-card-wallet-4.jpg "Ilustración. Cose solo los lados del bolsillo. Para antes de la solapa.")
 
 ## Etapa 5: el botón
 
@@ -173,7 +173,7 @@ Desliza las tarjetas, cierra la solapa e inclina el monedero boca abajo.
 
 ## Mismo bolsillo, otra cara
 
-![Varios monederos de tarjetas de Halloween con frentes de fantasma, calabaza, murciélago, araña y gato sobre mesa de madera con calabazas y velas](../../assets/articles/halloween-crochet-card-wallet-variations.jpg "Ilustración. Mismo rectángulo de tres zonas, distintas aplicaciones. No son muestras hechas.")
+![Varios monederos de tarjetas de Halloween con frentes de fantasma, calabaza, murciélago, araña y gato sobre mesa de madera con calabazas y velas](../../../assets/articles/halloween-crochet-card-wallet-variations.jpg "Ilustración. Mismo rectángulo de tres zonas, distintas aplicaciones. No son muestras hechas.")
 
 | Aspecto | Color base | Idea de aplicación |
 | --- | --- | --- |

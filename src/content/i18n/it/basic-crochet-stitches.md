@@ -18,7 +18,7 @@ Quasi tutto all'uncinetto sono cinque maglie. Conchiglie, bobble, grappoli e puf
 
 Usa worsted medio in colore unito chiaro e uncinetto 5 mm (H/8). Filo scuro e multicolore nascondono la struttura che devi vedere.
 
-![Un campione uncinetto crema con maglie base accanto a uncinetto](../../assets/articles/basic-crochet-stitches-result.jpg "Illustrazione. Cinque maglie costruiscono quasi tutto — imparale per altezza.")
+![Un campione uncinetto crema con maglie base accanto a uncinetto](../../../assets/articles/basic-crochet-stitches-result.jpg "Illustrazione. Cinque maglie costruiscono quasi tutto — imparale per altezza.")
 ## I due movimenti
 
 **Gettato (`yo`)** — avvolgi il filo di lavoro sull'uncinetto dal retro verso il davanti.
@@ -34,7 +34,7 @@ Le cinque maglie differiscono solo per quante volte getti prima e quanti anelli 
 
 ## La catenella di base
 
-![Mani che fanno catenella di base in filo crema](../../assets/articles/basic-crochet-stitches-1.jpg "Illustrazione. La catenella di base è dove inizia ogni pezzo piatto.")
+![Mani che fanno catenella di base in filo crema](../../../assets/articles/basic-crochet-stitches-1.jpg "Illustrazione. La catenella di base è dove inizia ogni pezzo piatto.")
 
 Ogni pezzo piatto inizia con una catenella. La catenella inizia con un nodo scorsoio, che non è una maglia e non conta.
 
@@ -83,7 +83,7 @@ Resta un anello.
 
 ## 2. Maglia bassa (`sc` / mb)
 
-![Primo piano di maglie basse in formazione](../../assets/articles/basic-crochet-stitches-2.jpg "Illustrazione. Maglia bassa — bassa, compatta, la maglia dove vivono la maggior parte dei principianti.")
+![Primo piano di maglie basse in formazione](../../../assets/articles/basic-crochet-stitches-2.jpg "Illustrazione. Maglia bassa — bassa, compatta, la maglia dove vivono la maggior parte dei principianti.")
 
 Bassa, compatta e robusta. Per amigurumi, borse e canovacci.
 
@@ -134,7 +134,7 @@ Getti *prima* di entrare nella maglia. Quel giro extra è l'altezza. In catenell
 
 ## 4. Maglia alta (`dc` / m.a.l.)
 
-![Primo piano di maglia alta in corso](../../assets/articles/basic-crochet-stitches-3.jpg "Illustrazione. Maglia alta — gettato prima, poi chiudi gli anelli a coppie.")
+![Primo piano di maglia alta in corso](../../../assets/articles/basic-crochet-stitches-3.jpg "Illustrazione. Maglia alta — gettato prima, poi chiudi gli anelli a coppie.")
 
 La maglia più usata: alta, veloce, un po' aperta.
 

@@ -23,7 +23,7 @@ Questo fiore è un'applicazione: un centro di 5 maglie basse e un petalo in cias
 
 Termini americani. [Abbreviazioni](/crochet-abbreviations-chart/). Ti serve un [anello magico](/crochet-in-the-round/) o il sostituto con catenella sotto, più la [maglia alta lunga](/basic-crochet-stitches/). Le immagini sono illustrazioni del fiore finito, che qui non è stato lavorato con filo, quindi la dimensione dipende da filo e uncinetto.
 
-![Un fiore piatto a cinque petali all'uncinetto, rosa tenue e giallo, su lino](../../assets/articles/how-to-crochet-a-simple-flower-result.jpg "Illustrazione. Un piccolo fiore piatto.")
+![Un fiore piatto a cinque petali all'uncinetto, rosa tenue e giallo, su lino](../../../assets/articles/how-to-crochet-a-simple-flower-result.jpg "Illustrazione. Un piccolo fiore piatto.")
 
 
 ## Fase 1: Cinque punti al centro
@@ -36,7 +36,7 @@ Chiudi l'anello prima dei petali. Un anello lasco è un buco al centro del fiore
 
 Se l'anello non si chiude, catenella 2 e lavora 5 mb nella seconda catenella, poi chiudi. Quel centro ha un piccolo buco. I petali ne coprono parte. Non cambiano il conteggio.
 
-![Mani che lavorano un piccolo centro giallo ad anello magico per un fiore](../../assets/articles/how-to-crochet-a-simple-flower-1.jpg "Illustrazione. Chiudi l'anello prima dei petali. Le mani non sono un campione.")
+![Mani che lavorano un piccolo centro giallo ad anello magico per un fiore](../../../assets/articles/how-to-crochet-a-simple-flower-1.jpg "Illustrazione. Chiudi l'anello prima dei petali. Le mani non sono un campione.")
 
 Taglia il filo del centro se vuoi meno fili da portare. Lascia coda sufficiente per nascondere le estremità.
 
@@ -59,7 +59,7 @@ Il punto bassissimo che ha chiuso il giro 1 non è un sesto punto. Se ci metti u
 
 Se un petalo sembra un nodo stretto, le maglie alte lunghe sono state tirate corte. Se i petali si incurvano a ciotola, le m.a.l. sono troppo alte per l'anello o l'uncinetto è piccolo. Passa a un uncinetto più grande e rifai un centro. Non bloccare l'acrilico col ferro. I petali possono fondersi.
 
-![Un uncinetto che forma petali aperti attorno a un piccolo centro di fiore](../../assets/articles/how-to-crochet-a-simple-flower-2.jpg "Illustrazione. Ogni petalo è un breve gruppo di punti più alti in un punto del centro.")
+![Un uncinetto che forma petali aperti attorno a un piccolo centro di fiore](../../../assets/articles/how-to-crochet-a-simple-flower-2.jpg "Illustrazione. Ogni petalo è un breve gruppo di punti più alti in un punto del centro.")
 
 ## Fase 3: La foglia in un solo passaggio, se la vuoi
 
@@ -72,7 +72,7 @@ Sono 6 punti sulle 6 catenelle che restano dopo il salto: 1 + 1 + 2 + 1 + 1.
 <figcaption>Le due maglie alte lunghe sono la parte larga della striscia. Non c'è un secondo lato.</figcaption>
 </figure>
 
-![Una piccola foglia verde all'uncinetto accanto a un'applicazione di fiore finita](../../assets/articles/how-to-crochet-a-simple-flower-3.jpg "Illustrazione. Una striscia affusolata, non una foglia con misure.")
+![Una piccola foglia verde all'uncinetto accanto a un'applicazione di fiore finita](../../../assets/articles/how-to-crochet-a-simple-flower-3.jpg "Illustrazione. Una striscia affusolata, non una foglia con misure.")
 
 Cucila sotto un lato del fiore così che se ne veda parte. Saltala se ti serve solo il fiore. Una foglia con punti su entrambi i lati della catenella è un secondo passaggio. Questa pagina non dà quel conteggio perché non è stato verificato.
 
@@ -80,7 +80,7 @@ Cucila sotto un lato del fiore così che se ne veda parte. Saltala se ti serve s
 
 Infila la coda del petalo. Cuci il centro al tessuto, poi prendi la base di ogni petalo una volta. Un fiore cucito solo al centro può girarsi. La colla non è il metodo qui. Non è prova di lavaggio né sostituto dei punti.
 
-![Un ago da tapestry che cuce un fiore all'uncinetto sul tessuto](../../assets/articles/how-to-crochet-a-simple-flower-4.jpg "Illustrazione. Cuci il centro e la base di ogni petalo.")
+![Un ago da tapestry che cuce un fiore all'uncinetto sul tessuto](../../../assets/articles/how-to-crochet-a-simple-flower-4.jpg "Illustrazione. Cuci il centro e la base di ogni petalo.")
 
 Non cucire questo sulla [coperta per neonati](/how-to-crochet-a-baby-blanket/). Un fiore che si può strappare non va dove un bambino porta il tessuto in bocca. Uno [scrunchie](/how-to-crochet-a-scrunchie/) o la falda di un [portatazza](/crochet-mug-cozy-for-beginners/) sono posti dove un'applicazione è decorazione, non un pezzo staccabile su una coperta.
 

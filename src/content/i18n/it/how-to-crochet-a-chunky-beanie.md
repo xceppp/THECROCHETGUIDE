@@ -24,7 +24,7 @@ Quel svasarsi è l'errore attorno al quale è costruita questa pagina. Il bordo 
 
 Termini statunitensi. La maglia bassa USA è la maglia alta UK. [Abbreviazioni](/crochet-abbreviations-chart/). Le immagini sono illustrazioni. Nessun berretto di questa pagina è stato lavorato o indossato. I campioni dell'esempio sono inventati per mostrare l'aritmetica.
 
-![Un berretto grosso all'uncinetto color avena con bordo piegato](../../assets/articles/how-to-crochet-a-chunky-beanie-result.jpg "Illustrazione. Berretto grosso con il bordo piegato una volta.")
+![Un berretto grosso all'uncinetto color avena con bordo piegato](../../../assets/articles/how-to-crochet-a-chunky-beanie-result.jpg "Illustrazione. Berretto grosso con il bordo piegato una volta.")
 
 
 ## Misurare la testa
@@ -39,7 +39,7 @@ L'esempio: testa **22 pollici**, berretto **20 pollici**.
 
 ## Filato e uncinetto
 
-![Un gomitolo di lana grossa color avena e un uncinetto grande](../../assets/articles/how-to-crochet-a-chunky-beanie-1.jpg "Illustrazione. Inizia con l'uncinetto sull'etichetta, poi fai campione.")
+![Un gomitolo di lana grossa color avena e un uncinetto grande](../../../assets/articles/how-to-crochet-a-chunky-beanie-1.jpg "Illustrazione. Inizia con l'uncinetto sull'etichetta, poi fai campione.")
 
 - **Lana grossa**, spessore 5 sulla [tabella spessori](/yarn-weight-chart/).
 - **L'uncinetto stampato sull'etichetta**, spesso nel range USA L–N (8,0–10,0 mm). [Tabella uncinetti](/crochet-hook-size-conversion-chart/).
@@ -75,7 +75,7 @@ La calotta diminuisce a gruppi di cinque, quindi un conteggio del corpo divisibi
 
 La cat. 1 non conta come punto.
 
-![Una fascia a coste all'uncinetto color avena](../../assets/articles/how-to-crochet-a-chunky-beanie-2.jpg "Illustrazione. La maglia bassa nel filo posteriore fa le coste. La fascia è piatta.")
+![Una fascia a coste all'uncinetto color avena](../../../assets/articles/how-to-crochet-a-chunky-beanie-2.jpg "Illustrazione. La maglia bassa nel filo posteriore fa le coste. La fascia è piatta.")
 
 Catenella 9.
 
@@ -103,7 +103,7 @@ Avvicina la fila 1 all'ultima senza attorcigliare la fascia. Cuci i lati corti. 
 
 Unisci il filo sulla cucitura, sul bordo di file che starà sopra il bordo. Il bordo di file opposto resta il bordo inferiore; se il bordo è piegato, la piega corre a metà dei suoi otto punti di profondità, non lungo il bordo di raccolta.
 
-![Il corpo del berretto lavorato verso l'alto dal bordo](../../assets/articles/how-to-crochet-a-chunky-beanie-3.jpg "Illustrazione. Il corpo si lavora in tondo dalla fascia.")
+![Il corpo del berretto lavorato verso l'alto dal bordo](../../../assets/articles/how-to-crochet-a-chunky-beanie-3.jpg "Illustrazione. Il corpo si lavora in tondo dalla fascia.")
 
 **Giro 1:** Distribuisci il conteggio del corpo in modo uniforme nei bordi di fila. Nell'esempio: (mb in ciascuno dei successivi 5 bordi di fila, saltare 1 bordo di fila) 10 volte. Chiudi. (50)
 
@@ -117,7 +117,7 @@ Provalo con il bordo piegato. Misura anche la campionatura in giri. I nove giri 
 
 Ogni giro toglie 5 punti, il che mantiene la calotta quasi piatta in maglia bassa.
 
-![La calotta del berretto che diminuisce verso l'interno](../../assets/articles/how-to-crochet-a-chunky-beanie-4.jpg "Illustrazione. Le diminuzioni chiudono la sommità.")
+![La calotta del berretto che diminuisce verso l'interno](../../../assets/articles/how-to-crochet-a-chunky-beanie-4.jpg "Illustrazione. Le diminuzioni chiudono la sommità.")
 
 **Giro 1:** (Mb 8, mb2ins) 5 volte. (45)
 

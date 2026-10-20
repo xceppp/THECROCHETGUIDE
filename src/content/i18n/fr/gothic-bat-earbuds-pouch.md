@@ -34,7 +34,7 @@ La pochette elle-même est une cupule dimensionnée au boîtier. La méthode de 
 
 Termes américains. La maille serrée US est le brin double UK. [Abréviations](/crochet-abbreviations-chart/). Les images sont des illustrations. Aucune pochette pour cette page n’a été crochetée. Les pouces sont des estimations à l’échantillon d’exemple.
 
-![Une petite pochette chauve-souris noire au crochet avec ailes violettes, oreilles, bouton en bois et boucle de fil](../../assets/articles/gothic-bat-earbuds-pouch-result.jpg "Illustration. Corps noir, ailes violettes, oreilles, rabat bouton, boucle.")
+![Une petite pochette chauve-souris noire au crochet avec ailes violettes, oreilles, bouton en bois et boucle de fil](../../../assets/articles/gothic-bat-earbuds-pouch-result.jpg "Illustration. Corps noir, ailes violettes, oreilles, rabat bouton, boucle.")
 
 
 ## Comment c’est construit
@@ -86,7 +86,7 @@ Pour un corps à 36 mailles : **Tour 6 :** (Ms 4, 2 ms dans la suivante) 6 fois.
 
 **Tours pairs :** Ms dans chaque maille jusqu’à ce que le boîtier tienne juste à l’intérieur du bord. À 5 tours par pouce, environ 10 tours pour un boîtier de 2 pouces.
 
-![Un court cylindre noir au crochet encore sur le crochet](../../assets/articles/gothic-bat-earbuds-pouch-3.jpg "Illustration. Tours pairs, sans augmentations.")
+![Un court cylindre noir au crochet encore sur le crochet](../../../assets/articles/gothic-bat-earbuds-pouch-3.jpg "Illustration. Tours pairs, sans augmentations.")
 
 ## Étape 2 : le rabat
 
@@ -149,7 +149,7 @@ Un picot est une petite boucle de chaînettes qui sort du bord. Trois par côté
 
 ## Étape 5 : placement et couture
 
-![Une aile violette en cours de couture sur le côté de la pochette noire](../../assets/articles/gothic-bat-earbuds-pouch-5.jpg "Illustration. Ailes sur les côtés, oreilles sur le dessus.")
+![Une aile violette en cours de couture sur le côté de la pochette noire](../../../assets/articles/gothic-bat-earbuds-pouch-5.jpg "Illustration. Ailes sur les côtés, oreilles sur le dessus.")
 
 1. **Boîtier d’abord.** Mettez le boîtier dans la pochette et fermez le rabat. Tout se place avec la pochette pleine, car une pochette vide est plus étroite.
 2. **Oreilles.** Cousez le bord de chaîne de chaque oreille sur le bord juste à côté du rabat, une de chaque côté de l’endroit où le rabat commence. Elles ne doivent pas être sur le rabat, sinon il ne se plie plus.
@@ -160,7 +160,7 @@ Un picot est une petite boucle de chaînettes qui sort du bord. Trois par côté
 
 Revérifiez le boîtier une dernière fois. Il doit glisser dedans et le rabat se fermer sans tirer.
 
-![Un boîtier d’écouteurs blanc dans la pochette chauve-souris ouverte](../../assets/articles/gothic-bat-earbuds-pouch-6.jpg "Illustration. Le boîtier glisse dedans. Le rabat se ferme par-dessus.")
+![Un boîtier d’écouteurs blanc dans la pochette chauve-souris ouverte](../../../assets/articles/gothic-bat-earbuds-pouch-6.jpg "Illustration. Le boîtier glisse dedans. Le rabat se ferme par-dessus.")
 
 ## Utiliser des marqueurs pour garder la déco hors de l’ouverture
 

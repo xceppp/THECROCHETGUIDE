@@ -24,7 +24,7 @@ Cette page enseigne la méthode, puis montre trois tailles travaillées pour voi
 
 Termes américains. La maille serrée US est la maille serrée UK. Consultez le [tableau d’abréviations](/crochet-abbreviations-chart/) si un terme est nouveau. Les chiffres en pouces viennent d’un échantillon d’exemple, pas d’un sac fini : faites un échantillon d’abord et mettez le contenu réel dedans avant de fixer la longueur du cordon.
 
-![Un sac à cordon au crochet couleur sauge avec perles en bois sur les cordons](../../assets/articles/how-to-crochet-a-drawstring-bag-thumb.png)
+![Un sac à cordon au crochet couleur sauge avec perles en bois sur les cordons](../../../assets/articles/how-to-crochet-a-drawstring-bag-thumb.png)
 
 Si l’ouverture se resserre en tirant, c’est cette page. Si vous voulez plutôt une pochette plate qui se plie et se ferme avec un cordon sur un bord droit, c’est la [trousse de maquillage](/how-to-crochet-a-makeup-pouch/). Si vous voulez une fermeture éclair plutôt qu’un cordon, c’est la [pochette citrouille à fermeture éclair](/how-to-crochet-a-pumpkin-zipper-pouch/).
 
@@ -141,7 +141,7 @@ Un cercle mesuré dans la main paraît petit. Les doigts le cupent. Posez-le sur
 
 ## Étape 1 : la base, selon le fond voulu
 
-![Un sac rond au crochet avec œillets et cordon](../../assets/articles/drawstring-bag-illustration.jpg "Illustration. Le cordon passe dans le tour d’œillets.")
+![Un sac rond au crochet avec œillets et cordon](../../../assets/articles/drawstring-bag-illustration.jpg "Illustration. Le cordon passe dans le tour d’œillets.")
 
 Travaillez en spirale sans fermer les tours, et montez un marqueur dans la première maille de chaque tour. [Travailler en rond](/crochet-in-the-round/) couvre les spirales.
 

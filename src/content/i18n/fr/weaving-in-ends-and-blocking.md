@@ -14,14 +14,14 @@ translationOf: "weaving-in-ends-and-blocking"
 La finition fait la plus grande part de la différence entre un projet qui a l’air fait main avec soin et un qui a l’air bricolé. Trois tâches : sécuriser les extrémités, bloquer si la fibre répond, assembler les pièces.
 
 
-![Carré au crochet bloqué épinglé à plat sur une natte](../../assets/articles/weaving-in-ends-and-blocking-result.jpg "Illustration. Rentrez les fils, puis bloquez — cet ordre garde une finition nette.")
+![Carré au crochet bloqué épinglé à plat sur une natte](../../../assets/articles/weaving-in-ends-and-blocking-result.jpg "Illustration. Rentrez les fils, puis bloquez — cet ordre garde une finition nette.")
 ## Couper le fil
 
 Coupez le fil en laissant au moins quinze centimètres de queue. Laissez vingt à vingt-cinq si vous allez coudre avec. Jetez, tirez l’extrémité coupée à travers la dernière boucle et serrez doucement. Cela fixe la maille. La queue est la prochaine étape.
 
 ## Rentrer les extrémités
 
-![Aiguille à tapisserie rentrant une extrémité dans le tissu au crochet](../../assets/articles/weaving-in-ends-and-blocking-1.jpg "Illustration. Passez à travers plusieurs mailles sur l’envers, puis inversez la direction une fois.")
+![Aiguille à tapisserie rentrant une extrémité dans le tissu au crochet](../../../assets/articles/weaving-in-ends-and-blocking-1.jpg "Illustration. Passez à travers plusieurs mailles sur l’envers, puis inversez la direction une fois.")
 
 Une queue passée droit dans le tissu se défait avec l’usure et le lavage. Il faut du frottement et un changement de direction.
 
@@ -57,7 +57,7 @@ Sur un ouvrage rayé, rentrez au fur et à mesure. Garder chaque extrémité jus
 
 ## Blocage
 
-![Granny square crème épinglé sur une natte de blocage](../../assets/articles/weaving-in-ends-and-blocking-2.jpg "Illustration. Épinglez la forme humide — coins d’abord, puis milieux des côtés.")
+![Granny square crème épinglé sur une natte de blocage](../../../assets/articles/weaving-in-ends-and-blocking-2.jpg "Illustration. Épinglez la forme humide — coins d’abord, puis milieux des côtés.")
 
 Bloquer, c’est mouiller ou vaporiser une pièce terminée, lui donner forme et la laisser sécher ainsi. Les mailles se détendent, la tension s’uniformise, la dentelle s’ouvre et les bords restent plats. Que ça marche dépend de la fibre.
 

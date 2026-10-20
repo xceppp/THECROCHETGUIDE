@@ -32,7 +32,7 @@ Le miroir a une réponse simple, c'est la leçon de cette page. Pas de modèle s
 
 À l'aise avec [le travail en rond](/crochet-in-the-round/) et la couture à l'aiguille à laine. Termes US. [Abréviations](/crochet-abbreviations-chart/). Images : chauve-souris finie illustrée, non réalisée ici ; taille selon fil et crochet.
 
-![Chauve-souris noire au crochet finie, ailes assorties et petites oreilles triangulaires](../../assets/articles/bat-amigurumi-wings-body-and-ears-result.jpg "Illustration. Aspect visé.")
+![Chauve-souris noire au crochet finie, ailes assorties et petites oreilles triangulaires](../../../assets/articles/bat-amigurumi-wings-body-and-ears-result.jpg "Illustration. Aspect visé.")
 
 ## Ce qu'il faut
 
@@ -44,7 +44,7 @@ Fil foncé : mailles difficiles à voir. Bonne lumière ; comptez chaque tour et
 
 ## Étape 1 : le corps
 
-![Mains crochetenant une petite sphère noire en rond avec marqueur](../../assets/articles/bat-amigurumi-wings-body-and-ears-1.jpg "Illustration. Corps d'abord. Ailes et oreilles à part.")
+![Mains crochetenant une petite sphère noire en rond avec marqueur](../../../assets/articles/bat-amigurumi-wings-body-and-ears-1.jpg "Illustration. Corps d'abord. Ailes et oreilles à part.")
 
 Court ovale : même logique augmentation, régulier, diminution que la [citrouille](/how-to-crochet-a-pumpkin-step-by-step/), moins d'augmentations et plus de tours réguliers, plus haut que large.
 
@@ -76,7 +76,7 @@ Pour une chauve-souris plus longue, ajoutez des tours réguliers. Plus trapue : 
 
 ## Étape 2 : deux oreilles
 
-![Deux petits triangles noirs identiques à plat](../../assets/articles/bat-amigurumi-wings-body-and-ears-4.jpg "Illustration. Deux triangles identiques.")
+![Deux petits triangles noirs identiques à plat](../../../assets/articles/bat-amigurumi-wings-body-and-ears-4.jpg "Illustration. Deux triangles identiques.")
 
 À plat. Faites-en deux.
 
@@ -92,7 +92,7 @@ Chaque rang tourne : l'augmentation en fin de rang alterne les côtés. L'oreill
 
 ## Étape 3 : deux ailes
 
-![Deux ailes plates noires et deux oreilles](../../assets/articles/bat-amigurumi-wings-body-and-ears-2.jpg "Illustration. Même taille. Comptez chaque rang.")
+![Deux ailes plates noires et deux oreilles](../../../assets/articles/bat-amigurumi-wings-body-and-ears-2.jpg "Illustration. Même taille. Comptez chaque rang.")
 
 À plat. Deux identiques.
 
@@ -128,7 +128,7 @@ Avant couture, superposez les ailes bords droits ensemble. Taille différente : 
 
 ## Étape 5 : assembler
 
-![Aiguille cousant une aile plate sur le corps](../../assets/articles/bat-amigurumi-wings-body-and-ears-3.jpg "Illustration. Cousez tout le bord droit.")
+![Aiguille cousant une aile plate sur le corps](../../../assets/articles/bat-amigurumi-wings-body-and-ears-3.jpg "Illustration. Cousez tout le bord droit.")
 
 1. **Oreilles.** Épinglez en haut du corps, un peu vers l'avant, espacées. Pincez la base en cousant pour qu'elles cupulent. Épinglez les deux avant de coudre.
 2. **Ailes.** Bord droit sur un côté du corps, ~2 tours sous le sommet, festons vers le bas. Vérifiez la hauteur de face.
@@ -136,7 +136,7 @@ Avant couture, superposez les ailes bords droits ensemble. Taille différente : 
 
 ## Étape 6 : le visage
 
-![Broderie yeux et petits crocs blancs en V](../../assets/articles/bat-amigurumi-wings-body-and-ears-5.jpg "Illustration. Deux yeux et un V blanc suffisent.")
+![Broderie yeux et petits crocs blancs en V](../../../assets/articles/bat-amigurumi-wings-body-and-ears-5.jpg "Illustration. Deux yeux et un V blanc suffisent.")
 
 Deux nœuds français pour les yeux, couleur contrastée, et un petit V blanc pour les crocs. Moins vaut mieux sur un petit visage.
 

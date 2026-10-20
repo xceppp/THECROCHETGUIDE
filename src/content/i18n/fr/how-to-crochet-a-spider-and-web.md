@@ -34,7 +34,7 @@ La toile a sa propre règle : c'est un filet plat en tours, et les boucles de ma
 
 Vous devez être à l'aise avec [anneaux magiques et spirales](/crochet-in-the-round/). Termes US. [Abréviations](/crochet-abbreviations-chart/). Les images illustrent l'araignée et la toile finies, non réalisées ici en fil ; la taille dépend de votre fil et crochet.
 
-![Une araignée noire au crochet finie à côté d'une toile plate gris pâle](../../assets/articles/how-to-crochet-a-spider-and-web-result.jpg "Illustration. L'aspect visé.")
+![Une araignée noire au crochet finie à côté d'une toile plate gris pâle](../../../assets/articles/how-to-crochet-a-spider-and-web-result.jpg "Illustration. L'aspect visé.")
 
 ## Le plan
 
@@ -51,7 +51,7 @@ Vous devez être à l'aise avec [anneaux magiques et spirales](/crochet-in-the-r
 
 ## Étape 1 : corps arrière (abdomen)
 
-![Mains crochetenant une petite sphère noire en rond](../../assets/articles/how-to-crochet-a-spider-and-web-1.jpg "Illustration. Chaque section du corps est une petite boule.")
+![Mains crochetenant une petite sphère noire en rond](../../../assets/articles/how-to-crochet-a-spider-and-web-1.jpg "Illustration. Chaque section du corps est une petite boule.")
 
 Noir. Spirale ; marquez la première maille de chaque tour.
 
@@ -100,7 +100,7 @@ Cousez l'avant à une extrémité de l'arrière, couture cachée en dessous. Cou
 
 ## Étape 3 : huit pattes identiques
 
-![Huit cordons noirs fins au crochet en quatre paires égales](../../assets/articles/how-to-crochet-a-spider-and-web-2.jpg "Illustration. Huit pattes, même longueur.")
+![Huit cordons noirs fins au crochet en quatre paires égales](../../../assets/articles/how-to-crochet-a-spider-and-web-2.jpg "Illustration. Huit pattes, même longueur.")
 
 Choisissez une longueur et utilisez-la pour les huit. Notez le chiffre.
 
@@ -120,13 +120,13 @@ Fixez les pattes avant le visage. Huit pattes, beaucoup de passages d'aiguille d
 
 ## Étape 4 : yeux
 
-![Aiguille tapisserie brodant deux petits yeux noirs](../../assets/articles/how-to-crochet-a-spider-and-web-4.jpg "Illustration. Deux yeux près de l'avant.")
+![Aiguille tapisserie brodant deux petits yeux noirs](../../../assets/articles/how-to-crochet-a-spider-and-web-4.jpg "Illustration. Deux yeux près de l'avant.")
 
 La plupart des araignées ont huit yeux, mais à cette taille deux nœuds français blancs ou rouges, serrés à l'avant de l'avant, se lisent mieux. Huit yeux brodés ressemblent à une texture, pas à un visage.
 
 ## Étape 5 : la toile
 
-![Toile gris pâle au crochet travaillée à plat](../../assets/articles/how-to-crochet-a-spider-and-web-3.jpg "Illustration. Toile plate en tours de boucles.")
+![Toile gris pâle au crochet travaillée à plat](../../../assets/articles/how-to-crochet-a-spider-and-web-3.jpg "Illustration. Toile plate en tours de boucles.")
 
 Blanc ou gris, crochet taille étiquette.
 
@@ -150,7 +150,7 @@ Pour les tours suivants, étiquetez les huit boucles A–H dans le sens de trava
 
 ## Étape 6 : assembler
 
-![Araignée noire cousue légèrement excentrée sur la toile](../../assets/articles/how-to-crochet-a-spider-and-web-5.jpg "Illustration. Excentrée paraît posée. Au centre paraît estampillée.")
+![Araignée noire cousue légèrement excentrée sur la toile](../../../assets/articles/how-to-crochet-a-spider-and-web-5.jpg "Illustration. Excentrée paraît posée. Au centre paraît estampillée.")
 
 Cousez l'araignée excentrée sur la toile par le dessous de l'abdomen. Ajoutez une boucle de suspension en haut de la toile. Ne suspendez pas par une patte.
 

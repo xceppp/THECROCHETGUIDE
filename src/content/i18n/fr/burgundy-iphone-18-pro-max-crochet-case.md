@@ -22,7 +22,7 @@ Un téléphone nu se raye dans un sac, et un fourreau taillé pour un modèle pl
 
 L’image en haut de la page est une illustration de ce fourreau. Ce n’est pas une photo d’un échantillon crocheté et essayé. Les comptes plus loin sont une arithmétique à partir d’un échantillon d’exemple. Votre fil ne correspondra pas à cet échantillon tant que vous n’aurez pas mesuré le vôtre.
 
-![Un fourreau au crochet bordeaux avec un téléphone en partie à l’intérieur, fil et crochet](../../assets/articles/burgundy-case-front.jpg "Illustration. Le fourreau est ouvert en haut. L’appareil photo est au-dessus du fil, pas derrière une découpe.")
+![Un fourreau au crochet bordeaux avec un téléphone en partie à l’intérieur, fil et crochet](../../../assets/articles/burgundy-case-front.jpg "Illustration. Le fourreau est ouvert en haut. L’appareil photo est au-dessus du fil, pas derrière une découpe.")
 
 ## Ce que vous réalisez
 
@@ -53,7 +53,7 @@ Chaque nom de maille sur cette page est US. Une maille serrée US (sc) est la ma
 - Le téléphone à couvrir, ou les mesures ci-dessous si vous faites le fourreau en cadeau sans avoir encore ce téléphone.
 - Optionnel : un petit bouton, seulement si vous ajoutez le rabat à la fin.
 
-![Fil, crochet, aiguille, marqueurs, ruban, ciseaux et un téléphone](../../assets/articles/burgundy-case-materials.jpg "Illustration. Disposez le matériel avant de monter la chaîne. Le téléphone sert à vérifier le tissu.")
+![Fil, crochet, aiguille, marqueurs, ruban, ciseaux et un téléphone](../../../assets/articles/burgundy-case-materials.jpg "Illustration. Disposez le matériel avant de monter la chaîne. Le téléphone sert à vérifier le tissu.")
 
 Une pelote standard de worsted dépasse ce qu’utilise le fourreau. Il n’y a pas de métrage pesé sur cette page, car aucun échantillon n’a été fait et pesé.
 
@@ -65,7 +65,7 @@ Un fil super bulky épaissit les parois. Le téléphone doit quand même entrer,
 
 Si vous voulez une seconde couleur, changez de fil en fin de rang et reprenez la méthode de [changement de couleur](/changing-yarn-color-crochet/). Une rayure ne change pas le compte de mailles.
 
-![Gros plan des brins de fil bordeaux](../../assets/articles/burgundy-case-yarn.jpg "Illustration. Un brin worsted lisse est plus facile à compter qu’un fil pelucheux.")
+![Gros plan des brins de fil bordeaux](../../../assets/articles/burgundy-case-yarn.jpg "Illustration. Un brin worsted lisse est plus facile à compter qu’un fil pelucheux.")
 
 ## Abréviations
 
@@ -110,7 +110,7 @@ Faites votre propre échantillon :
 6. Comptez les mailles sur 2 pouces de largeur, près du centre, pas sur le bord. Divisez par 2. Voilà vos mailles par pouce.
 7. Comptez les rangs sur 2 pouces de hauteur. Divisez par 2. Voilà vos rangs par pouce.
 
-![Un carré sc bordeaux à côté d’un ruban](../../assets/articles/burgundy-case-swatch-tape.jpg "Illustration. Comptez les mailles au centre de votre propre échantillon. Le ruban sur l’image n’est pas un résultat mesuré.")
+![Un carré sc bordeaux à côté d’un ruban](../../../assets/articles/burgundy-case-swatch-tape.jpg "Illustration. Comptez les mailles au centre de votre propre échantillon. Le ruban sur l’image n’est pas un résultat mesuré.")
 
 Si le tissu est mou et ouvert, refaites l’échantillon avec un crochet plus petit. Un fourreau souple et troué s’élargira la première fois que le téléphone entre, puis il peut aussi s’allonger.
 
@@ -191,7 +191,7 @@ Laissez un bout d’environ 8 pouces. Vous utiliserez les bouts pour coudre, mai
 2. Tirez une seconde boucle de fil actif à travers cette boucle.
 3. Passez le crochet dans la nouvelle boucle et serrez le bout jusqu’à ce que la boucle soit sur le fût. Elle doit glisser. Si c’est un nœud dur, défaites-le.
 
-![Un nœud coulant sur un crochet](../../assets/articles/burgundy-case-slipknot.jpg "Illustration. Une boucle sur le crochet. Elle doit glisser quand vous tirez le bout.")
+![Un nœud coulant sur un crochet](../../../assets/articles/burgundy-case-slipknot.jpg "Illustration. Une boucle sur le crochet. Elle doit glisser quand vous tirez le bout.")
 
 ## Étape 2 : Monter la chaîne de largeur
 
@@ -199,7 +199,7 @@ Montez ch le nombre que vous avez noté. Dans l’exemple travaillé, c’est 17
 
 Comptez les chaînes par le V sur le devant de chacune. Ne comptez pas le nœud coulant comme une chaîne, ni la boucle sur le crochet.
 
-![Mains montant une chaîne de fondation bordeaux](../../assets/articles/burgundy-case-chain.jpg "Illustration. La chaîne est une rangée de boucles, pas un anneau. Comptez les V, pas la boucle sur le crochet.")
+![Mains montant une chaîne de fondation bordeaux](../../../assets/articles/burgundy-case-chain.jpg "Illustration. La chaîne est une rangée de boucles, pas un anneau. Comptez les V, pas la boucle sur le crochet.")
 
 ![Où va la première sc dans une chaîne de 17](/diagrams/phone-case-step-1.svg "Dans l’exemple, ch 17 et travaillez 16 sc, en commençant dans la deuxième chaîne à partir du crochet.")
 
@@ -215,7 +215,7 @@ Dans l’exemple, vous terminez avec 16 sc. Comptez-les. Placez un marqueur dans
 
 Posez le rang à plat. Il devrait se rapprocher de 3,9 pouces dans l’exemple, ou de la largeur de tissu que vous avez calculée. S’il fait moins de 3,6 pouces, défaites et essayez un crochet plus grand, ou ajoutez des mailles avec votre vrai échantillon. S’il dépasse 4,3 pouces et que le tissu paraît mou, essayez un crochet plus petit. Ne « corrigez » pas un rang étroit en l’étirant.
 
-![Crochet placé dans une maille de tissu bordeaux](../../assets/articles/burgundy-case-first-row.jpg "Illustration. Le crochet passe par le haut d’une maille, puis le fil est tiré pour faire une sc.")
+![Crochet placé dans une maille de tissu bordeaux](../../../assets/articles/burgundy-case-first-row.jpg "Illustration. Le crochet passe par le haut d’une maille, puis le fil est tiré pour faire une sc.")
 
 ## Étape 4 : Répéter le même rang
 
@@ -233,9 +233,9 @@ Continuez jusqu’au nombre de rangs calculé. Dans l’exemple, c’est 70 rang
 
 Marquez chaque 10e rang avec un bout de fil pour ne pas recompter depuis la chaîne.
 
-![Un rectangle bordeaux à plat encore sur le crochet](../../assets/articles/burgundy-case-halfway.jpg "Illustration. La pièce reste un rectangle à plat jusqu’au dernier rang. Elle n’est pas jointe en tube pendant le crochet.")
+![Un rectangle bordeaux à plat encore sur le crochet](../../../assets/articles/burgundy-case-halfway.jpg "Illustration. La pièce reste un rectangle à plat jusqu’au dernier rang. Elle n’est pas jointe en tube pendant le crochet.")
 
-![Tissu sc, rang après rang](../../assets/articles/burgundy-case-texture.jpg "Illustration. Chaque maille est un petit V empilé sur le rang du dessous. C’est le tissu de ce fourreau.")
+![Tissu sc, rang après rang](../../../assets/articles/burgundy-case-texture.jpg "Illustration. Chaque maille est un petit V empilé sur le rang du dessous. C’est le tissu de ce fourreau.")
 
 ![Rangs au même compte, avec le pli marqué au milieu](/diagrams/phone-case-step-2.svg "Dans l’exemple, chaque rang compte 16 sc. Le pli se situe entre le rang 35 et le rang 36 sur 70.")
 
@@ -247,7 +247,7 @@ Pliez le rectangle en deux, bords courts ensemble, le bord de chaîne contre le 
 
 Si la pièce pliée est courte, ajoutez des rangs par paires pour garder le pli au centre. Si elle est longue, défaites par paires. Un fourreau d’un ou deux rangs de trop, ce n’est pas grave. Un fourreau qui couvre l’appareil photo, si, car ce modèle n’a pas d’ouverture pour l’objectif.
 
-![Un rectangle bordeaux à côté d’un ruban](../../assets/articles/burgundy-case-length.jpg "Illustration. Mesurez la pièce que vous avez faite. Ne copiez pas une longueur sur une image.")
+![Un rectangle bordeaux à côté d’un ruban](../../../assets/articles/burgundy-case-length.jpg "Illustration. Mesurez la pièce que vous avez faite. Ne copiez pas une longueur sur une image.")
 
 ## Étape 6 : Plier et coudre les côtés
 
@@ -258,9 +258,9 @@ Si la pièce pliée est courte, ajoutez des rangs par paires pour garder le pli 
 5. Répétez sur l’autre côté avec un second morceau de fil. Ne cousez pas le bas. Le pli est déjà fermé.
 6. Retournez le fourreau sur l’endroit.
 
-![Deux bords de tissu bordeaux posés ensemble](../../assets/articles/burgundy-case-align.jpg "Illustration. Alignez les bords avant de coudre. Un bord décalé raccourcit un côté de l’ouverture.")
+![Deux bords de tissu bordeaux posés ensemble](../../../assets/articles/burgundy-case-align.jpg "Illustration. Alignez les bords avant de coudre. Un bord décalé raccourcit un côté de l’ouverture.")
 
-![Une aiguille joignant le bord du crochet bordeaux](../../assets/articles/burgundy-case-seam.jpg "Illustration. Cousez le côté avec une aiguille émoussée. Prenez la boucle extérieure, pas toute la maille.")
+![Une aiguille joignant le bord du crochet bordeaux](../../../assets/articles/burgundy-case-seam.jpg "Illustration. Cousez le côté avec une aiguille émoussée. Prenez la boucle extérieure, pas toute la maille.")
 
 ![Surjet à travers les boucles extérieures](/diagrams/whipstitch-outer-loops.svg "La boucle extérieure garde la couture plate. Coudre toute la maille mange la largeur dont le téléphone a besoin.")
 
@@ -268,7 +268,7 @@ Si la pièce pliée est courte, ajoutez des rangs par paires pour garder le pli 
 
 La marge de couture dans la formule de largeur était d’environ 1/4 de pouce pour les deux côtés ensemble. Si vous cousez à travers toute la maille, vous en prenez plus et le téléphone peut ne plus entrer. S’il n’entre pas après un surjet soigneux par boucles extérieures, défaites les coutures et ajoutez quelques mailles de largeur. Ne forcez pas le téléphone.
 
-![Le bas plié d’un fourreau bordeaux](../../assets/articles/burgundy-case-bottom.jpg "Illustration. Le bas est le pli du rectangle. Il n’y a pas de couture qui le traverse.")
+![Le bas plié d’un fourreau bordeaux](../../../assets/articles/burgundy-case-bottom.jpg "Illustration. Le bas est le pli du rectangle. Il n’y a pas de couture qui le traverse.")
 
 ## Étape 7 : Finir l’ouverture
 
@@ -276,7 +276,7 @@ Le dernier rang crocheté est déjà un bord fini si le compte est resté régul
 
 Ne travaillez pas ce tour supplémentaire serré. Un tour serré rétrécit l’ouverture sous la largeur que vous venez de vérifier.
 
-![Le haut ouvert d’un fourreau au crochet bordeaux](../../assets/articles/burgundy-case-top.jpg "Illustration. L’ouverture reste assez large pour le téléphone. Il n’y a pas de découpe pour l’appareil photo.")
+![Le haut ouvert d’un fourreau au crochet bordeaux](../../../assets/articles/burgundy-case-top.jpg "Illustration. L’ouverture reste assez large pour le téléphone. Il n’y a pas de découpe pour l’appareil photo.")
 
 ## Étape 8 : Ajouter un rabat seulement si vous le voulez
 
@@ -291,7 +291,7 @@ Le fourreau est fini sans rabat. Un rabat est un petit morceau supplémentaire s
 
 Passez cette étape si une ouverture libre vous convient. Une ouverture libre facilite l’entrée et la sortie du téléphone.
 
-![Un fourreau bordeaux avec un court rabat et une boucle de fil](../../assets/articles/burgundy-case-flap.jpg "Illustration. Le rabat est optionnel. Cousez le bouton seulement après que le téléphone est dans le fourreau et que l’appareil photo reste dégagé.")
+![Un fourreau bordeaux avec un court rabat et une boucle de fil](../../../assets/articles/burgundy-case-flap.jpg "Illustration. Le rabat est optionnel. Cousez le bouton seulement après que le téléphone est dans le fourreau et que l’appareil photo reste dégagé.")
 
 ## Étape 9 : Cacher les fils
 
@@ -358,6 +358,6 @@ Mesurez le téléphone, ou partez du corps Apple 3,07 × 6,43 × 0,34 pouce puis
 
 Le fourreau des images est une illustration de cette forme et de cette couleur. L’ajustement dépend toujours de votre échantillon et du téléphone que vous glissez dedans.
 
-![Le dos d’un fourreau au crochet bordeaux](../../assets/articles/burgundy-case-back.jpg "Illustration. Le dos est le même tissu que le devant. Il n’y a pas d’ouverture pour l’appareil photo de chaque côté.")
+![Le dos d’un fourreau au crochet bordeaux](../../../assets/articles/burgundy-case-back.jpg "Illustration. Le dos est le même tissu que le devant. Il n’y a pas d’ouverture pour l’appareil photo de chaque côté.")
 
-![Un fourreau bordeaux sur un bureau à côté d’un carnet](../../assets/articles/burgundy-case-lifestyle.jpg "Illustration. Le fourreau fini est une housse souple. L’appareil photo reste au-dessus du fil.")
+![Un fourreau bordeaux sur un bureau à côté d’un carnet](../../../assets/articles/burgundy-case-lifestyle.jpg "Illustration. Le fourreau fini est une housse souple. L’appareil photo reste au-dessus du fil.")

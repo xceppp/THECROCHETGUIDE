@@ -15,11 +15,11 @@ Un sac cadeau ne se suspend pas à la cheminée. Une chaussette, oui, et le talo
 
 Les pouces sont un exemple estimé à partir d’une jauge qui n’a pas été échantillonnée pour cette page. La chaussette n’a pas été suspendue ni remplie de laine. Le retournement de talon ci-dessous est une séquence écrite, pas un talon que quelqu’un a crocheté pour cette page. Si les diminutions n’absorbent pas les mailles en attente, le talon n’a pas la forme du dessin. Les photos sont des illustrations, pas une chaussette terminée. Mesurez le plus long cadeau que vous comptez y mettre, et ajoutez des rangs si l’exemple est trop court. Termes américains. La maille serrée US est la bride UK. [Abréviations](/crochet-abbreviations-chart/).
 
-![Une chaussette de Noël au crochet en worsted avec revers plié](../../assets/articles/how-to-crochet-a-christmas-stocking-result.jpg "Illustration. Rendu visé : revers côtelé, talon et bout fermé.")
+![Une chaussette de Noël au crochet en worsted avec revers plié](../../../assets/articles/how-to-crochet-a-christmas-stocking-result.jpg "Illustration. Rendu visé : revers côtelé, talon et bout fermé.")
 
 ## Mesurer
 
-![Un mètre ruban à côté d’un petit cadeau emballé et d’une forme de chaussette en worsted](../../assets/articles/how-to-crochet-a-christmas-stocking-2.jpg "Illustration. Mesurez le cadeau. Les pouces de l’exemple ne sont pas ce cadeau.")
+![Un mètre ruban à côté d’un petit cadeau emballé et d’une forme de chaussette en worsted](../../../assets/articles/how-to-crochet-a-christmas-stocking-2.jpg "Illustration. Mesurez le cadeau. Les pouces de l’exemple ne sont pas ce cadeau.")
 
 À la jauge ci-dessous, l’exemple fait environ :
 
@@ -32,7 +32,7 @@ Ces chiffres sont du calcul de mailles, pas un mètre sur une chaussette finie. 
 
 ## Matériel
 
-![Laine worsted en deux couleurs, crochet et aiguille à laine](../../assets/articles/how-to-crochet-a-christmas-stocking-1.jpg "Illustration. La couleur du revers est optionnelle. Le métrage est une estimation.")
+![Laine worsted en deux couleurs, crochet et aiguille à laine](../../../assets/articles/how-to-crochet-a-christmas-stocking-1.jpg "Illustration. La couleur du revers est optionnelle. Le métrage est une estimation.")
 
 - Laine worsted. Environ **220 yards** de la couleur principale et **50 yards** pour le revers, estimés pour cet exemple. Rien n’a été pesé sur une chaussette finie. Une seule couleur convient : ne coupez pas le fil au revers. [Grosseurs de laine](/yarn-weight-chart/).
 - Crochet US H/8 (5,0 mm), ou celui qui atteint la jauge. [Tableau de crochets](/crochet-hook-size-conversion-chart/).
@@ -78,7 +78,7 @@ Vingt-huit rangs font environ **5,6 pouces**. Ajoutez des rangs avant le talon p
 
 Le talon utilise la moitié des mailles. Laissez l’autre moitié en attente. Ces mailles en attente forment le cou-de-pied. Placez un marqueur sur la première pour la retrouver.
 
-![Un rabat de talon travaillé à plat sur la moitié des mailles de la chaussette](../../assets/articles/how-to-crochet-a-christmas-stocking-3.jpg "Illustration. Le rabat, ce sont des rangs sur 20 mailles. Les 20 autres attendent.")
+![Un rabat de talon travaillé à plat sur la moitié des mailles de la chaussette](../../../assets/articles/how-to-crochet-a-christmas-stocking-3.jpg "Illustration. Le rabat, ce sont des rangs sur 20 mailles. Les 20 autres attendent.")
 
 **Rang 1 :** Ms dans les 20 mailles suivantes. Laissez les 20 restantes non travaillées. Ch 1, tourner. (20)
 
@@ -130,7 +130,7 @@ Pliez le pied pour que 20 mailles soient sur le dessus et 20 sur la semelle. Sl 
 
 Utilisez **16, puis 14, 12, 10, 8, 6 et 4**. Après le rang qui utilise 16, chaque côté a 18 mailles (36 au tour). Puis 16 par côté (32), 14 (28), 12 (24), 10 (20), 8 (16) et 6 par côté (12 au tour). Travaillez un rang simple après chaque diminution sauf la dernière. Le rang qui utilise 4 se termine à **12 mailles**. Arrêtez.
 
-![Le bout de la chaussette fermé à l’aiguille](../../assets/articles/how-to-crochet-a-christmas-stocking-4.jpg "Illustration. Aplatissez les 12 dernières mailles et cousez 6 contre 6.")
+![Le bout de la chaussette fermé à l’aiguille](../../../assets/articles/how-to-crochet-a-christmas-stocking-4.jpg "Illustration. Aplatissez les 12 dernières mailles et cousez 6 contre 6.")
 
 Aplatissez le bout et cousez 6 mailles contre 6. Rentrez le fil.
 
@@ -138,7 +138,7 @@ Aplatissez le bout et cousez 6 mailles contre 6. Rentrez le fil.
 
 Joignez le fil à l’arrière du revers. Chaînette 18 et sl st dans le revers quelques mailles plus loin. Si le crochet ne passe pas, ajoutez des chaînes. Cousez les bouts pour que la boucle ne sorte pas du côtes.
 
-![Une courte boucle de chaînette à l’arrière du revers](../../assets/articles/how-to-crochet-a-christmas-stocking-5.jpg "Illustration. La boucle sert à suspendre. Testez-la sur le crochet que vous utiliserez.")
+![Une courte boucle de chaînette à l’arrière du revers](../../../assets/articles/how-to-crochet-a-christmas-stocking-5.jpg "Illustration. La boucle sert à suspendre. Testez-la sur le crochet que vous utiliserez.")
 
 ## Erreurs fréquentes
 

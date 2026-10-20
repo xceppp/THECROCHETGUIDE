@@ -309,7 +309,7 @@ Inventing your own pair, such as 6 and 7 on both rows, shifts the hole and the h
 <figcaption>Diagram. Three zones in one piece. The chain edge becomes the front rim.</figcaption>
 </figure>
 
-![The purple rectangle before it is folded, with the buttonhole worked into the row](../../assets/articles/witch-hat-crochet-wallet-rectangle.jpg "Illustration. In the pattern the hole is centered.")
+![The purple rectangle before it is folded, with the buttonhole worked into the row](../../../assets/articles/witch-hat-crochet-wallet-rectangle.jpg "Illustration. In the pattern the hole is centered.")
 
 Use purple.
 
@@ -328,7 +328,7 @@ Use purple.
 
 ### Step 2: the buttonhole, then count back to 17
 
-![The buttonhole is a chain-3 space in the middle of the row.](../../assets/articles/witch-step-2.jpg "Illustration. The buttonhole is a chain-3 space in the middle of the row.")
+![The buttonhole is a chain-3 space in the middle of the row.](../../../assets/articles/witch-step-2.jpg "Illustration. The buttonhole is a chain-3 space in the middle of the row.")
 
 **Row 31**
 
@@ -362,7 +362,7 @@ Use purple.
 
 ### Step 3: the divider, one row shorter than the front
 
-![The divider is a shorter purple rectangle so it hides under the rim.](../../assets/articles/witch-step-3.jpg "Illustration. The divider is a shorter purple rectangle so it hides under the rim.")
+![The divider is a shorter purple rectangle so it hides under the rim.](../../../assets/articles/witch-step-3.jpg "Illustration. The divider is a shorter purple rectangle so it hides under the rim.")
 
 <figure class="diagram">
 <img src="/diagrams/witch-step-divider.svg" alt="The divider is 17 stitches and 11 rows, one row shorter than the 12-row front, so it hides under the rim." width="480" height="244" loading="lazy" decoding="async" />
@@ -386,7 +386,7 @@ Use purple.
 <figcaption>Diagram. Hat band in orange, the rest in black. Keep row 31 clear.</figcaption>
 </figure>
 
-![The small black hat with an orange band, beside a ball of purple yarn](../../assets/articles/witch-hat-crochet-wallet-hat.jpg "Illustration.")
+![The small black hat with an orange band, beside a ball of purple yarn](../../../assets/articles/witch-hat-crochet-wallet-hat.jpg "Illustration.")
 
 **Cone**
 
@@ -424,7 +424,7 @@ At the example gauge the hat is about 1.25 inches wide at the band and about 1.2
 
 ### Step 5: fold, sew the divider to the bottom, then seam the sides
 
-![Three purple layers with a needle through the side](../../assets/articles/witch-layers-illustration.jpg "Illustration. The seam goes through the front, the divider, and the back.")
+![Three purple layers with a needle through the side](../../../assets/articles/witch-layers-illustration.jpg "Illustration. The seam goes through the front, the divider, and the back.")
 
 <figure class="diagram">
 <img src="/diagrams/witch-wallet-divider.svg" alt="Count the side seam upward from the bottom fold. Positions 1 to 11 pass through front, divider, and back. Position 12 is at the top pocket opening and passes through front and back only. The flap stays free." width="480" height="1320" loading="lazy" decoding="async" />

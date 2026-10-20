@@ -41,7 +41,7 @@ Le sac est plat. Il n’a pas de base, donc un objet volumineux lui enlève de l
 
 ## Matériaux
 
-![Coton worsted, un crochet et une aiguille à laine](../../assets/articles/how-to-crochet-a-granny-square-tote-1.jpg "Illustration. Coton worsted et outils.")
+![Coton worsted, un crochet et une aiguille à laine](../../../assets/articles/how-to-crochet-a-granny-square-tote-1.jpg "Illustration. Coton worsted et outils.")
 
 - **Coton worsted.** Il donne des grappes nettes et un tissu ferme. Tout fil s’allonge quand un sac chargé pend dedans, et le coton ne reprend pas sa forme une fois étiré. C’est pourquoi les anses sont en maille serrée, pas en chaînette, et pourquoi le sac ne doit pas être surchargé. [Grosseurs de fil](/yarn-weight-chart/).
 - **Crochet H/8 US (5,0 mm)**, ou le crochet qui donne huit carrés identiques. [Tableau de crochets](/crochet-hook-size-conversion-chart/).
@@ -53,7 +53,7 @@ Pour estimer le fil, pesez votre premier carré terminé et multipliez par huit.
 
 La maille en l’air 3 de départ compte comme une bride. Les grappes vont dans les espaces de chaînette, jamais dans le dessus des mailles. Le centre est un anneau de chaînette. Voir [travailler en rond](/crochet-in-the-round/).
 
-![Un granny square terminé à côté d’un crochet](../../assets/articles/how-to-crochet-a-granny-square-tote-2.jpg "Illustration. Un granny square avec bordure supplémentaire. Ce n’est pas le carré de 4 tours de cette page. Mesurez le carré que vous faites.")
+![Un granny square terminé à côté d’un crochet](../../../assets/articles/how-to-crochet-a-granny-square-tote-2.jpg "Illustration. Un granny square avec bordure supplémentaire. Ce n’est pas le carré de 4 tours de cette page. Mesurez le carré que vous faites.")
 
 ### Étape 1 : tour 1, quatre grappes dans l’anneau
 
@@ -181,7 +181,7 @@ Là où la longue couture croise la courte au centre, quatre coins se rencontren
 
 ### Étape 7 : trois coutures, et laissez le haut ouvert
 
-![Huit granny squares en deux panneaux avec une anse sur chacun](../../assets/articles/tote-panels-illustration.jpg "Illustration. Deux panneaux de quatre carrés, et une anse sur chaque panneau.")
+![Huit granny squares en deux panneaux avec une anse sur chacun](../../../assets/articles/tote-panels-illustration.jpg "Illustration. Deux panneaux de quatre carrés, et une anse sur chaque panneau.")
 
 <figure class="diagram">
 <img src="/diagrams/tote-step-bag-seams.svg" alt="Devant et dos endroit contre endroit. 38 le long d’un côté, 38 le long du fond, 38 le long de l’autre côté. Laissez le haut ouvert." width="480" height="322" loading="lazy" decoding="async" />

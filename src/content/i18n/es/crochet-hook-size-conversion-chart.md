@@ -15,10 +15,10 @@ Tu patrón pide un gancho de 4 mm. El tuyo dice `G/6`. ¿Son lo mismo?
 Sí. **La medida en milímetros es el tamaño real.** Las letras y números son una convención estadounidense en la que los fabricantes nunca han coincidido del todo, así que una H de una marca puede diferir un poco de otra. Cuando el patrón da ambos, confía en los milímetros.
 
 
-![Fila de ganchillos de aluminio en tamaños graduados con placa de calibre](../../assets/articles/crochet-hook-size-conversion-chart-result.jpg "Ilustración. Letra, métrico y acero son reglas distintas — convierte antes de comprar.")
+![Fila de ganchillos de aluminio en tamaños graduados con placa de calibre](../../../assets/articles/crochet-hook-size-conversion-chart-result.jpg "Ilustración. Letra, métrico y acero son reglas distintas — convierte antes de comprar.")
 ## Tamaños estándar de gancho
 
-![Ganchillos de aluminio comprobados en placa de calibre metálica](../../assets/articles/crochet-hook-size-conversion-chart-2.jpg "Ilustración. Una placa de calibre gana a confiar solo en la letra del mango.")
+![Ganchillos de aluminio comprobados en placa de calibre metálica](../../../assets/articles/crochet-hook-size-conversion-chart-2.jpg "Ilustración. Una placa de calibre gana a confiar solo en la letra del mango.")
 
 Estos son los ganchillos de aluminio y plástico que usas con hilo corriente, desde peso calcetín hasta grueso.
 
@@ -106,7 +106,7 @@ Un gancho marcado G puede ser 4,0 o 4,25 mm según el fabricante. Elige primero 
 
 ## Errores frecuentes
 
-![Dos formas de punta de gancho comparadas](../../assets/articles/crochet-hook-size-conversion-chart-1.jpg "Ilustración. La forma de la punta y el milímetro real importan.")
+![Dos formas de punta de gancho comparadas](../../../assets/articles/crochet-hook-size-conversion-chart-1.jpg "Ilustración. La forma de la punta y el milímetro real importan.")
 
 **Confiar en la letra del mango.** No hay un estándar obligatorio. Una I suele ser 5,5 mm, pero la propia tabla del Craft Yarn Council lista una «I» de 5,25 mm que venden algunas marcas, y una «J» de 5,75 mm junto a la J/10 habitual de 6 mm. El Council lista F/5 como 3,75 mm y G/6 como 4 mm, así que un gancho marcado solo «F» o «G» merece comprobarse. Los ganchillos japoneses, y muchos sets ergonómicos, van solo en milímetros. Una placa de calibre — una placa metálica con agujeros graduados — lo resuelve para cada gancho que tengas, incluidos los sin etiqueta.
 

@@ -24,7 +24,7 @@ Elle enseigne aussi une technique fréquente dans les motifs : **faire la forme 
 
 Termes US. La ms US est la ms UK, et la br US est la br UK. [Abréviations](/crochet-abbreviations-chart/). Les images illustrent la feuille finie ; les pouces viennent de l'échantillon, mesurez en cours de route.
 
-![Une petite feuille crochet rouille sur lin](../../assets/articles/how-to-crochet-a-fall-leaf-result.jpg "Illustration. La feuille plate décrite ici.")
+![Une petite feuille crochet rouille sur lin](../../../assets/articles/how-to-crochet-a-fall-leaf-result.jpg "Illustration. La feuille plate décrite ici.")
 
 ## Comment la forme se construit
 
@@ -45,7 +45,7 @@ L'échantillon ne change pas la forme, seulement la taille. Pour un ensemble uni
 
 ## La petite feuille
 
-![Une feuille d'automne en ms](../../assets/articles/fall-leaf-illustration.jpg "Illustration. Une forme pointue avec courte tige.")
+![Une feuille d'automne en ms](../../../assets/articles/fall-leaf-illustration.jpg "Illustration. Une forme pointue avec courte tige.")
 
 Travaillez le long d'un côté de la chaîne, autour de la pointe, puis le long de l'autre. Ne tournez pas.
 

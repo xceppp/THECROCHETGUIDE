@@ -34,7 +34,7 @@ La ragnatela ha la sua regola: è una rete piatta a giri, e gli archi di catenel
 
 Serve familiarità con [anelli magici e spirali](/crochet-in-the-round/). Terminologia US. [Abbreviazioni](/crochet-abbreviations-chart/). Le immagini illustrano ragno e ragnatela finiti, non realizzati qui in filato; la dimensione dipende da filato e uncinetto.
 
-![Un ragno nero all'uncinetto finito accanto a una ragnatela piatta grigio chiaro](../../assets/articles/how-to-crochet-a-spider-and-web-result.jpg "Illustrazione. L'aspetto previsto.")
+![Un ragno nero all'uncinetto finito accanto a una ragnatela piatta grigio chiaro](../../../assets/articles/how-to-crochet-a-spider-and-web-result.jpg "Illustrazione. L'aspetto previsto.")
 
 ## Il piano
 
@@ -51,7 +51,7 @@ Serve familiarità con [anelli magici e spirali](/crochet-in-the-round/). Termin
 
 ## Passo 1: corpo posteriore (addome)
 
-![Mani che lavorano una piccola sfera nera a spirale](../../assets/articles/how-to-crochet-a-spider-and-web-1.jpg "Illustrazione. Ogni sezione del corpo è una pallina piccola.")
+![Mani che lavorano una piccola sfera nera a spirale](../../../assets/articles/how-to-crochet-a-spider-and-web-1.jpg "Illustrazione. Ogni sezione del corpo è una pallina piccola.")
 
 Nero. Spirale; segna il primo punto di ogni giro.
 
@@ -100,7 +100,7 @@ Cuci l'anteriore a un'estremità del posteriore, cucitura nascosta sotto. Cuci t
 
 ## Passo 3: otto zampe uguali
 
-![Otto cordini neri sottili all'uncinetto in quattro coppie uguali](../../assets/articles/how-to-crochet-a-spider-and-web-2.jpg "Illustrazione. Otto zampe, stessa lunghezza.")
+![Otto cordini neri sottili all'uncinetto in quattro coppie uguali](../../../assets/articles/how-to-crochet-a-spider-and-web-2.jpg "Illustrazione. Otto zampe, stessa lunghezza.")
 
 Scegli una lunghezza e usala per tutte e otto. Annota il numero.
 
@@ -120,13 +120,13 @@ Fissa le zampe prima del viso. Otto zampe significano molto passaggio d'ago sull
 
 ## Passo 4: occhi
 
-![Ago da arazzo che ricama due piccoli occhi neri](../../assets/articles/how-to-crochet-a-spider-and-web-4.jpg "Illustrazione. Due occhi vicino al fronte.")
+![Ago da arazzo che ricama due piccoli occhi neri](../../../assets/articles/how-to-crochet-a-spider-and-web-4.jpg "Illustrazione. Due occhi vicino al fronte.")
 
 La maggior parte dei ragni ha otto occhi, ma a questa dimensione due nodi francesi bianchi o rossi, vicini sul fronte dell'anteriore, si leggono meglio. Otto occhi ricamati sembrano texture, non faccia.
 
 ## Passo 5: la ragnatela
 
-![Ragnatela grigio chiaro lavorata piatta](../../assets/articles/how-to-crochet-a-spider-and-web-3.jpg "Illustrazione. Ragnatela piatta a giri di archi.")
+![Ragnatela grigio chiaro lavorata piatta](../../../assets/articles/how-to-crochet-a-spider-and-web-3.jpg "Illustrazione. Ragnatela piatta a giri di archi.")
 
 Bianco o grigio, uncinetto misura etichetta.
 
@@ -150,7 +150,7 @@ Per i giri successivi, etichetta gli otto archi A–H nel senso di lavoro.
 
 ## Passo 6: assemblare
 
-![Ragno nero cucito leggermente fuori centro sulla ragnatela](../../assets/articles/how-to-crochet-a-spider-and-web-5.jpg "Illustrazione. Fuori centro sembra posato. Al centro sembra stampato.")
+![Ragno nero cucito leggermente fuori centro sulla ragnatela](../../../assets/articles/how-to-crochet-a-spider-and-web-5.jpg "Illustrazione. Fuori centro sembra posato. Al centro sembra stampato.")
 
 Cuci il ragno fuori centro sulla ragnatela dal lato inferiore dell'addome. Aggiungi un'asola in alto sul bordo della ragnatela. Non appendere da una zampa.
 

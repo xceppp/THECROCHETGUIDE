@@ -24,7 +24,7 @@ En un vaso con asa, la funda es una tira tejida en horizontal, en la misma direc
 
 Términos EE. UU. El punto bajo EE. UU. es el punto bajo británico. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Ninguna funda de esta página fue tejida ni probada en un vaso. El vaso del ejemplo es inventado. No es una marca concreta.
 
-![Una funda de crochet color salvia en un vaso sencillo con asa](../../assets/articles/how-to-crochet-a-tumbler-sleeve-result.jpg "Ilustración. El asa queda fuera de la tela. No es un ajuste probado.")
+![Una funda de crochet color salvia en un vaso sencillo con asa](../../../assets/articles/how-to-crochet-a-tumbler-sleeve-result.jpg "Ilustración. El asa queda fuera de la tela. No es un ajuste probado.")
 
 
 ## Mide el vaso
@@ -60,7 +60,7 @@ La versión antigua de esta página multiplicaba el contorno del vaso por la ten
 
 ## Hilo y ganchillo
 
-![Algodón salvia, un ganchillo, un botón y un vaso sencillo](../../assets/articles/how-to-crochet-a-tumbler-sleeve-1.jpg "Ilustración. Algodón, un botón y un ganchillo.")
+![Algodón salvia, un ganchillo, un botón y un vaso sencillo](../../../assets/articles/how-to-crochet-a-tumbler-sleeve-1.jpg "Ilustración. Algodón, un botón y un ganchillo.")
 
 - **Algodón worsted liso.** Un vaso frío condensa, y el acrílico se queda húmedo y huele. [Grosores de hilo](/yarn-weight-chart/).
 - **Ganchillo G/6 EE. UU. (4,0 mm)**, o el tamaño que te dé tejido firme. [Tabla de ganchillos](/crochet-hook-size-conversion-chart/).
@@ -127,7 +127,7 @@ Cuenta el borde inferior: 35 filas. El borde superior tiene 39.
 
 El cierre funciona igual que en el [posavasos de taza](/crochet-mug-cozy-for-beginners/). Cose el botón en el extremo de la cadeneta inicial, a media altura. En el extremo de la última fila, une hilo a media altura y cadeneta un lazo lo bastante largo para pasar por el hueco entre el asa y la pared y llegar al botón. Punto deslizado de vuelta para cerrar el lazo. Poner el lazo en la última fila permite deshilar filas para ajustar el ajuste y rehacer el lazo. El extremo de la cadeneta no se puede acortar.
 
-![La funda abrochada con el asa fuera](../../assets/articles/how-to-crochet-a-tumbler-sleeve-5.jpg "Ilustración. El asa no va dentro del crochet.")
+![La funda abrochada con el asa fuera](../../../assets/articles/how-to-crochet-a-tumbler-sleeve-5.jpg "Ilustración. El asa no va dentro del crochet.")
 
 ## Para un vaso sin asa
 

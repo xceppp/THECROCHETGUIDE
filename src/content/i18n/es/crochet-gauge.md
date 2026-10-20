@@ -14,7 +14,7 @@ translationOf: "crochet-gauge"
 El calibre es la cantidad de puntos y filas que caben en una medida fija, casi siempre 10 centímetros (4 pulgadas). Dos personas pueden usar el mismo hilo, gancho e instrucciones y terminar separadas por varios centímetros, porque una sostiene el hilo más apretado.
 
 
-![Muestra de calibre en crochet crema medida con regla metálica](../../assets/articles/crochet-gauge-result.jpg "Ilustración. Mide puntos y filas sobre pulgadas, no contando toda la muestra.")
+![Muestra de calibre en crochet crema medida con regla metálica](../../../assets/articles/crochet-gauge-result.jpg "Ilustración. Mide puntos y filas sobre pulgadas, no contando toda la muestra.")
 ## Cómo leer la línea de calibre
 
 Un patrón dirá algo como:
@@ -39,7 +39,7 @@ Guarda la muestra. Fija la banda del ovillo. Una muestra es incómoda de reinser
 
 ## Medir
 
-![Manos contando puntos en una muestra de calibre con regla](../../assets/articles/crochet-gauge-1.jpg "Ilustración. Cuenta dentro de la tela, lejos de los bordes.")
+![Manos contando puntos en una muestra de calibre con regla](../../../assets/articles/crochet-gauge-1.jpg "Ilustración. Cuenta dentro de la tela, lejos de los bordes.")
 
 Coloca la muestra plana. No la sostengas, no la sujetes con alfileres, no la estires ni la alises. El crochet se estira si se lo pides, y entonces la medida miente.
 
@@ -58,7 +58,7 @@ Una ventana de calibre es una tarjeta rígida o placa metálica con un hueco cua
 
 ## Ajustar
 
-![Dos muestras de calibre crema comparadas con regla metálica](../../assets/articles/crochet-gauge-2.jpg "Ilustración. Demasiados puntos por pulgada significa subir de tamaño de gancho.")
+![Dos muestras de calibre crema comparadas con regla metálica](../../../assets/articles/crochet-gauge-2.jpg "Ilustración. Demasiados puntos por pulgada significa subir de tamaño de gancho.")
 
 **Más puntos que el patrón en 10 cm** significa que cada punto es más pequeño. Tejes apretado. Sube **un tamaño** de gancho y haz otra muestra.
 

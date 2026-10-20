@@ -32,7 +32,7 @@ El espejo tiene respuesta simple, y es la lección de esta página. No escribes 
 
 Deberías sentirte cómodo [trabajando en espiral](/crochet-in-the-round/) y cosiendo piezas con aguja de lana. Términos estadounidenses. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones del murciélago terminado, no tejido aquí en hilo; el tamaño depende de tu hilo y ganchillo.
 
-![Murciélago negro de ganchillo terminado con alas iguales y orejas triangulares pequeñas](../../assets/articles/bat-amigurumi-wings-body-and-ears-result.jpg "Ilustración. El aspecto previsto.")
+![Murciélago negro de ganchillo terminado con alas iguales y orejas triangulares pequeñas](../../../assets/articles/bat-amigurumi-wings-body-and-ears-result.jpg "Ilustración. El aspecto previsto.")
 
 ## Qué necesitas
 
@@ -44,7 +44,7 @@ El hilo oscuro dificulta ver los puntos. Trabaja con buena luz y cuenta cada vue
 
 ## Paso 1: el cuerpo
 
-![Manos tejiendo una esfera negra pequeña en espiral con marcador](../../assets/articles/bat-amigurumi-wings-body-and-ears-1.jpg "Ilustración. El cuerpo primero. Alas y orejas aparte.")
+![Manos tejiendo una esfera negra pequeña en espiral con marcador](../../../assets/articles/bat-amigurumi-wings-body-and-ears-1.jpg "Ilustración. El cuerpo primero. Alas y orejas aparte.")
 
 Óvalo corto: la misma forma de aumento, parejo y disminución que la [calabaza](/how-to-crochet-a-pumpkin-step-by-step/), con menos aumentos y más vueltas parejas, más alto que ancho.
 
@@ -76,7 +76,7 @@ Para un murciélago más largo, añade vueltas parejas. Para uno más rechoncho,
 
 ## Paso 2: dos orejas
 
-![Dos piezas triangulares negras pequeñas iguales en plano](../../assets/articles/bat-amigurumi-wings-body-and-ears-4.jpg "Ilustración. Dos triángulos iguales.")
+![Dos piezas triangulares negras pequeñas iguales en plano](../../../assets/articles/bat-amigurumi-wings-body-and-ears-4.jpg "Ilustración. Dos triángulos iguales.")
 
 Trabajado plano. Haz dos.
 
@@ -92,7 +92,7 @@ Como cada fila gira, el aumento al final cae en lados alternos. La oreja se ensa
 
 ## Paso 3: dos alas
 
-![Dos alas negras planas y dos orejas triangulares aparte](../../assets/articles/bat-amigurumi-wings-body-and-ears-2.jpg "Ilustración. Dos alas del mismo tamaño. Cuenta cada fila.")
+![Dos alas negras planas y dos orejas triangulares aparte](../../../assets/articles/bat-amigurumi-wings-body-and-ears-2.jpg "Ilustración. Dos alas del mismo tamaño. Cuenta cada fila.")
 
 Trabajado plano. Haz dos, exactamente iguales.
 
@@ -128,7 +128,7 @@ Antes de coser, superpone las alas con los bordes rectos juntos. Si una es mayor
 
 ## Paso 5: montar
 
-![Aguja tapiz cosiendo un ala negra plana a un cuerpo redondeado](../../assets/articles/bat-amigurumi-wings-body-and-ears-3.jpg "Ilustración. Cose todo el borde recto o el ala cuelga.")
+![Aguja tapiz cosiendo un ala negra plana a un cuerpo redondeado](../../../assets/articles/bat-amigurumi-wings-body-and-ears-3.jpg "Ilustración. Cose todo el borde recto o el ala cuelga.")
 
 1. **Orejas.** Pincha ambas en la parte superior del cuerpo, algo hacia delante, un poco separadas. Pellizca la base al coser para que se curve hacia adelante. Pincha las dos antes de coser ninguna, para comprobar que están a la misma altura.
 2. **Alas.** Pincha el borde recto de cada ala a un lateral del cuerpo, empezando unas dos vueltas bajo la cima, festones hacia abajo. Comprueba de frente que están a la misma altura.
@@ -136,7 +136,7 @@ Antes de coser, superpone las alas con los bordes rectos juntos. Si una es mayor
 
 ## Paso 6: la cara
 
-![Aguja bordando ojos pequeños y colmillos blancos en V](../../assets/articles/bat-amigurumi-wings-body-and-ears-5.jpg "Ilustración. Dos ojos y una V blanca pequeña bastan.")
+![Aguja bordando ojos pequeños y colmillos blancos en V](../../../assets/articles/bat-amigurumi-wings-body-and-ears-5.jpg "Ilustración. Dos ojos y una V blanca pequeña bastan.")
 
 Dos nudos franceses para ojos, en color que contraste con hilo oscuro, y una V pequeña de blanco para colmillos. Menos es mejor en una cara pequeña.
 

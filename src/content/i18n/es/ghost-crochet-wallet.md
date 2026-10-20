@@ -246,7 +246,7 @@ Scallops follow the 17 hem stitches. A taller row gauge changes the length of th
 <figcaption>Diagram. The hem is the wide bottom. Rows 19 to 22 narrow at the top.</figcaption>
 </figure>
 
-![The two cream panels before joining: a taller back with a stepped top, and a shorter front](../../assets/articles/ghost-crochet-wallet-panels.jpg "Illustration.")
+![The two cream panels before joining: a taller back with a stepped top, and a shorter front](../../../assets/articles/ghost-crochet-wallet-panels.jpg "Illustration.")
 
 Use cream. The chain you make now is the hem, the wide bottom of the ghost.
 
@@ -302,7 +302,7 @@ Foundation single crochet replaces the chain the scallops need. The hem of this 
 
 ### Step 2: straight rows 2 through 18
 
-![Rows 2 through 18 stay a straight rectangle of 17 single crochet.](../../assets/articles/ghost-step-2.jpg "Illustration. Rows 2 through 18 stay a straight rectangle of 17 single crochet.")
+![Rows 2 through 18 stay a straight rectangle of 17 single crochet.](../../../assets/articles/ghost-step-2.jpg "Illustration. Rows 2 through 18 stay a straight rectangle of 17 single crochet.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-straight-rows.svg" alt="Each straight row is chain 1, turn, 17 single crochet. The chain 1 is not a stitch. Stop at row 18, still a rectangle." width="480" height="322" loading="lazy" decoding="async" />
@@ -373,7 +373,7 @@ An extra straight row after row 18 moves the face, the snap, and the opening off
 
 ### Step 3: narrow the top, one row at a time
 
-![Only the top rows step inward. The hem stays wide.](../../assets/articles/ghost-step-3.jpg "Illustration. Only the top rows step inward. The hem stays wide.")
+![Only the top rows step inward. The hem stays wide.](../../../assets/articles/ghost-step-3.jpg "Illustration. Only the top rows step inward. The hem stays wide.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-decreases.svg" alt="Rows 1 to 18 stay 17 stitches wide. Only rows 19 to 22 step inward at the top, ending at 9 stitches. The hem is the wide bottom." width="480" height="560" loading="lazy" decoding="async" />
@@ -455,7 +455,7 @@ Three single crochet on the slope, worked later, pull the head to a point. Row 2
 
 ### Step 4: the front panel
 
-![The front is the same width as the back and stops at row 14.](../../assets/articles/ghost-step-4.jpg "Illustration. The front is the same width as the back and stops at row 14.")
+![The front is the same width as the back and stops at row 14.](../../../assets/articles/ghost-step-4.jpg "Illustration. The front is the same width as the back and stops at row 14.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-front.svg" alt="The front is 17 stitches by 14 rows. Its top edge is the pocket opening and stays unworked." width="480" height="322" loading="lazy" decoding="async" />
@@ -509,7 +509,7 @@ A decrease on the front rounds the opening. Row 14 stays 17, and the tail stays 
 
 ### Step 5: check the two panels before you decorate
 
-![Match the hems before any embroidery or snap.](../../assets/articles/ghost-step-5.jpg "Illustration. Match the hems before any embroidery or snap.")
+![Match the hems before any embroidery or snap.](../../../assets/articles/ghost-step-5.jpg "Illustration. Match the hems before any embroidery or snap.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-match.svg" alt="Hems together, 17 stitches on both, eight back rows showing above the front. Remake a panel that is a different width." width="480" height="322" loading="lazy" decoding="async" />
@@ -560,7 +560,7 @@ Eyes on the pocket mean the band above the front was short. Stitch 12 exists on 
 <figcaption>Diagram. Stitch k mirrors stitch 18 minus k, so the face stays centered.</figcaption>
 </figure>
 
-![Black oval eyes, a small mouth, and pink cheeks on cream crochet, above the pocket opening](../../assets/articles/ghost-crochet-wallet-face.jpg "Illustration.")
+![Black oval eyes, a small mouth, and pink cheeks on cream crochet, above the pocket opening](../../../assets/articles/ghost-crochet-wallet-face.jpg "Illustration.")
 
 1. Look at both faces of the back panel. Pick the one you like. That side is the right side. The face goes on it.
 2. Lay that side up, chain hem at the bottom, narrowed rows at the top.
@@ -653,7 +653,7 @@ Every face stitch goes through the back panel only. Knots and long black strands
 
 ### Step 7: sew the snap while the panels are still flat
 
-![Sew the snap while both panels are still flat.](../../assets/articles/ghost-step-7.jpg "Illustration. Sew the snap while both panels are still flat.")
+![Sew the snap while both panels are still flat.](../../../assets/articles/ghost-step-7.jpg "Illustration. Sew the snap while both panels are still flat.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-pocket-orientation.svg" alt="The wide foundation hem is at the bottom. Rows 19 to 22 narrow at the top. The front covers rows 1 to 14. The face sits above the unworked row-14 opening." width="480" height="860" loading="lazy" decoding="async" />
@@ -732,7 +732,7 @@ Black sewing thread draws a ring on the cream. Use cream, white, or clear thread
 <figcaption>Diagram. One round joins the panels, scallops the hem, and leaves the front's top edge open.</figcaption>
 </figure>
 
-![The hem edging, four scallops across the bottom](../../assets/articles/ghost-crochet-wallet-hem.jpg "Illustration. The pattern's repeat makes four scallops.")
+![The hem edging, four scallops across the bottom](../../../assets/articles/ghost-crochet-wallet-hem.jpg "Illustration. The pattern's repeat makes four scallops.")
 
 1. Put the front on the right side of the back. The face looks at the wrong side of the front. The two hems touch.
 2. Clip both side edges.
@@ -783,7 +783,7 @@ The card test after the clips is the same test you repeat after the first side a
 
 ### Step 9: four scallops across the hem
 
-![Four fans along the bottom of a cream rectangle](../../assets/articles/ghost-scallop-illustration.jpg "Illustration. Four fans across the hem.")
+![Four fans along the bottom of a cream rectangle](../../../assets/articles/ghost-scallop-illustration.jpg "Illustration. Four fans across the hem.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-scallops.svg" alt="Slip stitch in stitch 1, then four repeats of skip 1, 5 half double crochet, skip 1, slip stitch. That uses all 17 hem stitches." width="480" height="322" loading="lazy" decoding="async" />
@@ -862,7 +862,7 @@ Spreading the five half double crochet across five stitches uses up the skips an
 
 ### Step 10: first side, then stop at the opening
 
-![Seam up the first side and stop at the pocket opening.](../../assets/articles/ghost-step-10.jpg "Illustration. Seam up the first side and stop at the pocket opening.")
+![Seam up the first side and stop at the pocket opening.](../../../assets/articles/ghost-step-10.jpg "Illustration. Seam up the first side and stop at the pocket opening.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-first-side.svg" alt="14 single crochet through both layers, then 4 through the back only, then 5 along the slope. Do not cross the front's top." width="480" height="322" loading="lazy" decoding="async" />
@@ -927,7 +927,7 @@ One stitch across the top of the front sews the pocket shut on that side. After 
 
 ### Step 11: the top of the head
 
-![Nine single crochet across the top of row 22.](../../assets/articles/ghost-step-11.jpg "Illustration. Nine single crochet across the top of row 22.")
+![Nine single crochet across the top of row 22.](../../../assets/articles/ghost-step-11.jpg "Illustration. Nine single crochet across the top of row 22.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-top.svg" alt="Nine single crochet across row 22. Do not reuse the corner stitch the slope already used." width="480" height="244" loading="lazy" decoding="async" />
@@ -950,7 +950,7 @@ The corner of row 22 belongs to the slope. The nine across the top are a separat
 
 ### Step 12: the way back down
 
-![Mirror the first side, then test the opening with a card.](../../assets/articles/ghost-step-12.jpg "Illustration. Mirror the first side, then test the opening with a card.")
+![Mirror the first side, then test the opening with a card.](../../../assets/articles/ghost-step-12.jpg "Illustration. Mirror the first side, then test the opening with a card.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-return.svg" alt="Mirror the first side: 5 down the slope, 4 through the back only, 14 through both layers. Then slip stitch to the hem." width="480" height="322" loading="lazy" decoding="async" />

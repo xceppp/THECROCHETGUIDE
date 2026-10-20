@@ -15,10 +15,10 @@ draft: false
 Berretti, giocattoli, capi, cerchi, tutto ciò che non è un rettangolo: aggiungi maglie in certi posti e le togli in altri. I due movimenti funzionano uguale a ogni altezza di maglia.
 
 
-![Un pezzo uncinetto crema con aumenti e diminuzioni che modellano il tessuto](../../assets/articles/crochet-increase-decrease-result.jpg "Illustrazione. Gli aumenti aggiungono maglie; le diminuzioni le tolgono — tutta la forma è questo.")
+![Un pezzo uncinetto crema con aumenti e diminuzioni che modellano il tessuto](../../../assets/articles/crochet-increase-decrease-result.jpg "Illustrazione. Gli aumenti aggiungono maglie; le diminuzioni le tolgono — tutta la forma è questo.")
 ## Aumentare
 
-![Primo piano di aumento, due maglie in una](../../assets/articles/crochet-increase-decrease-1.jpg "Illustrazione. Due maglie in una maglia = un aumento.")
+![Primo piano di aumento, due maglie in una](../../../assets/articles/crochet-increase-decrease-1.jpg "Illustrazione. Due maglie in una maglia = un aumento.")
 
 **Un aumento sono due maglie lavorate nello stesso posto.** La maglia in più allarga il tessuto.
 
@@ -31,7 +31,7 @@ Il conteggio è salito di uno. Vale per maglia bassa, mezzo alto, maglia alta e 
 
 ## Diminuire
 
-![Primo piano di diminuzione che unisce due maglie](../../assets/articles/crochet-increase-decrease-2.jpg "Illustrazione. sc2tog unisce due maglie in una.")
+![Primo piano di diminuzione che unisce due maglie](../../../assets/articles/crochet-increase-decrease-2.jpg "Illustrazione. sc2tog unisce due maglie in una.")
 
 **Una diminuzione trasforma due maglie in una.** Lavori ogni maglia fino al penultimo passo, lasci quegli anelli sull'uncinetto e li chiudi insieme.
 

@@ -24,7 +24,7 @@ La maggior parte delle carte regalo negli USA segue il formato ID-1 delle carte 
 
 Termini americani. La maglia bassa USA è la maglia alta UK. [Abbreviazioni](/crochet-abbreviations-chart/). Le immagini sono illustrazioni. Nessuna tasca di questa pagina è stata lavorata o provata con una carta.
 
-![Una tasca verde all'uncinetto con carta bianca e rametto di pino](../../assets/articles/how-to-crochet-a-christmas-gift-card-holder-result.jpg "Illustrazione. Tasca verde con bordo rosso e carta bianca. Non è una tasca adattata a una carta.")
+![Una tasca verde all'uncinetto con carta bianca e rametto di pino](../../../assets/articles/how-to-crochet-a-christmas-gift-card-holder-result.jpg "Illustrazione. Tasca verde con bordo rosso e carta bianca. Non è una tasca adattata a una carta.")
 
 
 ## Come è costruita la tasca
@@ -48,7 +48,7 @@ Sedici punti a 4 per pollice fanno 4 pollici. Le cuciture laterali a punto sopra
 
 ## Filato e uncinetto
 
-![Filato verde e rosso, uncinetto e carta bianca](../../assets/articles/how-to-crochet-a-christmas-gift-card-holder-1.jpg "Illustrazione. La carta serve a controllare la misura.")
+![Filato verde e rosso, uncinetto e carta bianca](../../../assets/articles/how-to-crochet-a-christmas-gift-card-holder-1.jpg "Illustrazione. La carta serve a controllare la misura.")
 
 - **Cotone worsted** in verde e un avanzo di rosso. Il cotone mantiene la tasca piatta. Il filato peloso aggancia la faccia liscia della carta. [Spessori filato](/yarn-weight-chart/).
 - **Uncinetto US G/6 (4,0 mm)**, o la misura che dà 4 punti per pollice. [Tabella uncinetti](/crochet-hook-size-conversion-chart/).
