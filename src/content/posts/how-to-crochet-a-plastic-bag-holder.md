@@ -192,7 +192,9 @@ This solid cup is the closed base of the holder. It sits below the future oval. 
 <img src="/diagrams/bag-holder-step-03.svg" alt="Solid single crochet band that will hold the front oval opening." width="480" height="290" loading="lazy" decoding="async" />
 </figure>
 
-![Solid pale buttercream single crochet bottom band in progress](../../assets/articles/how-to-crochet-a-plastic-bag-holder-2.jpg "Illustration. Solid bottom band in Color A before the oval.")
+The first six rounds are solid fabric only. The open square mesh holes come later, above the oval — they are not part of this bottom band.
+
+![Lower solid band under the mesh on the locked pale yellow holder](../../assets/articles/how-to-crochet-a-plastic-bag-holder-2.jpg "Illustration. Same locked holder: solid lower band under the open mesh.")
 
 ### Step 3 — Mark and open the front oval
 

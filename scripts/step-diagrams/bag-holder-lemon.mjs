@@ -120,20 +120,34 @@ ${text(40, y + 330, "Body about 32 to 36 cm tall at the sample gauge.", { size: 
 
 function gauge() {
   const h = heading("1", "Gauge");
-  let y = h.y + 10;
-  let grid = "";
-  for (let r = 0; r < 8; r++) {
-    for (let c = 0; c < 14; c++) {
-      grid += `<rect x="${40 + c * 28}" y="${y + r * 24}" width="26" height="22" rx="3" fill="${(r + c) % 2 ? C.body : C.strap}" stroke="${C.ink}" stroke-width="1"/>`;
+  let y = h.y + 8;
+  // Compact 14-wide by 16-tall stitch grid inside a labeled 10 cm square
+  const cellW = 26;
+  const cellH = 14;
+  const cols = 14;
+  const rows = 16;
+  const gx = 70;
+  const gy = y;
+  let grid = `<rect x="${gx - 8}" y="${gy - 8}" width="${cols * cellW + 16}" height="${rows * cellH + 16}" fill="${C.deep}" stroke="${C.ink}" stroke-width="2"/>`;
+  for (let r = 0; r < rows; r++) {
+    for (let c = 0; c < cols; c++) {
+      grid += `<rect x="${gx + c * cellW}" y="${gy + r * cellH}" width="${cellW - 2}" height="${cellH - 2}" rx="2" fill="${(r + c) % 2 ? C.body : C.strap}" stroke="${C.ink}" stroke-width="0.8"/>`;
     }
   }
+  grid += `<text x="${gx + (cols * cellW) / 2}" y="${gy - 14}" font-size="20" fill="${C.ink}" text-anchor="middle">14 sc</text>`;
+  grid += `<text x="${gx - 14}" y="${gy + (rows * cellH) / 2}" font-size="20" fill="${C.ink}" text-anchor="middle" transform="rotate(-90 ${gx - 14} ${gy + (rows * cellH) / 2})">16 rows</text>`;
+  const captionY = gy + rows * cellH + 36;
+  const cap1 = text(40, captionY, "Solid Color A: 14 sc and 16 rows equal 10 by 10 cm.", {
+    size: 20,
+    width: 400,
+  });
   write(
     "bag-holder-step-01.svg",
     frame(
       "Gauge",
-      "Fourteen single crochet stitches and sixteen rows for about 10 by 10 centimeters in pale yellow.",
-      `${h.svg}${grid}${text(40, y + 220, "14 sc and 16 rows for about 10 by 10 centimeters.", { size: 20, width: 400 }).svg}`,
-      y + 270,
+      "Fourteen single crochet stitches and sixteen rows equal about 10 by 10 centimeters in pale yellow.",
+      `${h.svg}${grid}${cap1.svg}`,
+      captionY + cap1.height + 24,
     ),
   );
 }
