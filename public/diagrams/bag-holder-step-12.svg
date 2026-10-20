@@ -1,22 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
-  <title id="title">Step 12: Attach loop securely</title>
-  <desc id="desc">Hanging loop sewn to the back of the top rim with ends spaced about 4 to 5 centimeters apart.</desc>
-  <rect width="900" height="550" fill="#FAF9F4"/>
-  <text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">12 · Attach loop securely</text>
-  <line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/>
-  <rect x="320" y="210" width="260" height="280" rx="70" fill="#EEE1C6" stroke="#34493B" stroke-width="7"/>
-  <path d="M340 280 H560 M340 340 H560 M340 400 H560" stroke="#82966E" stroke-width="28" stroke-linecap="round"/>
-  <path d="M370 210 C370 120, 530 120, 530 210" fill="none" stroke="#C9B896" stroke-width="28" stroke-linecap="round"/>
-  <circle cx="370" cy="215" r="16" fill="#34493B"/>
-  <circle cx="530" cy="215" r="16" fill="#34493B"/>
-  <text x="48" y="180" font-family="Arial,sans-serif" font-size="24" fill="#20342D">Sew both ends</text>
-  <text x="48" y="215" font-family="Arial,sans-serif" font-size="24" fill="#20342D">through several</text>
-  <text x="48" y="250" font-family="Arial,sans-serif" font-size="24" fill="#20342D">rim rounds</text>
-  <path d="M220 230 L340 220" stroke="#20342D" stroke-width="4" marker-end="url(#arrow)"/>
-  <defs>
-    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
-      <path d="M0,0 L8,3 L0,6 Z" fill="#20342D"/>
-    </marker>
-  </defs>
-  <text x="300" y="530" font-family="Arial,sans-serif" font-size="24" fill="#34493B">Ends about 4–5 cm apart at the back</text>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" role="img">
+<title>Load and dispense</title>
+<desc>Bags load through the top opening and leave through the lower front oval opening.</desc>
+<rect width="480" height="380" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+
+<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">12</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Load and dispense</text>
+<rect x="160" y="100" width="160" height="200" rx="18" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
+<path d="M200 90 L240 70 L280 90" fill="none" stroke="#b0604a" stroke-width="3" marker-end="url(#ah)"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<ellipse cx="240" cy="250" rx="40" ry="16" fill="#fdfaf6" stroke="#2f2a26" stroke-width="2"/>
+<path d="M280 250 L330 270" fill="none" stroke="#b0604a" stroke-width="3"/>
+<text x="40" y="330" font-size="20" fill="#2f2a26" text-anchor="start">Bags enter at the open top. Pull one</text><text x="40" y="355" font-size="20" fill="#2f2a26" text-anchor="start">bag through the front oval.</text>
+
 </svg>

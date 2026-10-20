@@ -1,7 +1,8 @@
 ---
 title: "How to Crochet a Hanging Plastic Bag Holder for Your Kitchen"
-description: "Crochet a cream-and-sage grocery bag dispenser with a bottom pull opening, hanging loop, stitch counts, and sizing from gauge."
+description: "Crochet a pale yellow square-mesh grocery bag dispenser with a front oval opening, dual straps, and 3D lemon appliqués. Stitch counts from gauge."
 pubDate: 2026-10-20
+updatedDate: 2026-10-20
 category: patterns
 level: beginner
 printable: true
@@ -9,25 +10,25 @@ howTo: false
 featured: true
 pinned: true
 draft: false
-tags: ["crochet plastic bag holder", "kitchen crochet", "grocery bag dispenser", "hanging crochet organizer"]
-quickAnswer: "Work bottom-up from a 24-stitch single-crochet ring, increase to 48, then crochet a cream-and-sage half-double-crochet tube. Bags load at the top and pull from the narrower bottom. The sizes below come from the stitch gauge, so measure your own swatch and your usual bags before you call it finished."
+tags: ["crochet plastic bag holder", "kitchen crochet", "grocery bag dispenser", "lemon crochet", "hanging crochet organizer"]
+quickAnswer: "Work a solid single-crochet bowl up to 42 stitches, leave a front oval opening, crochet a square-mesh tube, add a firm rim and two integrated straps, then sew on three stuffed lemon appliqués with green leaves. Sizes come from the stated gauge, so measure your swatch and your bags before you call it finished."
 glance:
-  time: "Several hours of crochet, then sewing the loop"
-  size: "About 14–15 in tall and 6.3 in flat at the sample gauge"
-  yarn: "Worsted cotton in cream and sage green"
+  time: "Several hours of crochet, then sewing lemons and straps"
+  size: "About 14–15 in tall and 5.9 in flat at the sample gauge"
+  yarn: "Worsted cotton in pale yellow, lemon yellow, and sage"
   hook: "5.0 mm, or the hook that matches the gauge"
-  yardage: "A shopping estimate of 120–170 g total, not a weighed sample"
+  yardage: "A shopping estimate of 160–220 g total, not a weighed sample"
 ---
 
-Plastic grocery bags are useful to reuse, but they rarely stay tidy in a kitchen drawer. A hanging crochet dispenser gives them a dedicated place: load folded bags through a wide open top, then pull one through a smaller bottom exit when you need it.
+Plastic grocery bags are useful to reuse, but they rarely stay tidy in a kitchen drawer. A hanging crochet dispenser gives them a dedicated place: load folded bags through the open top, then pull one through a reinforced oval opening near the lower front.
 
-This original pattern is a cream body with sage-green stripes, worked in joined rounds from the bottom up. You start with a small single-crochet ring, expand to forty-eight stitches, crochet a half-double-crochet tube, finish a firm cream rim, and sew on a separate hanging tab. The stitch counts are arithmetic from a stated gauge. The pictures are illustrations of that construction. Nobody has crocheted and load-tested this exact sample on this site, so measure your own work and try your own bags before you hang the holder where you will use it every day.
+This original pattern is a pale buttery-yellow square-mesh cylinder with solid top and bottom bands, two integrated hanging straps that meet on a cabinet knob, and three dimensional lemon appliqués with sage-green leaves. The stitch counts are arithmetic from a stated gauge. The pictures are illustrations of that construction. Nobody has crocheted and load-tested this exact sample on this site, so measure your own work and try your own bags before you hang the holder where you will use it every day.
 
-![Cream and sage striped crochet hanging bag holder in a kitchen, with bags at the top and a bag leaving the bottom](../../assets/articles/how-to-crochet-a-plastic-bag-holder-result.jpg "Illustration. Cream body, sage stripes, hanging loop, open top, narrower bottom.")
+![Pale buttery-yellow crochet mesh bag holder with dual straps on a cabinet knob, front oval opening, and three 3D lemon appliqués with green leaves](../../assets/articles/how-to-crochet-a-plastic-bag-holder-result.jpg "Illustration. Pale yellow mesh bag holder with lemons, dual straps, and a lower front oval opening.")
 
 <div class="warning">
 
-Plastic bags are a suffocation and entanglement hazard. Keep them out of reach of children and pets, even when they are inside crochet fabric. This holder is for clean, dry, lightweight grocery bags only. It is not a child-resistant container, not a trash chute, and not a place for wet, oily, or food-soiled bags. Hang it away from a stove or other heat source. The hanging tab is for light bag storage; its working load has not been tested.
+Plastic bags are a suffocation and entanglement hazard. Keep them out of reach of children and pets, even when they are inside crochet fabric. This holder is for clean, dry, lightweight grocery bags only. It is not a child-resistant container, not a trash chute, and not a place for wet, oily, or food-soiled bags. Hang it away from a stove or other heat source. The straps are for light bag storage; their working load has not been tested.
 
 </div>
 
@@ -35,61 +36,63 @@ Plastic bags are a suffocation and entanglement hazard. Keep them out of reach o
 
 | Feature | Planned sample |
 |---|---|
-| Skill level | Confident beginner who already knows chain, single crochet, and half double crochet |
+| Skill level | Confident beginner who knows chain, single crochet, half double crochet, and double crochet |
 | Terms | U.S. notation throughout |
-| Style | Cream body with sage-green bands |
-| Construction | Bottom-up joined rounds, separate hanging tab |
-| Body length target | About 35–38 cm / 14–15 in, excluding the loop |
-| Flat width target | About 16 cm / 6.3 in |
-| Circumference target | About 32 cm / 12.6 in |
-| Bottom exit | 24 stitches; about 5 cm / 2 in diameter at the sample gauge |
-| Top opening | 48 stitches; about 10 cm / 4 in diameter at the sample gauge |
-| Hanging tab | 18 sc × 3 rows, folded into a loop |
+| Style | Pale yellow square mesh, solid bands, dual straps, 3D lemons |
+| Construction | Bottom-up joined rounds, front oval opening, two rim straps, sewn appliqués |
+| Body length target | About 35–38 cm / 14–15 in, excluding the straps |
+| Flat width target | About 15 cm / 5.9 in |
+| Circumference target | About 30 cm / 11.8 in |
+| Front oval | About 8.5 cm / 3.3 in wide and 5 cm / 2 in tall at the sample gauge |
+| Straps | Two straps, each 6 sc wide × about 22 rows |
+| Lemons | Three stuffed amigurumi lemons plus five or six leaves |
 | Reading time | Calculated from the article word count on this site |
 
-<img src="/diagrams/bag-holder-full-construction.svg" alt="Side view of the finished holder with body height about 35 to 38 centimeters and flat width about 16 centimeters." width="900" height="550" loading="lazy" decoding="async" />
+<figure class="diagram">
+<img src="/diagrams/bag-holder-full-construction.svg" alt="Side view of the pale yellow mesh bag holder with dual straps, front oval opening, lemon appliques, and body height about 35 to 38 centimeters." width="480" height="428" loading="lazy" decoding="async" />
+</figure>
 
-## What the two openings do
+## How the openings work
 
-The top and bottom have different jobs. The top stays wide so you can drop in a small stack of folded bags without taking the holder off its hook. The bottom stays narrower so loose bags are less likely to spill out, while one bag can still be pulled through with one hand.
+The **top** stays open so you can drop in a stack of folded bags without taking the holder off its knob. The **front oval** near the lower solid band is the only exit. Bags do not leave through a hole in the bottom. The bottom is a closed bowl that holds the stack until you pull one bag forward through the oval.
 
-Between those openings, half double crochet makes a flexible tube. The fabric should be firm enough to hold its shape when lightly filled, and open enough that bags can slide. A deliberately lacy mesh catches bag edges more often, so this pattern uses solid half double crochet, not chain-space mesh.
-
-The cream-and-sage stripes are not only decorative. Each color block is a fixed number of rounds, so you can count height in blocks instead of counting every single round from the start.
+The square mesh keeps the cylinder light and flexible. The solid bands at top and bottom keep the shape from collapsing when the holder is half full.
 
 ## Materials and tools
 
-![Cream yarn, sage yarn, a wooden-handled hook, scissors, a needle, stitch markers, and a tape measure](../../assets/articles/how-to-crochet-a-plastic-bag-holder-1.jpg "Illustration. Both yarns are the same worsted weight.")
+![Pale yellow, lemon yellow, and sage yarn with a wooden-handled hook, scissors, needle, markers, tape measure, and stuffing](../../assets/articles/how-to-crochet-a-plastic-bag-holder-1.jpg "Illustration. Worsted cotton in pale yellow, lemon yellow, and sage green.")
 
-- About **120–170 g of worsted-weight cotton** in total. This is a shopping allowance, not a weight taken from a finished holder. Buy more if your gauge is loose or if you lengthen the tube.
-- **Color A:** natural cream for the bottom funnel, most of the body, the top rim, and the hanging tab.
-- **Color B:** muted sage green for the four-round stripe bands.
+- About **160–220 g of worsted-weight cotton** in total. This is a shopping allowance, not a weight taken from a finished holder.
+- **Color A:** pale buttery yellow for the body, rim, and straps (most of the yarn).
+- **Color B:** brighter lemon yellow for the three appliqués.
+- **Color C:** olive-to-sage green for the leaves.
+- A small handful of **polyester fiberfill** for the lemons.
 - A **5.0 mm / H-8 hook** as a starting suggestion. Change the hook after you swatch if you need to.
-- Blunt tapestry needle, scissors, flexible tape measure, two removable stitch markers.
-- A few clean, dry folded grocery bags for fit checks, and a fixed kitchen hook rated for light hanging items.
-- Optional: a short strip of cotton tape to sew behind the hanging tab for extra reinforcement.
+- Blunt tapestry needle, scissors, flexible tape measure, four removable stitch markers.
+- A few clean, dry folded grocery bags for fit checks, and a **fixed** kitchen cabinet knob or hook rated for light hanging items.
 
-Choose smooth yarn with clear V-shaped tops. Fuzzy or brushed yarn hides the stitch and snags plastic. A cotton blend can work, but stretch and care rules change, so swatch and hang a short trial tube before you commit a full skein. If you change yarn thickness, recompute the stitch counts. Do not assume the same shape.
+Choose smooth cotton with clear stitch tops. Fuzzy yarn hides the mesh and snags plastic. If you change yarn thickness, recompute the stitch counts. Do not assume the same shape.
 
-For more on choosing yarn and reading a ball band, see the site's [gauge lesson](/crochet-gauge/). For the stitch names used here, keep the [abbreviation chart](/crochet-abbreviations-chart/) open while you work.
+For more on choosing yarn, see the site's [gauge lesson](/crochet-gauge/). Keep the [abbreviation chart](/crochet-abbreviations-chart/) open while you work.
 
 ## Gauge and why the numbers matter
 
-The sample arithmetic uses **15 half double crochet stitches and 16 half double crochet rounds = 10 cm × 10 cm (4 in × 4 in)**. Single crochet in the funnel and rim will not match that row height exactly, so measure those sections on the real fabric instead of multiplying every round by the hdc row gauge.
+The sample arithmetic uses **14 single crochet stitches and 16 single crochet rows = 10 cm × 10 cm (4 in × 4 in)** in solid fabric. Mesh height is separate: treat **8 mesh rounds ≈ 10 cm** once you have a short mesh swatch in the same yarn and hook.
 
-From that stitch gauge:
+From the solid stitch gauge at **42 stitches** around:
 
-- Body circumference: 48 ÷ 15 × 10 = **32 cm (12.6 in)**.
-- Flat width: 32 ÷ 2 = **16 cm (6.3 in)**.
-- Approximate open-top diameter if the rim stays round: 32 ÷ π ≈ **10.2 cm (4 in)**.
-- Approximate bottom diameter: (24 ÷ 15 × 10) ÷ π ≈ **5.1 cm (2 in)**. Measure the actual opening; single crochet often sits tighter than half double crochet.
+- Body circumference: 42 ÷ 14 × 10 = **30 cm (11.8 in)**.
+- Flat width: 30 ÷ 2 = **15 cm (5.9 in)**.
+- Approximate open-top diameter if the rim stays round: 30 ÷ π ≈ **9.5 cm (3.8 in)**.
+- Oval width from 12 skipped stitches: 12 ÷ 14 × 10 ≈ **8.6 cm (3.4 in)**.
+- Oval height from 8 rounds of solid fabric: 8 ÷ 16 × 10 = **5 cm (2 in)**.
 
-If your swatch shows 17 stitches in 10 cm, forty-eight stitches give about 28 cm of circumference, not 32. To keep a 32 cm tube you would need about 54 stitches and a redesigned increase plan. For this sample, change the hook or your tension until you are close to 15 stitches in 10 cm before you start the ring.
+If your swatch shows 16 stitches in 10 cm, forty-two stitches give about 26 cm of circumference, not 30. Change the hook or your tension until you are close to 14 stitches in 10 cm before you start the bowl.
 
-![A cream half-double-crochet swatch with a ruler and sage yarn nearby](../../assets/articles/how-to-crochet-a-plastic-bag-holder-2.jpg "Illustration. Measure an interior 10 cm square on your own swatch.")
+![A pale yellow single-crochet swatch with a ruler nearby](../../assets/articles/how-to-crochet-a-plastic-bag-holder-2.jpg "Illustration. Measure an interior 10 cm square on your own swatch.")
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-01.svg" alt="Gauge reminder: fifteen half double crochet stitches and sixteen rounds for about 10 by 10 centimeters." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-01.svg" alt="Gauge reminder: fourteen single crochet stitches and sixteen rows for about 10 by 10 centimeters." width="480" height="330" loading="lazy" decoding="async" />
 </figure>
 
 ## Abbreviations (U.S.)
@@ -99,548 +102,327 @@ If your swatch shows 17 stitches in 10 cm, forty-eight stitches give about 28 cm
 | ch | chain |
 | sc | single crochet |
 | hdc | half double crochet |
+| dc | double crochet |
 | sl st | slip stitch |
 | st(s) | stitch(es) |
 | rnd | round |
 | inc | 2 sc in one stitch |
-| [instructions] × 6 | work the bracket six times |
+| dec | single crochet two together |
+| MR | magic ring (or ch 2 and work into the first chain) |
+| [instructions] × n | work the bracket n times |
 
-A U.S. single crochet is a UK double crochet. A U.S. half double crochet is a UK half treble. This page uses U.S. names only. If you learned UK terms, read the [basic stitches lesson](/basic-crochet-stitches/) once before Round 1.
+A U.S. single crochet is a UK double crochet. A U.S. double crochet is a UK treble. This page uses U.S. names only. If you learned UK terms, read the [basic stitches lesson](/basic-crochet-stitches/) once before Round 1.
 
-**Round convention:** The starting **chain 1 never counts as a stitch**. Join every round with a slip stitch into the **first real stitch**, never into the chain. Do not turn. Put a marker in the first stitch and move it up after each join.
+**Round convention:** The starting **chain 1 never counts as a stitch** in single crochet rounds. Join every solid round with a slip stitch into the **first real stitch**, never into the chain. Do not turn. Put a marker in the first stitch and move it up after each join.
+
+**Mesh rounds:** Chain 4 at the start of a mesh round counts as **dc + ch 1**. Join with a slip stitch into the third chain of that starting chain.
 
 ## Round map and stitch-count check
 
 | Rounds | Color | Action | Stitches |
 |---|---|---|---|
-| Foundation | Cream | ch 24, join | 24 chains |
-| 1–2 | Cream | sc even | 24 |
-| 3 | Cream | (3 sc, inc) × 6 | 30 |
-| 4 | Cream | (4 sc, inc) × 6 | 36 |
-| 5 | Cream | (5 sc, inc) × 6 | 42 |
-| 6 | Cream | (6 sc, inc) × 6 | 48 |
-| 7–14 | Cream | hdc even, 8 rnds | 48 |
-| 15–18 | Sage | hdc even, 4 rnds | 48 |
-| 19–26 | Cream | hdc even, 8 rnds | 48 |
-| 27–30 | Sage | hdc even, 4 rnds | 48 |
-| 31–38 | Cream | hdc even, 8 rnds | 48 |
-| 39–42 | Sage | hdc even, 4 rnds | 48 |
-| 43–50 | Cream | hdc even, 8 rnds | 48 |
-| 51–54 | Sage | hdc even, 4 rnds | 48 |
-| 55–58 | Cream | sc even, rim | 48 |
-| Tab rows 1–3 | Cream | 18 sc per row | 18 |
+| 1 | A | MR, 6 sc | 6 |
+| 2 | A | inc in each | 12 |
+| 3 | A | (1 sc, inc) × 6 | 18 |
+| 4 | A | (2 sc, inc) × 6 | 24 |
+| 5 | A | (3 sc, inc) × 6 | 30 |
+| 6 | A | (4 sc, inc) × 6 | 36 |
+| 7 | A | (5 sc, inc) × 6 | 42 |
+| 8–11 | A | sc even (solid wall) | 42 |
+| 12–19 | A | oval opening rounds | 42 positions |
+| 20–22 | A | sc even above opening | 42 |
+| 23–38 | A | mesh: (dc, ch 1, sk 1) × 21 | 21 mesh spaces |
+| 39–43 | A | sc even (top rim) | 42 |
+| Straps | A | 6 sc × 22 rows, twice | — |
+| Lemons | B | three stuffed ovals | see lemon section |
+| Leaves | C | five or six flat leaves | see leaf section |
 
-Six increases on each of four shaping rounds take you from 24 to 48: 24 + 6 + 6 + 6 + 6 = 48. After Round 6 every body and rim round stays at 48. There are 58 joined rounds on the holder, then three separate tab rows.
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-13.svg" alt="Round map from bottom increases through oval, mesh, rim, and straps." width="480" height="348" loading="lazy" decoding="async" />
+</figure>
 
-If you lose the count mid-round, stop and use the [stitch counter](/crochet-stitch-counter/) rather than guessing.
+Check yourself after Round 7, after Round 19, after Round 38, and after Round 43. If a count is wrong, fix it before you continue. A missing increase in the bowl will twist the oval later.
 
-## Stitches you will use, explained for this project
+## The square mesh stitch
 
-### Chain
+The open body uses a simple filet-style mesh:
 
-The foundation is a chain of 24 that becomes a ring. Keep those chains loose enough that Round 1 can sit inside them without puckering. A chain that is tighter than your single crochet will make the bottom exit smaller than the arithmetic predicts.
+**Mesh repeat:** `dc in next stitch, ch 1, skip 1 stitch`.
 
-### Single crochet
+Around 42 stitches that gives **21 double crochet posts and 21 chain-1 spaces**. On later mesh rounds, work each double crochet into the double crochet below, and chain 1 over each chain-1 space.
 
-Used for the bottom funnel, the top rim, and the hanging tab. Insert the hook under both top loops unless the pattern says otherwise, yarn over, pull up a loop, yarn over, draw through both loops. Count the V at the top of each stitch.
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-02.svg" alt="Square mesh chart: double crochet, chain one, skip one, repeated for twenty-one mesh spaces." width="480" height="348" loading="lazy" decoding="async" />
+</figure>
 
-### Half double crochet
+![Close-up of pale yellow crochet square mesh with even chain spaces](../../assets/articles/how-to-crochet-a-plastic-bag-holder-4.jpg "Illustration. Even double-crochet posts with chain-1 spaces.")
 
-Used for the striped tube. Yarn over, insert, yarn over, pull up a loop (three loops on the hook), yarn over, draw through all three. Half double crochet is taller than single crochet and shorter than double crochet, which is why the body builds height faster than the funnel did.
+## Step 1 — Solid bottom bowl
 
-### Slip stitch join
+With Color A, make a magic ring (or chain 2 and work into the first chain).
 
-At the end of a round, insert into the first real stitch of that round and draw the working yarn through that stitch and the loop on the hook in one motion. Do not work into the chain-1. Working into the chain adds a stitch and starts a spiral climb that will throw off every later count.
+**Rnd 1:** 6 sc in the ring. Join. (6)
 
-### Increase (2 sc in one stitch)
+**Rnd 2:** Ch 1, inc in each st around. Join. (12)
 
-On the funnel rounds you place six increases evenly. Each increase is two single crochets in the same stitch. Mark the six increase stitches for Rounds 3–6 if you are still learning to space them.
+**Rnd 3:** Ch 1, (1 sc, inc) × 6. Join. (18)
 
-## Before you begin: practice the join
+**Rnd 4:** Ch 1, (2 sc, inc) × 6. Join. (24)
 
-If you have only crocheted flat rows, make a tiny practice tube: chain 20, join, work three rounds of single crochet with a chain-1 that does not count, and join into the first stitch each time. Confirm that you still have 20 stitches after Round 3. That short drill catches the most common joined-round error before you invest a full holder.
+**Rnd 5:** Ch 1, (3 sc, inc) × 6. Join. (30)
 
-## Step 1 — Swatch cream half double crochet
+**Rnd 6:** Ch 1, (4 sc, inc) × 6. Join. (36)
 
-Chain 22 with cream and a 5.0 mm hook. Work 20 half double crochet across, beginning in the third chain from the hook. Chain 1, turn, and work at least 19 rows of 20 hdc, keeping the turning chain out of the count. Let the fabric rest. Measure an interior 10 cm square without stretching it.
+**Rnd 7:** Ch 1, (5 sc, inc) × 6. Join. (42)
 
-Write down stitches across and rounds up. The worked sample assumes **15 hdc and 16 rounds per 10 cm**. If you see 17 stitches across 10 cm, treat that as your real gauge and resize later; do not call it 15.
+You should have a flat-ish circle that is beginning to cup. That cup becomes the closed bottom of the holder.
 
-Also make a small single-crochet square with the same yarn and hook. Record sc stitches per 10 cm separately. The bottom ring and the top rim use that fabric.
+![Hands starting a pale yellow magic ring and early single-crochet rounds](../../assets/articles/how-to-crochet-a-plastic-bag-holder-3.jpg "Illustration. Magic ring and first solid rounds.")
 
-**Checkpoint.** Firm but pliable fabric. Stitches easy to see. Numbers written down.
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-03.svg" alt="Increase path from a six-stitch ring to forty-two stitches over seven rounds." width="480" height="404" loading="lazy" decoding="async" />
+</figure>
 
-## Step 2 — Chain 24 and join the bottom ring
+## Step 2 — Solid wall under the oval
 
-With cream, chain **24**. Lay the chain flat and check it is not twisted. Join with a slip stitch into the first chain to form a ring.
+**Rnds 8–11:** Ch 1, sc in each of the 42 stitches. Join each round.
 
-![A small cream single-crochet ring with a stitch marker](../../assets/articles/how-to-crochet-a-plastic-bag-holder-3.jpg "Illustration. This ring is the bottom exit, not the loading mouth.")
+Place two markers for the future oval: count 15 stitches from the join for the left edge of the opening, then mark the next 12 stitches as the opening span, then the remaining 15 stitches continue around the back and sides. Adjust the join position if you prefer the seam at the back; the opening must sit on the front.
 
-<img src="/diagrams/bag-holder-step-02.svg" alt="A joined chain ring of 24 stitches for the bottom dispensing opening." width="900" height="550" loading="lazy" decoding="async" />
+![Short pale yellow solid single-crochet cylinder beginning the bag holder](../../assets/articles/how-to-crochet-a-plastic-bag-holder-5.jpg "Illustration. Solid wall before the oval opening.")
 
-**Checkpoint.** A flat, untwisted ring. If the chain twisted when you joined, undo and join again. A permanent twist cannot be fixed later.
+## Step 3 — Form the front oval opening
 
-## Step 3 — Rounds 1 and 2: keep the exit at 24
+For **eight rounds** (Rnds 12–19), keep working in the round while leaving a front gap.
 
-**Round 1.** Chain 1 (not a stitch). Single crochet in each foundation chain. Join with a slip stitch in the first sc. **24 sc.**
+**Rnd 12:** Ch 1, sc in the 15 stitches before the opening markers, **ch 12**, skip the 12 marked stitches, sc in the remaining 15 stitches. Join. (15 sc + 12 ch + 15 sc = 42 positions)
 
-**Round 2.** Chain 1, one sc in every stitch, join. **24 sc.**
+**Rnds 13–19:** Ch 1, sc in each of the 15 side stitches, **ch 12** across the same front gap (do not work into the previous chain bridge; leave that edge open), sc in each of the remaining 15 stitches. Join each round.
 
-Place a marker in the first real sc of each round. This narrow ring is the **bottom exit**. At the sample stitch gauge its circumference is about 16 cm and its diameter about 5 cm. Hold a folded grocery bag against the opening. Do not force a bag through yet; you are only checking that the exit is in the right size family for the bags you reuse.
+After Round 19 you have an eight-round-tall window. The top and bottom edges of that window are the chain bridges of Rounds 12 and 19; the side edges are the last and first of the 15-sc panels.
 
-**Checkpoint.** Exactly 24 Vs after Round 2.
+![Stitch markers planning a horizontal oval on the lower front of a pale yellow crochet holder](../../assets/articles/how-to-crochet-a-plastic-bag-holder-6.jpg "Illustration. Markers show where the oval will sit.")
 
-<div class="warning">
+![Chain bridge forming a horizontal oval opening in pale yellow crochet](../../assets/articles/how-to-crochet-a-plastic-bag-holder-7.jpg "Illustration. Chain across the skipped stitches to keep working in the round.")
 
-If Round 1 already has 25 or 26 stitches, you worked into the join twice or into the starting chain. Undo now. An oversized bottom lets bags fall out; an undersized bottom tears them.
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-04.svg" alt="Lower front oval: skip twelve stitches and chain twelve across for eight rounds." width="480" height="350" loading="lazy" decoding="async" />
+</figure>
+
+<div class="tip">
+
+If the opening looks like a square window, that is normal during the eight rounds. The later reinforcement round softens the corners into an oval.
 
 </div>
 
-## Step 4 — Expand from 24 to 48 stitches
+## Step 4 — Reinforce the oval, then close above it
 
-Keep joining every round. Keep the chain 1 out of the count.
+**Reinforcement (worked now, before you forget):** With Color A, join at one corner of the opening. Work **about 40 single crochet** evenly around the oval edge — roughly 12 along the top, 12 along the bottom, and 8 along each short side. Join and fasten off that join if you used a separate yarn end, or continue if you are still on the working yarn. Weave the reinforcement tails firmly; this edge takes the pull when a bag exits.
 
-**Round 3.** [sc in next 3 sts, 2 sc in next st] six times = **30 sc**.
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-05.svg" alt="Single crochet reinforcement around the oval dispensing opening, about forty stitches." width="480" height="330" loading="lazy" decoding="async" />
+</figure>
 
-**Round 4.** [sc in next 4 sts, 2 sc in next st] six times = **36 sc**.
+![Reinforced single-crochet border around a horizontal oval opening](../../assets/articles/how-to-crochet-a-plastic-bag-holder-8.jpg "Illustration. Dense border around the dispensing opening.")
 
-**Round 5.** [sc in next 5 sts, 2 sc in next st] six times = **42 sc**.
+**Rnd 20:** Ch 1, sc in each of the 15 side stitches, sc in each of the 12 chains of the Round 19 bridge (this closes the top of the window), sc in each of the remaining 15 stitches. Join. (42)
 
-**Round 6.** [sc in next 6 sts, 2 sc in next st] six times = **48 sc**.
+**Rnds 21–22:** Ch 1, sc in each of the 42 stitches. Join each round.
 
-Work slowly at the first and last stitch so you do not slip an extra stitch into the join. The fabric should look like a gentle funnel above the small ring. Sharp ruffles usually mean too many stitches or increases stacked on top of each other without counting.
+![Rounded solid bottom with oval opening above it on a pale yellow holder](../../assets/articles/how-to-crochet-a-plastic-bag-holder-9.jpg "Illustration. Closed bowl below the reinforced oval.")
 
-![A cream crochet funnel expanding from a small bottom ring to a wider top](../../assets/articles/how-to-crochet-a-plastic-bag-holder-4.jpg "Illustration. Six increases on each of four rounds take you from 24 to 48.")
+## Step 5 — Square-mesh body
 
-<img src="/diagrams/bag-holder-step-03.svg" alt="Increase path from 24 stitches to 48 stitches over four rounds." width="900" height="550" loading="lazy" decoding="async" />
+**Rnd 23 (mesh setup):** Ch 4 (counts as dc + ch 1), skip the first stitch, *dc in next st, ch 1, skip 1; repeat from * around. Join with sl st to the third chain of the beginning ch-4. (21 dc, 21 ch-1 spaces)
 
-**Checkpoint.** After Round 6, count exactly 48 stitch tops. Write that number in the margin of your notes.
+**Rnds 24–38:** Ch 4, *dc in next dc, ch 1; repeat from * around. Join as before. You will have **sixteen mesh rounds** total including Round 23.
 
-## Step 5 — Start the cream body in half double crochet
+![Tall pale yellow mesh tube in progress with solid bottom complete](../../assets/articles/how-to-crochet-a-plastic-bag-holder-10.jpg "Illustration. Mesh body rising from the solid lower section.")
 
-**Round 7.** Chain 1. Half double crochet in each of the 48 stitches. Join with a slip stitch into the first hdc. The chain 1 is still not a stitch.
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-06.svg" alt="Sixteen square-mesh rounds with twenty-one spaces each for about twenty centimeters of body height." width="480" height="358" loading="lazy" decoding="async" />
+</figure>
 
-**Rounds 8–14.** Repeat Round 7 in cream. **48 hdc each round.**
+<figure class="diagram">
+<img src="/diagrams/bag-holder-tension.svg" alt="Measure flat width near fifteen centimeters after the solid wall and again after the mesh." width="480" height="330" loading="lazy" decoding="async" />
+</figure>
 
-There are no more increases. Lift the piece so the walls stand up from the funnel. Soft fabric before it is filled is normal. Keep the seam marker at the join; later you will turn that seam toward the cabinet.
+Lay the tube flat. The width should stay near **15 cm**. If it flares, your mesh chains are too loose. If it cinches, go up a hook size for the mesh only.
 
-![A short cream crochet cylinder rising from a narrower base](../../assets/articles/how-to-crochet-a-plastic-bag-holder-5.jpg "Illustration. Eight cream half-double-crochet rounds begin the tube.")
+## Step 6 — Solid top rim
 
-<img src="/diagrams/bag-holder-step-04.svg" alt="Even half double crochet rounds at 48 stitches for the cream body start." width="900" height="550" loading="lazy" decoding="async" />
+**Rnds 39–43:** Ch 1, sc in every stitch and chain space around so you restore a solid round of **42 sc**. (Count carefully on Round 39: one sc in each dc and one sc in each ch-1 space = 42.) Join each round. Fasten off Color A only if you prefer to reattach for straps; many makers keep the yarn attached for the first strap.
 
-**Checkpoint.** Eight body rounds (7–14), all 48 hdc, all cream.
+![Solid single-crochet upper rim on a pale yellow mesh bag holder](../../assets/articles/how-to-crochet-a-plastic-bag-holder-11.jpg "Illustration. Firm rim above the mesh.")
 
-### How to keep the seam tidy
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-07.svg" alt="Five single crochet rounds on forty-two stitches form the firm top rim." width="480" height="260" loading="lazy" decoding="async" />
+</figure>
 
-Pull the joining slip stitch snug, but do not yank it. A yanked join pinches the tube into a bottle shape even when the stitch count is correct. After every few rounds, lay the tube flat and look at both long edges. They should be roughly parallel.
+## Step 7 — Two integrated straps
 
-## Step 6 — First sage stripe (Rounds 15–18)
+Mark two opposite 6-stitch spans on the rim (left and right of center front).
 
-On the last yarn-over of the final hdc of Round 14, draw sage through so the working loop is green before the join. Or finish Round 14, fasten off cream, and join sage at the seam. Either method is fine if you still have 48 stitches.
+**First strap:** Join Color A in the first marked stitch of the left span. Ch 1, sc in each of the 6 stitches. Turn. **Rows 2–22:** Ch 1, sc in each of 6 stitches. Turn. Fasten off, leaving a long tail.
 
-**Rounds 15–18.** Sage green, **48 hdc each round**.
+**Second strap:** Repeat on the right span for 22 rows. Fasten off, leaving a long tail.
 
-Do not carry unused cream loosely up the inside where bags can catch it. Leave a 10–15 cm (4–6 in) tail and weave it on the wrong side later. For cleaner stripe edges, see the site's [color-change lesson](/changing-yarn-color-crochet/). Joined rounds still make a small jog at the seam; park that jog at the back.
+Hold the two strap tips together with wrong sides facing if the fabric has a clear right side. Using the tails, whipstitch the last two rows of each strap together for about 2 cm so they form a short joined pad that can sit over a cabinet knob. Weave all ends through several strap rows, not only along the rim.
 
-![Cream crochet tube with the first sage stripe near the top](../../assets/articles/how-to-crochet-a-plastic-bag-holder-6.jpg "Illustration. Four sage rounds after eight cream body rounds.")
+![First integrated crochet strap worked up from the rim](../../assets/articles/how-to-crochet-a-plastic-bag-holder-12.jpg "Illustration. First strap rising from the top rim.")
 
-<img src="/diagrams/bag-holder-step-05.svg" alt="First sage stripe of four half double crochet rounds at 48 stitches." width="900" height="550" loading="lazy" decoding="async" />
+![Second strap worked from the opposite side of the rim](../../assets/articles/how-to-crochet-a-plastic-bag-holder-13.jpg "Illustration. Second strap opposite the first.")
 
-**Checkpoint.** Four uninterrupted sage rounds. Circumference still 48.
+![Two pale yellow straps meeting over a brass cabinet knob](../../assets/articles/how-to-crochet-a-plastic-bag-holder-14.jpg "Illustration. Joined strap tips hang on one knob.")
 
-## Step 7 — Second cream section (Rounds 19–26)
-
-Return to cream. Work **Rounds 19–26**, eight rounds of **48 hdc**.
-
-Hold the piece vertically. The first sage band should sit level, not climbing. If the stripe walks upward, you are adding a stitch after the join or working into the chain. Fix the count before you add more height.
-
-![Taller cream and sage striped crochet tube with two sage bands](../../assets/articles/how-to-crochet-a-plastic-bag-holder-7.jpg "Illustration. Cream eight, sage four, cream eight.")
-
-<img src="/diagrams/bag-holder-step-06.svg" alt="Second cream section of eight half double crochet rounds." width="900" height="550" loading="lazy" decoding="async" />
-
-**Checkpoint.** 48 stitches every round. No unintended narrowing.
-
-## Step 8 — Keep the cylinder true (Rounds 27–38)
-
-**Rounds 27–30.** Sage, four rounds of 48 hdc.
-
-**Rounds 31–38.** Cream, eight rounds of 48 hdc.
-
-Lay the piece flat without stretching. Measure across the widest part. At the sample gauge, flat width should be near **16 cm (6.3 in)**. Crochet is soft, so this is a planning estimate, not a hard manufactured dimension. If your flat width is closer to 14 cm, compare your gauge and decide whether your usual bags will still fit.
-
-<img src="/diagrams/bag-holder-step-07.svg" alt="Measuring flat width near 16 centimeters at 48 stitches." width="900" height="550" loading="lazy" decoding="async" />
-
-**Checkpoint.** Two sage bands complete. Flat width near your target.
-
-## Step 9 — Finish the stripe rhythm (Rounds 39–54)
-
-**Rounds 39–42.** Sage, four rounds.
-
-**Rounds 43–50.** Cream, eight rounds.
-
-**Rounds 51–54.** Sage, four rounds.
-
-Every round remains **48 hdc**. The body rhythm from Round 7 through 54 is: cream 8, sage 4, cream 8, sage 4, cream 8, sage 4, cream 8, sage 4. That is **48 main-body rounds**.
-
-If your row gauge is taller or shorter than 16 rounds per 10 cm, change the number of cream-plus-sage repeats to reach the length you want, but end with a sage block before the cream rim so the stripe sequence still reads clearly in photographs and in your notes.
-
-![Full-length cream and sage striped crochet tube with a narrow bottom and open top](../../assets/articles/how-to-crochet-a-plastic-bag-holder-8.jpg "Illustration. All body stripes complete before the cream rim.")
-
-<img src="/diagrams/bag-holder-step-08.svg" alt="Completed stripe sequence of cream eights and sage fours." width="900" height="550" loading="lazy" decoding="async" />
-
-**Checkpoint.** Striped tube, 48 body rounds after the funnel, no decreases.
-
-## Step 10 — Measure before the rim
-
-Set the holder flat. Measure from the bottom dispensing edge to the upper active edge. The sample targets about **35–38 cm (14–15 in)** of body length excluding the loop, but your round height and cotton relaxation decide the real number.
-
-Rounds 1–6 are single crochet. Rounds 7–54 are half double crochet. Do not estimate total length by multiplying all 54 rounds by the hdc row gauge. Measure the work.
-
-Stuff a few loosely folded bags into the tube without stretching it. Confirm that the bottom exit is still clear and that the walls are not leaning.
-
-<img src="/diagrams/bag-holder-step-09.svg" alt="Measure body length before adding the top rim." width="900" height="550" loading="lazy" decoding="async" />
-
-**Checkpoint.** Room for loose bags, straight walls, open bottom exit. If you need more height, add another cream-8-plus-sage-4 block now, before the rim.
-
-## Step 11 — Cream single-crochet rim (Rounds 55–58)
-
-Change to cream.
-
-**Rounds 55–58.** Chain 1, work **48 sc** around, join into the first sc each round. No increases. No decreases.
-
-Keep the tension supportive but not so tight that the mouth collapses. After Round 58, cut the yarn and weave the end securely on the inside. This rim is the **top loading entrance**. Bags drop in here. They are not sealed inside.
-
-If the rim cups inward while still counting 48, your single crochet is tighter than your half double crochet. Redo the rim with a 5.5 mm hook or with looser tension. If the rim flares, check for extra stitches at the join.
-
-![Cream single-crochet rim on top of a cream and sage striped tube](../../assets/articles/how-to-crochet-a-plastic-bag-holder-9.jpg "Illustration. Four cream single-crochet rounds finish the loading mouth.")
-
-<img src="/diagrams/bag-holder-step-10.svg" alt="Four cream single crochet rim rounds at 48 stitches." width="900" height="550" loading="lazy" decoding="async" />
-
-**Checkpoint.** Four cream sc rounds, 48 stitches each.
-
-## Step 12 — Crochet the hanging tab
-
-With cream, **chain 19**.
-
-**Row 1.** Sc in the second chain from the hook and across = **18 sc**. Chain 1, turn. The turning chain does not count.
-
-**Rows 2–3.** 18 sc each row, chain 1 between rows.
-
-Fasten off and leave long sewing tails. At about 15 sc per 10 cm, the flat strip is roughly 12 cm (4.7 in) long. When it arches as a loop, the rise is less than the flat length. Measure your own loop after attachment instead of assuming a published 6–8 cm rise.
-
-![A flat cream single-crochet hanging tab strip](../../assets/articles/how-to-crochet-a-plastic-bag-holder-10.jpg "Illustration. Eighteen stitches by three rows.")
-
-<img src="/diagrams/bag-holder-step-11.svg" alt="Hanging tab of 18 single crochet stitches and three rows." width="900" height="550" loading="lazy" decoding="async" />
-
-**Checkpoint.** 18 × 3. Ends marked for sewing.
-
-## Step 13 — Sew the loop through the rim
-
-Fold the tab into an arch. Place both ends on the **outside back** of the top rim, about **4–5 cm (1.5–2 in)** apart, so the loop hangs straight.
-
-With a yarn needle and the long tails, sew each end through **at least three rim rounds and the adjacent body stitches**. Make several passes that spread the pull. Weave the tails inward, reverse direction, and trim only when the ends stay put. Do not hang the holder from one top stitch or from a single knot.
-
-Optional: sew a short piece of nonstretch cotton tape behind the tab on the inside for reinforcement. Hang the empty holder on a stationary hook and check that it hangs straight.
-
-![Cream hanging loop being sewn through several rim rounds at the back of the striped holder](../../assets/articles/how-to-crochet-a-plastic-bag-holder-11.jpg "Illustration. Sew through several rounds, not only the top edge.")
-
-<img src="/diagrams/bag-holder-step-12.svg" alt="Hanging loop attached across the top rim at the back." width="900" height="550" loading="lazy" decoding="async" />
-
-**Checkpoint.** Empty holder hangs straight. Tab does not twist the rim.
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-08.svg" alt="Two six-stitch straps from opposite rim sides, tips sewn together for one knob." width="480" height="310" loading="lazy" decoding="async" />
+</figure>
 
 <div class="warning">
 
-A crochet tab on cotton yarn is for light grocery bags. It is not a tested load rating. If the hook, the tab, or the rim looks strained, stop using it and reinforce or remount before adding more bags.
+Do not hang the holder from a curtain rod, a towel bar that pulls out, or adhesive hooks unless they are rated for the weight of a full load of bags. The straps are crochet fabric, not webbing tested to a load rating.
 
 </div>
 
-## Step 14 — Load from the top, pull from the bottom
+## Step 8 — Dimensional lemons (make 3)
 
-Collect clean, dry grocery bags. Flatten each bag, bring the handles toward the body, then fold or loosely roll it so it enters the top without force.
+With Color B:
 
-Place the first bag so a graspable edge can be reached from the bottom exit. Add later bags gently from the top. Hang the holder. Pull one bag from the bottom with one hand while the other steadies the tube if needed.
+**Rnd 1:** MR, 6 sc. Join. (6)
 
-This is a storage dispenser, not a guaranteed one-at-a-time machine. Smoothness depends on bag thickness, folding, how full the tube is, and the size of your exit.
+**Rnd 2:** Ch 1, inc in each st. Join. (12)
 
-![Cream and sage crochet bag holder hanging in a kitchen with bags at the open top](../../assets/articles/how-to-crochet-a-plastic-bag-holder-12.jpg "Illustration. Load from the top while the holder stays on its hook.")
+**Rnd 3:** Ch 1, (1 sc, inc) × 6. Join. (18)
 
-![A hand pulling one plastic bag from the bottom opening of the hanging holder](../../assets/articles/how-to-crochet-a-plastic-bag-holder-13.jpg "Illustration. Pull from the narrower bottom exit.")
+**Rnds 4–6:** Ch 1, sc in each st. Join. (18)
 
-<img src="/diagrams/bag-holder-step-13.svg" alt="Bags enter at the top opening and leave through the bottom opening." width="900" height="550" loading="lazy" decoding="async" />
+Stuff firmly enough to hold an oval shape, but not so hard that the stitches gape.
 
-**Checkpoint.** Bags stay inside when untouched. One bag can leave without tearing and without dumping the whole stack.
+**Rnd 7:** Ch 1, (1 sc, dec) × 6. Join. (12)
 
-## Step 15 — Final measures and safe installation
+**Rnd 8:** Ch 1, dec × 6. Join. (6)
 
-Weave in every remaining tail. Smooth the cylinder by hand. Measure body length, flat width, both openings, and hanging rise **on the finished item**. The sample design targets about 35–38 cm long, 16 cm flat, 32 cm circumference, a 5 cm bottom opening, and a loop rise near 6 cm, but your measurements win.
+Fasten off, thread the tail through the remaining stitches, pull closed, and hide the end inside.
 
-Mount a suitable hook on a sound surface using the hook maker's instructions. Keep the dispenser away from burners, ovens, and hot appliances. Keep it out of reach of children and pets. Do not store food, knives, or heavy objects inside.
+![Hands crocheting a small bright yellow amigurumi lemon](../../assets/articles/how-to-crochet-a-plastic-bag-holder-15.jpg "Illustration. Dimensional lemon in progress.")
 
-<img src="/diagrams/bag-holder-step-14.svg" alt="Finished dimensions reminder for body height and flat width." width="900" height="550" loading="lazy" decoding="async" />
+![Finished stuffed crochet lemon with clear oval shape](../../assets/articles/how-to-crochet-a-plastic-bag-holder-16.jpg "Illustration. Closed and stuffed lemon.")
 
-**Checkpoint.** Both openings work. Tab is secure. Hook location is safe.
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-09.svg" alt="Amigurumi lemon rounds from six to eighteen stitches, then decrease and stuff. Make three." width="480" height="388" loading="lazy" decoding="async" />
+</figure>
 
-## Understanding yarn, hook, and fabric for a kitchen holder
+## Step 9 — Leaves (make 5 or 6)
 
-Worsted cotton is a practical starting point because the stitch tops stay visible and the fabric tolerates handling. A softer craft acrylic can look similar in a photograph and then stretch longer once filled. A mercerized cotton can feel smoother and sometimes slide bags more easily; it can also show tension changes more clearly at stripe joins.
+With Color C, chain 8.
 
-Hook size is not a brand promise. Two 5.0 mm hooks from different makers can feel different. Trust the swatch. If the fabric is board-stiff, go up a hook size. If the fabric is floppy and the Vs are hard to see, go down a hook size. The goal is a tube that stands when empty and still yields when you pull a bag.
+Work back along the chain: sl st in second ch from hook, sc in next, hdc in next, dc in next, hdc in next, sc in next, sl st in last. Fasten off, leaving a sew-on tail.
 
-Wash a scrap of your chosen yarn the way you expect to wash the holder. Some cottons tighten. Some soften and grow. Record that change before you decide the final round count.
+![Small sage-green crochet leaves on a cream surface](../../assets/articles/how-to-crochet-a-plastic-bag-holder-17.jpg "Illustration. Flat leaves for the lemon tops.")
+
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-10.svg" alt="Leaf worked on a chain of eight with slip stitch, single, half double, and double crochet." width="480" height="300" loading="lazy" decoding="async" />
+</figure>
+
+## Step 10 — Attach lemons and leaves
+
+Using Color B or matching sewing thread, sew the lemons to the **front** of the mesh:
+
+- One lemon slightly left of center on the upper third of the mesh.
+- A pair of lemons clustered on the lower right of the mesh, still above the oval opening.
+
+Sew through several mesh posts, not only one chain space. Knot on the inside of the tube and weave ends.
+
+Sew one or two leaves at the top of each lemon (or at the join of the pair) with Color C tails. The leaves should sit against the mesh, not flop over the oval.
+
+![Sewing stuffed yellow lemons with green leaves onto the mesh front](../../assets/articles/how-to-crochet-a-plastic-bag-holder-18.jpg "Illustration. Lemons sewn through mesh posts.")
+
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-11.svg" alt="Front placement: one lemon high, a pair lower on the right, above the oval opening." width="480" height="380" loading="lazy" decoding="async" />
+</figure>
+
+## Step 11 — Load bags and hang
+
+Hang the joined straps over a fixed cabinet knob. Fold grocery bags into similar rectangles, then stuff them in through the **top**. Pull one bag at a time through the **front oval**.
+
+![Pale yellow holder filled with folded plastic shopping bags](../../assets/articles/how-to-crochet-a-plastic-bag-holder-19.jpg "Illustration. Bags loaded from the top.")
+
+![Hand pulling one plastic bag through the lower front oval opening](../../assets/articles/how-to-crochet-a-plastic-bag-holder-20.jpg "Illustration. Pull from the reinforced oval, not the bottom.")
+
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-12.svg" alt="Bags load through the top opening and leave through the lower front oval opening." width="480" height="380" loading="lazy" decoding="async" />
+</figure>
+
+<figure class="diagram">
+<img src="/diagrams/bag-holder-install.svg" alt="Hang the joined straps on a fixed cabinet knob with room to load at the top and pull at the oval." width="480" height="400" loading="lazy" decoding="async" />
+</figure>
+
+![Finished pale yellow mesh bag holder hanging in a kitchen, matching the lemon strap design](../../assets/articles/how-to-crochet-a-plastic-bag-holder-21.jpg "Illustration. Front view with mesh, lemons, dual straps, and oval opening.")
+
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-14.svg" alt="Final check: closed bowl, reinforced oval, even mesh, firm rim, joined straps, and sewn lemons." width="480" height="370" loading="lazy" decoding="async" />
+</figure>
+
+![Close-up of mesh, lemons, and the reinforced oval opening](../../assets/articles/how-to-crochet-a-plastic-bag-holder-22.jpg "Illustration. Mesh texture, lemon appliqués, and oval border.")
+
+## Understanding yarn, hook, and fabric
+
+Worsted cotton holds a kitchen shape better than soft acrylic for this project. Acrylic can work, but it stretches more when the holder is full. If you substitute, swatch the mesh as well as the solid fabric. Mesh often needs a slightly firmer hand than solid single crochet.
+
+Hook size is not a brand promise. Trust the swatch. If the solid fabric is board-stiff, go up a hook size. If the mesh gaps look oversized and bags poke through, go down a hook size for the mesh rounds only.
 
 ## How to resize without breaking the math
 
-### Shorter holder
+Stay on multiples of 6 for the bowl increases so Round 7 still lands cleanly. Examples:
 
-Remove one cream-8-plus-sage-4 block from the body before the rim. At the sample hdc row gauge, twelve rounds are about 7.5 cm (3 in). Keep a sage block immediately before the cream rim so the top still reads as a finished stripe sequence.
+- **Smaller:** stop increases at 36 stitches, use a 10-stitch oval (ch 10, skip 10), and 18 mesh spaces.
+- **Larger:** continue to 48 stitches with one more increase round `(6 sc, inc) × 6`, use a 14-stitch oval, and 24 mesh spaces.
 
-### Taller holder
-
-Add the same twelve-round block. Check that the hook height is still comfortable when the tube is filled. A very long holder can swing and slap a cabinet door.
-
-### Wider holder
-
-Do not add random chains to the foundation. Recalculate:
-
-1. Choose a target circumference from your bags and your gauge.
-2. Convert circumference to an even stitch count near your sc gauge for the bottom and your hdc gauge for the body. In this sample the bottom and body share the same stitch count after shaping, so plan one final body count and work the funnel up to it.
-3. Rebuild the increase rounds so the added stitches come in multiples of six if you keep the six-spoke increase layout: each shaping round still adds six stitches.
-
-Example: for about 36 cm circumference at 15 stitches per 10 cm, you need about 54 stitches. A funnel might run 30 → 36 → 42 → 48 → 54 with five increase rounds, or another even plan you write down before you crochet. Do not improvise mid-round.
-
-### Smaller bottom exit
-
-Start with fewer than 24 stitches only if you also rewrite every increase round and test the bags you actually use. A too-small exit tears handles. A too-large exit dumps bags on the floor.
-
-## Everyday use checks
-
-A practical holder should pass four checks on your own sample:
-
-1. The top takes your usual folded bags without crushing the rim out of shape.
-2. A few bags stay in the chamber when the holder hangs untouched.
-3. Pulling one bag from the bottom does not yank several others or strain the tab.
-4. The hook and mounting point stay stable.
-
-Start with two or three bags. Thin produce sacks behave differently from thicker grocery sacks. If bags bunch, fold them separately and keep a graspable edge near the bottom. If a very slippery bag falls out, try a firmer bottom fabric on the next sample, or explore a removable soft control cord only after you check that it cannot snag or tear bags. Do not cinch the exit so tight that retrieval becomes a fight.
+Recalculate flat width as `stitches ÷ your stitches-per-10-cm × 10 ÷ 2`.
 
 ## Troubleshooting
 
-### Bags fall out the bottom
+**Oval looks too low.** You worked fewer than four solid rounds after the bowl. Add solid rounds before the opening next time.
 
-Confirm Rounds 1–2 are still 24 stitches. Cotton can stretch with repeated pulling. Test with the bags you reuse. If you need a smaller exit, make a new sample with a revised bottom count and a matching increase table. Do not cut stitches out of a finished ring.
+**Oval flares into a wide smile.** The chain bridges were looser than the surrounding single crochet. Use a smaller hook for the chains only, or chain 11 instead of 12 and ease the edges when you reinforce.
 
-### Bags will not come through the bottom
+**Mesh twists.** You skipped a join or worked into the starting chain. Rip back to the last straight round and recount the 21 posts.
 
-The tube may be packed too tightly, or the first bag may be damp or crumpled into a plug. Refold. Check that the join seam is not sitting as a hard ridge across the opening. If the measured diameter is much smaller than planned, your single crochet gauge is tighter than the sample; consider a larger hook for a remake rather than forcing bags through.
+**Straps stretch long after hanging.** Work the strap rows firmly, or line the inside of each strap with a narrow cotton twill tape sewn through the crochet.
 
-### The body narrows as it grows
+**Lemons look flat.** They need more stuffing before the last decrease, or Round 3 did not reach 18 stitches.
 
-You are missing the first stitch after the join, or you are treating the chain 1 as a stitch and then skipping a real stitch later. Mark the first hdc every round. Every four rounds, count all 48 tops. A tight color change can also cinch one band; loosen only the join, do not remove stitches.
-
-### The stripe looks stepped
-
-Joined rounds make a jog. Turn it to the back. Fastening off and rejoining each color at the same seam can tidy the color change. Do not add a compensating stitch; the count must stay 48.
-
-### The rim ripples or curls
-
-Recount. If the count is 48 and the rim still cups, use a larger hook for the rim or loosen tension. Outward rippling often means extra stitches or a double-worked join.
-
-### The loop tips the holder
-
-Center the tab ends on the back seam. Sew through several rounds. Reattach if one side of the rim sags.
-
-### The yarn feels too soft once filled
-
-Switch to a smoother, more tightly twisted cotton and remake a short test tube before the full project. Soft yarn looks nice in a flat photo and then grows under load.
+**Bags fall out the oval.** Fold them smaller, fill the holder fuller, or add a second reinforcement round around the oval to firm the edge.
 
 ## Care
 
-Follow the yarn label. Remove every plastic bag before washing. Do not iron plastic. Do not dry a filled holder on a heater. If the cotton is washable, use gentle handling, reshape while damp, and dry fully before reloading. Inspect the tab and the wall hook now and then for wear.
-
-If you give the holder as a gift, include a short note: load from the top, pull from the bottom, keep bags away from children and pets, use clean dry bags only.
+Follow the yarn label. Remove every plastic bag before washing. Do not iron plastic. If the cotton is washable, use cool water, reshape while damp, and dry fully before reloading. Inspect the strap join and the oval border now and then for wear.
 
 ## Related patterns on this site
 
-A [drawstring bag](/how-to-crochet-a-drawstring-bag/) is a closed pouch with a cord, not a dispenser. A [market bag](/how-to-crochet-a-market-bag/) is meant to carry groceries out of the store. A [strap bag](/how-to-crochet-a-strap-bag/) teaches handles and straps rather than a hanging kitchen tube. Use those when you need a different object; keep this page for the hanging dispenser construction.
+- [How to crochet a market bag](/how-to-crochet-a-market-bag/) for another open-mesh kitchen project.
+- [Weaving in ends and blocking](/weaving-in-ends-and-blocking/) before you sew the lemons.
+- [Basic crochet stitches](/basic-crochet-stitches/) if double crochet still feels new.
 
 ## Frequently asked
 
-### Is this beginner-friendly?
+**Can I skip the lemons?** Yes. The holder is complete after the straps. The lemons are sewn on last so you can omit them without changing the tube math.
 
-Yes if you already finished a flat project and can keep a stitch count in a joined round. The only shaping is six evenly spaced increases over four rounds. Marker each increase on Rounds 3–6 if that helps.
+**Can I use a bottom pull hole instead of the front oval?** That is a different design. This pattern’s bottom is closed on purpose so bags exit only through the front oval.
 
-### Why bottom-up?
+**Do the straps need a metal ring?** No. The two straps join to each other and hang on the knob. Adding a ring is optional hardware, not part of this pattern.
 
-Starting with the small exit lets you increase to the tube without decreasing at the end. After Round 6, almost every remaining round is a plain repeat.
+**Why forty-two stitches?** It is a multiple of six for clean increases and an even number for the mesh repeat. The circumference at the sample gauge matches a typical hanging bag holder width.
 
-### Can I skip the stripes?
-
-Yes. Work Rounds 7–54 in one color at 48 hdc each round. The funnel, rim, and tab stay the same.
-
-### Will it dispense exactly one bag every time?
-
-No. It is a manual holder with a smaller exit. Some folds release one bag; some release two. Adjust the loading.
-
-### How many bags fit?
-
-There is no universal number. Test with the bags you actually save.
-
-### Can I hang it on a cupboard door?
-
-Only with a hook or fixture that suits that surface and does not crush the yarn when the door moves. Keep it away from heat and out of children's reach.
-
-### How long does the crochet take?
-
-Hours, not the article's reading time. Reading time is how long the text takes to read at this site's word-count method. Making the holder is a separate commitment.
-
-### Can I sell a holder I make?
-
-You may sell the handmade object where your local rules allow. Do not copy this article's text, photos, or diagrams as your own pattern listing.
-
-## A closer look at each stage of the fabric
-
-### Why the funnel starts in single crochet
-
-Single crochet makes a denser fabric than half double crochet. At the bottom exit you want control. A loose half-double-crochet ring at 24 stitches can stretch into a wide mouth after a week of use. Starting with two even single-crochet rounds locks the circumference before you add the increase rounds. The increases stay in single crochet for the same reason: each added stitch is short and easy to count, and the funnel wall thickens gradually instead of jumping in height.
-
-When you place the six increases, think of the ring as a clock. On Round 3 the increase lands after every three stitches. On Round 4 after every four, and so on. If you prefer markers, clip one into each increase stitch as you make it, then move those six markers up on the next round to the new increase points. That habit is slower on Round 3 and much faster on Round 6, because mistakes show up immediately.
-
-### Why the body switches to half double crochet
-
-Half double crochet builds height with fewer rounds than single crochet. A kitchen dispenser that stayed in single crochet for the whole tube would take longer and could feel stiffer than necessary. Half double crochet still leaves a mostly solid wall, so bag corners do not poke through the way they do in chain-space mesh.
-
-Keep your yarn overs consistent. An accidental double crochet thrown into a half-double-crochet round creates a tall bump and can look like a stripe error even when the color is correct. If you find a tall stitch after the fact, undo back to it. Leaving it usually forces a lean in the tube.
-
-### Why the rim returns to single crochet
-
-The loading mouth takes the most handling. Single crochet resists the tug of bags brushed against the edge when you stuff the holder. Four rounds are enough to feel like a band without adding a heavy collar. If you want a softer rim, you can work the four rounds in half double crochet at the same 48-stitch count, but then measure the mouth carefully: half double crochet often sits wider than single crochet at the same stitch count.
-
-## Tension problems and how to spot them early
-
-![Hands measuring flat width on a cream and sage crochet tube with a tape measure](../../assets/articles/how-to-crochet-a-plastic-bag-holder-15.jpg "Illustration. Recheck the same flat width after each cream block.")
-
-<img src="/diagrams/bag-holder-tension.svg" alt="Diagram for checking tension by measuring the same flat width after each cream block." width="900" height="550" loading="lazy" decoding="async" />
-
-Tension is not a moral failing. It changes with mood, chair height, and how tightly you hold the working yarn. What matters is catching a drift before you have thirty rounds of it.
-
-Every eight cream rounds, measure flat width in the same place on the tube. If the new cream block is noticeably narrower than the previous cream block, your stitches got tighter. If it is wider, they got looser. Correct on the next round by relaxing or firming your yarn hand. Do not add or remove stitches to chase width; that destroys the 48-count contract.
-
-Color changes are a common pinch point. When you pull the new color through the last yarn-over, leave the old loop a little softer than you think you need. Then work the first three stitches of the new color slowly. If the stripe is already cinched after those three stitches, undo them and start the color change again. A cinched stripe will not relax in blocking the way a wool sweater might. Cotton remembers.
-
-If your joins always sit on the same side of the tube and that side is becoming shorter, you may be pulling the slip stitch too tightly. Try joining with a slightly larger hook for the slip stitch only, then return to your main hook for the next round. Some crocheters keep a second hook one size up beside them just for joins.
-
-## How to read a half double crochet for placement
-
-Look at the top of a finished half double crochet. You should see a V that looks similar to the top of a single crochet. Insert under both legs of that V unless you are deliberately working a ridge. The horizontal bar that sits below the V on the wrong side of half double crochet is not the top of the stitch. Beginners sometimes work into that bar and create an accidental braided ridge while also losing height.
-
-When you return to the first stitch of the round, find the V with the marker in it. That is your join target. The chain 1 beside it can look like a stitch, especially in cream yarn under warm kitchen light. Touch the marker before you join.
-
-## Counting without losing your place
-
-Large rounds invite distraction. Forty-eight stitches is not a huge number, but it is enough to lose if a phone rings mid-round. Break the round into six groups of eight and drop a temporary marker every eight stitches. On increase rounds, the natural six-section layout does the same job.
-
-If you must put the work down mid-round, stop at a marker, not between markers. Write the round number on a sticky note clipped to the project bag. Do not trust memory after a day away. The cream-and-sage sequence is regular, but Round 31 and Round 43 are easy to confuse when both are cream blocks.
-
-## Color planning and yarn amounts
-
-The sample shopping range of 120–170 g assumes worsted cotton near the stated gauge and the stated round counts. Cream uses more yarn than sage because cream forms the funnel, four long body blocks, the rim, and the tab. Sage forms four short blocks of four rounds each.
-
-If you buy skeins that are 50 g each, plan on at least two cream skeins and one sage skein, and keep a second sage skein available if your gauge is loose. Join a new cream skein at a seam during a cream block, not in the middle of a highly visible front panel. Weave both ends of a yarn join through different stitch paths so one tug cannot free both.
-
-If you substitute a hand-dyed cream that pools, the solid sage bands can look uneven even when your stitchwork is perfect. Highly variegated yarn also hides the Vs and makes counting harder. Smooth solids or gently heathered yarns are kinder for a first dispenser.
-
-## Installing the holder in a real kitchen
-
-![Cream and sage crochet bag holder hanging empty from a metal hook on a kitchen cabinet](../../assets/articles/how-to-crochet-a-plastic-bag-holder-14.jpg "Illustration. Mount on a fixed hook before you trust a full load of bags.")
-
-<img src="/diagrams/bag-holder-install.svg" alt="Diagram of the holder on a fixed cabinet hook with room to load at the top and pull at the bottom." width="900" height="550" loading="lazy" decoding="async" />
-
-Choose a hook that is fixed to the wall, a solid cabinet side, or another stable surface. Over-the-door hooks can work on a pantry door if the door does not crush the loop when closed and if the holder cannot be pulled into the door gap. Avoid hooks that sit above a stove, toaster oven, or kettle spout.
-
-Height matters. The bottom exit should be easy to reach without tipping your wrist into a sharp cabinet corner. The top should still be reachable for reloading. If adults and older children in the household have different reaches, bias toward the shorter reach only if children are old enough that plastic bags are already considered safe in your home. If they are not, hang the holder fully out of children's reach and treat bag storage as an adult task.
-
-Before trusting the mount, hang the empty holder for a day. Then add three bags and leave it another day. Check the hook screws or adhesive. Check the crochet tab for elongation. Only then fill it to your usual level.
-
-## Folding bags so they dispense more kindly
-
-![Folded plastic grocery bags on a counter beside a cream and sage crochet bag holder](../../assets/articles/how-to-crochet-a-plastic-bag-holder-16.jpg "Illustration. Fold bags the same way before you load them.")
-
-There is no single correct fold, but some folds fight the tube. A common workable method:
-
-1. Smooth the bag flat and push out trapped air.
-2. Fold it in half lengthwise so the handles lie together.
-3. Fold or roll from the closed bottom toward the handles, leaving a short handle tab exposed.
-4. Place the first bag in the holder with that handle tab pointing toward the bottom exit.
-5. Stack later bags above it with the same orientation.
-
-If you reverse the orientation halfway through a stack, bags hook each other and pull out in a chain. Consistency matters more than the exact fold style.
-
-Do not store bags that still smell of meat, fish, or strong food waste. Crochet holds odor. Wash dirty bags separately or discard them. Do not store bags with receipts, coins, or twist ties still inside; hard bits abrade cotton and can poke through.
-
-## What this pattern is not
-
-It is not a trash bag dispenser for tall kitchen sacks. Those need a wider exit and a different support structure. It is not a reusable shopping tote. It is not a child's toy storage hammock. Stretching the design into those jobs usually means rewriting stitch counts, fabric density, and hardware, which is a different article.
-
-It is also not a promise that every plastic bag brand will behave. Produce bags, thick boutique bags, and compostable films all move differently through cotton. Your sample is the authority for your kitchen.
-
-## Optional variations that stay honest about counting
-
-### One-color holder
-
-Work Rounds 7–54 in cream only, still 48 hdc each round. You lose the stripe landmarks, so mark every eighth round with a contrasting thread you later remove.
-
-### Two-tone funnel
-
-Work Rounds 1–6 in sage and the body in cream, or the reverse. Keep the stitch counts identical. High-contrast funnels make the exit easier to see in a dim pantry.
-
-### Longer hanging tab
-
-Add rows to the tab before sewing. Measure the rise after attachment. A longer tab can clear a thick decorative hook, but it also lets the loaded tube swing more. Sew the ends with the same multi-round reinforcement.
-
-### Removable hanging ring
-
-Some makers prefer to sew the tab around a smooth metal ring and hang the ring on the hook. If you do that, choose a ring without sharp seams, and still sew through several crochet rounds. This page does not specify a ring size because hardware varies; measure on your hook.
-
-None of these options is a tested upgrade path. Each one needs its own quick sample check with bags.
-
-## Building confidence with mid-project reviews
-
-Photograph your work at four moments: after Round 6, after the first sage stripe, after Round 54, and after the rim. Compare the photos to the illustrations on this page. You are not looking for a perfect match to a generated picture. You are looking for the same structural story: small exit, wider tube, level stripes, open top.
-
-If your funnel looks more like a flat circle than a shallow cone, your increases may be too rapid for your gauge, or your starting ring may be larger than 24. Recount. If your tube looks square when empty, that can still be fine; many cotton tubes look rectangular until they are filled and hang.
-
-## Time expectations for the making, separate from reading
-
-Confident beginners often spend an evening on the funnel and first cream block, another evening on the remaining stripes, and a final session on the rim, tab, and installation. Faster crocheters compress that timeline; interrupted evenings stretch it. None of those making times is the article reading time. This site estimates reading time from word count at 220 words per minute. Making time is whatever your hands need.
-
-## Safety review you should repeat after washing
-
-After the first wash and dry, remeasure the bottom opening and the tab. Cotton can shrink or loosen. Re-test with one bag before you reload a full stack. Re-check the wall hook. A mount that held an empty dry holder can loosen after a damp holder was hung too soon.
-
-If the tab stitches look furry or thin, reinforce them or remake the tab. Do not wait until a loaded holder falls.
-
-## Teaching this pattern to someone else
-
-If you are walking a friend through the project, have them complete the join drill and the swatch before buying a second color. Most frustration arrives at Round 3 when increases and joins collide. Sitting together for those four increase rounds prevents a whole ruined tube later.
-
-Keep the written round map in view. Spoken instructions alone are easy to mishear when both people are looking at yarn instead of at numbers.
-
-## Keeping notes while you crochet
-
-A cheap notebook saves more projects than a fancy hook. Write the date you started, the yarn names and dye lots, the hook size you actually used after swatching, and your measured stitches and rounds per 10 cm. After each color block, jot the round numbers you just finished. If you set the work down for a week, those notes tell you whether the next round is cream or sage without counting every stripe from the funnel up.
-
-If you change the pattern for a wider or taller holder, write the new increase table on its own page before you chain the foundation. Mid-project inventions are how forty-eight-stitch tubes become forty-nine-stitch spirals.
+**Is this pattern yarn-tested on this site?** No. The counts are checked on paper against the stated gauge. Illustrations show the construction. Measure your own fabric and bags.
 
 ## Final checklist
 
-- Round 1–2 are 24; Round 6 is 48; every later round is 48.
-- Stripe rhythm is cream 8 / sage 4 through the body, ending in sage before the cream rim.
-- Top rim is four cream single-crochet rounds.
-- Tab is 18 × 3 and sewn through several rim rounds at the back.
-- Bags load at the top and leave at the bottom without dumping or tearing.
-- Hook location is away from heat and out of children's reach.
-- All tails are woven in two directions.
-- Flat width and length were measured on the real fabric, not only copied from the sample table.
-- A short hang test with a few bags was done before full daily use.
-
-The useful result is a small daily habit: fold a bag, drop it in the top, pull one from the bottom when you need it. A cleanly counted tube makes that habit easier than a stuffed drawer.
+1. Bowl reaches 42 stitches and cups into a bottom.
+2. Oval sits on the front, about eight rounds tall, and has a sc border.
+3. Sixteen mesh rounds keep a steady flat width near 15 cm.
+4. Rim is five solid rounds.
+5. Two straps of 6 × 22 meet at the top.
+6. Three lemons and leaves are sewn through mesh posts, not floating on one strand.
+7. Bags load at the top and leave through the oval only.

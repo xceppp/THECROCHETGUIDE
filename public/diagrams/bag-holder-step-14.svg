@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc"><title id="title">Step 14: Final dimensions</title><desc id="desc">Instructional schematic for final dimensions, diagram not to scale.</desc><rect width="900" height="550" fill="#FAF9F4"/><text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">14 · Final dimensions</text><line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/><rect x="334" y="142" width="220" height="325" rx="54" fill="#EEE1C6" stroke="#34493B" stroke-width="5"/><path d="M334 215H554 M334 284H554 M334 356H554" stroke="#82966E" stroke-width="40"/><path d="M292 140V468 M278 140H306 M278 468H306" stroke="#20342D" stroke-width="5"/><text x="48" y="307" font-family="Arial" font-size="27">Body 35–38 cm</text><path d="M334 490H554" stroke="#20342D" stroke-width="5"/><text x="365" y="525" font-size="24" font-family="Arial">Flat 16 cm</text></svg>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 370" role="img">
+<title>Final assembly check</title>
+<desc>Final check: closed bowl, reinforced oval, even mesh, firm rim, joined straps, and sewn lemons.</desc>
+<rect width="480" height="370" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+
+<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">14</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Final assembly check</text>
+<rect x="160" y="70" width="160" height="220" rx="18" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
+<path d="M200 70 V30 H280 V70" fill="none" stroke="#2f2a26" stroke-width="5"/>
+<ellipse cx="240" cy="250" rx="36" ry="14" fill="#fdfaf6" stroke="#2f2a26" stroke-width="2"/>
+<ellipse cx="220" cy="140" rx="14" ry="18" fill="#f0c83a" stroke="#2f2a26" stroke-width="1.5"/>
+<text x="40" y="320" font-size="20" fill="#2f2a26" text-anchor="start">Bowl closed. Oval reinforced. Mesh</text><text x="40" y="345" font-size="20" fill="#2f2a26" text-anchor="start">even. Rim firm. Straps joined. Lemons</text><text x="40" y="370" font-size="20" fill="#2f2a26" text-anchor="start">sewn.</text>
+
+</svg>

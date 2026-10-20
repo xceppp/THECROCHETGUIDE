@@ -1,15 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
-  <title id="title">Step 13: Load and dispense</title>
-  <desc id="desc">Bags enter at the wide top opening and leave through the narrower bottom opening.</desc>
-  <rect width="900" height="550" fill="#FAF9F4"/>
-  <text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">13 · Load and dispense</text>
-  <line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/>
-  <rect x="340" y="180" width="220" height="280" rx="70" fill="#EEE1C6" stroke="#34493B" stroke-width="7"/>
-  <path d="M360 250 H540 M360 320 H540 M360 390 H540" stroke="#82966E" stroke-width="28" stroke-linecap="round"/>
-  <path d="M450 110 V175" stroke="#20342D" stroke-width="10" stroke-linecap="round"/>
-  <path d="M420 150 L450 180 L480 150" fill="none" stroke="#20342D" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-  <path d="M450 465 V525" stroke="#20342D" stroke-width="10" stroke-linecap="round"/>
-  <path d="M420 495 L450 525 L480 495" fill="none" stroke="#20342D" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="520" y="140" font-family="Arial,sans-serif" font-size="26" fill="#20342D">Load from top</text>
-  <text x="520" y="520" font-family="Arial,sans-serif" font-size="26" fill="#20342D">Pull from bottom</text>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 348" role="img">
+<title>Round map</title>
+<desc>Round map from bottom increases through oval, mesh, rim, and straps.</desc>
+<rect width="480" height="348" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<text x="20" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Round map</text><rect x="40" y="66" width="400" height="32" fill="#fdfaf6" stroke="#e6ddd1"/><text x="52" y="88" font-size="20" fill="#2f2a26">1 to 7</text><text x="180" y="88" font-size="20" fill="#6d635a">Solid increases to 42</text><rect x="40" y="102" width="400" height="32" fill="#f6efe6" stroke="#e6ddd1"/><text x="52" y="124" font-size="20" fill="#2f2a26">8 to 11</text><text x="180" y="124" font-size="20" fill="#6d635a">Solid wall, 42 sc</text><rect x="40" y="138" width="400" height="32" fill="#fdfaf6" stroke="#e6ddd1"/><text x="52" y="160" font-size="20" fill="#2f2a26">12 to 19</text><text x="180" y="160" font-size="20" fill="#6d635a">Oval opening rounds</text><rect x="40" y="174" width="400" height="32" fill="#f6efe6" stroke="#e6ddd1"/><text x="52" y="196" font-size="20" fill="#2f2a26">20 to 22</text><text x="180" y="196" font-size="20" fill="#6d635a">Solid above opening</text><rect x="40" y="210" width="400" height="32" fill="#fdfaf6" stroke="#e6ddd1"/><text x="52" y="232" font-size="20" fill="#2f2a26">23 to 38</text><text x="180" y="232" font-size="20" fill="#6d635a">Mesh body, 16 rounds</text><rect x="40" y="246" width="400" height="32" fill="#f6efe6" stroke="#e6ddd1"/><text x="52" y="268" font-size="20" fill="#2f2a26">39 to 43</text><text x="180" y="268" font-size="20" fill="#6d635a">Solid top rim</text><rect x="40" y="282" width="400" height="32" fill="#fdfaf6" stroke="#e6ddd1"/><text x="52" y="304" font-size="20" fill="#2f2a26">Straps</text><text x="180" y="304" font-size="20" fill="#6d635a">6 sc by 22 rows each</text>
 </svg>

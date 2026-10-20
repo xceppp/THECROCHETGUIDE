@@ -1,15 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
-  <title id="title">Step 11: Make the hanging tab</title>
-  <desc id="desc">Flat cream single-crochet strip of 18 stitches by 3 rows before it is sewn into a loop.</desc>
-  <rect width="900" height="550" fill="#FAF9F4"/>
-  <text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">11 · Make the hanging tab</text>
-  <line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/>
-  <rect x="180" y="200" width="540" height="150" rx="18" fill="#EEE1C6" stroke="#34493B" stroke-width="6"/>
-  <g stroke="#C9B896" stroke-width="3">
-    <line x1="210" y1="245" x2="690" y2="245"/>
-    <line x1="210" y1="275" x2="690" y2="275"/>
-    <line x1="210" y1="305" x2="690" y2="305"/>
-  </g>
-  <text x="210" y="400" font-family="Arial,sans-serif" font-size="26" fill="#20342D">18 sc across × 3 rows (flat strip)</text>
-  <text x="210" y="445" font-family="Arial,sans-serif" font-size="22" fill="#34493B">Leave long tails for sewing</text>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" role="img">
+<title>Lemon placement</title>
+<desc>Front placement: one lemon high, a pair lower on the right, above the oval opening.</desc>
+<rect width="480" height="380" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+
+<circle cx="36" cy="36" r="20" fill="#b0604a"/><text x="36" y="44" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">11</text><text x="66" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Lemon placement</text>
+<rect x="160" y="70" width="160" height="240" rx="18" fill="#e8d59a" stroke="#2f2a26" stroke-width="2"/>
+<ellipse cx="220" cy="140" rx="16" ry="22" fill="#f0c83a" stroke="#2f2a26" stroke-width="1.5"/>
+<ellipse cx="250" cy="210" rx="14" ry="20" fill="#f0c83a" stroke="#2f2a26" stroke-width="1.5"/>
+<ellipse cx="275" cy="225" rx="14" ry="20" fill="#f0c83a" stroke="#2f2a26" stroke-width="1.5"/>
+<ellipse cx="240" cy="270" rx="36" ry="16" fill="#fdfaf6" stroke="#2f2a26" stroke-width="2"/>
+<text x="40" y="340" font-size="20" fill="#2f2a26" text-anchor="start">One lemon upper front. Pair lower on</text><text x="40" y="365" font-size="20" fill="#2f2a26" text-anchor="start">the right above the oval.</text>
+
 </svg>
