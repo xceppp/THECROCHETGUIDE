@@ -1,29 +1,30 @@
 ---
-title: "Pumpkin Crochet Wallet: Free Jack-o'-Lantern Card Pouch Pattern"
-description: "A jack-o'-lantern card wallet worked sideways in back-loop ribs, folded once, with a stitched face, rolled stem, and a leaf tab that snaps shut."
+title: "Monedero calabaza en crochet: patrón gratis de tarjetero jack-o'-lantern"
+description: "Monedero de tarjetas jack-o'-lantern trabajado de lado en costillas de lazo trasero, plegado una vez, con cara bordada, tallo enrollado y pestaña de hoja con broche a presión."
 pubDate: 2026-09-30
 updatedDate: 2026-10-14
 category: patterns
 level: beginner
 howTo: true
 printable: true
-tags: ["halloween", "wallet", "pumpkin", "jack-o-lantern", "card holder", "beginner", "free pattern"]
-quickAnswer: "Chain 21 and work 20 single crochet, then turn every row and work into the back loop only for about 22 rows, which makes vertical pumpkin ribs. Single crochet along both long edges, embroider the face, fold in half, and seam the two sides. A rolled stem and a green leaf tab with a snap finish it."
+tags: ["halloween", "monedero", "calabaza", "jack-o-lantern", "tarjetero", "principiante", "patrón gratis"]
+quickAnswer: "Cadena 21 y 20 puntos bajos, luego gira cada fila y trabaja solo en el lazo trasero unas 22 filas, lo que forma costillas verticales de calabaza. Punto bajo a lo largo de ambos bordes largos, borda la cara, pliega por la mitad y cose los dos lados. Un tallo enrollado y una pestaña de hoja verde con broche lo terminan."
 glance:
-  time: "About 22 short rows, two rims, a stem, a tab, embroidery"
-  size: "About 4.25 x 2.5 in. Inside about 3.9 x 2.4 in on paper."
-  yarn: "Worsted (CYC 4) in orange, scraps of black and green"
-  hook: "US G/6 (4.0 mm), or the size that gives the gauge"
-  yardage: "About 24 sq in of fabric, 1.5 times a 4 in swatch. Weigh to estimate."
+  time: "Unas 22 filas cortas, dos orillos, tallo, pestaña, bordado"
+  size: "Unos 4,25 × 2,5 in. Por dentro unos 3,9 × 2,4 in en papel."
+  yarn: "Worsted (CYC 4) naranja, retazos negro y verde"
+  hook: "G/6 (4,0 mm) de EE. UU., o el gancho que dé la tensión"
+  yardage: "Unos 24 in² de tela, 1,5 veces una muestra de 4 in. Pesa la muestra para estimar."
+translationOf: "pumpkin-crochet-wallet"
 ---
 
-Most crochet pumpkins are round, which is a poor shape for cards. This one is a flat pouch that still reads as a jack-o'-lantern, because the ribs run up and down the way a real pumpkin's do.
+La mayoría de calabazas de crochet son redondas, mala forma para tarjetas. Esta es un saquito plano que sigue leyéndose como jack-o'-lantern, porque las costillas suben y bajan como en una calabaza real.
 
-You get those ribs for free by working sideways in the back loop only. No color changes, no counting ribs, and one fold makes the pocket.
+Esas costillas salen gratis trabajando de lado solo en el lazo trasero. Sin cambios de color, sin contar costillas, y un pliegue hace el bolsillo.
 
-It is one of five patterns in the [Halloween crochet wallet collection](/halloween-crochet-wallets/), and the most forgiving one for a first project.
+Es uno de cinco patrones en la [colección de monederos de Halloween](/halloween-crochet-wallets/), y el más indulgente para un primer proyecto.
 
-The finished size and card fit here are worked out from the example gauge rather than measured from a finished wallet, so swatch in back loops (those rows run shorter) and slip a real bank card in before you fold. A standard US bank card is 3.370 by 2.125 inches, the ISO/IEC 7810 ID-1 size.
+El tamaño terminado y el ajuste de la tarjeta aquí salen de la tensión de ejemplo, no de un monedero terminado, así que haz muestra en lazo trasero (esas filas suelen ser más bajas) y desliza una tarjeta bancaria real antes de plegar. Una tarjeta bancaria estándar de EE. UU. mide 3,370 × 2,125 pulgadas, tamaño ISO/IEC 7810 ID-1.
 
 ## Materials
 

@@ -22,7 +22,7 @@ Esta guía apunta a tutoriales existentes, no a un patrón nuevo. Elige el proye
 
 </div>
 
-![Crochet holiday gifts: a holly ornament, a red mug cozy with a tree, a gingerbread keychain, and a green snowflake pouch](../../../assets/articles/crochet-christmas-gift-ideas-thumb.png)
+![Regalos navideños a ganchillo: adorno de acebo, cozy rojo con árbol, llavero de jengibre y bolsillo copo verde](../../../assets/articles/crochet-christmas-gift-ideas-thumb.png)
 
 ## Si tienes una tarde
 
@@ -453,53 +453,53 @@ Mide antes del primer punto en cada proyecto de fin de semana. Gorro sin ala dup
 
 ## Personas que no quieren otro gorro (más opciones)
 
-Un gorro es el regalo a ganchillo por defecto crochet gift, and a lot of people already own one. Choose from this list when the person has said so, or when you have never seen them in a hat.
+El gorro es el regalo a ganchillo por defecto, y mucha gente ya tiene uno. Elige de esta lista cuando la persona lo haya dicho, o cuando nunca la hayas visto con gorro.
 
-#### Drawstring bag, makeup pouch, or pumpkin zipper pouch
+#### Bolsa con cordón, neceser o monedero calabaza con cremallera
 
-1. The [drawstring bag](/how-to-crochet-a-drawstring-bag/) is the round-base method, including a cord through an eyelet round.
-2. Use it if Halloween yarn is still out and a small bag is welcome.
-3. The [makeup pouch](/how-to-crochet-a-makeup-pouch/) is sized from the widest, thickest, and tallest things that person carries, so you need to know those objects or to ask.
-4. The [pumpkin zipper pouch](/how-to-crochet-a-pumpkin-zipper-pouch/) adds a hand-sewn zipper on a round opening and a stem.
-5. A zipper is a notion you buy before the last round, not after, because the opening and the zipper tape have to agree.
-6. Finish a drawstring by testing the cord.
-7. Finish a zipper by opening and closing it with the pouch empty and then with the things it was sized for.
-8. A zipper sewn into a round opening that puckers will not improve in the wash.
+1. La [bolsa con cordón](/how-to-crochet-a-drawstring-bag/) usa base redonda, con cordón por una vuelta de ojales.
+2. Úsala si aún hay hilo de Halloween y una bolsa pequeña encaja.
+3. El [neceser](/how-to-crochet-a-makeup-pouch/) se mide por lo más ancho, grueso y alto que esa persona lleve; necesitas esos objetos o preguntar.
+4. El [monedero calabaza con cremallera](/how-to-crochet-a-pumpkin-zipper-pouch/) lleva cremallera cosida a mano en abertura redonda y tallo.
+5. La cremallera es un accesorio que compras antes de la última vuelta, no después: abertura y cinta deben coincidir.
+6. Termina la bolsa de cordón probando el cordón.
+7. Termina la de cremallera abriéndola y cerrándola vacía y luego con lo que midió.
+8. Una cremallera en abertura redonda que frunce no mejorará al lavar.
 
-#### Laptop sleeve, phone case, or phone crossbody
+#### Funda portátil, funda móvil o bandolera móvil
 
-1. All three need a measurement.
-2. The laptop or tablet sleeve is the folded shape in the [device case](/how-to-crochet-a-device-case/) tutorial.
-3. The [phone case](/how-to-crochet-a-phone-case/) explains why thickness matters as much as width.
-4. Measure the phone in the case they use.
-5. Do not copy a brand example from that page onto a different phone.
-6. A guessed phone size is a gift that does not fit.
-7. A phone with a strap is the [phone crossbody](/how-to-crochet-a-strap-bag/).
-8. That page sizes the strap, attaches it so it holds, and fits it after it stretches.
-9. A strap that was the right length on the evening you sewed it can grow.
-10. Check the length after it has hung, before you wrap it.
-11. Finish when the device goes in and the strap, if there is one, still holds with the device inside.
+1. Las tres necesitan medida.
+2. La funda de portátil o tablet es la forma plegada del tutorial [funda dispositivo](/how-to-crochet-a-device-case/).
+3. La [funda móvil](/how-to-crochet-a-phone-case/) explica por qué el grosor importa tanto como el ancho.
+4. Mide el móvil en la funda que use.
+5. No copies un ejemplo de marca de esa página a otro móvil.
+6. Un tamaño adivinado es un regalo que no encaja.
+7. Móvil con correa: [bandolera móvil](/how-to-crochet-a-strap-bag/).
+8. Esa página mide la correa, la fija para que aguante y la ajusta tras el estiramiento.
+9. Una correa bien el día que cosiste puede alargarse.
+10. Comprueba la longitud después de colgarla, antes de envolver.
+11. Termina cuando el aparato entra y la correa, si hay, sigue aguantando con el aparato dentro.
 
-#### Market bag
+#### Bolsa de mercado
 
-1. Choose this only for someone who carries one.
-2. The tutorial is cotton, with a solid single-crochet base, mesh sides, a firm band, and handles placed by count.
-3. It is not load-rated.
-4. Do not promise it will carry groceries of any weight.
-5. Finish by weaving ends at the handles, where a loose tail is both ugly and weak, and by writing on the care card that the bag is cotton and not a rated tote.
-6. If you do not know whether they would use a market bag, make a scrunchie.
+1. Elígela solo para quien ya lleve una.
+2. El tutorial es algodón, base sólida en punto bajo, lados de malla, banda firme y asas por conteo.
+3. No tiene carga nominal.
+4. No prometas que aguante cualquier peso de la compra.
+5. Termina rematando en los asas, donde una cola suelta es fea y débil, y escribe en la tarjeta que es algodón y no bolsa homologada.
+6. Si no sabes si usaría bolsa de mercado, haz un scrunchie.
 
-#### Bowl cozy
+#### Cozy para cuenco
 
-1. Choose this only after you read the heat section on the [bowl cozy](/how-to-crochet-a-bowl-cozy/) page.
-2. It is a two-layer cotton cozy planned from your bowl.
-3. It is not a hot pad.
-4. It does not claim to be microwave-safe.
-5. Do not microwave it.
-6. Measure the bowl you will give it with, or an identical bowl.
-7. Finish when it sits on that bowl, the two layers are secure, and the care card says it is not a hot pad and not for the microwave.
-8. A cozy gifted with a cheerful note about reheating soup is a dangerous note.
-9. Write the limit instead.
+1. Elígelo solo tras leer la sección de calor de la página [cozy para cuenco](/how-to-crochet-a-bowl-cozy/).
+2. Es cozy de algodón a dos capas planificado desde tu cuenco.
+3. No es salvamanteles.
+4. No dice ser apto microondas.
+5. No lo metas al microondas.
+6. Mide el cuenco con el que lo regalarás, o uno idéntico.
+7. Termina cuando encaja en ese cuenco, las capas están firmes y la tarjeta dice que no es salvamanteles ni para microondas.
+8. Regalarlo con nota alegre sobre recalentar sopa es peligroso.
+9. Escribe el límite.
 
 ## Medir sin preguntar (repaso)
 

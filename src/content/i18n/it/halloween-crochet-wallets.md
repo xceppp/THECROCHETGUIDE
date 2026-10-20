@@ -28,47 +28,47 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 4. Non usare quel orologio per misurare la zucca. La zucca viene lavorata solo nell'anello posteriore.
 5. Ogni modello nomina la riga in cui si scorre una carta reale in.
 
-⟦P0⟧
+#
 
 ## Scegli un modello
-⟦P0⟧
+ CEPROT0000 
 
 #### gatto nero
-1. Aprire ⟦P0⟧.
+1. Aprire   CEPROT0018  .
 2. Livello: principiante.
 3. Lavorare una tasca senza cuciture in giri intorno a entrambi i lati di una catena.
 4. Aggiungere un lembo 9-row con occhi d'oro, due orecchie triangolari, e uno scatto.
 
 #### fantasma
-1. Aprire ⟦P0⟧.
+1. Aprire   CEPROT0019  .
 2. Livello: intermedio.
 3. Realizzare due pannelli sagomati e un morbido volto ricamato con guance rosa.
 4. Unire gli strati con un giro di bordo che anche scallops il orlo.
 5. Nascondi lo snap dentro.
 
 #### Zucca
-1. Aprire ⟦P0⟧.
+1. Aprire   CEPROT0020  .
 2. Livello: principiante.
 3. Lavorare un pezzo lateralmente in costole posteriori, poi piegare e cucirlo.
 4. Aggiungere una faccia jack-o'-lantern, uno stelo arrotolato, e una scheda foglia verde che si chiude.
 
 #### Cappello a trazione
-1. Aprire ⟦P0⟧.
+1. Aprire   CEPROT0021  .
 2. Livello: intermedio.
 3. Lavorare un rettangolo viola con un pulsante lavorato.
 4. Aggiungere un divisore interno per due tasche, e un nero e arancione cappello appliqué.
 
 #### Ragnatela
-1. Aprire ⟦P1⟧.
+1. Aprire   CEPROT0022  .
 2. Livello: intermedio.
 3. Lavorare un portafoglio nero con una patta appuntita.
 4. Backstitch una rete bianca, aggiungere un piccolo ragno viola, e chiudere con un loop pulsante.
 
-⟦P0⟧
+#
 
 ## Come si confrontano
 | Wallet | Livello | Dimensione esterna, circa | Chiusura | Nuova tecnica |
-⟦P0⟧ --- ⟦P1⟧ --- ⟦P2⟧
+Traduzione: ---
 | Gatto nero | Principiante | 4.0 x 2.4 in, più orecchie | Snap | Lavorare entrambi i lati di una catena |
 | Ghost | Intermedio | 4.6 x 4.9 in | Nascosto snap | Shaping e unendo due strati con un bordo |
 | Pumpkin | Principiante | 4.25 x 2.5 in | Scheda foglia e scatto | Ribbing posteriore lavorato sideways |
@@ -97,7 +97,7 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 4. Come ricamo più di uncinetto: la ragnatela. L'uncinetto è semplice; il web è disegnato su.
 5. Voglio il più carattere: il fantasma. Ci vuole più tempo a causa del giro di giunzione.
 
-⟦P0⟧
+#
 
 #### Swatch, poi una vera carta
 1. Ogni modello dà dimensioni lavorate dal calibro esempio di 16 mb e 20 righe a 4 pollici piuttosto che da un portafoglio finito, quindi swatch prima.
@@ -109,13 +109,13 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 
 #### Il semplice orologio
 1. Fare un singolo orologio all'uncinetto circa 5 pollici quadrati sul gancio G/6.
-2. Misurare il mezzo 4 pollici, come nel ⟦P0⟧.
+2. Misurare il mezzo 4 pollici, come nel   CEPROT0023 .
 3. Se si ottengono 16 punti e 20 righe, il gatto, il fantasma, il cappello di strega e ragnatela sono al calibro che questi modelli assumono.
 4. Se si ottiene 17 o 18 punti, andare su una dimensione gancio.
 5. Se si ottiene 14 o 15, scendere uno.
 
 | Stitches in 4 pollici Cosa fa il tessuto | Cambio gancio |
-⟦P1⟧ --- ⟦P2⟧
+Traduzione:
 | 16, e 20 righe | Il piano per gatto, fantasma, cappello da strega e ragnatela
 | 17 o 18 | Ogni punto è più piccolo. Gli stessi conti fanno un portafoglio più stretto | Vai su una dimensione del gancio
 | 14 o 15 | Ogni punto è più grande. Il portafoglio esce largo e morbido Abbassare la dimensione del gancio
@@ -126,7 +126,7 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 3. Fare un secondo piccolo orologio in loop posteriori.
 4. Seguire l'istruzione di quel modello per lavorare fino a quando il pezzo misura 4,25 pollici.
 
-⟦P0⟧
+#
 
 #### Pesare l'orologio se si desidera filato
 1. Pesare il semplice orologio.
@@ -176,7 +176,7 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 4. Ogni pagina collegata possiede i suoi conti.
 5. Questa pagina è il confronto. Scegliere una build, quindi seguire quella pagina senza mescolarla con gli altri.
 
-⟦P0⟧
+ CEPROT0002  
 
 #### Il gatto nero è un tubo
 1. Catena e lavorare su entrambi i lati di quella catena, in modo che la catena diventa la piega inferiore e la tasca non ha cuciture laterali da cucire.
@@ -185,7 +185,7 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 4. Chiudi con uno scatto.
 5. La nuova abilità sta lavorando entrambi i lati di una catena e poi fermare il tubo in modo che una patta possa iniziare.
 6. Le unioni rotonde possono derivare. Il modello del gatto ti dice di impostare la patta dalle pieghe laterali che puoi vedere, non da una cucitura che si è piegata.
-7. Leggi ⟦P0⟧ per i conti round-by-round.
+7. Leggi   CEPROT0024  per i conteggi round-by-round.
 8. Non inventare un nuovo conteggio rotondo su questa pagina per renderlo più profondo.
 9. Se il test della carta al giro che i nomi del modello è troppo poco profondo, quella pagina è dove viene spiegato un round extra.
 
@@ -198,7 +198,7 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 6. Lay esso piatto con l'unione a un lato fold prima di scegliere i 16 punti il pattino crescerà da.
 7. Una lembo che inizia nel mezzo di una faccia si chiuderà storto anche se ogni riga successiva è contata correttamente.
 
-⟦P0⟧
+#
 
 #### Il fantasma è due pannelli e uno si unisce
 1. Non c'è pattina.
@@ -210,7 +210,7 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 7. Se si uniscono prima e ricamo secondo, il filato di faccia è intrappolato tra strati o l'apertura viene cucito chiuso mentre si sta cercando di raggiungere l'interno.
 
 #### Abbina i pannelli fantasma prima del round
-1. Leggi ⟦P0⟧ prima della catena o pannello.
+1. Leggi   CEPROT0025   prima di incatenare il pannello.
 2. Abbina le orli e il punto conta mentre entrambi i pezzi sono separati.
 3. Se i numeri corrispondono e un pannello è ancora più ampio su un righello, rifare il pannello dispari.
 4. Non allungarlo per adattarsi. Un pannello allungato torna indietro e il pucker capesante.
@@ -223,12 +223,12 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 1. Il fantasma richiede più tempo dei cinque a causa di quel giro, non perché i pannelli sono difficili.
 2. Le righe diritte sono righe diritte.
 3. Il giro è dove un saltato manca rovina i quattro scallops, e dove un punto spensierato sul bordo superiore del fronte cancella la tasca.
-4. Il ⟦P1⟧ è l'altro fantasma su questo sito: un pezzo più piccolo in stile lembo, un rettangolo piegato, non questi due pannelli.
+4. Il   CEPROT0026   è l'altro fantasma su questo sito: un pezzo più piccolo in stile lembo, un rettangolo piegato, non questi due pannelli.
 5. Non mescolare i loro conti.
 6. Se si desidera il più carattere e si può seguire un giro contato, fare questo.
 7. Se vuoi un lembo, stai guardando il mini, o al gatto, il cappello della strega, o la ragnatela.
 
-⟦P0⟧
+#
 
 #### La zucca è di lato strappando, piegato una volta
 1. Le righe funzionano attraverso la larghezza che si piega in metà.
@@ -240,7 +240,7 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 7. Lascia il rettangolo di atterraggio della scheda vuoto in modo da non cucire la piega chiusa.
 
 #### Fermare la zucca su una misura
-1. Leggi ⟦P0⟧ per le istruzioni di riga.
+1. Leggi   CEPROT0027  per le istruzioni di riga.
 2. Questo hub non li ribadisce come un secondo modello.
 3. Ciò che conta per la scelta è il tessuto. Le righe Back-loop sono un calibro diverso da un singolo crochet semplice.
 4. Gli altri quattro portafogli possono condividere un semplice orologio. La zucca non può.
@@ -248,7 +248,7 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 6. Se ti fermi a un numero che ricordi dal cappello della strega, la zucca sarà la larghezza sbagliata e le costole non corrispondono alla carta del viso su quella pagina.
 
 | Controllo zucca | destra | sbagliato |
-⟦P1⟧ --- ⟦P2⟧
+ CEPROT0043      CEPROT0044  
 | Width | Lavorare a 4,25 pollici, fermarsi su una riga pari | Un conteggio di riga preso in prestito dal cappello della strega o dal semplice orologio |
 | Piegare | lato destro fuori, costole e faccia esterna, due cerchi aperti in alto | Una seconda piega, o la faccia all'interno |
 | Sedili | Cuciture laterali solo, abbastanza sciolte che una carta scivola ancora | Un frustino stretto che lega la carta al bordo |
@@ -269,7 +269,7 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 5. Il cappello è un appliqué cucito alla patta, e deve rimanere chiaro del buco del bottone.
 
 #### L'abilità che state scegliendo sul cappello della strega
-1. Leggi ⟦P0⟧ per i numeri di riga della zona e la riga del buco del pulsante.
+1. Leggi   CEPROT0028  per i numeri di riga di zona e la riga di foro.
 2. L'abilità è un buco fatto di catene e punti saltati, poi una riga di ritorno che mette il conteggio di punto indietro, poi una cucitura che non lascia un gap sotto il divisore.
 3. Un divario nella parte inferiore del divisore permette una scheda scivolare da una tasca all'altra.
 4. Il modello ti dice di testare una carta in ogni tasca prima di fidarti della cucitura.
@@ -284,7 +284,7 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 5. Cucire il pulsante in cui il loop effettivamente atterra, con le carte all'interno, attraverso la parete anteriore solo.
 
 #### Scegli la ragnatela quando preferisci disegnare
-1. Leggi ⟦P0⟧ per le righe di diminuzione e il ciclo.
+1. Leggi   CEPROT0029  per le righe di diminuzione e il loop.
 2. Scegliere questo quando si preferisce disegnare con un ago che formare un tubo o unire due pannelli.
 3. L'uncinetto deve essere abbastanza che i raggi non wobble, e abbastanza ferma che un pulsante non strappa.
 4. Non c'è bisogno di insegnarti round, ribbing, o una cucitura a tre strati.
@@ -292,7 +292,7 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 6. Chiudere il pattino, vedere quale faccia è fuori, e poi cucire.
 
 | Costruire | Percorso tessuto | Chiusura | Quando la faccia va avanti
-⟦P1⟧ --- ⟦P2⟧ --- |
+Traduzione:
 | Cat | Tube, entrambi i lati di una catena | Snap | Flap chiuso |
 | Ghost | Due pannelli, uno a bordo rotondo | Nascosto snap | Pannello posteriore, prima del raccordo |
 | Pumpkin | Tavole posteriori laterali, una piega | Foglia scheda e scatto | Prima della piega, fuori del rettangolo della scheda |
@@ -300,11 +300,11 @@ Traduzione: Un rettangolo, tre zone, divisore | Pulsante lavorato | Flap chiuso,
 | Spiderweb | Rettangolo, poi diminuisce a un punto | loop catena | Dopo aver saputo in che modo il punto è appeso |
 
 ## Come vedere l'indicatore, incluso quello della zucca
-⟦P0⟧
+#
 
 #### Misurare il mezzo, non il bordo
 1. Fare un singolo orologio all'uncinetto circa 5 pollici quadrati sul G/6 US (4,0 mm) gancio.
-2. Misurare il mezzo 4 pollici, non il bordo, il modo in cui descrive ⟦P0⟧.
+2. Misurare il mezzo 4 pollici, non il bordo, il modo in cui descrive il   CEPROT0030  .
 3. Il bordo si trova. Il mezzo è il tessuto.
 4. Se quel mezzo è 16 punti e 20 righe, il gatto, il fantasma, il cappello di strega e ragnatela sono al calibro che questi modelli assumono.
 5. Se si contano 17 o 18 punti in quel 4 pollici, ogni punto è più piccolo del piano e gli stessi conti farà un portafoglio più stretto. Vai su una dimensione gancio e guarda di nuovo.
@@ -330,7 +330,7 @@ Traduzione: Un rettangolo, tre zone, divisore | Pulsante lavorato | Flap chiuso,
 6. Se il tuo back-loop swatch dice 4,25 pollici arriva a un numero diverso anche dell'esempio, seguire il nastro.
 7. L'esempio è un'illustrazione del calibro, non un numero che sovrascrive il righello.
 
-⟦P0⟧
+#
 
 #### Stima del filato dal proprio modello multipla
 1. Pesare il semplice orologio se si desidera una stima del filato.
@@ -369,7 +369,7 @@ Traduzione: Un rettangolo, tre zone, divisore | Pulsante lavorato | Flap chiuso,
 7. Se la carta si lega, fissare il calibro o la cucitura.
 8. Non tirare la carta attraverso e chiamarla una misura.
 
-⟦P0⟧
+ CEPROT0004  
 
 #### Gatto
 1. Il test del modello è a 10 tondi, con il tubo appiattito e l'unione a una piega laterale, prima di finire i giri rimanenti e avviare la patta.
@@ -425,14 +425,14 @@ Traduzione: Un rettangolo, tre zone, divisore | Pulsante lavorato | Flap chiuso,
 8. Il web è ricamato dopo che si conosce l'orientamento chiuso, e l'ago rimane fuori dalla tasca.
 
 | Portafoglio | Quando la carta va in | Piano esterno | Piano interno |
---- |
+Traduzione:
 | Cat | Round 10, prima della lembo | circa 4.0 da 2.4 in | circa 3.8 da 2.3 in |
 | Ghost | Sul pannello frontale, prima dell'adesione | circa 4.6 per 4.9 in | circa 3.9 per 2.7 in |
 | Pumpkin | Sul pezzo piatto, prima della piega, e ancora dopo le cuciture | circa 4.25 da 2.5 in | circa 3.9 da 2.4 in |
 | Cappello Strega | Pulsante attraverso il foro prima, poi una scheda in ogni tasca | circa 4.25 da 2.4 in | circa 3.9 da 2.3 in ogni tasca |
 | Spiderweb | Prima delle cuciture laterali, poi ancora una volta quando il loop è contrassegnato | circa 4.25 da 2.6 in chiuso | circa 3.9 da 2.5 in |
 
-⟦P0⟧
+ CEPROT0012   
 
 ## Scegli la chiusura prima di cucirlo
 
@@ -443,7 +443,7 @@ Traduzione: Un rettangolo, tre zone, divisore | Pulsante lavorato | Flap chiuso,
 4. Fai un portafoglio prima di tagliare tutte le nozioni per un lotto.
 5. Uno scatto cucito nello strato sbagliato è più difficile da annullare di un pulsante, e un lotto di cinque chiusure sbagliate è una sera che non godrete.
 
-⟦P0⟧
+ CEPROT0005  
 
 #### Uno scatto su una patta
 1. Questo è il gatto e, in una forma diversa, la scheda foglia della zucca.
@@ -481,7 +481,7 @@ Traduzione: Un rettangolo, tre zone, divisore | Pulsante lavorato | Flap chiuso,
 5. Un anello segnato su un portafoglio vuoto, o segnato mentre si tira il punto verso il basso per un punto che ti piace, si rompe o si sforza.
 6. Il punto è stretto. Cucire il pulsante attraverso diversi punti della parte anteriore, non attraverso un filo.
 
-⟦P0⟧
+#
 
 #### Filo, allora un record
 1. Il filo da cucire deve corrispondere alla nozione, non combatterlo.
@@ -496,7 +496,7 @@ Traduzione: Un rettangolo, tre zone, divisore | Pulsante lavorato | Flap chiuso,
 10. Un portafoglio successivo realizzato in memoria dell'immagine non corrisponderà a quello in mano.
 
 | Chiusura | Portafogli | Hardware | Layer |
---- |
+Traduzione:
 | Snap su una patta o scheda | Gatto, zucca | 3/8 pollice sew-on snap | Solo parete anteriore |
 | Nascosto snap | Fantasma | 3/8 pollici sew-on snap | Indietro dei punti, pannelli ancora separati |
 | Pulsante lavorato | Cappello di chiusura | 5/8 pollice pulsante piatto | Muro anteriore, segnato attraverso il foro con carte in |
@@ -539,14 +539,14 @@ Traduzione: Un rettangolo, tre zone, divisore | Pulsante lavorato | Flap chiuso,
 7. Questa è la faccia del fantasma, o la faccia della zucca, non il giro di unione e non la cucitura a tre strati.
 
 #### Se la forma che vuoi non è una delle cinque
-1. Fermare e aprire il ⟦P1⟧ per una tasca di dimensioni, o il ⟦P2⟧ per il piccolo fantasma di patta.
+1. Fermare e aprire il   CEPROT0031   per una tasca di dimensioni, o il   CEPROT0032  per il piccolo fantasma patta.
 2. Tornando a questa pagina dopo che quelli avranno ancora senso: le cinque costruzioni rimangono le cinque costruisce.
-3. Le basi, se ne avete bisogno prima di tutto questo, sono ⟦P3⟧ e ⟦P4⟧.
+3. Fondamenti, se ne avete bisogno prima di tutto questo, sono   CEPROT0033   e il   CEPROT0034 .
 4. Ogni modello qui utilizza termini americani. US singolo uncinetto è il punto corto.
 5. Il doppio uncinetto di un modello del Regno Unito è quello stesso punto.
 6. Non seguire una diminuzione del Regno Unito nel mezzo di un conteggio di fila degli Stati Uniti.
 
-⟦P0⟧
+#
 
 ## Errori, visti sul portafoglio giusto
 
@@ -583,7 +583,7 @@ Traduzione: Un rettangolo, tre zone, divisore | Pulsante lavorato | Flap chiuso,
 5. Se state tenendo due modelli aperti, uno vicino.
 
 | Mistake | Quale portafoglio | Riparazione |
-⟦P0⟧ --- ⟦P1⟧
+Traduzione:
 | 16-stitch faccia del gatto copiato sul cappello della strega | Cappello della strega | Il rettangolo del cappello della strega è 17 punti sulla sua pagina. Chiudi la pagina del gatto |
 | Scallops che termina nel posto sbagliato | Ghost solo | Conta l'orlo prima della ripetizione. Non saltare punti per forzare l'immagine |
 | Ribs che appaiono, quindi scomparire | Pumpkin solo | Una riga successiva è andato sotto entrambi i loop. Rip torna a loop posteriore solo |
@@ -645,7 +645,7 @@ Scrivere cinque linee su una carta e tenerlo con il filato.
 3. Prima della piega.
 4. Dopo che il punto appende la strada giusta.
 
-⟦P0⟧
+ CEPROT0015 
 
 ## Leggi la tabella delle dimensioni come un piano, non come una promessa
 
@@ -721,7 +721,7 @@ Trascorrere la prima ora sullo swatch e la carta, non sulla faccia.
 3. Quindi diminuire verso il punto e fare il ciclo.
 4. Non ricamare fino a quando il pattino è stato chiuso sulle carte e sai quale faccia è fuori.
 
-⟦P0⟧
+#
 
 ## La seconda sessione, dopo la scheda già si adatta
 
@@ -750,7 +750,7 @@ Trascorrere la prima ora sullo swatch e la carta, non sulla faccia.
 8. La pagina fantasma menziona un secondo scatto come un possibile aiuto per un top gaping, e dice anche carte ottenere più difficile da raggiungere.
 9. Questa è una scelta sulla pagina fantasma, non un default per il gatto.
 
-⟦P0⟧
+#
 
 #### Un secondo regalo è una seconda prima ora
 1. Se si sta facendo più di un portafoglio come regali, ripetere l'intera prima ora per la seconda costruzione.
@@ -778,7 +778,7 @@ Sì, i portafogli finiti. Si prega di collegare al modello piuttosto che riavvia
 
 ** Dove imparo prima le basi?**
 
-Inizia con ⟦P0⟧ e il ⟦P1⟧. Ogni modello qui utilizza i termini degli Stati Uniti.
+Inizia con   CEPROT0035   e   CEPROT0036  . Ogni modello qui utilizza i termini degli Stati Uniti.
 
 **Quale portafoglio se ho fatto solo un orologio?**
 
@@ -814,7 +814,7 @@ Nessuna pila è stata misurata. Metti alla prova le carte che vuoi portare prima
 
 Come sta questo fantasma diverso dal mini portafogli?
 
-Questo fantasma è a due pannelli sagomati, uno scatto nascosto, e un orlo scallopedo. Il ⟦P2⟧ è un pezzo più piccolo in stile lembo. I loro conti non sono lo stesso modello.
+Questo fantasma è a due pannelli sagomati, uno scatto nascosto, e un orlo scallopedo. Il   CEPROT0037   è un pezzo più piccolo in stile lembo. I loro conti non sono lo stesso modello.
 
 Un semplice orologio può coprire tutti e cinque?
 
