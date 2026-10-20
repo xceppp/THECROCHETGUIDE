@@ -1,1 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc"><title id="title">Step 14: Final dimensions</title><desc id="desc">Instructional schematic for final dimensions, diagram not to scale.</desc><rect width="900" height="550" fill="#FAF9F4"/><text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">14 · Final dimensions</text><line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/><rect x="334" y="142" width="220" height="325" rx="54" fill="#EEE1C6" stroke="#34493B" stroke-width="5"/><path d="M334 215H554 M334 284H554 M334 356H554" stroke="#82966E" stroke-width="40"/><path d="M292 140V468 M278 140H306 M278 468H306" stroke="#20342D" stroke-width="5"/><text x="48" y="307" font-family="Arial" font-size="27">Body 35–38 cm</text><path d="M334 490H554" stroke="#20342D" stroke-width="5"/><text x="365" y="525" font-size="24" font-family="Arial">Flat 16 cm</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
+  <title id="title">Full construction overview</title>
+  <desc id="desc">Side view of the finished holder with hanging loop, striped body, open top, and narrower bottom exit.</desc>
+  <rect width="900" height="550" fill="#FAF9F4"/>
+  <text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">Full construction</text>
+  <line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/>
+  <path d="M390 150 C390 95, 510 95, 510 150" fill="none" stroke="#C9B896" stroke-width="26" stroke-linecap="round"/>
+  <rect x="360" y="150" width="180" height="300" rx="55" fill="#EEE1C6" stroke="#34493B" stroke-width="6"/>
+  <path d="M380 210 H520 M380 270 H520 M380 330 H520" stroke="#82966E" stroke-width="26" stroke-linecap="round"/>
+  <ellipse cx="450" cy="150" rx="55" ry="18" fill="none" stroke="#34493B" stroke-width="5"/>
+  <ellipse cx="450" cy="450" rx="38" ry="14" fill="none" stroke="#34493B" stroke-width="5"/>
+  <path d="M292 150 V450 M278 150 H306 M278 450 H306" stroke="#20342D" stroke-width="5"/>
+  <text x="48" y="310" font-family="Arial,sans-serif" font-size="26" fill="#20342D">Body 35–38 cm</text>
+  <path d="M360 490 H540" stroke="#20342D" stroke-width="5"/>
+  <path d="M360 475 V505 M540 475 V505" stroke="#20342D" stroke-width="5"/>
+  <text x="390" y="535" font-family="Arial,sans-serif" font-size="24" fill="#20342D">Flat 16 cm</text>
+  <text x="600" y="180" font-family="Arial,sans-serif" font-size="22" fill="#34493B">Open top</text>
+  <text x="600" y="280" font-family="Arial,sans-serif" font-size="22" fill="#34493B">Cream / sage tube</text>
+  <text x="600" y="450" font-family="Arial,sans-serif" font-size="22" fill="#34493B">Narrower exit</text>
+</svg>

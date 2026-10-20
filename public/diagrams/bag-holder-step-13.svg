@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc"><title id="title">Step 13: Load and dispense</title><desc id="desc">Instructional schematic for load and dispense, diagram not to scale.</desc><rect width="900" height="550" fill="#FAF9F4"/><text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">13 · Load and dispense</text><line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/><rect x="340" y="190" width="200" height="270" rx="65" fill="#EEE1C6" stroke="#34493B" stroke-width="7"/><g stroke="#82966E" stroke-width="11"><line x1="350" y1="225" x2="530" y2="225"/><line x1="350" y1="300" x2="530" y2="300"/><line x1="350" y1="375" x2="530" y2="375"/></g><path d="M 440 110 V 190" stroke="{dark}" stroke-width="10"/><path d="M410 165 L440 195 L470 165" fill="none" stroke="{dark}" stroke-width="10"/><path d="M440 460 V520" stroke="{dark}" stroke-width="10"/><text x="480" y="135" font-family="Arial" font-size="22">Load from top</text><text x="480" y="515" font-family="Arial" font-size="22">Pull from bottom</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
+  <title id="title">Step 13: Load and dispense</title>
+  <desc id="desc">Bags enter at the wide top opening and leave through the narrower bottom opening.</desc>
+  <rect width="900" height="550" fill="#FAF9F4"/>
+  <text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">13 · Load and dispense</text>
+  <line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/>
+  <rect x="340" y="180" width="220" height="280" rx="70" fill="#EEE1C6" stroke="#34493B" stroke-width="7"/>
+  <path d="M360 250 H540 M360 320 H540 M360 390 H540" stroke="#82966E" stroke-width="28" stroke-linecap="round"/>
+  <path d="M450 110 V175" stroke="#20342D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M420 150 L450 180 L480 150" fill="none" stroke="#20342D" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M450 465 V525" stroke="#20342D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M420 495 L450 525 L480 495" fill="none" stroke="#20342D" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="520" y="140" font-family="Arial,sans-serif" font-size="26" fill="#20342D">Load from top</text>
+  <text x="520" y="520" font-family="Arial,sans-serif" font-size="26" fill="#20342D">Pull from bottom</text>
+</svg>

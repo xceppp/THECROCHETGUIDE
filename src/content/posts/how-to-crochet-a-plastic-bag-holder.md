@@ -45,7 +45,7 @@ Plastic bags are a suffocation and entanglement hazard. Keep them out of reach o
 | Hanging tab | 18 sc × 3 rows, folded into a loop |
 | Reading time | Calculated from the article word count on this site |
 
-<img src="/diagrams/bag-holder-full-construction.svg.svg" alt="Side view of the finished holder with body height about 35 to 38 centimeters and flat width about 16 centimeters." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-full-construction.svg" alt="Side view of the finished holder with body height about 35 to 38 centimeters and flat width about 16 centimeters." width="900" height="550" loading="lazy" decoding="async" />
 
 ## What the two openings do
 
@@ -86,7 +86,7 @@ If your swatch shows 17 stitches in 10 cm, forty-eight stitches give about 28 cm
 
 ![A cream half-double-crochet swatch with a ruler and sage yarn nearby](../../assets/articles/how-to-crochet-a-plastic-bag-holder-2.jpg "Illustration. Measure an interior 10 cm square on your own swatch.")
 
-<img src="/diagrams/bag-holder-step-01.svg.svg" alt="Gauge reminder: fifteen half double crochet stitches and sixteen rounds for about 10 by 10 centimeters." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-01.svg" alt="Gauge reminder: fifteen half double crochet stitches and sixteen rounds for about 10 by 10 centimeters." width="900" height="550" loading="lazy" decoding="async" />
 
 ## Abbreviations (U.S.)
 
@@ -172,7 +172,7 @@ With cream, chain **24**. Lay the chain flat and check it is not twisted. Join w
 
 ![A small cream single-crochet ring with a stitch marker](../../assets/articles/how-to-crochet-a-plastic-bag-holder-3.jpg "Illustration. This ring is the bottom exit, not the loading mouth.")
 
-<img src="/diagrams/bag-holder-step-02.svg.svg" alt="A joined chain ring of 24 stitches for the bottom dispensing opening." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-02.svg" alt="A joined chain ring of 24 stitches for the bottom dispensing opening." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** A flat, untwisted ring. If the chain twisted when you joined, undo and join again. A permanent twist cannot be fixed later.
 
@@ -208,7 +208,7 @@ Work slowly at the first and last stitch so you do not slip an extra stitch into
 
 ![A cream crochet funnel expanding from a small bottom ring to a wider top](../../assets/articles/how-to-crochet-a-plastic-bag-holder-4.jpg "Illustration. Six increases on each of four rounds take you from 24 to 48.")
 
-<img src="/diagrams/bag-holder-step-03.svg.svg" alt="Increase path from 24 stitches to 48 stitches over four rounds." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-03.svg" alt="Increase path from 24 stitches to 48 stitches over four rounds." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** After Round 6, count exactly 48 stitch tops. Write that number in the margin of your notes.
 
@@ -222,7 +222,7 @@ There are no more increases. Lift the piece so the walls stand up from the funne
 
 ![A short cream crochet cylinder rising from a narrower base](../../assets/articles/how-to-crochet-a-plastic-bag-holder-5.jpg "Illustration. Eight cream half-double-crochet rounds begin the tube.")
 
-<img src="/diagrams/bag-holder-step-04.svg.svg" alt="Even half double crochet rounds at 48 stitches for the cream body start." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-04.svg" alt="Even half double crochet rounds at 48 stitches for the cream body start." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** Eight body rounds (7–14), all 48 hdc, all cream.
 
@@ -240,7 +240,7 @@ Do not carry unused cream loosely up the inside where bags can catch it. Leave a
 
 ![Cream crochet tube with the first sage stripe near the top](../../assets/articles/how-to-crochet-a-plastic-bag-holder-6.jpg "Illustration. Four sage rounds after eight cream body rounds.")
 
-<img src="/diagrams/bag-holder-step-05.svg.svg" alt="First sage stripe of four half double crochet rounds at 48 stitches." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-05.svg" alt="First sage stripe of four half double crochet rounds at 48 stitches." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** Four uninterrupted sage rounds. Circumference still 48.
 
@@ -252,7 +252,7 @@ Hold the piece vertically. The first sage band should sit level, not climbing. I
 
 ![Taller cream and sage striped crochet tube with two sage bands](../../assets/articles/how-to-crochet-a-plastic-bag-holder-7.jpg "Illustration. Cream eight, sage four, cream eight.")
 
-<img src="/diagrams/bag-holder-step-06.svg.svg" alt="Second cream section of eight half double crochet rounds." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-06.svg" alt="Second cream section of eight half double crochet rounds." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** 48 stitches every round. No unintended narrowing.
 
@@ -264,7 +264,7 @@ Hold the piece vertically. The first sage band should sit level, not climbing. I
 
 Lay the piece flat without stretching. Measure across the widest part. At the sample gauge, flat width should be near **16 cm (6.3 in)**. Crochet is soft, so this is a planning estimate, not a hard manufactured dimension. If your flat width is closer to 14 cm, compare your gauge and decide whether your usual bags will still fit.
 
-<img src="/diagrams/bag-holder-step-07.svg.svg" alt="Measuring flat width near 16 centimeters at 48 stitches." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-07.svg" alt="Measuring flat width near 16 centimeters at 48 stitches." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** Two sage bands complete. Flat width near your target.
 
@@ -282,7 +282,7 @@ If your row gauge is taller or shorter than 16 rounds per 10 cm, change the numb
 
 ![Full-length cream and sage striped crochet tube with a narrow bottom and open top](../../assets/articles/how-to-crochet-a-plastic-bag-holder-8.jpg "Illustration. All body stripes complete before the cream rim.")
 
-<img src="/diagrams/bag-holder-step-08.svg.svg" alt="Completed stripe sequence of cream eights and sage fours." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-08.svg" alt="Completed stripe sequence of cream eights and sage fours." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** Striped tube, 48 body rounds after the funnel, no decreases.
 
@@ -294,7 +294,7 @@ Rounds 1–6 are single crochet. Rounds 7–54 are half double crochet. Do not e
 
 Stuff a few loosely folded bags into the tube without stretching it. Confirm that the bottom exit is still clear and that the walls are not leaning.
 
-<img src="/diagrams/bag-holder-step-09.svg.svg" alt="Measure body length before adding the top rim." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-09.svg" alt="Measure body length before adding the top rim." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** Room for loose bags, straight walls, open bottom exit. If you need more height, add another cream-8-plus-sage-4 block now, before the rim.
 
@@ -310,7 +310,7 @@ If the rim cups inward while still counting 48, your single crochet is tighter t
 
 ![Cream single-crochet rim on top of a cream and sage striped tube](../../assets/articles/how-to-crochet-a-plastic-bag-holder-9.jpg "Illustration. Four cream single-crochet rounds finish the loading mouth.")
 
-<img src="/diagrams/bag-holder-step-10.svg.svg" alt="Four cream single crochet rim rounds at 48 stitches." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-10.svg" alt="Four cream single crochet rim rounds at 48 stitches." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** Four cream sc rounds, 48 stitches each.
 
@@ -326,7 +326,7 @@ Fasten off and leave long sewing tails. At about 15 sc per 10 cm, the flat strip
 
 ![A flat cream single-crochet hanging tab strip](../../assets/articles/how-to-crochet-a-plastic-bag-holder-10.jpg "Illustration. Eighteen stitches by three rows.")
 
-<img src="/diagrams/bag-holder-step-11.svg.svg" alt="Hanging tab of 18 single crochet stitches and three rows." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-11.svg" alt="Hanging tab of 18 single crochet stitches and three rows." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** 18 × 3. Ends marked for sewing.
 
@@ -338,9 +338,9 @@ With a yarn needle and the long tails, sew each end through **at least three rim
 
 Optional: sew a short piece of nonstretch cotton tape behind the tab on the inside for reinforcement. Hang the empty holder on a stationary hook and check that it hangs straight.
 
-![Cream hanging loop sewn to the back of the striped holder rim](../../assets/articles/how-to-crochet-a-plastic-bag-holder-11.jpg "Illustration. Sew through several rounds, not only the top edge.")
+![Cream hanging loop being sewn through several rim rounds at the back of the striped holder](../../assets/articles/how-to-crochet-a-plastic-bag-holder-11.jpg "Illustration. Sew through several rounds, not only the top edge.")
 
-<img src="/diagrams/bag-holder-step-12.svg.svg" alt="Hanging loop attached across the top rim at the back." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-12.svg" alt="Hanging loop attached across the top rim at the back." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** Empty holder hangs straight. Tab does not twist the rim.
 
@@ -362,7 +362,7 @@ This is a storage dispenser, not a guaranteed one-at-a-time machine. Smoothness 
 
 ![A hand pulling one plastic bag from the bottom opening of the hanging holder](../../assets/articles/how-to-crochet-a-plastic-bag-holder-13.jpg "Illustration. Pull from the narrower bottom exit.")
 
-<img src="/diagrams/bag-holder-step-13.svg.svg" alt="Bags enter at the top opening and leave through the bottom opening." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-13.svg" alt="Bags enter at the top opening and leave through the bottom opening." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** Bags stay inside when untouched. One bag can leave without tearing and without dumping the whole stack.
 
@@ -372,7 +372,7 @@ Weave in every remaining tail. Smooth the cylinder by hand. Measure body length,
 
 Mount a suitable hook on a sound surface using the hook maker's instructions. Keep the dispenser away from burners, ovens, and hot appliances. Keep it out of reach of children and pets. Do not store food, knives, or heavy objects inside.
 
-<img src="/diagrams/bag-holder-step-14.svg.svg" alt="Finished dimensions reminder for body height and flat width." width="900" height="550" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-14.svg" alt="Finished dimensions reminder for body height and flat width." width="900" height="550" loading="lazy" decoding="async" />
 
 **Checkpoint.** Both openings work. Tab is secure. Hook location is safe.
 
@@ -513,6 +513,10 @@ The loading mouth takes the most handling. Single crochet resists the tug of bag
 
 ## Tension problems and how to spot them early
 
+![Hands measuring flat width on a cream and sage crochet tube with a tape measure](../../assets/articles/how-to-crochet-a-plastic-bag-holder-15.jpg "Illustration. Recheck the same flat width after each cream block.")
+
+<img src="/diagrams/bag-holder-tension.svg" alt="Diagram for checking tension by measuring the same flat width after each cream block." width="900" height="550" loading="lazy" decoding="async" />
+
 Tension is not a moral failing. It changes with mood, chair height, and how tightly you hold the working yarn. What matters is catching a drift before you have thirty rounds of it.
 
 Every eight cream rounds, measure flat width in the same place on the tube. If the new cream block is noticeably narrower than the previous cream block, your stitches got tighter. If it is wider, they got looser. Correct on the next round by relaxing or firming your yarn hand. Do not add or remove stitches to chase width; that destroys the 48-count contract.
@@ -543,6 +547,10 @@ If you substitute a hand-dyed cream that pools, the solid sage bands can look un
 
 ## Installing the holder in a real kitchen
 
+![Cream and sage crochet bag holder hanging empty from a metal hook on a kitchen cabinet](../../assets/articles/how-to-crochet-a-plastic-bag-holder-14.jpg "Illustration. Mount on a fixed hook before you trust a full load of bags.")
+
+<img src="/diagrams/bag-holder-install.svg" alt="Diagram of the holder on a fixed cabinet hook with room to load at the top and pull at the bottom." width="900" height="550" loading="lazy" decoding="async" />
+
 Choose a hook that is fixed to the wall, a solid cabinet side, or another stable surface. Over-the-door hooks can work on a pantry door if the door does not crush the loop when closed and if the holder cannot be pulled into the door gap. Avoid hooks that sit above a stove, toaster oven, or kettle spout.
 
 Height matters. The bottom exit should be easy to reach without tipping your wrist into a sharp cabinet corner. The top should still be reachable for reloading. If adults and older children in the household have different reaches, bias toward the shorter reach only if children are old enough that plastic bags are already considered safe in your home. If they are not, hang the holder fully out of children's reach and treat bag storage as an adult task.
@@ -550,6 +558,8 @@ Height matters. The bottom exit should be easy to reach without tipping your wri
 Before trusting the mount, hang the empty holder for a day. Then add three bags and leave it another day. Check the hook screws or adhesive. Check the crochet tab for elongation. Only then fill it to your usual level.
 
 ## Folding bags so they dispense more kindly
+
+![Folded plastic grocery bags on a counter beside a cream and sage crochet bag holder](../../assets/articles/how-to-crochet-a-plastic-bag-holder-16.jpg "Illustration. Fold bags the same way before you load them.")
 
 There is no single correct fold, but some folds fight the tube. A common workable method:
 

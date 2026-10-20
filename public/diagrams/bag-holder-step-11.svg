@@ -1,1 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc"><title id="title">Step 11: Make the hanging loop</title><desc id="desc">Instructional schematic for make the hanging loop, diagram not to scale.</desc><rect width="900" height="550" fill="#FAF9F4"/><text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">11 · Make the hanging loop</text><line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/><path d="M 340 360 C 340 90, 555 90, 555 360" fill="none" stroke="#82966E" stroke-width="40" stroke-linecap="round"/><path d="M235 360 H660" stroke="#34493B" stroke-width="35"/><circle cx="340" cy="360" r="18" fill="#EEE1C6"/><circle cx="555" cy="360" r="18" fill="#EEE1C6"/><text x="275" y="437" font-size="25" font-family="Arial">Sew both ends through several rim rounds</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
+  <title id="title">Step 11: Make the hanging tab</title>
+  <desc id="desc">Flat cream single-crochet strip of 18 stitches by 3 rows before it is sewn into a loop.</desc>
+  <rect width="900" height="550" fill="#FAF9F4"/>
+  <text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">11 · Make the hanging tab</text>
+  <line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/>
+  <rect x="180" y="200" width="540" height="150" rx="18" fill="#EEE1C6" stroke="#34493B" stroke-width="6"/>
+  <g stroke="#C9B896" stroke-width="3">
+    <line x1="210" y1="245" x2="690" y2="245"/>
+    <line x1="210" y1="275" x2="690" y2="275"/>
+    <line x1="210" y1="305" x2="690" y2="305"/>
+  </g>
+  <text x="210" y="400" font-family="Arial,sans-serif" font-size="26" fill="#20342D">18 sc across × 3 rows (flat strip)</text>
+  <text x="210" y="445" font-family="Arial,sans-serif" font-size="22" fill="#34493B">Leave long tails for sewing</text>
+</svg>

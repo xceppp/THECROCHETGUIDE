@@ -1,1 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc"><title id="title">Step 12: Attach loop securely</title><desc id="desc">Instructional schematic for attach loop securely, diagram not to scale.</desc><rect width="900" height="550" fill="#FAF9F4"/><text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">12 · Attach loop securely</text><line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/><path d="M 340 360 C 340 90, 555 90, 555 360" fill="none" stroke="#82966E" stroke-width="40" stroke-linecap="round"/><path d="M235 360 H660" stroke="#34493B" stroke-width="35"/><circle cx="340" cy="360" r="18" fill="#EEE1C6"/><circle cx="555" cy="360" r="18" fill="#EEE1C6"/><text x="275" y="437" font-size="25" font-family="Arial">Sew both ends through several rim rounds</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
+  <title id="title">Step 12: Attach loop securely</title>
+  <desc id="desc">Hanging loop sewn to the back of the top rim with ends spaced about 4 to 5 centimeters apart.</desc>
+  <rect width="900" height="550" fill="#FAF9F4"/>
+  <text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">12 · Attach loop securely</text>
+  <line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/>
+  <rect x="320" y="210" width="260" height="280" rx="70" fill="#EEE1C6" stroke="#34493B" stroke-width="7"/>
+  <path d="M340 280 H560 M340 340 H560 M340 400 H560" stroke="#82966E" stroke-width="28" stroke-linecap="round"/>
+  <path d="M370 210 C370 120, 530 120, 530 210" fill="none" stroke="#C9B896" stroke-width="28" stroke-linecap="round"/>
+  <circle cx="370" cy="215" r="16" fill="#34493B"/>
+  <circle cx="530" cy="215" r="16" fill="#34493B"/>
+  <text x="48" y="180" font-family="Arial,sans-serif" font-size="24" fill="#20342D">Sew both ends</text>
+  <text x="48" y="215" font-family="Arial,sans-serif" font-size="24" fill="#20342D">through several</text>
+  <text x="48" y="250" font-family="Arial,sans-serif" font-size="24" fill="#20342D">rim rounds</text>
+  <path d="M220 230 L340 220" stroke="#20342D" stroke-width="4" marker-end="url(#arrow)"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#20342D"/>
+    </marker>
+  </defs>
+  <text x="300" y="530" font-family="Arial,sans-serif" font-size="24" fill="#34493B">Ends about 4–5 cm apart at the back</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
+  <title id="title">Check tension by flat width</title>
+  <desc id="desc">Measure the same flat width after each cream block so tighter or looser stitches show up early.</desc>
+  <rect width="900" height="550" fill="#FAF9F4"/>
+  <text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">Check tension early</text>
+  <line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/>
+  <rect x="250" y="160" width="400" height="230" rx="40" fill="#EEE1C6" stroke="#34493B" stroke-width="6"/>
+  <path d="M280 230 H620 M280 290 H620" stroke="#82966E" stroke-width="34" stroke-linecap="round"/>
+  <path d="M250 430 H650" stroke="#20342D" stroke-width="5"/>
+  <path d="M250 415 V445 M650 415 V445" stroke="#20342D" stroke-width="5"/>
+  <text x="330" y="480" font-family="Arial,sans-serif" font-size="26" fill="#20342D">Same flat width H 16 cm</text>
+  <text x="48" y="160" font-family="Arial,sans-serif" font-size="22" fill="#34493B">Measure after</text>
+  <text x="48" y="192" font-family="Arial,sans-serif" font-size="22" fill="#34493B">each cream block</text>
+</svg>

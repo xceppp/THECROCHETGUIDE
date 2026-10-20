@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 550" role="img" aria-labelledby="title desc">
+  <title id="title">Install on a stable hook</title>
+  <desc id="desc">Hang the holder on a fixed wall or cabinet hook away from heat, with reach for both loading and pulling.</desc>
+  <rect width="900" height="550" fill="#FAF9F4"/>
+  <text x="48" y="70" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#20342D">Install on a stable hook</text>
+  <line x1="48" y1="92" x2="850" y2="92" stroke="#82966E" stroke-width="4"/>
+  <rect x="120" y="130" width="220" height="360" fill="#E6DDD1" stroke="#34493B" stroke-width="4"/>
+  <circle cx="230" cy="170" r="18" fill="none" stroke="#20342D" stroke-width="8"/>
+  <path d="M230 188 V210" stroke="#20342D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M190 210 C190 150, 270 150, 270 210" fill="none" stroke="#C9B896" stroke-width="22" stroke-linecap="round"/>
+  <rect x="175" y="210" width="110" height="200" rx="40" fill="#EEE1C6" stroke="#34493B" stroke-width="5"/>
+  <path d="M190 260 H270 M190 310 H270 M190 360 H270" stroke="#82966E" stroke-width="18" stroke-linecap="round"/>
+  <text x="400" y="200" font-family="Arial,sans-serif" font-size="26" fill="#20342D">Fixed wall or cabinet hook</text>
+  <text x="400" y="250" font-family="Arial,sans-serif" font-size="26" fill="#20342D">Away from stove heat</text>
+  <text x="400" y="300" font-family="Arial,sans-serif" font-size="26" fill="#20342D">Top reachable to load</text>
+  <text x="400" y="350" font-family="Arial,sans-serif" font-size="26" fill="#20342D">Bottom reachable to pull</text>
+  <text x="400" y="420" font-family="Arial,sans-serif" font-size="22" fill="#34493B">Hang empty one day, then test with a few bags</text>
+</svg>
