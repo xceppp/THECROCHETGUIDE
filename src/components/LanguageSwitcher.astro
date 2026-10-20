@@ -2,7 +2,6 @@
 import {
   LOCALES,
   LOCALE_LABELS,
-  DEFAULT_LOCALE,
   type Locale,
   t,
   switchLocalePath,
@@ -26,7 +25,7 @@ const options = LOCALES.map((locale) => ({
 }));
 ---
 
-<div class:list={["lang-switcher relative", className]}>
+<div class:list={["lang-switcher relative shrink-0", className]}>
   <label class="sr-only" for="lang-switcher-select">{t(current, "lang.label")}</label>
   <select
     id="lang-switcher-select"
@@ -50,32 +49,6 @@ const options = LOCALES.map((locale) => ({
   </span>
 </div>
 
-{/* Desktop text links for larger screens (select remains for a11y / mobile). */}
-<nav
-  class="lang-switcher__links hidden items-center gap-x-2 text-sm text-ink-soft xl:flex"
-  aria-label={t(current, "lang.label")}
->
-  {
-    options.map((opt, i) => (
-      <>
-        {i > 0 && <span class="text-ink-faint" aria-hidden="true">|</span>}
-        <a
-          href={opt.href}
-          hreflang={opt.locale === DEFAULT_LOCALE ? "en" : opt.locale}
-          lang={opt.locale}
-          class:list={[
-            "no-underline hover:text-terracotta",
-            opt.current && "font-semibold text-ink",
-          ]}
-          aria-current={opt.current ? "true" : undefined}
-        >
-          {opt.label}
-        </a>
-      </>
-    ))
-  }
-</nav>
-
 <script>
   const select = document.querySelector<HTMLSelectElement>("[data-lang-switcher]");
   select?.addEventListener("change", () => {
@@ -83,19 +56,3 @@ const options = LOCALES.map((locale) => ({
     if (href) window.location.assign(href);
   });
 </script>
-
-<style>
-  @media (min-width: 1280px) {
-    .lang-switcher__select {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      padding: 0;
-      margin: -1px;
-      overflow: hidden;
-      clip: rect(0, 0, 0, 0);
-      white-space: nowrap;
-      border: 0;
-    }
-  }
-</style>
