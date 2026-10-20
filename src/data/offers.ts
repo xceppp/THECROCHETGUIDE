@@ -1,7 +1,8 @@
 import type { ImageMetadata } from "astro";
 import hero from "../assets/articles/how-to-crochet-a-plastic-bag-holder-result.jpg";
 import detail from "../assets/articles/how-to-crochet-a-plastic-bag-holder-2.jpg";
-import materials from "../assets/articles/how-to-crochet-a-plastic-bag-holder-1.jpg";
+import opening from "../assets/articles/how-to-crochet-a-plastic-bag-holder-3.jpg";
+import hanging from "../assets/articles/how-to-crochet-a-plastic-bag-holder-5.jpg";
 
 /**
  * OGAds lockers whose published script was inspected.
@@ -34,10 +35,14 @@ type LockerAccess = {
   ctaLabel: string;
   note: string;
   lockerId: keyof typeof LOCKER_CATALOG;
-  /** Separate resource the locker is allowed to gate. Never an existing free URL. */
+  /** What the offer is allowed to send people to. It may be a public page. */
   bonusTitle: string;
   bonusItems: string[];
 };
+
+export type OfferFact = { label: string; value: string };
+export type OfferFeature = { title: string; text: string };
+export type OfferStep = { title: string; text: string };
 
 export type Offer = {
   id: string;
@@ -45,9 +50,10 @@ export type Offer = {
   title: string;
   headline: string;
   lede: string;
-  level: string;
-  materials: string[];
-  included: string[];
+  badge: string;
+  details: OfferFact[];
+  features: OfferFeature[];
+  steps: OfferStep[];
   images: OfferImage[];
   access: FreeArticleAccess | LockerAccess;
 };
@@ -56,46 +62,84 @@ export const offers = {
   offer1: {
     id: "offer1",
     enabled: true,
-    title: "Hanging plastic bag holder",
-    headline: "Discover a Beautiful Crochet Kitchen Project",
-    lede: "Explore the finished design, materials, and practical details of this handmade kitchen organizer. The written tutorial is free on this site.",
-    level: "Confident beginner",
-    materials: [
-      "Worsted cotton in pale yellow, lemon yellow, and sage-olive",
-      "5.0 mm hook, or the hook that matches the stated gauge",
-      "A shopping estimate of 160–220 g total, not a weighed sample",
+    title: "Crochet Kitchen Plastic Bag Holder",
+    headline: "Crochet Kitchen Plastic Bag Holder",
+    lede: "A pale yellow mesh holder with two straps, a front oval, and three lemon appliqués. The written tutorial is already free on this site.",
+    badge: "Public tutorial",
+    details: [
+      { label: "Difficulty", value: "Confident beginner" },
+      { label: "Estimated time", value: "Several hours, plus sewing the lemons and straps" },
+      {
+        label: "Materials",
+        value: "Worsted cotton, a 5.0 mm hook, a yarn needle, and stuffing for the lemons",
+      },
+      { label: "Made for", value: "A hanging place for clean, dry plastic grocery bags" },
     ],
-    included: [
-      "The full stitch-by-stitch tutorial, free at its own URL",
-      "The materials and gauge notes published with that tutorial",
-      "Step diagrams for the mesh tube, front oval, straps, and lemons",
+    features: [
+      {
+        title: "Written instructions",
+        text: "The stitch sequence is on the public tutorial, not in a separate file.",
+      },
+      {
+        title: "Stitch diagrams",
+        text: "Diagrams for the mesh, the front oval, the straps, and the lemons.",
+      },
+      {
+        title: "Material checklist",
+        text: "Yarn colors, hook size, and the shopping estimate published with the tutorial.",
+      },
+      {
+        title: "Practical notes",
+        text: "Where to hang it, and why plastic bags stay away from children and pets.",
+      },
+    ],
+    steps: [
+      {
+        title: "Click the button",
+        text: "Tap View Available Bonus. The offer wall opens only after that click.",
+      },
+      {
+        title: "Review the offers",
+        text: "A third-party offer may appear. What is offered can vary.",
+      },
+      {
+        title: "Continue only if you choose",
+        text: "You can leave. This site does not record whether an offer was completed.",
+      },
+      {
+        title: "Open the tutorial",
+        text: "If the provider accepts a completion, their offer can send you to the public tutorial. That page is also free here. There is no PDF.",
+      },
     ],
     images: [
       {
         src: hero,
         alt: "Illustration of a pale yellow crochet mesh bag holder with two straps, a front oval, and three lemon appliqués, hanging from a cabinet knob",
-        caption: "Illustration. The hanging holder this campaign describes.",
+        caption: "Illustration. The holder this tutorial describes.",
       },
       {
         src: detail,
-        alt: "Illustration close-up of the mesh, front oval, and lemon appliqués on the same pale yellow bag holder",
-        caption: "Illustration. Mesh, oval, and lemons on the same holder.",
+        alt: "Illustration close-up of the lemon appliqués and mesh on the same pale yellow bag holder",
+        caption: "Illustration. Lemon appliqués and mesh.",
       },
       {
-        src: materials,
-        alt: "Illustration of pale yellow and lemon yarn, a small crochet lemon, a hook, scissors, stuffing, stitch markers, and a yarn needle",
-        caption: "Illustration. Materials the tutorial lists for this holder.",
+        src: opening,
+        alt: "Illustration close-up of the front oval and solid lower band on the pale yellow mesh holder",
+        caption: "Illustration. The front opening.",
+      },
+      {
+        src: hanging,
+        alt: "Illustration of the pale yellow mesh holder hanging by two straps from a cabinet knob",
+        caption: "Illustration. The holder on a knob.",
       },
     ],
     access: {
       kind: "locker",
       lockerId: "1xjpv1",
-      ctaLabel: "Continue",
-      note: "This opens a third-party promotional offer. The link in that offer can be the public tutorial. The same tutorial is already free on this site. There is no PDF.",
+      ctaLabel: "View Available Bonus",
+      note: "Some optional bonus resources may require completing a third-party promotional offer. Offer availability and requirements can vary. The tutorial is already free on this site. There is no PDF.",
       bonusTitle: "the public hanging bag-holder tutorial",
-      bonusItems: [
-        "The public tutorial link configured in the offer",
-      ],
+      bonusItems: ["The public tutorial link configured in the offer"],
     },
   },
 } as const satisfies Record<string, Offer>;

@@ -1,0 +1,116 @@
+---
+interface Props {
+  name:
+    | "bars"
+    | "clock"
+    | "yarn"
+    | "home"
+    | "doc"
+    | "image"
+    | "check"
+    | "bulb"
+    | "click"
+    | "list"
+    | "lock"
+    | "open";
+}
+
+const { name } = Astro.props;
+const common = "h-6 w-6";
+---
+
+{
+  name === "bars" && (
+    <svg class={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <path d="M4 18V8M10 18V5M16 18v-7M20 18H3" stroke-linecap="round" />
+    </svg>
+  )
+}
+{
+  name === "clock" && (
+    <svg class={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <circle cx="12" cy="12" r="8" />
+      <path d="M12 8v5l3 2" stroke-linecap="round" />
+    </svg>
+  )
+}
+{
+  name === "yarn" && (
+    <svg class={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <circle cx="12" cy="12" r="7" />
+      <path d="M9 12c1.5-2 4.5-2 6 0M8 15c2 1 6 1 8-1" stroke-linecap="round" />
+    </svg>
+  )
+}
+{
+  name === "home" && (
+    <svg class={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <path d="M4 11.5 12 5l8 6.5V20H4v-8.5Z" stroke-linejoin="round" />
+      <path d="M10 20v-5h4v5" />
+    </svg>
+  )
+}
+{
+  name === "doc" && (
+    <svg class={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <path d="M7 3.5h7l4 4V20.5H7v-17Z" stroke-linejoin="round" />
+      <path d="M14 3.5V8h4M9.5 12.5h5M9.5 16h5" stroke-linecap="round" />
+    </svg>
+  )
+}
+{
+  name === "image" && (
+    <svg class={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <rect x="4" y="5" width="16" height="14" rx="2" />
+      <path d="m7 15 3-3 2 2 2-2 3 3" stroke-linejoin="round" />
+      <circle cx="9" cy="9" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  )
+}
+{
+  name === "check" && (
+    <svg class={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <circle cx="12" cy="12" r="8" />
+      <path d="m8.5 12.2 2.2 2.2 4.8-5" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  )
+}
+{
+  name === "bulb" && (
+    <svg class={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <path d="M9 16.5h6M10 19h4" stroke-linecap="round" />
+      <path d="M8 11a4 4 0 1 1 8 0c0 1.6-.8 2.6-1.6 3.4-.4.4-.6.8-.7 1.3h-3.4c-.1-.5-.3-.9-.7-1.3C8.8 13.6 8 12.6 8 11Z" stroke-linejoin="round" />
+    </svg>
+  )
+}
+{
+  name === "click" && (
+    <svg class={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <path d="m8 4 1.2 8.2L12 10l4 6-1.6 1.1-4-6-2.2 2.2L8 4Z" stroke-linejoin="round" />
+    </svg>
+  )
+}
+{
+  name === "list" && (
+    <svg class={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <path d="M8 7h10M8 12h10M8 17h10" stroke-linecap="round" />
+      <path d="M5 7h.01M5 12h.01M5 17h.01" stroke-linecap="round" />
+    </svg>
+  )
+}
+{
+  name === "lock" && (
+    <svg class={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <rect x="6" y="10" width="12" height="9" rx="2" />
+      <path d="M9 10V8a3 3 0 0 1 6 0v2" stroke-linecap="round" />
+    </svg>
+  )
+}
+{
+  name === "open" && (
+    <svg class={common} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+      <path d="M7 17V7h7l4 4v6H7Z" stroke-linejoin="round" />
+      <path d="M14 7v4h4M8 20h8" stroke-linecap="round" />
+    </svg>
+  )
+}

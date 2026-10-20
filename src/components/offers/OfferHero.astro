@@ -1,23 +1,44 @@
 ---
+import { Image } from "astro:assets";
 import type { Offer } from "../../data/offers";
+import OfferCTA from "./OfferCTA.astro";
 
 interface Props {
   offer: Offer;
 }
 
 const { offer } = Astro.props;
+const hero = offer.images[0];
 ---
 
-<section class="border-b border-rule bg-paper-deep">
-  <div class="mx-auto max-w-5xl px-5 py-12 sm:px-8 sm:py-16">
-    <p class="text-xs font-semibold tracking-wider text-sage uppercase">
-      Kitchen crochet
-    </p>
-    <h1 class="mt-3 max-w-2xl font-serif text-4xl leading-tight tracking-tight text-ink sm:text-5xl">
-      {offer.headline}
-    </h1>
-    <p class="mt-5 max-w-xl text-lg leading-relaxed text-ink-soft">
-      {offer.lede}
-    </p>
+<section class="bg-[#FAF8F3]">
+  <div class="mx-auto grid max-w-6xl items-center gap-8 px-5 py-8 sm:px-8 sm:py-12 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:gap-12">
+    {
+      hero && (
+        <figure class="overflow-hidden rounded-[28px] bg-[#F3EDE2] shadow-[0_16px_40px_rgba(48,74,60,0.08)]">
+          <Image
+            src={hero.src}
+            alt={hero.alt}
+            widths={[480, 720, 960]}
+            sizes="(min-width: 1024px) 46vw, 100vw"
+            class="h-[320px] w-full object-cover object-center sm:h-auto sm:max-h-[720px]"
+            loading="eager"
+            fetchpriority="high"
+          />
+        </figure>
+      )
+    }
+    <div>
+      <p class="inline-flex items-center rounded-full bg-[#F3E6DF] px-3 py-1 text-xs font-semibold tracking-wide text-[#C56749] uppercase">
+        {offer.badge}
+      </p>
+      <h1 class="mt-4 max-w-xl font-serif text-4xl leading-tight tracking-tight text-[#304A3C] sm:text-5xl">
+        {offer.headline}
+      </h1>
+      <p class="mt-4 max-w-xl text-lg leading-relaxed text-[#292D29]">
+        {offer.lede}
+      </p>
+      <OfferCTA offer={offer} />
+    </div>
   </div>
 </section>

@@ -10,51 +10,42 @@ const { offer } = Astro.props;
 const access = offer.access;
 const locker =
   access.kind === "locker" ? LOCKER_CATALOG[access.lockerId] : undefined;
+const buttonClass =
+  "mt-7 inline-flex min-h-14 w-full items-center justify-center gap-2 rounded-xl bg-[#C56749] px-6 py-3.5 text-base font-medium text-white no-underline shadow-sm transition-colors hover:bg-[#b1583d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#304A3C] disabled:cursor-wait disabled:opacity-70 sm:w-auto";
 ---
 
-<section class="border-y border-rule bg-paper-deep" aria-labelledby="offer-next">
-  <div class="mx-auto max-w-5xl px-5 py-12 sm:px-8">
-    <h2 id="offer-next" class="font-serif text-2xl tracking-tight text-ink">
-      What you can open
-    </h2>
-    <ul class="mt-4 max-w-2xl space-y-2 text-ink-soft">
-      {offer.included.map((item) => <li>{item}</li>)}
-    </ul>
+{
+  access.kind === "free-article" ? (
+    <a id="offer-cta" href={access.href} data-campaign={offer.id} data-access="free-article" class={buttonClass}>
+      {access.ctaLabel}
+      <span aria-hidden="true">→</span>
+    </a>
+  ) : (
+    <button
+      id="offer-cta"
+      type="button"
+      disabled
+      data-campaign={offer.id}
+      data-access="locker"
+      data-locker-id={access.lockerId}
+      data-script-url={locker?.scriptUrl}
+      aria-describedby="offer-cta-note"
+      class={buttonClass}
+    >
+      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <rect x="6" y="10" width="12" height="9" rx="2" />
+        <path d="M9 10V8a3 3 0 0 1 6 0v2" stroke-linecap="round" />
+      </svg>
+      {access.ctaLabel}
+      <span aria-hidden="true">→</span>
+    </button>
+  )
+}
 
-    {
-      access.kind === "free-article" ? (
-        <a
-          id="offer-cta"
-          href={access.href}
-          data-campaign={offer.id}
-          data-access="free-article"
-          class="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-terracotta px-6 py-3 text-base font-medium text-paper no-underline transition-colors hover:bg-terracotta-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta-deep"
-        >
-          {access.ctaLabel}
-        </a>
-      ) : (
-        <button
-          id="offer-cta"
-          type="button"
-          disabled
-          data-campaign={offer.id}
-          data-access="locker"
-          data-locker-id={access.lockerId}
-          data-script-url={locker?.scriptUrl}
-          aria-describedby="offer-cta-status"
-          class="mt-8 inline-flex min-h-12 items-center justify-center rounded-full bg-terracotta px-6 py-3 text-base font-medium text-paper transition-colors hover:bg-terracotta-deep focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta-deep disabled:cursor-wait disabled:opacity-70"
-        >
-          {access.ctaLabel}
-        </button>
-      )
-    }
-
-    <p id="offer-cta-note" class="mt-4 max-w-2xl text-sm leading-relaxed text-ink-soft">
-      {access.note}
-    </p>
-    <p id="offer-cta-status" class="mt-2 max-w-2xl text-sm text-ink-soft" role="status"></p>
-  </div>
-</section>
+<p id="offer-cta-note" class="mt-3 max-w-md text-sm leading-relaxed text-[#5c6560]">
+  {access.note}
+</p>
+<p id="offer-cta-status" class="mt-2 max-w-md text-sm text-[#5c6560]" role="status"></p>
 
 <script is:inline>
   (function () {

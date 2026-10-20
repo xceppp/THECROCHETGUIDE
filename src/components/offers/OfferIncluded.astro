@@ -1,0 +1,55 @@
+---
+import { Image } from "astro:assets";
+import type { Offer } from "../../data/offers";
+import OfferIcon from "./OfferIcon.astro";
+
+interface Props {
+  offer: Offer;
+}
+
+const { offer } = Astro.props;
+const preview = offer.images[0];
+const icons = ["doc", "image", "check", "bulb"] as const;
+---
+
+<section class="bg-[#E7EFE4]" aria-labelledby="offer-included">
+  <div class="mx-auto grid max-w-6xl items-center gap-10 px-5 py-14 sm:px-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(16rem,0.7fr)]">
+    <div>
+      <h2 id="offer-included" class="font-serif text-3xl tracking-tight text-[#304A3C] sm:text-4xl">
+        What the tutorial includes
+      </h2>
+      <p class="mt-3 max-w-xl leading-relaxed text-[#292D29]">
+        These are the parts already published with the free article. This page does not add a separate download.
+      </p>
+      <ul class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          offer.features.map((feature, index) => (
+            <li>
+              <span class="flex h-12 w-12 items-center justify-center rounded-full bg-[#F7FBF6] text-[#74876C]">
+                <OfferIcon name={icons[index] ?? "doc"} />
+              </span>
+              <h3 class="mt-3 font-medium text-[#304A3C]">{feature.title}</h3>
+              <p class="mt-1 text-sm leading-relaxed text-[#3d4741]">{feature.text}</p>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+    {
+      preview && (
+        <figure class="overflow-hidden rounded-3xl bg-[#FAF8F3] shadow-sm">
+          <Image
+            src={preview.src}
+            alt={preview.alt}
+            widths={[360, 640]}
+            sizes="(min-width: 1024px) 280px, 100vw"
+            class="h-auto w-full object-cover"
+          />
+          <figcaption class="px-4 py-3 text-sm leading-relaxed text-[#5c6560]">
+            {preview.caption} Not a downloadable file.
+          </figcaption>
+        </figure>
+      )
+    }
+  </div>
+</section>
