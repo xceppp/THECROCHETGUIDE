@@ -2,16 +2,22 @@
 import {
   LOCALES,
   LOCALE_LABELS,
-  type Locale,
   t,
   switchLocalePath,
   localeFromPath,
 } from "../i18n";
 
 interface Props {
-  /** When set, switcher links prefer this locale's counterpart of the same path. */
   class?: string;
 }
+
+/** Short codes keep the desktop masthead on one line. */
+const LOCALE_SHORT: Record<(typeof LOCALES)[number], string> = {
+  en: "EN",
+  es: "ES",
+  fr: "FR",
+  it: "IT",
+};
 
 const { class: className = "" } = Astro.props;
 const current = localeFromPath(Astro.url.pathname);
@@ -19,6 +25,7 @@ const barePath = Astro.url.pathname;
 
 const options = LOCALES.map((locale) => ({
   locale,
+  short: LOCALE_SHORT[locale],
   label: LOCALE_LABELS[locale],
   href: switchLocalePath(barePath, locale),
   current: locale === current,
@@ -29,20 +36,21 @@ const options = LOCALES.map((locale) => ({
   <label class="sr-only" for="lang-switcher-select">{t(current, "lang.label")}</label>
   <select
     id="lang-switcher-select"
-    class="lang-switcher__select max-w-[9.5rem] cursor-pointer appearance-none rounded-sm border border-rule bg-paper px-2.5 py-1.5 pr-7 text-sm text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta"
+    class="lang-switcher__select w-[3.75rem] cursor-pointer appearance-none rounded-sm border border-rule bg-paper py-1 pl-2 pr-6 text-xs font-medium tracking-wide text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta"
     aria-label={t(current, "lang.switchTo")}
+    title={t(current, "lang.label")}
     data-lang-switcher
   >
     {
       options.map((opt) => (
         <option value={opt.href} selected={opt.current} lang={opt.locale}>
-          {opt.label}
+          {opt.short}
         </option>
       ))
     }
   </select>
   <span
-    class="pointer-events-none absolute inset-y-0 right-2 flex items-center text-ink-faint"
+    class="pointer-events-none absolute inset-y-0 right-1.5 flex items-center text-[0.65rem] text-ink-faint"
     aria-hidden="true"
   >
     ▾
