@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 390" role="img">
+<title>How to measure a handle for the fold zone</title>
+<desc>Wrap length A is the path over the top of the bar, not the bar thickness alone.</desc>
+<rect width="480" height="390" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<circle cx="120" cy="120" r="36" fill="#c5c8cc"/>
+<path d="M84 120 C84 70 156 70 156 120" fill="none" stroke="#c07a8a" stroke-width="8"/>
+<text x="70" y="190" font-size="20" fill="#2f2a26" text-anchor="start">Round bar. A is the</text>
+<text x="70" y="215" font-size="20" fill="#2f2a26" text-anchor="start">curve over the top.</text>
+<rect x="300" y="96" width="110" height="36" rx="8" fill="#c5c8cc"/>
+<path d="M300 114 H410" fill="none" stroke="#c07a8a" stroke-width="8"/>
+<text x="280" y="190" font-size="20" fill="#2f2a26" text-anchor="start">Flat bar. A is</text>
+<text x="280" y="215" font-size="20" fill="#2f2a26" text-anchor="start">over the top</text>
+<text x="280" y="240" font-size="20" fill="#2f2a26" text-anchor="start">face.</text>
+<text x="24" y="250" font-size="20" fill="#2f2a26" text-anchor="start">Fold rows = (A + 1 cm ease) divided by</text>
+<text x="24" y="275" font-size="20" fill="#2f2a26" text-anchor="start">your row height. Round to an even number.</text>
+<text x="24" y="330" font-size="20" fill="#2f2a26" text-anchor="start">Chart default: 4.5 cm wrap uses 6 rows at</text>
+<text x="24" y="355" font-size="20" fill="#2f2a26" text-anchor="start">about 0.85 cm per row.</text>
+</svg>

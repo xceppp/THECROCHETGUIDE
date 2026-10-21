@@ -8,6 +8,10 @@ import { generic } from "./generic.mjs";
 const batches = { generic };
 for (const file of readdirSync(new URL(".", import.meta.url)).filter((f) => /^articles-.*\.mjs$/.test(f))) {
   const mod = await import(new URL(file, import.meta.url));
+  if (!mod.default || typeof mod.default !== "object") {
+    console.log(`${file}: skipped`);
+    continue;
+  }
   batches[file] = mod.default;
 }
 
