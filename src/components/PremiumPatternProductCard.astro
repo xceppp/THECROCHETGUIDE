@@ -1,0 +1,91 @@
+---
+import PremiumPatternMedia from "./PremiumPatternMedia.astro";
+import {
+  categoryLabel,
+  destinationFor,
+  offerCta,
+  type PremiumPattern,
+} from "../data/premiumPatterns";
+import { localizePattern } from "../data/premiumPatternCopy";
+import { localizePath, type Locale, DEFAULT_LOCALE, t } from "../i18n";
+
+interface Props {
+  product: PremiumPattern;
+  locale?: Locale;
+  placement?: "home" | "article_end" | "shop_collection";
+}
+
+const { product, locale = DEFAULT_LOCALE, placement = "shop_collection" } = Astro.props;
+const view = localizePattern(product, locale);
+const destination = destinationFor(product);
+const cta = offerCta(product, "grid", locale);
+const tutorial = product.articleSlug
+  ? localizePath(`/${product.articleSlug}/`, locale)
+  : undefined;
+const level =
+  product.difficulty === "beginner"
+    ? t(locale, "card.level.beginner")
+    : product.difficulty === "intermediate"
+      ? t(locale, "card.level.intermediate")
+      : product.difficulty === "advanced"
+        ? t(locale, "card.level.advanced")
+        : undefined;
+---
+
+<article
+  class="premium-card"
+  data-category={product.category}
+  data-etsy-view="1"
+  data-placement={placement}
+  data-article-slug={product.articleSlug}
+  data-product-id={product.id}
+  data-product-title={product.title}
+  data-destination-type={destination.type}
+  data-destination-url={destination.url}
+>
+  <figure class="premium-card__media">
+    <PremiumPatternMedia
+      product={view}
+      sizes="(min-width: 1024px) 320px, (min-width: 768px) 45vw, 100vw"
+    />
+  </figure>
+  <div class="premium-card__body">
+    <p class="premium-offer__kicker">{categoryLabel(product.category, locale)}</p>
+    <h2>{view.title}</h2>
+    <p>{view.description}</p>
+    {
+      level && (
+        <p class="premium-card__level">
+          <span class="sr-only">{t(locale, "premium.difficulty")} </span>
+          {level}
+        </p>
+      )
+    }
+    <div class="premium-offer__actions">
+      <a
+        class="premium-cta"
+        href={destination.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-etsy-event="etsy_offer_click"
+        data-placement={placement}
+        data-article-slug={product.articleSlug}
+        data-product-id={product.id}
+        data-product-title={product.title}
+        data-destination-type={destination.type}
+        data-destination-url={destination.url}
+      >
+        {cta}
+        <span aria-hidden="true">↗</span>
+        <span class="sr-only"> {t(locale, "premium.srNewTab")}</span>
+      </a>
+      {
+        tutorial && (
+          <a class="premium-text-link" href={tutorial}>
+            {t(locale, "premium.readTutorial")}
+          </a>
+        )
+      }
+    </div>
+  </div>
+</article>

@@ -1,0 +1,96 @@
+---
+import PremiumPatternMedia from "./PremiumPatternMedia.astro";
+import {
+  destinationFor,
+  offerCta,
+  type PremiumPattern,
+} from "../data/premiumPatterns";
+import { localizePattern } from "../data/premiumPatternCopy";
+import { DEFAULT_LOCALE, localizePath, t, type Locale } from "../i18n";
+
+interface Props {
+  product: PremiumPattern;
+  articleSlug: string;
+  locale?: Locale;
+}
+
+const { product, articleSlug, locale = DEFAULT_LOCALE } = Astro.props;
+const view = localizePattern(product, locale);
+const destination = destinationFor(product);
+const cta = offerCta(product, "close", locale);
+const shop = destination.type === "shop";
+const pages = product.pdfPreviewImages.slice(0, 2);
+const more = localizePath("/premium-patterns/", locale);
+---
+
+<aside
+  class="premium-offer premium-close no-print"
+  aria-labelledby={`premium-close-${product.id}`}
+  data-etsy-view="1"
+  data-etsy-offer-block
+  data-placement="article_end"
+  data-article-slug={articleSlug}
+  data-product-id={product.id}
+  data-product-title={product.title}
+  data-destination-type={destination.type}
+  data-destination-url={destination.url}
+>
+  <div class="premium-offer__layout">
+    <figure class="premium-offer__media">
+      <PremiumPatternMedia
+        product={view}
+        sizes="(min-width: 768px) 420px, 100vw"
+      />
+      <figcaption>{t(locale, "premium.illustration")}</figcaption>
+    </figure>
+    <div class="premium-offer__copy">
+      <p class="premium-offer__kicker">{t(locale, "premium.kicker")}</p>
+      <h2 id={`premium-close-${product.id}`}>{t(locale, "premium.closeTitle")}</h2>
+      <p>
+        {t(locale, "premium.closeBody", { title: view.title })}
+      </p>
+      {
+        pages.length > 0 && (
+          <div class="premium-preview__sheets has-pages">
+            {pages.map((page) => (
+              <figure class="premium-offer__media">
+                <img
+                  src={page.src}
+                  alt={page.alt}
+                  width={page.width}
+                  height={page.height}
+                  loading="lazy"
+                  decoding="async"
+                  class="h-auto w-full"
+                  data-pin-nopin="true"
+                />
+              </figure>
+            ))}
+          </div>
+        )
+      }
+      <div class="premium-offer__actions">
+        <a
+          class="premium-cta"
+          href={destination.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-etsy-event="etsy_offer_click"
+          data-placement="article_end"
+          data-article-slug={articleSlug}
+          data-product-id={product.id}
+          data-product-title={product.title}
+          data-destination-type={destination.type}
+          data-destination-url={destination.url}
+        >
+          {cta}
+          <span aria-hidden="true">↗</span>
+          <span class="sr-only">
+            {shop ? ` ${t(locale, "premium.srShop")}` : ` ${t(locale, "premium.srNewTab")}`}
+          </span>
+        </a>
+        <a class="premium-text-link" href={more}>{t(locale, "premium.more")}</a>
+      </div>
+    </div>
+  </div>
+</aside>

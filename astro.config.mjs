@@ -2,6 +2,7 @@ import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 import { readdirSync, readFileSync } from "node:fs";
+import { publishedArticleSlugs } from "./src/data/premiumPatterns.ts";
 
 /**
  * Article slug -> last real modification day, for sitemap `lastmod`. Pages
@@ -234,6 +235,50 @@ function rehypeFigures() {
   };
 }
 
+/**
+ * Drops hidden slots into published premium-pattern articles so the offer
+ * card and mid-article preview can sit on section boundaries. Other
+ * articles are left untouched. Restart the dev server after changing which
+ * slugs are published.
+ */
+function rehypePremiumMounts() {
+  const slugs = new Set(publishedArticleSlugs());
+  const mount = (kind) => ({
+    type: "element",
+    tagName: "div",
+    properties: { dataPremiumMount: kind, hidden: true },
+    children: [],
+  });
+
+  return (tree, file) => {
+    const filepath = String(file?.path || file?.history?.[0] || "").replace(
+      /\\/g,
+      "/",
+    );
+    const slug = filepath.match(/\/([^/]+)\.md$/)?.[1];
+    if (!slug || !slugs.has(slug) || !Array.isArray(tree.children)) return;
+
+    const h2s = [];
+    tree.children.forEach((child, index) => {
+      if (child?.type === "element" && child.tagName === "h2") h2s.push(index);
+    });
+    if (h2s.length === 0) return;
+
+    const inserts = [{ index: h2s[0], kind: "top" }];
+    if (h2s.length >= 4) {
+      const slot = Math.min(
+        h2s.length - 2,
+        Math.max(1, Math.round(h2s.length * 0.48)),
+      );
+      inserts.push({ index: h2s[slot], kind: "preview" });
+    }
+    inserts.sort((a, b) => b.index - a.index);
+    for (const insert of inserts) {
+      tree.children.splice(insert.index, 0, mount(insert.kind));
+    }
+  };
+}
+
 export default defineConfig({
   site: "https://www.crochetexplained.com",
   /**
@@ -287,7 +332,7 @@ export default defineConfig({
     }),
   ],
   markdown: {
-    rehypePlugins: [rehypeWrapTables, rehypeFigures, rehypeArticleRhythm],
+    rehypePlugins: [rehypeWrapTables, rehypeFigures, rehypeArticleRhythm, rehypePremiumMounts],
   },
   vite: {
     plugins: [tailwindcss()],

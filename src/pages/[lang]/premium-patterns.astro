@@ -1,0 +1,18 @@
+---
+import PremiumPatternsPage from "../../components/PremiumPatternsPage.astro";
+import { DEFAULT_LOCALE, isLocale, LOCALES, type Locale } from "../../i18n";
+
+export function getStaticPaths() {
+  return LOCALES.filter((lang) => lang !== DEFAULT_LOCALE).map((lang) => ({
+    params: { lang },
+  }));
+}
+
+const langParam = Astro.params.lang as string;
+if (!isLocale(langParam) || langParam === DEFAULT_LOCALE) {
+  return Astro.redirect("/premium-patterns/");
+}
+const locale = langParam as Locale;
+---
+
+<PremiumPatternsPage locale={locale} />

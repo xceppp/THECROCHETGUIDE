@@ -414,5 +414,11 @@ const themeColor =
     </main>
     <Footer halloween={halloween} locale={locale} />
     <CookieConsent />
+    <script>
+      import { initEtsyOffers } from "../scripts/etsyOffers";
+
+      initEtsyOffers();
+      document.addEventListener("astro:page-load", () => initEtsyOffers());
+    </script>
   </body>
 </html>

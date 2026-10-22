@@ -1,0 +1,133 @@
+---
+import { SITE } from "../config";
+import { ETSY_SHOP_URL, publishedPatterns } from "../data/premiumPatterns";
+import { patternHasImage } from "../lib/premiumPatternImage";
+import { localizePattern } from "../data/premiumPatternCopy";
+import {
+  DEFAULT_LOCALE,
+  localizePath,
+  t,
+  type Locale,
+} from "../i18n";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import PremiumPatternGrid from "./PremiumPatternGrid.astro";
+import PremiumPatternMedia from "./PremiumPatternMedia.astro";
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = DEFAULT_LOCALE } = Astro.props;
+const home = localizePath("/", locale);
+const patterns = localizePath("/free-patterns/", locale);
+const pageUrl = new URL(localizePath("/premium-patterns/", locale), SITE.url).href;
+const featuredProduct = publishedPatterns().find(
+  (product) => product.featured && patternHasImage(product),
+);
+const featured = featuredProduct ? localizePattern(featuredProduct, locale) : undefined;
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: SITE.name,
+      item: new URL(home, SITE.url).href,
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "Premium Crochet PDF Patterns",
+      item: pageUrl,
+    },
+  ],
+};
+---
+
+<BaseLayout
+  title={t(locale, "premium.collectionTitle")}
+  description={t(locale, "premium.collectionDek")}
+  locale={locale}
+  schema={schema}
+>
+  <article class="premium-shop">
+    <nav aria-label="Breadcrumb" class="premium-shop__crumb">
+      <a href={home}>{SITE.name}</a>
+      <span aria-hidden="true"> / </span>
+      <span aria-current="page">Premium PDFs</span>
+    </nav>
+
+    <header
+      class="premium-hero"
+      data-etsy-view="1"
+      data-placement="shop_collection"
+      data-destination-type="shop"
+      data-destination-url={ETSY_SHOP_URL}
+    >
+      <div class="premium-hero__copy">
+        <p class="premium-offer__kicker">{t(locale, "premium.collectionKicker")}</p>
+        <h1>{t(locale, "premium.collectionTitle")}</h1>
+        <p class="premium-hero__dek">{t(locale, "premium.collectionDek")}</p>
+        <p>{t(locale, "premium.collectionBody")}</p>
+        <div class="premium-offer__actions">
+          <a class="premium-cta" href="#pattern-grid">{t(locale, "premium.explore")}</a>
+          <a
+            class="premium-text-link"
+            href={ETSY_SHOP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-etsy-event="etsy_shop_click"
+            data-placement="shop_collection"
+            data-destination-type="shop"
+            data-destination-url={ETSY_SHOP_URL}
+          >
+            {t(locale, "premium.visitShop")}
+            <span aria-hidden="true"> ↗</span>
+            <span class="sr-only"> {t(locale, "premium.srNewTab")}</span>
+          </a>
+        </div>
+      </div>
+      {
+        featured && (
+          <figure class="premium-hero__figure">
+            <PremiumPatternMedia
+              product={featured}
+              sizes="(min-width: 768px) 360px, 100vw"
+            />
+            <figcaption>{t(locale, "premium.figcaption", { title: featured.title })}</figcaption>
+          </figure>
+        )
+      }
+    </header>
+
+    <PremiumPatternGrid locale={locale} />
+
+    <section class="premium-notes" aria-labelledby="premium-receive">
+      <h2 id="premium-receive">{t(locale, "premium.includes")}</h2>
+      <div class="premium-notes__grid">
+        <div>
+          <h3>{t(locale, "premium.fileTitle")}</h3>
+          <p>{t(locale, "premium.fileBody")}</p>
+        </div>
+        <div>
+          <h3>{t(locale, "premium.receiveTitle")}</h3>
+          <p>{t(locale, "premium.receiveBody")}</p>
+        </div>
+        <div>
+          <h3>{t(locale, "premium.freeTitle")}</h3>
+          <p>{t(locale, "premium.freeBody")}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="premium-notes premium-notes--quiet" aria-labelledby="premium-free">
+      <h2 id="premium-free">{t(locale, "premium.preferTitle")}</h2>
+      <p>{t(locale, "premium.preferBody")}</p>
+      <p>
+        <a href={patterns}>{t(locale, "premium.browseFree")}</a>
+      </p>
+    </section>
+  </article>
+</BaseLayout>

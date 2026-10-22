@@ -1,0 +1,48 @@
+---
+import PremiumPatternProductCard from "./PremiumPatternProductCard.astro";
+import {
+  PREMIUM_CATEGORIES,
+  categoryLabel,
+  publishedPatterns,
+  type PremiumPattern,
+} from "../data/premiumPatterns";
+import { patternHasImage } from "../lib/premiumPatternImage";
+import { DEFAULT_LOCALE, t, type Locale } from "../i18n";
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = DEFAULT_LOCALE } = Astro.props;
+
+const products: PremiumPattern[] = publishedPatterns()
+  .filter((product) => patternHasImage(product))
+  .sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)));
+
+const used = new Set(products.map((product) => product.category));
+const categories = PREMIUM_CATEGORIES.filter((category) => used.has(category.id));
+---
+
+<section id="pattern-grid" class="premium-grid" data-premium-grid aria-labelledby="premium-grid-title">
+  <div class="premium-grid__head">
+    <h2 id="premium-grid-title">{t(locale, "premium.gridTitle")}</h2>
+    <p>{t(locale, "premium.gridIntro")}</p>
+  </div>
+  {
+    categories.length > 1 && (
+      <div class="premium-filters" role="group" aria-label={t(locale, "premium.filters")}>
+        <button type="button" data-premium-filter="all" aria-pressed="true">
+          {t(locale, "premium.filterAll")}
+        </button>
+        {categories.map((category) => (
+          <button type="button" data-premium-filter={category.id} aria-pressed="false">
+            {categoryLabel(category.id, locale)}
+          </button>
+        ))}
+      </div>
+    )
+  }
+  <div class="premium-grid__list">
+    {products.map((product) => <PremiumPatternProductCard product={product} locale={locale} />)}
+  </div>
+</section>

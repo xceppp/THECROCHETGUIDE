@@ -1,0 +1,48 @@
+---
+import { Image } from "astro:assets";
+import { getPostThumbnail } from "../lib/postThumbnails";
+import type { PremiumPattern } from "../data/premiumPatterns";
+
+interface Props {
+  product: PremiumPattern;
+  loading?: "eager" | "lazy";
+  sizes?: string;
+}
+
+const {
+  product,
+  loading = "lazy",
+  sizes = "(min-width: 768px) 280px, 100vw",
+} = Astro.props;
+
+const photo =
+  product.imageSrc || !product.articleSlug
+    ? undefined
+    : getPostThumbnail(product.articleSlug);
+---
+
+{
+  photo ? (
+    <Image
+      src={photo}
+      alt={product.imageAlt}
+      widths={[480, 720, 960]}
+      sizes={sizes}
+      loading={loading}
+      decoding="async"
+      class="h-auto w-full"
+      data-pin-nopin="true"
+    />
+  ) : product.imageSrc ? (
+    <img
+      src={product.imageSrc}
+      alt={product.imageAlt}
+      width={product.imageWidth ?? 1200}
+      height={product.imageHeight ?? 900}
+      loading={loading}
+      decoding="async"
+      class="h-auto w-full"
+      data-pin-nopin="true"
+    />
+  ) : null
+}

@@ -1,0 +1,94 @@
+---
+import PremiumPatternMedia from "./PremiumPatternMedia.astro";
+import {
+  destinationFor,
+  offerCta,
+  type PremiumPattern,
+} from "../data/premiumPatterns";
+import { localizePattern } from "../data/premiumPatternCopy";
+import { DEFAULT_LOCALE, t, type Locale } from "../i18n";
+
+interface Props {
+  product: PremiumPattern;
+  articleSlug: string;
+  tutorialHref: string;
+  locale?: Locale;
+}
+
+const { product, articleSlug, tutorialHref, locale = DEFAULT_LOCALE } = Astro.props;
+const view = localizePattern(product, locale);
+const destination = destinationFor(product);
+const cta = offerCta(product, "card", locale);
+const shop = destination.type === "shop";
+const benefits = view.benefits.slice(0, 3);
+---
+
+<aside
+  class="premium-offer no-print"
+  aria-labelledby={`premium-offer-${product.id}`}
+  data-etsy-view="1"
+  data-etsy-offer-block
+  data-placement="article_top"
+  data-article-slug={articleSlug}
+  data-product-id={product.id}
+  data-product-title={product.title}
+  data-destination-type={destination.type}
+  data-destination-url={destination.url}
+>
+  <div class="premium-offer__layout">
+    <figure class="premium-offer__media">
+      <PremiumPatternMedia
+        product={view}
+        sizes="(min-width: 768px) 420px, 100vw"
+      />
+      <figcaption>{t(locale, "premium.illustration")}</figcaption>
+    </figure>
+    <div class="premium-offer__copy">
+      <p class="premium-offer__kicker">{t(locale, "premium.kicker")}</p>
+      <h2 id={`premium-offer-${product.id}`}>{view.headline}</h2>
+      <p>
+        {view.description} {t(locale, "premium.freeStays")}
+      </p>
+      <ul>
+        {
+          benefits.map((benefit) => (
+            <li>
+              <svg viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M3.2 8.2 6.4 11.4 12.8 4.6" />
+              </svg>
+              <span>{benefit}</span>
+            </li>
+          ))
+        }
+      </ul>
+      <div class="premium-offer__actions">
+        <a
+          class="premium-cta"
+          href={destination.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-etsy-event="etsy_offer_click"
+          data-placement="article_top"
+          data-article-slug={articleSlug}
+          data-product-id={product.id}
+          data-product-title={product.title}
+          data-destination-type={destination.type}
+          data-destination-url={destination.url}
+        >
+          {cta}
+          <span aria-hidden="true">↗</span>
+          <span class="sr-only">
+            {shop ? ` ${t(locale, "premium.srShop")}` : ` ${t(locale, "premium.srNewTab")}`}
+          </span>
+        </a>
+        <a class="premium-text-link" href={tutorialHref}>
+          {t(locale, "premium.continue")}
+          <span aria-hidden="true"> ↓</span>
+        </a>
+      </div>
+      <p class="premium-offer__note">
+        {shop ? t(locale, "premium.shopNote") : t(locale, "premium.listingNote")}
+      </p>
+    </div>
+  </div>
+</aside>

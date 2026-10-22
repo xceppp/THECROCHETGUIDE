@@ -1,0 +1,112 @@
+---
+import PremiumPatternMedia from "./PremiumPatternMedia.astro";
+import {
+  destinationFor,
+  offerCta,
+  type PremiumPattern,
+} from "../data/premiumPatterns";
+import { localizePattern } from "../data/premiumPatternCopy";
+import { DEFAULT_LOCALE, t, type Locale } from "../i18n";
+
+interface Props {
+  product: PremiumPattern;
+  articleSlug: string;
+  locale?: Locale;
+}
+
+const { product, articleSlug, locale = DEFAULT_LOCALE } = Astro.props;
+const view = localizePattern(product, locale);
+const destination = destinationFor(product);
+const cta = offerCta(product, "preview", locale);
+const pages = product.pdfPreviewImages.slice(0, 2);
+const shop = destination.type === "shop";
+---
+
+<aside
+  class="premium-offer premium-preview no-print"
+  aria-labelledby={`premium-preview-${product.id}`}
+  data-etsy-view="1"
+  data-etsy-offer-block
+  data-placement="article_middle"
+  data-article-slug={articleSlug}
+  data-product-id={product.id}
+  data-product-title={product.title}
+  data-destination-type={destination.type}
+  data-destination-url={destination.url}
+>
+  <div class="premium-preview__intro">
+    <p class="premium-offer__kicker">{t(locale, "premium.collectionKicker")}</p>
+    <h2 id={`premium-preview-${product.id}`}>{t(locale, "premium.previewTitle")}</h2>
+    <p>{t(locale, "premium.previewBody")}</p>
+  </div>
+  <div class:list={["premium-preview__sheets", pages.length > 0 && "has-pages"]}>
+    <figure class="premium-offer__media">
+      <PremiumPatternMedia
+        product={view}
+        sizes="(min-width: 768px) 220px, 70vw"
+      />
+      <figcaption>{t(locale, "premium.illustration")}</figcaption>
+    </figure>
+    {
+      pages.map((page) => (
+        <figure class="premium-offer__media">
+          <img
+            src={page.src}
+            alt={page.alt}
+            width={page.width}
+            height={page.height}
+            loading="lazy"
+            decoding="async"
+            class="h-auto w-full"
+            data-pin-nopin="true"
+          />
+        </figure>
+      ))
+    }
+  </div>
+  {
+    pages.length === 0 && (
+      <p class="premium-offer__note">
+        {t(locale, "premium.sampleNote")}
+      </p>
+    )
+  }
+  <ul>
+    {
+      view.benefits.slice(0, 3).map((benefit) => (
+        <li>
+          <svg viewBox="0 0 16 16" aria-hidden="true">
+            <path d="M3.2 8.2 6.4 11.4 12.8 4.6" />
+          </svg>
+          <span>{benefit}</span>
+        </li>
+      ))
+    }
+  </ul>
+  <div class="premium-offer__actions">
+    <a
+      class="premium-cta"
+      href={destination.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-etsy-event="etsy_preview_click"
+      data-placement="article_middle"
+      data-article-slug={articleSlug}
+      data-product-id={product.id}
+      data-product-title={product.title}
+      data-destination-type={destination.type}
+      data-destination-url={destination.url}
+    >
+      {cta}
+      <span aria-hidden="true">↗</span>
+      <span class="sr-only"> {t(locale, "premium.srNewTab")}</span>
+    </a>
+  </div>
+  {
+    shop && (
+      <p class="premium-offer__note">
+        {t(locale, "premium.shopUntil")}
+      </p>
+    )
+  }
+</aside>

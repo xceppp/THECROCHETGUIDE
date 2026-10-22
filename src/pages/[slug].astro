@@ -12,6 +12,13 @@ import StructuredData from "../components/StructuredData.astro";
 import StitchChart from "../components/StitchChart.astro";
 import StageChecklist from "../components/StageChecklist.astro";
 import PremiumPdfCta from "../components/PremiumPdfCta.astro";
+import PremiumPatternCard from "../components/PremiumPatternCard.astro";
+import PremiumPatternPreview from "../components/PremiumPatternPreview.astro";
+import EtsyStickyBar from "../components/EtsyStickyBar.astro";
+import PremiumPatternClose from "../components/PremiumPatternClose.astro";
+import PremiumPatternShowcase from "../components/PremiumPatternShowcase.astro";
+import { patternForArticle } from "../data/premiumPatterns";
+import { patternHasImage } from "../lib/premiumPatternImage";
 import { Image } from "astro:assets";
 import { getPostThumbnail } from "../lib/postThumbnails";
 
@@ -103,6 +110,10 @@ const grannyChart =
   post.id === "halloween-granny-square-variations" ||
   post.id === "christmas-granny-square-variations";
 const thumb = getPostThumbnail(post.id);
+const matched = patternForArticle(post.id);
+const offer = matched && patternHasImage(matched) ? matched : undefined;
+const tutorialHeading = headings.find((heading) => heading.depth === 2);
+const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutorial";
 ---
 
 <BaseLayout
@@ -339,12 +350,54 @@ const thumb = getPostThumbnail(post.id);
       )
     }
 
-    <div class="prose mt-10 max-w-[740px]">
+    <div class="prose mt-10 max-w-[740px]" id="free-tutorial">
       <Content />
     </div>
 
     {
-      post.data.premiumPdf && (
+      offer && (
+        <PremiumPatternCard
+          product={offer}
+          articleSlug={post.id}
+          tutorialHref={tutorialHref}
+        />
+      )
+    }
+    {offer && <PremiumPatternPreview product={offer} articleSlug={post.id} />}
+    <script is:inline>
+      (function () {
+        function place(kind, selector) {
+          var mount = document.querySelector('[data-premium-mount="' + kind + '"]');
+          var node = document.querySelector(selector);
+          if (!mount) return;
+          if (node) mount.replaceWith(node);
+          else mount.remove();
+        }
+        place("top", "[data-placement='article_top']");
+        place("preview", "[data-placement='article_middle']");
+      })();
+    </script>
+    {offer && <EtsyStickyBar product={offer} articleSlug={post.id} />}
+
+    {
+      offer && (
+        <PremiumPatternClose product={offer} articleSlug={post.id} />
+      )
+    }
+    {
+      offer && (
+        <PremiumPatternShowcase
+          placement="article_end"
+          excludeSlug={post.id}
+          id="more-premium-patterns"
+          title="More premium patterns"
+          intro="Other printable editions from the same collection."
+        />
+      )
+    }
+
+    {
+      post.data.premiumPdf && !offer && (
         <PremiumPdfCta etsyUrl={post.data.premiumPdf.etsyUrl} />
       )
     }

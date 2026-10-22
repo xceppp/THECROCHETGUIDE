@@ -1,0 +1,62 @@
+---
+import { destinationFor, offerCta, type PremiumPattern } from "../data/premiumPatterns";
+import { DEFAULT_LOCALE, t, type Locale } from "../i18n";
+
+interface Props {
+  product: PremiumPattern;
+  articleSlug: string;
+  locale?: Locale;
+}
+
+const { product, articleSlug, locale = DEFAULT_LOCALE } = Astro.props;
+const destination = destinationFor(product);
+const cta = offerCta(product, "sticky", locale);
+const shop = destination.type === "shop";
+---
+
+<div
+  class="etsy-sticky no-print"
+  hidden
+  aria-hidden="true"
+  data-etsy-sticky
+  data-placement="mobile_sticky"
+  data-article-slug={articleSlug}
+  data-product-id={product.id}
+  data-product-title={product.title}
+  data-destination-type={destination.type}
+  data-destination-url={destination.url}
+>
+  <div class="etsy-sticky__bar">
+    <svg class="etsy-sticky__icon" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M7 3.5h7.2L19 8.2V20.5H7z"></path>
+      <path d="M14 3.8V8.4H19"></path>
+      <path d="M9.5 12.5h5.2M9.5 16h5.2"></path>
+    </svg>
+    <p class="etsy-sticky__label">
+      <span class="etsy-sticky__kicker">{t(locale, "premium.stickyKicker")}</span>
+      <span class="etsy-sticky__title">{t(locale, "premium.stickyTitle")}</span>
+    </p>
+    <a
+      class="etsy-sticky__cta"
+      href={destination.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-etsy-event="etsy_sticky_click"
+      data-placement="mobile_sticky"
+      data-article-slug={articleSlug}
+      data-product-id={product.id}
+      data-product-title={product.title}
+      data-destination-type={destination.type}
+      data-destination-url={destination.url}
+    >
+      {cta}
+      <span aria-hidden="true"> ↗</span>
+      <span class="sr-only">
+        {shop ? t(locale, "premium.srShop") : t(locale, "premium.srNewTab")}
+      </span>
+    </a>
+    <button type="button" class="etsy-sticky__close" data-etsy-dismiss aria-label={t(locale, "premium.dismiss")}>
+      <span aria-hidden="true">×</span>
+    </button>
+  </div>
+</div>

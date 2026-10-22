@@ -70,6 +70,7 @@ export function localizedNav(locale: Locale) {
     { label: t(locale, "nav.tutorials"), href: localizePath("/tutorials/", locale) },
     { label: t(locale, "nav.charts"), href: localizePath("/charts/", locale) },
     { label: t(locale, "nav.patterns"), href: localizePath("/free-patterns/", locale) },
+    { label: t(locale, "nav.premium"), href: localizePath("/premium-patterns/", locale) },
     { label: t(locale, "nav.gear"), href: localizePath("/gear/", locale) },
     { label: t(locale, "nav.about"), href: localizePath("/about/", locale) },
   ];

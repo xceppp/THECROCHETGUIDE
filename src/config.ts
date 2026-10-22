@@ -118,6 +118,7 @@ export const NAV = [
   { label: "Tutorials", href: "/tutorials/" },
   { label: "Charts & Tools", href: "/charts/" },
   { label: "Free Patterns", href: "/free-patterns/" },
+  { label: "Premium PDFs", href: "/premium-patterns/" },
   { label: "Hooks & Yarn", href: "/gear/" },
   { label: "About", href: "/about/" },
 ];
