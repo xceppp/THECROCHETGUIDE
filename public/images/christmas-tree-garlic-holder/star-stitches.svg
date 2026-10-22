@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 460" role="img">
+<title>Five-point star</title>
+<desc>Ten single crochet in the center. Each of five points uses two center stitches.</desc>
+<rect width="480" height="460" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<text x="24" y="40" font-size="24" fill="#153C2D" text-anchor="start" font-weight="bold">Star: 10 sc, five points</text><text x="24" y="100" font-size="22" fill="#2f2a26" text-anchor="start">Magic ring, 10 sc. Each point: ch 4,</text>
+<text x="24" y="127.5" font-size="22" fill="#2f2a26" text-anchor="start">sl st in the 2nd chain, sc, hdc, skip</text>
+<text x="24" y="155" font-size="22" fill="#2f2a26" text-anchor="start">1 center stitch, sl st in the next.</text>
+<text x="24" y="182.5" font-size="22" fill="#2f2a26" text-anchor="start">Five points use 10 center stitches.</text><circle cx="240" cy="340" r="28" fill="#D6AD55" stroke="#153C2D" stroke-width="3"/>
+<text x="240" y="348" font-size="20" fill="#2f2a26" text-anchor="middle">10</text><circle cx="240.0" cy="270.0" r="16" fill="#D6AD55"/><circle cx="306.6" cy="318.4" r="16" fill="#D6AD55"/><circle cx="281.1" cy="396.6" r="16" fill="#D6AD55"/><circle cx="198.9" cy="396.6" r="16" fill="#D6AD55"/><circle cx="173.4" cy="318.4" r="16" fill="#D6AD55"/>
+</svg>

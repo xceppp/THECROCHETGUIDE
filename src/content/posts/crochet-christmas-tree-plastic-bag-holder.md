@@ -1,11 +1,13 @@
 ---
 title: "How to Crochet a Christmas Tree Plastic Bag Holder"
 description: "Crochet a hollow Christmas tree that holds grocery bags. Bags go in the open top and out the brown trunk. US terms. Sizes come from gauge."
-pubDate: 2026-10-22
+pubDate: 2026-10-22T18:00:00
 category: patterns
 level: intermediate
 printable: true
 howTo: true
+featured: true
+pinned: true
 tags: ["christmas tree", "plastic bag holder", "kitchen", "holiday"]
 quickAnswer: "Crochet one hollow tube: an 8-round brown trunk of 24 sc, then a green body from 32 stitches up to 64 and back down to a 16-stitch open top. Shells sit on the front loops of rounds 6, 19, and 31. Bags go in the top and out the trunk. These sizes are from the gauge, not from a finished sample."
 glance:

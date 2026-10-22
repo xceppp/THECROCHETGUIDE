@@ -28,11 +28,13 @@ const stages = await getPathStages();
 const totalSteps = stages.reduce((sum, stage) => sum + stage.steps.length, 0);
 
 /**
- * Fixed homepage cards. These are the projects that were on the home page
- * before the theme change. Do not swap them for the date or for newer posts.
+ * Fixed homepage cards. The two Christmas projects stay first. The rest are
+ * the projects that were on the home page before the theme change.
  * The pinned lead above this grid is separate.
  */
 const featured = [
+  "crochet-christmas-tree-garlic-holder",
+  "crochet-christmas-tree-plastic-bag-holder",
   "striped-crochet-phone-crossbody-bag",
   "burgundy-iphone-18-pro-max-crochet-case",
   "halloween-crochet-wallets",

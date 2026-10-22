@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img">
+<title>Assembly map</title>
+<desc>Front mesh window stays open. Hanging loop is sewn on the back. Tiers are 4, 5, and 6 scallops.</desc>
+<rect width="480" height="400" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<text x="24" y="36" font-size="22" fill="#153C2D" text-anchor="start" font-weight="bold">Front stays open. Loop is in back.</text><rect x="36" y="90" width="180" height="280" rx="16" fill="none" stroke="#153C2D" stroke-width="3"/>
+<text x="126" y="130" font-size="20" fill="#2f2a26" text-anchor="middle">Front</text>
+<text x="126" y="230" font-size="20" fill="#6d635a" text-anchor="middle">open mesh</text>
+<path d="M56 160 H196" stroke="#D6AD55" stroke-width="4"/>
+<path d="M48 230 H204" stroke="#D6AD55" stroke-width="4"/>
+<path d="M40 300 H212" stroke="#D6AD55" stroke-width="4"/>
+<text x="126" y="350" font-size="20" fill="#A52D32" text-anchor="middle">drawcord</text><rect x="260" y="90" width="180" height="280" rx="16" fill="none" stroke="#153C2D" stroke-width="3"/>
+<text x="350" y="130" font-size="20" fill="#2f2a26" text-anchor="middle">Back</text>
+<path d="M330 78 q20 -28 40 0" fill="none" stroke="#153C2D" stroke-width="4"/>
+<text x="350" y="200" font-size="20" fill="#6d635a" text-anchor="middle">loop, 6 sts apart</text>
+<text x="350" y="250" font-size="20" fill="#2f2a26" text-anchor="middle">4, 5, then 6</text>
+<text x="350" y="280" font-size="20" fill="#2f2a26" text-anchor="middle">scallops</text>
+</svg>
