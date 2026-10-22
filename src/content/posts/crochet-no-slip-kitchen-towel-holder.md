@@ -71,6 +71,8 @@ Nothing here has been weighed. Do not buy from a 45 g guess. That figure belonge
 | Flexible tape | The swatch and the rings. |
 | Matching yarn for sewing | Only if the working tail is not the seam. |
 
+![Dusty rose cotton yarn, an aluminum hook, two plain wooden rings, scissors, a yarn needle, stitch markers, and a tape on an oak counter](../../assets/articles/crochet-no-slip-kitchen-towel-holder-materials.jpg "Illustration. The supplies for this holder. Yarn amount is not weighed.")
+
 Painted or varnished rings are a poor match for the illustration, and a slick finish is a poor grip. That is a materials preference, not a test. Yarn labels are explained in the [yarn weight chart](/yarn-weight-chart/).
 
 ## Crochet Abbreviations in US Terms
@@ -91,6 +93,8 @@ This starts the yarn. It is not a stitch in the foundation count.
 2. Pull a second loop of working yarn through that loop.
 3. Put the second loop on the hook and tug the tail until it sits on the hook without slack.
 
+![A hand making a dusty rose slip knot on an aluminum crochet hook](../../assets/articles/crochet-no-slip-kitchen-towel-holder-slipknot.jpg "Illustration. The slip knot sits on the hook. It is not a counted stitch.")
+
 <figure class="diagram">
 <img src="/diagrams/towel-v2-01-slip.svg" alt="Diagram of a slip knot sitting on a crochet hook." width="480" height="311" loading="lazy" decoding="async" />
 <figcaption>Diagram. The slip knot starts the yarn. It is not a stitch.</figcaption>
@@ -103,6 +107,8 @@ This starts the yarn. It is not a stitch in the foundation count.
 3. Repeat for the chain the sample eventually sets.
 
 Do not start from a chain count copied off a different towel holder. This strap’s chain is still open, because the width has not been measured from a swatch against the illustration.
+
+![A short dusty rose foundation chain on a crochet hook](../../assets/articles/crochet-no-slip-kitchen-towel-holder-chain.jpg "Illustration. A foundation chain in the strap color. The chain count is not set.")
 
 <figure class="diagram">
 <img src="/diagrams/towel-v2-02-chain.svg" alt="Diagram of a crochet foundation chain on a hook, without a set stitch count." width="480" height="305" loading="lazy" decoding="async" />
@@ -117,6 +123,8 @@ This is the stitch the strap is planned in. The longer lesson is [the five basic
 2. Insert the hook under both loops of the stitch, or under the chain on row 1.
 3. Yarn over and pull up a loop. Three loops are on the hook.
 4. Yarn over and pull through all three loops. One loop stays. That is one half double crochet.
+
+![A hand working half double crochet into a short dusty rose rectangle](../../assets/articles/crochet-no-slip-kitchen-towel-holder-hdc.jpg "Illustration. Half double crochet in the strap yarn. Row count is not set.")
 
 <figure class="diagram">
 <img src="/diagrams/towel-v2-03-insert.svg" alt="Diagram of a hook yarn-over, then inserted into a stitch." width="480" height="315" loading="lazy" decoding="async" />
@@ -180,6 +188,8 @@ The row list is waiting on the swatch. What is already fixed is the shape of the
 
 Fasten off only when the length matches the approved sample. If the seam is the sewn fold, leave a tail long enough to sew one end. That length is part of the open seam check.
 
+![A finished short dusty rose crochet rectangle lying flat, with no rings attached](../../assets/articles/crochet-no-slip-kitchen-towel-holder-strap.jpg "Illustration. The strap before either ring is attached.")
+
 <figure class="diagram">
 <img src="/diagrams/towel-v2-07-rows.svg" alt="Diagram of four rows of a dusty-rose half double crochet strap with the same stitch count each row." width="480" height="420" loading="lazy" decoding="async" />
 <figcaption>Diagram. The same stitch count on every row. That count is not set yet.</figcaption>
@@ -194,6 +204,8 @@ The sample to try first: fold the top allowance over the lower arc of the ring a
 The alternate: crochet the allowance with the ring held in the row, so the stitches enclose that same lower arc. Use it only if a sewn sample cannot match the illustration.
 
 A seam that is too short lets the ring slide out sideways. That is why no stitch count is printed for the seam yet.
+
+![A hand sewing a dusty rose strap over the lower arc of one wooden ring, leaving the upper arc bare](../../assets/articles/crochet-no-slip-kitchen-towel-holder-top-ring.jpg "Illustration. The top ring. Fabric covers the lower arc only.")
 
 <figure class="diagram">
 <img src="/diagrams/towel-v2-10-top.svg" alt="Diagram of a wooden ring with the hook through bare wood and the crochet strap covering only the lower arc." width="480" height="457" loading="lazy" decoding="async" />
@@ -211,6 +223,8 @@ The bottom ring carries the towel. The strap covers the upper arc. The lower hal
 
 Use the same method as the top, mirrored. A sewn fold is again the first sample. The stitches still do not go through the wood.
 
+![A hand sewing the lower end of the dusty rose strap over the upper arc of the bottom wooden ring](../../assets/articles/crochet-no-slip-kitchen-towel-holder-bottom-ring.jpg "Illustration. The bottom ring. The lower half stays open.")
+
 <figure class="diagram">
 <img src="/diagrams/towel-v2-12-bottom.svg" alt="Diagram of a crochet strap covering the upper arc of a wooden ring, with the lower half left open." width="480" height="456" loading="lazy" decoding="async" />
 <figcaption>Diagram. The strap covers the upper arc. The lower half stays open for the towel.</figcaption>
@@ -221,6 +235,8 @@ Use the same method as the top, mirrored. A sewn fold is again the first sample.
 Weave ends after the rings are on, so a tail you still need for sewing is not buried early. The site’s notes are in [Weaving In Ends](/weaving-in-ends-and-blocking/).
 
 Run the tail through the back of the stitches, then back on itself for a short distance, and trim. Do not run the tail through the wood. Steam the strap from a distance if it curls. Do not iron the stitches flat.
+
+![A hand weaving a dusty rose yarn tail into the back of the strap between two wooden rings](../../assets/articles/crochet-no-slip-kitchen-towel-holder-ends.jpg "Illustration. The tail goes through the crochet, not through the wood.")
 
 <figure class="diagram">
 <img src="/diagrams/towel-v2-13-weave.svg" alt="Diagram of a yarn tail woven across the back of a dusty-rose crochet strap." width="480" height="352" loading="lazy" decoding="async" />
@@ -234,6 +250,8 @@ Pass the towel through the bottom ring only. The top ring is for the hook. Bring
 If the towel will not go in, the ring is too small for that towel, or the seam has closed the opening. Do not fix that by adding a second ring beside the first. That would be a different holder.
 
 Hang it and watch it. A damp towel weighs more than a dry one. This page does not report that test.
+
+![A hand passing a cream towel with rose stripes through the bottom wooden ring of the hanging holder](../../assets/articles/crochet-no-slip-kitchen-towel-holder-towel.jpg "Illustration. The towel goes through the bottom ring only.")
 
 <figure class="diagram">
 <img src="/diagrams/towel-v2-14-towel.svg" alt="Diagram of a towel passed through the bottom wooden ring only, under a short crochet strap." width="480" height="591" loading="lazy" decoding="async" />
