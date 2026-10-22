@@ -155,6 +155,12 @@ const en = {
   "premium.cat.storage": "Storage & Organization",
   "premium.cat.christmas": "Christmas Patterns",
   "premium.cat.bags": "Bags & Accessories",
+  "arrival.headline": "Love This Project? Make It Easier.",
+  "arrival.body":
+    "Get the premium printable PDF with clear, step-by-step instructions and beautiful illustrations.",
+  "arrival.cta": "Get the Premium PDF on Etsy",
+  "arrival.continue": "Continue with the Free Tutorial",
+  "arrival.dismiss": "Close",
 } as const;
 
 export type UiKey = keyof typeof en;
@@ -310,6 +316,12 @@ const es: Record<UiKey, string> = {
   "premium.cat.storage": "Orden y almacenaje",
   "premium.cat.christmas": "Patrones de Navidad",
   "premium.cat.bags": "Bolsos y accesorios",
+  "arrival.headline": "¿Te gusta este proyecto? Hazlo más fácil.",
+  "arrival.body":
+    "Consigue el PDF premium imprimible, con instrucciones claras paso a paso e ilustraciones cuidadas.",
+  "arrival.cta": "Consigue el PDF premium en Etsy",
+  "arrival.continue": "Seguir con el tutorial gratis",
+  "arrival.dismiss": "Cerrar",
 };
 
 const fr: Record<UiKey, string> = {
@@ -463,6 +475,12 @@ const fr: Record<UiKey, string> = {
   "premium.cat.storage": "Rangement",
   "premium.cat.christmas": "Modèles de Noël",
   "premium.cat.bags": "Sacs et accessoires",
+  "arrival.headline": "Vous aimez ce projet ? Rendez-le plus simple.",
+  "arrival.body":
+    "Obtenez le PDF premium à imprimer, avec des instructions claires pas à pas et de belles illustrations.",
+  "arrival.cta": "Obtenir le PDF premium sur Etsy",
+  "arrival.continue": "Continuer le tutoriel gratuit",
+  "arrival.dismiss": "Fermer",
 };
 
 const it: Record<UiKey, string> = {
@@ -616,6 +634,12 @@ const it: Record<UiKey, string> = {
   "premium.cat.storage": "Ordine e contenitori",
   "premium.cat.christmas": "Schemi di Natale",
   "premium.cat.bags": "Borse e accessori",
+  "arrival.headline": "Ti piace questo progetto? Rendilo più semplice.",
+  "arrival.body":
+    "Scarica il PDF premium da stampare, con istruzioni chiare passo passo e belle illustrazioni.",
+  "arrival.cta": "Prendi il PDF premium su Etsy",
+  "arrival.continue": "Continua con il tutorial gratuito",
+  "arrival.dismiss": "Chiudi",
 };
 
 export const UI: Record<Locale, Record<UiKey, string>> = {

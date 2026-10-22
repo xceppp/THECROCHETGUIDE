@@ -89,6 +89,16 @@ function dismissed(): boolean {
   }
 }
 
+/** Arrival close lasts seven days and also keeps the mobile bar quiet. */
+function arrivalDismissed(): boolean {
+  try {
+    const until = Number(localStorage.getItem("ce-etsy-arrival-until") || 0);
+    return Number.isFinite(until) && until > Date.now();
+  } catch {
+    return false;
+  }
+}
+
 function setBar(open: boolean) {
   const bar = stickyBar();
   if (!bar) return;
@@ -117,7 +127,7 @@ function setBar(open: boolean) {
 
 function updateSticky() {
   const bar = stickyBar();
-  if (!bar || dismissed() || DESKTOP.matches || consentOrMenuOpen()) {
+  if (!bar || dismissed() || arrivalDismissed() || DESKTOP.matches || consentOrMenuOpen()) {
     setBar(false);
     return;
   }
@@ -151,6 +161,24 @@ function onClick(event: Event) {
     for (const card of grid.querySelectorAll<HTMLElement>("[data-category]")) {
       card.hidden = id !== "all" && card.dataset.category !== id;
     }
+    return;
+  }
+
+  const arrivalDismiss = target.closest<HTMLButtonElement>("[data-arrival-dismiss]");
+  if (arrivalDismiss) {
+    try {
+      localStorage.setItem(
+        "ce-etsy-arrival-until",
+        String(Date.now() + 7 * 24 * 60 * 60 * 1000),
+      );
+    } catch {
+      /* Private mode still hides the card for this view. */
+    }
+    document.documentElement.dataset.arrivalOff = "1";
+    const card = arrivalDismiss.closest<HTMLElement>(".arrival-offer");
+    if (card) card.hidden = true;
+    send("etsy_offer_dismiss", arrivalDismiss);
+    setBar(false);
     return;
   }
 

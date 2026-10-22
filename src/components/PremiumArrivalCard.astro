@@ -1,0 +1,98 @@
+---
+import PremiumPatternMedia from "./PremiumPatternMedia.astro";
+import { destinationFor, type PremiumPattern } from "../data/premiumPatterns";
+import { localizePattern } from "../data/premiumPatternCopy";
+import { DEFAULT_LOCALE, t, type Locale } from "../i18n";
+
+interface Props {
+  product: PremiumPattern;
+  articleSlug: string;
+  tutorialHref: string;
+  locale?: Locale;
+}
+
+const { product, articleSlug, tutorialHref, locale = DEFAULT_LOCALE } = Astro.props;
+const view = localizePattern(product, locale);
+const destination = destinationFor(product);
+const headingId = `arrival-offer-${product.id}`;
+---
+
+<script is:inline>
+  (function () {
+    if (document.documentElement.dataset.arrivalOff === "1") return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.documentElement.dataset.arrivalMotion = "1";
+  })();
+</script>
+<aside
+  class="arrival-offer no-print"
+  aria-labelledby={headingId}
+  data-etsy-view="1"
+  data-etsy-offer-block
+  data-placement="article_arrival"
+  data-article-slug={articleSlug}
+  data-product-id={product.id}
+  data-product-title={view.title}
+  data-destination-type={destination.type}
+  data-destination-url={destination.url}
+>
+  <figure class="arrival-offer__media">
+    <PremiumPatternMedia
+      product={view}
+      loading="eager"
+      sizes="(min-width: 1100px) 280px, 120px"
+    />
+    <figcaption>{t(locale, "premium.illustration")}</figcaption>
+  </figure>
+  <div class="arrival-offer__copy">
+    <button
+      type="button"
+      class="arrival-offer__close"
+      data-arrival-dismiss
+      data-placement="article_arrival"
+      data-article-slug={articleSlug}
+      data-product-id={product.id}
+      data-product-title={view.title}
+      data-destination-type={destination.type}
+      data-destination-url={destination.url}
+    >
+      {t(locale, "arrival.dismiss")}
+    </button>
+    <h2 id={headingId}>{t(locale, "arrival.headline")}</h2>
+    <p>{t(locale, "arrival.body")}</p>
+    <a
+      class="premium-cta arrival-offer__cta"
+      href={destination.url}
+      target="_blank"
+      rel="noopener noreferrer"
+      data-etsy-event="etsy_offer_click"
+      data-placement="article_arrival"
+      data-article-slug={articleSlug}
+      data-product-id={product.id}
+      data-product-title={view.title}
+      data-destination-type={destination.type}
+      data-destination-url={destination.url}
+    >
+      {t(locale, "arrival.cta")}
+      <span aria-hidden="true"> →</span>
+      <span class="sr-only"> {t(locale, "premium.srNewTab")}</span>
+    </a>
+    <a class="arrival-offer__continue" href={tutorialHref}>
+      {t(locale, "arrival.continue")}
+    </a>
+  </div>
+</aside>
+<script is:inline>
+  (function () {
+    var card = document.querySelector(".arrival-offer");
+    if (!card) return;
+    if (document.documentElement.dataset.arrivalOff === "1") return;
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) return;
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        card.classList.add("is-in");
+      });
+    });
+  })();
+</script>

@@ -12,7 +12,7 @@ import StructuredData from "../components/StructuredData.astro";
 import StitchChart from "../components/StitchChart.astro";
 import StageChecklist from "../components/StageChecklist.astro";
 import PremiumPdfCta from "../components/PremiumPdfCta.astro";
-import PremiumPatternCard from "../components/PremiumPatternCard.astro";
+import PremiumArrivalCard from "../components/PremiumArrivalCard.astro";
 import PremiumPatternPreview from "../components/PremiumPatternPreview.astro";
 import EtsyStickyBar from "../components/EtsyStickyBar.astro";
 import PremiumPatternClose from "../components/PremiumPatternClose.astro";
@@ -123,15 +123,26 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
   publishedTime={post.data.pubDate}
   modifiedTime={post.data.updatedDate ?? post.data.pubDate}
   image={socialImage}
+  imageAlt={post.data.title}
+  tags={post.data.tags}
+  section={category.label}
 >
   {/* Only worth a reading bar when there is enough article to get lost in. */}
   {toc.length > 2 && <ArticleProgress headings={toc} minutes={minutes} />}
 
   {/* Only course steps carry the slug, so opening a standalone article never
       counts toward progress. */}
-  <div class="mx-auto flex max-w-6xl items-start gap-10 px-5 py-10 sm:px-8 sm:py-14">
+  <div
+    class:list={[
+      "mx-auto flex max-w-6xl items-start gap-10 px-5 py-10 sm:px-8 sm:py-14",
+      offer && "has-arrival",
+    ]}
+  >
   <article
-    class="min-w-0 max-w-[740px] flex-1"
+    class:list={[
+      "min-w-0 max-w-[740px] flex-1",
+      offer && "has-arrival-article",
+    ]}
     data-article-slug={post.id}
     data-course-slug={step ? post.id : undefined}
   >
@@ -175,6 +186,19 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
       <h1 class="article-title">
         {post.data.title}
       </h1>
+    </header>
+
+    {
+      offer && (
+        <PremiumArrivalCard
+          product={offer}
+          articleSlug={post.id}
+          tutorialHref={tutorialHref}
+        />
+      )
+    }
+
+    <div class="article-intro">
       {
         post.data.quickAnswer && (
           <p class="article-dek quick-answer text-ink">
@@ -226,7 +250,7 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
           )
         }
       </div>
-    </header>
+    </div>
 
     {
       thumb && (
@@ -296,7 +320,7 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
     {
       toc.length > 2 && (
         <details
-          class="no-print mt-8 rounded-lg border border-rule bg-paper-deep px-5 py-3 lg:hidden"
+          class="article-toc-mobile no-print mt-8 rounded-lg border border-rule bg-paper-deep px-5 py-3 lg:hidden"
         >
           <summary class="min-h-11 cursor-pointer text-xs font-semibold tracking-wider text-ink-faint uppercase">
             On this page
@@ -354,15 +378,6 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
       <Content />
     </div>
 
-    {
-      offer && (
-        <PremiumPatternCard
-          product={offer}
-          articleSlug={post.id}
-          tutorialHref={tutorialHref}
-        />
-      )
-    }
     {offer && <PremiumPatternPreview product={offer} articleSlug={post.id} />}
     <script is:inline>
       (function () {
@@ -466,7 +481,7 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
     toc.length > 2 && (
       <nav
         aria-label="On this page"
-        class="no-print sticky top-8 hidden w-56 shrink-0 lg:block"
+        class="article-toc no-print sticky top-8 hidden w-56 shrink-0 lg:block"
       >
         <h2 class="text-xs font-semibold tracking-wider text-ink-faint uppercase">
           On this page

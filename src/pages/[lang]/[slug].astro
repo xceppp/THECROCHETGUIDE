@@ -11,9 +11,10 @@ import {
   type Locale,
 } from "../../i18n";
 import { getEnglishPosts, getLocalizedPost } from "../../lib/i18nContent";
+import { SITE } from "../../config";
 import { patternForArticle } from "../../data/premiumPatterns";
 import { patternHasImage } from "../../lib/premiumPatternImage";
-import PremiumPatternCard from "../../components/PremiumPatternCard.astro";
+import PremiumArrivalCard from "../../components/PremiumArrivalCard.astro";
 import PremiumPatternPreview from "../../components/PremiumPatternPreview.astro";
 import EtsyStickyBar from "../../components/EtsyStickyBar.astro";
 import PremiumPatternClose from "../../components/PremiumPatternClose.astro";
@@ -116,21 +117,25 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
       publishedTime={entry.data.pubDate}
       modifiedTime={entry.data.updatedDate ?? entry.data.pubDate}
       locale={locale}
+      image={new URL(`/social/${slug}-og.jpg`, SITE.url).href}
+      imageAlt={entry.data.title}
+      tags={entry.data.tags}
     >
-      <article class="mx-auto max-w-3xl px-6 py-10 sm:px-8" data-article-slug={slug}>
+      <article
+        class:list={[
+          "mx-auto px-6 py-10 sm:px-8",
+          "max-w-3xl",
+          offer && "has-arrival-article",
+        ]}
+        data-article-slug={slug}
+      >
         <p class="text-sm text-ink-faint">
           {t(locale, "card.minRead", { n: minutes })}
         </p>
         <h1 class="mt-2 font-serif text-4xl text-ink">{entry.data.title}</h1>
-        {entry.data.quickAnswer && (
-          <p class="mt-4 text-lg text-ink-soft">{entry.data.quickAnswer}</p>
-        )}
-        <div class="prose prose-article mt-10" id="free-tutorial">
-          <Content />
-        </div>
         {
           offer && (
-            <PremiumPatternCard
+            <PremiumArrivalCard
               product={offer}
               articleSlug={slug}
               tutorialHref={tutorialHref}
@@ -138,6 +143,12 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
             />
           )
         }
+        {entry.data.quickAnswer && (
+          <p class="quick-answer mt-4 text-lg text-ink-soft">{entry.data.quickAnswer}</p>
+        )}
+        <div class="prose prose-article mt-10" id="free-tutorial">
+          <Content />
+        </div>
         {offer && <PremiumPatternPreview product={offer} articleSlug={slug} locale={locale} />}
         <script is:inline>
           (function () {

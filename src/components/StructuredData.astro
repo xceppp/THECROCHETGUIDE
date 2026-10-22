@@ -55,10 +55,28 @@ const graph = {
       "@type": "BlogPosting",
       headline: post.data.title,
       description: post.data.description,
+      ...(post.data.quickAnswer ? { abstract: post.data.quickAnswer } : {}),
+      ...(post.data.tags.length > 0
+        ? { keywords: post.data.tags.join(", ") }
+        : {}),
+      articleSection: category.label,
+      isAccessibleForFree: true,
       image,
       datePublished: published,
       dateModified: modified,
       inLanguage: "en-US",
+      contentLocation: {
+        "@type": "Country",
+        name: "United States",
+      },
+      ...(post.data.quickAnswer
+        ? {
+            speakable: {
+              "@type": "SpeakableSpecification",
+              cssSelector: [".quick-answer"],
+            },
+          }
+        : {}),
       author: {
         "@type": "Person",
         name: SITE.author.name,

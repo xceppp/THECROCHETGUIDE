@@ -1,12 +1,12 @@
 ---
 title: "How to Crochet a Hanging Plastic Bag Holder for Your Kitchen"
-description: "Crochet a pale yellow square-mesh grocery bag dispenser with a front oval opening, two hanging straps, and three 3D lemon appliqués. Full stitch-by-stitch tutorial with diagrams."
+description: "Crochet a pale yellow mesh grocery-bag holder with a front oval, two straps, and three lemons. US terms, with diagrams."
 pubDate: 2026-10-20
 updatedDate: 2026-10-20
 category: patterns
 level: beginner
 printable: true
-howTo: false
+howTo: true
 featured: true
 pinned: true
 draft: false
