@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420" role="img">
+<title>Rows of the strap</title>
+<desc>Each row of the strap is half double crochet through both loops, with the same stitch count. The count is not set.</desc>
+<rect width="480" height="420" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<circle cx="36" cy="40" r="20" fill="#b0604a"/><text x="36" y="48" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">9</text><text x="68" y="48" font-size="24" fill="#51413C" text-anchor="start" font-weight="bold">Same count every row</text><rect x="70" y="88" width="300" height="28" rx="4" fill="#B77983" opacity="0.45"/><rect x="70" y="124" width="300" height="28" rx="4" fill="#B77983" opacity="0.6"/><rect x="70" y="160" width="300" height="28" rx="4" fill="#B77983" opacity="0.75"/><rect x="70" y="196" width="300" height="28" rx="4" fill="#B77983" opacity="0.8999999999999999"/><text x="24" y="258" font-size="22" fill="#51413C" text-anchor="start">Half double crochet across, both</text>
+<text x="24" y="285.5" font-size="22" fill="#51413C" text-anchor="start">loops. The row you just finished and</text>
+<text x="24" y="313" font-size="22" fill="#51413C" text-anchor="start">the next row must have the same</text>
+<text x="24" y="340.5" font-size="22" fill="#51413C" text-anchor="start">number of stitches. That number is</text>
+<text x="24" y="368" font-size="22" fill="#51413C" text-anchor="start">not set yet.</text>
+</svg>

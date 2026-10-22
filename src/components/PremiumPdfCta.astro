@@ -1,0 +1,69 @@
+---
+interface Props {
+  /** Real Etsy listing only. Any other URL is ignored. */
+  etsyUrl?: string;
+}
+
+const { etsyUrl } = Astro.props;
+const listing =
+  etsyUrl && /^https:\/\/(www\.)?etsy\.com\//i.test(etsyUrl) ? etsyUrl : undefined;
+---
+
+<aside class="pdf-cta" aria-labelledby="pdf-cta-title">
+  <p class="kicker">Crochet Explained</p>
+  <h2 id="pdf-cta-title">Prefer a Printable Step-by-Step Pattern?</h2>
+  <p>
+    A premium PDF is planned for this holder. The planned file would gather a
+    complete illustrated row-by-row tutorial, close-up stitch guidance, assembly
+    references, and printable instructions.
+  </p>
+  <p>
+    It is not available, not tested, and not for sale. No listing link is shown
+    until an approved sample and a real Etsy URL are supplied.
+  </p>
+  {
+    listing && (
+      <p>
+        <a href={listing}>Open the Etsy listing</a>
+      </p>
+    )
+  }
+</aside>
+
+<style>
+  .pdf-cta {
+    margin-top: 2.5rem;
+    max-width: 740px;
+    padding: 1.25rem 1.15rem;
+    background: #faf6f0;
+    color: #51413c;
+    border: 1px solid #baa79a;
+    border-radius: 0.4rem;
+  }
+
+  .kicker {
+    margin: 0 0 0.35rem;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #858f7d;
+  }
+
+  h2 {
+    margin: 0 0 0.6rem;
+    font-family: Georgia, "Palatino Linotype", Palatino, serif;
+    font-size: 1.35rem;
+    line-height: 1.25;
+    color: #51413c;
+  }
+
+  p {
+    margin: 0.55rem 0 0;
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  a {
+    color: #b77983;
+  }
+</style>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 461" role="img">
+<title>Strap bands</title>
+<desc>The strap has a top allowance, a center, and a bottom allowance. Row counts are not set.</desc>
+<rect width="480" height="461" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<circle cx="36" cy="40" r="20" fill="#b0604a"/><text x="36" y="48" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">8</text><text x="68" y="48" font-size="24" fill="#51413C" text-anchor="start" font-weight="bold">Three bands</text><rect x="150" y="84" width="140" height="56" fill="#E7C2C8"/><rect x="150" y="140" width="140" height="120" fill="#B77983"/><rect x="150" y="260" width="140" height="56" fill="#E7C2C8"/><text x="310" y="120" font-size="22" fill="#51413C" text-anchor="start">Top rows</text><text x="310" y="204" font-size="22" fill="#51413C" text-anchor="start">Center</text><text x="310" y="294" font-size="22" fill="#51413C" text-anchor="start">Bottom rows</text><text x="24" y="354" font-size="22" fill="#51413C" text-anchor="start">The pale bands fold over the rings.</text>
+<text x="24" y="381.5" font-size="22" fill="#51413C" text-anchor="start">How many rows each band needs is not</text>
+<text x="24" y="409" font-size="22" fill="#51413C" text-anchor="start">set.</text>
+</svg>

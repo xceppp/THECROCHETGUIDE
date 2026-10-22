@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 520" role="img" aria-labelledby="title desc">
+  <title id="title">Draft diagram of a half double crochet</title>
+  <desc id="desc">US half double crochet: yarn over, insert, pull up a loop, yarn over, pull through three loops.</desc>
+  <rect width="480" height="520" fill="#FAF6F0"/>
+  <text x="24" y="40" fill="#858F7D" font-family="Georgia, serif" font-size="22">Draft. Standard stitch, not a count.</text>
+  <text x="24" y="84" fill="#51413C" font-family="Georgia, serif" font-size="28">US half double crochet</text>
+  <text x="24" y="140" fill="#51413C" font-family="Georgia, serif" font-size="22">1. Yarn over.</text>
+  <text x="24" y="180" fill="#51413C" font-family="Georgia, serif" font-size="22">2. Insert the hook under both loops.</text>
+  <text x="24" y="220" fill="#51413C" font-family="Georgia, serif" font-size="22">3. Yarn over and pull up a loop.</text>
+  <text x="24" y="260" fill="#51413C" font-family="Georgia, serif" font-size="22">Three loops are on the hook.</text>
+  <text x="24" y="300" fill="#51413C" font-family="Georgia, serif" font-size="22">4. Yarn over and pull through all three.</text>
+  <text x="24" y="340" fill="#51413C" font-family="Georgia, serif" font-size="22">One loop stays. That is one hdc.</text>
+  <path d="M70 400 h220" stroke="#B77983" stroke-width="8" stroke-linecap="round"/>
+  <path d="M150 400 c20 -36 50 -36 70 0" fill="none" stroke="#B77983" stroke-width="8"/>
+  <text x="24" y="470" fill="#858F7D" font-family="Georgia, serif" font-size="20">UK half treble. Chain-1 is not a stitch.</text>
+</svg>

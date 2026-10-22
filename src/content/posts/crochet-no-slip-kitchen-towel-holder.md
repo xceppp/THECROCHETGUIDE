@@ -1,270 +1,295 @@
 ---
-title: "How to Crochet a No-Slip Kitchen Towel Holder"
-description: "Crochet a cotton towel holder sized to your handle, with a ridged fold and two wooden rings. US terms. Sizes come from gauge."
+title: "How to Crochet a Compact No-Slip Kitchen Towel Holder"
+metaTitle: "Crochet Kitchen Towel Holder Pattern"
+description: "A compact cotton crochet towel holder with two wooden rings, one above the other. Assembly counts are still being checked. US terms."
 pubDate: 2026-10-21
 category: patterns
 level: beginner
-howTo: true
-printable: true
+howTo: false
+printable: false
 tags: ["towel holder", "kitchen", "cotton", "beginner"]
-quickAnswer: "Crochet a dense 12-stitch by 28-row half double crochet strip in cotton, work the middle six rows in the back loop only, fold it over the handle, and lock two wooden rings with a tight yarn wrap."
+quickAnswer: "A short cotton strap with one wooden ring above it and one below. The top ring hangs on a cool hook. The bottom ring holds the towel. Stitch counts and the seam are not set yet."
 glance:
-  time: "About 1.5 to 2 hours the first time"
-  size: "About 8 cm wide at the target gauge, plus the rings"
-  yarn: "Worsted cotton, about 45 g as a shopping estimate"
-  hook: "4.0 mm, or the hook that hits the gauge"
-  yardage: "Weigh a swatch. The 45 g figure is not a weighed holder."
+  yarn: "Worsted cotton, dusty rose. Amount not weighed yet."
+  hook: "4.0 mm to start, then whatever hits gauge"
 ---
 
-A kitchen towel slides off an oven handle because the handle is smooth and the towel has nothing to grip. A crochet holder stays put only if the strap hugs the bar and the towel is pinched, not merely looped.
+A towel on a smooth hook has nothing to hold it. This holder is a short dusty-rose cotton strap with one wooden ring at the top and one wooden ring at the bottom. The top ring is for a cool hook. The bottom ring is for the towel.
 
-This holder is a short cotton strip, folded over the handle, with two wooden rings at the bottom. The middle of the strip is ridged so it bites the bar. The rings sit between the two layers, and yarn wrapped over their tops keeps the towel from pulling free.
+![Compact dusty-rose crochet towel holder with one wooden ring above the strap and one below, hanging from a cabinet hook, with a striped towel through the bottom ring](../../assets/articles/crochet-no-slip-kitchen-towel-holder-result.jpg "Illustration. One wooden ring above the strap, one below, towel through the bottom ring.")
 
-US terms. US half double crochet is UK half treble. [Abbreviations](/crochet-abbreviations-chart/). The pictures are illustrations. The widths below are arithmetic from the stated gauge, not measurements of a finished holder.
+The rings are stacked. They are not side by side, and the strap does not fold over the rail. In the illustration, the hook passes through bare wood at the top of the upper ring, the strap covers the lower arc of that ring, and the towel passes through the open bottom of the lower ring.
+
+US terms. US half double crochet is UK half treble. Stitch names are in the [abbreviations chart](/crochet-abbreviations-chart/). The picture is an illustration of the intended holder. Chain count, row count, and the ring seam are not finished, so this is not yet a pattern you can complete from the numbers alone. “No-slip” is the name of the project, not a tested claim.
 
 <div class="warning">
 
-Cotton can scorch. Do not hang this on an oven handle while the oven is on, or on any bar that gets hot. Use it on a cool handle, a cabinet pull, a dishwasher, or a fridge. Keep it away from burners and open flame. Wooden rings are a choking hazard for small children and pets.
+Cotton can scorch. Hang this only on a cool hook or a cool handle. Do not use it on a burner, an open flame, or an oven door while the oven is on. Wooden rings are a choking hazard for small children and pets. No weight limit is stated, because none has been measured.
 
 </div>
 
-## What you are making
+## What We're Making: Compact Two-Ring Towel Holder
 
-![Dusty-rose crochet towel holder on an oven handle with two wooden rings and a striped towel](../../assets/articles/crochet-no-slip-kitchen-towel-holder-result.jpg "Illustration. Folded cotton strap, two rings, and a towel through both.")
+The crochet is a dense rectangle of half double crochet in worsted cotton, color target dusty rose. One unfinished light wooden ring sits at each end of that rectangle. The strap is the short link between them.
 
-<figure class="diagram">
-<img src="/diagrams/towel-holder-anatomy.svg" alt="Diagram of a towel holder folded over a handle, with a ridged fold, two wooden rings, a yarn wrap, and a towel through the rings." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. The strap folds over the bar. The rings and the wrap hold the towel.</figcaption>
-</figure>
+There is no third ring, no pair of rings next to each other, and no fold that drapes across a kitchen bar. An older idea for this page did that. Those instructions do not build the holder in the picture.
 
-At the target gauge, the strip is about 8 cm (3 in) wide. Each side hangs about 9 to 10 cm (3.5 to 4 in) below the bar, and the rings add more drop. Plan on 1.5 to 2 hours the first time. A second holder is faster because the fold zone is already decided.
+## Why This Design Is Useful
 
-A shopping estimate is about 45 g (1.6 oz) of worsted cotton, including the wrap. That is not a weighed holder. Weigh your swatch and scale it.
+The towel stays off the counter, and it stays off a hot oven door, because the holder hangs from a cool hook instead of wrapping the oven handle. The two rings split the work. The top ring meets the hook. The bottom ring meets the towel.
 
-## Why holders slip
+That is the intention. The strap holds a ring only if the fabric actually traps it, and the towel stays only if it fits the opening. Those two things still have to be checked on a sample.
 
-A holder fails in one of three ways. The strap drifts along the bar. The strap slides off the bar. Or the towel pulls out of the ring.
+## Finished Product and Construction Overview
 
-<figure class="diagram">
-<img src="/diagrams/towel-holder-slip.svg" alt="Diagram listing three slip problems: sliding sideways, sliding off the bar, and the towel falling out, each with its fix." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. Cotton and gauge, a sized fold, then two wrapped rings.</figcaption>
-</figure>
+The shape, before any row numbers:
 
-This pattern uses all three fixes:
+1. Crochet a dense rectangle in worsted cotton.
+2. Leave extra rows at each end for the rings. How many is not set.
+3. Close the top extra rows around the lower arc of the top ring. Leave the upper arc bare so the hook can pass through.
+4. Close the bottom extra rows around the upper arc of the bottom ring. Leave the lower half open for the towel.
+5. Sew or crochet those closures through the fabric only, not through the wood.
+6. Weave the ends.
+7. Pass the towel through the bottom ring only.
 
-1. **Cotton, not acrylic.** Cotton has friction and almost no stretch. Acrylic slides on metal and can melt near heat.
-2. **A dense fabric.** A hook one size smaller than the ball band usually suggests makes a firmer surface.
-3. **A ridged fold.** The middle rows are worked in the back loop only. The unused front loops become ribs that sit on the bar.
-4. **A measured fit.** The fold zone changes with the handle. A strap made for a thin rail will gap on a thick bar, and the reverse will not go on.
-5. **Two rings and a wrap.** One smooth ring lets a towel skate out. Two rings pinch it, and the wrap roughens the wood.
+The first sample to make is a sewn fold: the extra rows fold over the ring and a whipstitch closes the fold on the back of the strap. The other method is to crochet those rows with the ring held in the work, so the stitches enclose the same arc. Neither method has been crocheted yet, so neither stitch count is published.
 
-Measure the handle before you chain. That is the step that decides the fold.
+The strap in the illustration is the short proportion. A longer drawing of this same stacked-ring idea was set aside. “About 40% shorter” describes that drawing. It is not a row count.
 
-## Materials
+## Materials and Tools
 
-![Cotton yarn, a hook, two wooden rings, scissors, a needle, and a tape](../../assets/articles/crochet-no-slip-kitchen-towel-holder-1.jpg "Illustration. Materials for one holder. Yardage is a shopping estimate.")
+Nothing here has been weighed. Do not buy from a 45 g guess. That figure belonged to a different holder.
 
-| Item | Use |
+| Item | Role |
 | --- | --- |
-| Worsted cotton, weight 4 | Grip and washing. About 45 g is a shopping estimate, not a weighed piece. |
-| 4.0 mm hook (US G/6) | Only if it hits the gauge below. [Hook chart](/crochet-hook-size-conversion-chart/). |
-| Two wooden rings | 6 cm (2.4 in) outer diameter, about 4.5 cm inside, 8 to 10 mm thick. Unfinished beech or maple. |
-| Tapestry needle and scissors | Sewing the corners and hiding the wrap tail. |
-| Stitch markers | Mark the first and last fold rows. |
-| Soft tape | Measure the bar, not just its thickness. |
+| 100% worsted cotton, dusty rose | The strap. Amount waits on a finished piece. |
+| 4.0 mm hook | The hook to start with. Change it if the swatch misses. [Hook chart](/crochet-hook-size-conversion-chart/). |
+| Two unfinished wooden rings | One above, one below. About 6 cm outer diameter is the design target, not a ring that has been measured. |
+| Tapestry needle | The sewn fold, and the ends. |
+| Scissors | |
+| Stitch markers | The allowance rows, once those rows exist. |
+| Flexible tape | The swatch and the rings. |
+| Matching yarn for sewing | Only if the working tail is not the seam. |
 
-Optional: a 1 cm strip of fabric-safe silicone grip tape inside the fold, for a slick stainless bar. Sand rough rings with 220 grit and wipe the dust off before you wrap. Painted or varnished rings chip or slide. Skip them.
+Painted or varnished rings are a poor match for the illustration, and a slick finish is a poor grip. That is a materials preference, not a test. Yarn labels are explained in the [yarn weight chart](/yarn-weight-chart/).
 
-A 5 cm ring is tight for a hand towel. A 6 cm ring is the size this pattern is written for. A 7 cm ring suits a thick bar towel, and the wrap band needs a few extra turns.
-
-| Yarn | For this holder |
-| --- | --- |
-| 100% cotton, worsted | Best grip and wash. |
-| Mercerized cotton | A bit slick. Work it tighter. |
-| Cotton and linen | Fine. Slightly stiffer. |
-| Cotton and acrylic, at least 60% cotton | Usable. Less grip. |
-| 100% acrylic | Skip it. It slides, and it can melt near heat. |
-| Wool | Skip it. Moisture and heat are a poor mix. |
-
-Mid tones hide splatter and lint better than stark white or solid black. [Yarn weights](/yarn-weight-chart/).
-
-## Stitches
-
-You need a chain, [half double crochet](/basic-crochet-stitches/), and a whipstitch.
+## Crochet Abbreviations in US Terms
 
 | Abbreviation | US meaning | UK name |
 | --- | --- | --- |
 | ch | chain | chain |
-| hdc | half double crochet | half treble (htr) |
-| BLO | back loop only | back loop only |
-| st(s) | stitch(es) | stitch(es) |
+| hdc | half double crochet | half treble |
+| st | stitch | stitch |
 
-Half double crochet: yarn over, insert the hook, yarn over and pull up a loop (3 loops on the hook), yarn over, pull through all 3.
+The strap is planned in plain half double crochet through both loops. The full chart is [Crochet Abbreviations](/crochet-abbreviations-chart/).
 
-Each stitch top is a sideways V. The front loop is the one nearest you. The back loop is the one farther away. BLO means the hook goes under the back loop only. The front loops stay on the surface and make the ridge.
+## How to Make a Slip Knot
 
-## Gauge and the handle
+This starts the yarn. It is not a stitch in the foundation count.
 
-Gauge is the grip. Loose half double crochet stretches and slides.
-
-**Target, in hdc with a 4.0 mm hook and worsted cotton: 15 to 16 stitches and 11 to 12 rows = 10 cm (4 in).**
-
-1. Chain 20.
-2. Hdc in the 2nd chain from the hook and across (19 hdc).
-3. Chain 1, turn, hdc across, until you have 14 rows.
-4. Measure the center 10 cm without stretching. [Gauge](/crochet-gauge/).
-
-| Swatch | Next step |
-| --- | --- |
-| 15 to 16 sts and 11 to 12 rows in 10 cm | Use this hook. |
-| Fewer than 15 sts | The fabric is loose. Try 3.5 mm. |
-| More than 17 sts | The fabric is stiff. Try 4.5 mm. |
-
-If your row height is not about 0.85 cm, do not copy the fold chart blindly. Divide your wrap length by your own row height.
-
-### Measure wrap length A
-
-Drape a tape over the bar the way the strap will sit: up the front, over the top, down the back. That curve is A. A round tube and a flat bar with the same thickness do not share A.
+1. Lay the yarn over itself to make a loop.
+2. Pull a second loop of working yarn through that loop.
+3. Put the second loop on the hook and tug the tail until it sits on the hook without slack.
 
 <figure class="diagram">
-<img src="/diagrams/towel-holder-measure.svg" alt="Diagram comparing wrap length over a round bar and a flat bar, with the fold-row formula." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. A is the path over the top, plus ease, divided by row height.</figcaption>
+<img src="/diagrams/towel-v2-01-slip.svg" alt="Diagram of a slip knot sitting on a crochet hook." width="480" height="311" loading="lazy" decoding="async" />
+<figcaption>Diagram. The slip knot starts the yarn. It is not a stitch.</figcaption>
 </figure>
 
-**Fold rows = (A + 1 cm ease) ÷ your centimeters per row, rounded to an even number.**
+## How to Crochet a Foundation Chain
 
-The chart uses 0.85 cm per row, which sits inside the 11 to 12 rows per 10 cm target. Check: (4.5 + 1) ÷ 0.85 = 6.5, rounded to the even number 6.
+1. Yarn over.
+2. Pull the yarn through the loop on the hook. That is one chain.
+3. Repeat for the chain the sample eventually sets.
 
-| Bar | Wrap length A | Fold rows at 0.85 cm |
+Do not start from a chain count copied off a different towel holder. This strap’s chain is still open, because the width has not been measured from a swatch against the illustration.
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-02-chain.svg" alt="Diagram of a crochet foundation chain on a hook, without a set stitch count." width="480" height="305" loading="lazy" decoding="async" />
+<figcaption>Diagram. Each pull through the loop is one chain. The strap’s chain count is not set.</figcaption>
+</figure>
+
+## How to Make Half Double Crochet
+
+This is the stitch the strap is planned in. The longer lesson is [the five basic stitches](/basic-crochet-stitches/).
+
+1. Yarn over.
+2. Insert the hook under both loops of the stitch, or under the chain on row 1.
+3. Yarn over and pull up a loop. Three loops are on the hook.
+4. Yarn over and pull through all three loops. One loop stays. That is one half double crochet.
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-03-insert.svg" alt="Diagram of a hook yarn-over, then inserted into a stitch." width="480" height="315" loading="lazy" decoding="async" />
+<figcaption>Diagram. Yarn over, then insert the hook.</figcaption>
+</figure>
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-04-loops.svg" alt="Diagram of three yarn loops on a crochet hook." width="480" height="289" loading="lazy" decoding="async" />
+<figcaption>Diagram. Three loops are on the hook.</figcaption>
+</figure>
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-05-finish.svg" alt="Diagram of pulling yarn through all three loops to finish one half double crochet." width="480" height="307" loading="lazy" decoding="async" />
+<figcaption>Diagram. Pull through all three. One loop left is one half double crochet.</figcaption>
+</figure>
+
+At the end of a row, chain 1 and turn. That chain does not count as a stitch. The first half double crochet of the new row goes into the first stitch. More on edges is in [The Turning Chain](/crochet-turning-chain/).
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-06-turn.svg" alt="Diagram of turning a row of half double crochet after a chain 1." width="480" height="310" loading="lazy" decoding="async" />
+<figcaption>Diagram. Chain 1 and turn. That chain is not a stitch.</figcaption>
+</figure>
+
+## Gauge and Sizing
+
+Make a swatch before you trust a width. The method is in [Crochet Gauge](/crochet-gauge/).
+
+Work a piece larger than 10 cm in this cotton and the hook you plan to use. Measure the center 10 cm without stretching. Write down stitches and rows. If the fabric looks looser than the illustration, use a smaller hook. If it looks stiff and closed-in, use a larger one. The illustration has not been measured with a tape, so this is a visual match until a sample exists.
+
+No finished width or length is stated here.
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-08-gauge.svg" alt="Diagram showing where to measure the center 10 cm of a crochet swatch." width="480" height="425" loading="lazy" decoding="async" />
+<figcaption>Diagram. Measure the center 10 cm. Write down the stitches and rows you find.</figcaption>
+</figure>
+
+## Planning Your Shorter Strap
+
+When a sample is approved, the length splits into three bands:
+
+- Extra rows that close over the top ring.
+- The visible strap between the rings.
+- Extra rows that close over the bottom ring.
+
+Until those bands are known, stop at the swatch. The illustration shows a compact strap, shorter than the first long drawing of this same holder, at the same width and the same ring size as that drawing. The drawing was not measured, so there is no centimeter here to turn into rows.
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-09-bands.svg" alt="Diagram of a short strap divided into top rows, a center, and bottom rows." width="480" height="461" loading="lazy" decoding="async" />
+<figcaption>Diagram. Pale bands fold over the rings. Their row counts are not set.</figcaption>
+</figure>
+
+## Making the Rectangular Strap: Row-by-Row Instructions
+
+The row list is waiting on the swatch. What is already fixed is the shape of the work, not the numbers.
+
+- Foundation chain: not set.
+- Row 1: half double crochet in the second chain from the hook and in each chain across. The count has to match on every later row.
+- Later rows: chain 1, turn, half double crochet in both loops of each stitch.
+- The last rows at each end are the ring allowances. Their row numbers are not set.
+- Count the end of every row. A strap that gains or drops a stitch will not meet the ring evenly.
+
+Fasten off only when the length matches the approved sample. If the seam is the sewn fold, leave a tail long enough to sew one end. That length is part of the open seam check.
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-07-rows.svg" alt="Diagram of four rows of a dusty-rose half double crochet strap with the same stitch count each row." width="480" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagram. The same stitch count on every row. That count is not set yet.</figcaption>
+</figure>
+
+## Attaching the Top Wooden Ring
+
+The top ring hangs on the hook. The strap has to hold the ring without covering the wood the hook needs.
+
+The sample to try first: fold the top allowance over the lower arc of the ring and sew that fold to the back of the strap. The stitches go through crochet only. The upper arc stays bare.
+
+The alternate: crochet the allowance with the ring held in the row, so the stitches enclose that same lower arc. Use it only if a sewn sample cannot match the illustration.
+
+A seam that is too short lets the ring slide out sideways. That is why no stitch count is printed for the seam yet.
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-10-top.svg" alt="Diagram of a wooden ring with the hook through bare wood and the crochet strap covering only the lower arc." width="480" height="457" loading="lazy" decoding="async" />
+<figcaption>Diagram. Bare wood at the top of the ring. The strap covers the lower arc.</figcaption>
+</figure>
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-11-sew.svg" alt="Diagram of a needle sewing a folded strap to itself, not through the wooden ring." width="480" height="336" loading="lazy" decoding="async" />
+<figcaption>Diagram. Sew the fold to the back of the strap. The needle does not go through the wood.</figcaption>
+</figure>
+
+## Attaching the Bottom Wooden Ring
+
+The bottom ring carries the towel. The strap covers the upper arc. The lower half stays open.
+
+Use the same method as the top, mirrored. A sewn fold is again the first sample. The stitches still do not go through the wood.
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-12-bottom.svg" alt="Diagram of a crochet strap covering the upper arc of a wooden ring, with the lower half left open." width="480" height="456" loading="lazy" decoding="async" />
+<figcaption>Diagram. The strap covers the upper arc. The lower half stays open for the towel.</figcaption>
+</figure>
+
+## Securing and Hiding Yarn Ends
+
+Weave ends after the rings are on, so a tail you still need for sewing is not buried early. The site’s notes are in [Weaving In Ends](/weaving-in-ends-and-blocking/).
+
+Run the tail through the back of the stitches, then back on itself for a short distance, and trim. Do not run the tail through the wood. Steam the strap from a distance if it curls. Do not iron the stitches flat.
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-13-weave.svg" alt="Diagram of a yarn tail woven across the back of a dusty-rose crochet strap." width="480" height="352" loading="lazy" decoding="async" />
+<figcaption>Diagram. Weave the tail through the back of the strap, not through the ring.</figcaption>
+</figure>
+
+## Inserting a Towel Through the Bottom Ring
+
+Pass the towel through the bottom ring only. The top ring is for the hook. Bring the two ends of the towel even so the ring sits in the fold.
+
+If the towel will not go in, the ring is too small for that towel, or the seam has closed the opening. Do not fix that by adding a second ring beside the first. That would be a different holder.
+
+Hang it and watch it. A damp towel weighs more than a dry one. This page does not report that test.
+
+<figure class="diagram">
+<img src="/diagrams/towel-v2-14-towel.svg" alt="Diagram of a towel passed through the bottom wooden ring only, under a short crochet strap." width="480" height="591" loading="lazy" decoding="async" />
+<figcaption>Diagram. The towel goes through the bottom ring only.</figcaption>
+</figure>
+
+## Troubleshooting and Fit Adjustments
+
+| What you see | What it may mean | What to change once a sample exists |
 | --- | --- | --- |
-| Thin rail, up to 1.5 cm thick | 3 cm | 4 |
-| Standard oven handle, 2 to 2.5 cm | 4.5 cm | 6 (written below) |
-| Thick handle, 2.5 to 3.5 cm | 6 cm | 8 |
-| Extra-thick or boxy bar | 7 cm or more | 10 |
+| The ring slides out of the end | The allowance is too short, or the seam missed the fold | More allowance, or a deeper seam. Not decided yet. |
+| The hook will not enter the top ring | Fabric covers the upper arc | Move the fold to the lower arc. |
+| The towel will not enter | The seam closed the lower half, or the ring is small for that towel | Open the lower half, or use a towel that fits the real inner diameter. |
+| The strap twists | The stitch count changed at an edge | Recount and pull back to an even row. |
+| The strap walks off the hook | The hook is slick, or the ring is varnished | A different cool hook. Cotton is not a promise that every hook will grip. |
 
-The written pattern is the 6-row fold. For 4, 8, or 10, change only the fold rows. Keep 11 rows of ordinary half double crochet on each side.
+## Customization
 
-## The strip
+Color can change. The construction should not, until a sample says a change is safe. Keep one ring above and one below. Do not add a button, a third ring, or a fold over the rail and still call it this holder.
 
-Twelve stitches, every row. Chain 1 at the start of a row does not count as a stitch. The first hdc goes into the first stitch, not into the chain-1.
+A wider or longer strap needs a new swatch and a new check that each ring still sits in its fold.
 
-<figure class="diagram">
-<img src="/diagrams/towel-holder-zones.svg" alt="Diagram of the strip in three bands: rows 1 to 11, rows 12 to 17 in the back loop, and rows 18 to 28." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. Read the strip from the bottom. The dark band is the fold.</figcaption>
-</figure>
+## Washing and Care
 
-**Foundation.** Chain 13.
+Cotton can be washed. A long soak with wooden rings has not been tried on this assembly. Until a sample has been washed, the careful version is: wash cool, dry flat, keep the holder off heat, and do not refinish the rings with a slick varnish.
 
-**Row 1.** Hdc in the 2nd chain from the hook and in each chain across. (12 hdc)
+## Frequently Asked Questions
 
-**Rows 2 to 11.** Chain 1, turn. Hdc in each stitch across. (12 hdc). Body A is done.
+### Are the two rings side by side?
 
-**Rows 12 to 17, the fold.** Chain 1, turn. Hdc in the back loop only of each stitch. (12 hdc). Mark the first stitch of row 12 and the last stitch of row 17.
+No. One ring is above the strap and one is below. A holder that folds over a bar, with two rings next to each other, is a different object. Its stitch counts do not build this one.
 
-**Rows 18 to 28.** Chain 1, turn. Hdc in both loops of each stitch. (12 hdc). Body B is done.
+### Can I follow a row count today?
 
-Fasten off and leave a 60 cm (24 in) tail for sewing. Weave in the starting tail. [Ends](/weaving-in-ends-and-blocking/).
+No. The chain, the rows, and the seam stay unpublished until a sample is measured.
 
-![A flat dusty-rose strip with a ridged center](../../assets/articles/crochet-no-slip-kitchen-towel-holder-2.jpg "Illustration. The middle band is the back-loop fold zone.")
+### Will it keep a towel from falling?
 
-Count at the end of every row. A strip that drifts to 11 or 13 looks crooked when it is folded. The last stitch of the row is a real stitch. Do not skip it.
+That is the aim. It is not a result. It depends on the inner size of the bottom ring, the towel, and a seam that has not been sewn on a sample yet.
 
-## Assembly
+### Can I hang it on the oven?
 
-Cut about 2.5 m (2.7 yd) of wrapping yarn before you start. If the strip curls, steam it from a distance or spray it and let it dry flat. Do not iron the stitches flat.
+Only when the oven is cold and the bar itself stays cool. Do not hang it where the handle heats up.
 
-### Fold
+## Crochet Explained Premium Printable PDF
 
-Right side out. The fold line is the middle of the ridge, between rows 14 and 15. The two short ends meet. The ridges become the curve that sits on the bar.
+Prefer a Printable Step-by-Step Pattern?
 
-<figure class="diagram">
-<img src="/diagrams/towel-holder-fold.svg" alt="Side view of the crochet strip folded over a round bar, ridges on the bar, both ends the same length." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. About 1 cm of ease. The strap should hug the bar, not choke it.</figcaption>
-</figure>
+A premium PDF is planned for this holder: the row-by-row tutorial, close-up stitch guidance, assembly references, and a printable sheet. That file is not for sale. There is no listing link until a sample is approved and a real Etsy address exists.
 
-Drape it on the real handle. You should be able to lift it slightly, and it should not flop. A gentle sideways tug should meet resistance. Too loose: take 2 rows out of the fold next time. Too tight to put on: add 2 rows.
+## More Crochet Kitchen Projects
 
-### Rings
+These are separate projects. They do not share this holder’s construction.
 
-Set the rings side by side. Slide the top of the pair 1.5 to 2 cm (about 3/4 in) between the front and back layers. Clip the bottom corners so the rings cannot walk.
+- [A hanging plastic bag holder](/how-to-crochet-a-plastic-bag-holder/) for the same room, with a different shape.
+- [A bowl cozy](/how-to-crochet-a-bowl-cozy/) for the table.
+- [A mug cozy](/crochet-mug-cozy-for-beginners/) if you want a small cotton project with a known closure.
 
-<figure class="diagram">
-<img src="/diagrams/towel-holder-rings.svg" alt="Exploded diagram of a front crochet layer, two wooden rings, and a back layer, with the ring tops overlapping the strap." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. Tack the corners. Do not stitch through the wood.</figcaption>
-</figure>
-
-Thread the 60 cm tail. Whipstitch one bottom corner through the last row, 3 or 4 stitches, and make 2 or 3 passes. Do the other corner. Leave the middle open. The wrap closes it.
-
-### Wrap
-
-<figure class="diagram">
-<img src="/diagrams/towel-holder-wrap.svg" alt="Four steps for wrapping the rings: anchor the tail, wrap through the hole, build 14 to 18 wraps, hide the end." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. The band is about 2 cm wide and covers the join.</figcaption>
-</figure>
-
-1. Tuck the start of the wrapping yarn under the back edge of the strap. Leave a 10 cm tail.
-2. Pass the yarn through the center of both rings, around the back, and over the front. That is one wrap.
-3. Lay each wrap beside the last. Do not cross them. The first 3 or 4 wraps cover the tail.
-4. Stop at 14 to 18 wraps, a band about 2 cm (3/4 in) wide.
-5. Thread the end. Run it under 6 to 8 wraps on the back and snip it close.
-
-![A yarn wrap band over two wooden rings](../../assets/articles/crochet-no-slip-kitchen-towel-holder-3.jpg "Illustration. The wrap locks the rings to the strap.")
-
-Nudge gaps closed with a thumbnail. Line the side edges up with your fingers.
-
-## The slip test
-
-Hang a damp towel. Damp is heavier than dry, so it is the fair test.
-
-1. Push the holder sideways along the handle. It should resist.
-2. Tug the towel downward. The strap should not ride up or open.
-3. Yank a corner the way you would in a hurry. A little shift is normal. The towel should stay in the rings.
-
-## Other sizes
-
-**Single crochet instead of half double.** Chain 13, sc in the 2nd chain and across (12 sc), chain 1, turn. At about 14 to 15 rows per 10 cm, use 34 rows: 13, then 8 in the back loop, then 13. It grips well and flexes less on a thick bar.
-
-**Wider strap.** Chain 17 and work 16 stitches for more fabric on a wide bar. Use a 7 cm ring if the towel is thick, and add 4 to 6 wraps.
-
-**Slick stainless.** Stick a 1 cm strip of fabric-safe silicone tape on the inside of the fold, between the ridge rows. It stays hidden.
-
-**Stripes.** Change color every 2 rows in the two bodies. Keep the fold zone one color so the ridge stays even.
-
-A small granny square sewn only around its edge can sit on the front. Sewing through the whole strap glues the layers and can ruin the hug on the bar.
-
-## Mistakes that show up later
-
-| What you see | What went wrong | What to change |
-| --- | --- | --- |
-| It drifts along the bar | Slick yarn or a loose gauge | Cotton, a smaller hook, or grip tape in the fold |
-| The top gaps open | Fold zone too long | Remove 2 fold rows |
-| It will not go on | Fold zone too short | Add 2 fold rows |
-| One end is wider | A stitch was gained or lost | Count 12 every row |
-| Rings twist inside the band | The wrap is slack | Rewrap tighter and add about 4 turns |
-| The towel pulls out | One smooth ring, or a thin towel | Two equal rings, more wraps, light sanding |
-| It stretches after a few weeks | Heavy wet towels on a loose fabric | Tighter cotton, and do not park a soaking towel in it |
-| Color runs | Dark dye | Wash the skein first, then wash cold to warm |
-
-## Care
-
-Hand wash, or machine wash gentle in a mesh bag, cold to warm, mild detergent, no bleach. Reshape and dry flat. Do not soak the rings for hours. Wipe them instead. Cotton can shrink a little on a first hot wash, so wash a swatch if the fit is already snug.
-
-## Frequently asked
-
-### Can I use acrylic?
-
-It will not grip the way cotton does, and it can melt if it touches heat. For this holder, use cotton, or a blend that is at least 60% cotton.
-
-### What if I do not have wooden rings?
-
-A smooth plastic or metal ring about 6 cm can stand in. Bamboo bangles sometimes work if the hole is large enough for the towel. Unfinished wood is the surface this wrap is written for.
-
-### Can I add a button?
-
-Only if a very slim rail lets the strap open. Sew a button on the front and a short chain loop on the back. Keep the loop snug. Most handles do not need it.
-
-### May I sell holders I make?
-
-Yes. Sell the finished objects. Link here instead of republishing the pattern text.
-
-The same cotton and the same half double crochet show up in a [bowl cozy](/how-to-crochet-a-bowl-cozy/). That page has the same heat limit: cotton is not a hot pad, and it does not belong on a live burner.
+Gauge, if you have not swatched yet, is [Crochet Gauge](/crochet-gauge/).

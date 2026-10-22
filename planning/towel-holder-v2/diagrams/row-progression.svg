@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" role="img" aria-labelledby="title desc">
+  <title id="title">Draft diagram of strap row bands</title>
+  <desc id="desc">A rectangle with an attachment allowance at each end and a plain center. No row numbers are assigned.</desc>
+  <rect width="480" height="560" fill="#FAF6F0"/>
+  <text x="24" y="40" fill="#858F7D" font-family="Georgia, serif" font-size="22">Draft diagram. Row counts are blank.</text>
+  <text x="24" y="84" fill="#51413C" font-family="Georgia, serif" font-size="28">Strap, not yet numbered</text>
+  <rect x="24" y="120" width="150" height="70" fill="#E7C2C8"/>
+  <rect x="24" y="190" width="150" height="180" fill="#B77983"/>
+  <rect x="24" y="370" width="150" height="70" fill="#E7C2C8"/>
+  <text x="190" y="162" fill="#51413C" font-family="Georgia, serif" font-size="22">Top rows: pending</text>
+  <text x="190" y="290" fill="#51413C" font-family="Georgia, serif" font-size="22">Center: pending</text>
+  <text x="190" y="412" fill="#51413C" font-family="Georgia, serif" font-size="22">Bottom rows: pending</text>
+  <text x="24" y="490" fill="#51413C" font-family="Georgia, serif" font-size="22">Same stitch count every row.</text>
+  <text x="24" y="528" fill="#858F7D" font-family="Georgia, serif" font-size="20">This is not the 28-row folded holder.</text>
+</svg>

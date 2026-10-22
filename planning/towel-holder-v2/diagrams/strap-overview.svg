@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 820" role="img" aria-labelledby="title desc">
+  <title id="title">Draft diagram of the compact two-ring towel holder</title>
+  <desc id="desc">One wooden ring above a short crochet strap and one wooden ring below. Width and length are not set.</desc>
+  <rect width="480" height="820" fill="#FAF6F0"/>
+  <text x="24" y="40" fill="#858F7D" font-family="Georgia, serif" font-size="22">Draft diagram. Not a verified pattern.</text>
+  <text x="24" y="78" fill="#51413C" font-family="Georgia, serif" font-size="28">Short strap, two rings</text>
+  <circle cx="240" cy="190" r="62" fill="none" stroke="#E4CBA8" stroke-width="18"/>
+  <text x="318" y="196" fill="#51413C" font-family="Georgia, serif" font-size="22">Top ring</text>
+  <rect x="188" y="248" width="104" height="250" rx="6" fill="#B77983"/>
+  <text x="318" y="360" fill="#51413C" font-family="Georgia, serif" font-size="22">Strap</text>
+  <text x="318" y="392" fill="#51413C" font-family="Georgia, serif" font-size="22">Width: pending</text>
+  <text x="24" y="530" fill="#51413C" font-family="Georgia, serif" font-size="22">Length between rings: pending</text>
+  <circle cx="240" cy="660" r="62" fill="none" stroke="#E4CBA8" stroke-width="18"/>
+  <text x="318" y="666" fill="#51413C" font-family="Georgia, serif" font-size="22">Bottom ring</text>
+  <text x="24" y="780" fill="#858F7D" font-family="Georgia, serif" font-size="20">Stacked rings, not side by side.</text>
+</svg>

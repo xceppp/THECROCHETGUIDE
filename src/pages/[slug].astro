@@ -11,6 +11,7 @@ import { SITE, CATEGORIES } from "../config";
 import StructuredData from "../components/StructuredData.astro";
 import StitchChart from "../components/StitchChart.astro";
 import StageChecklist from "../components/StageChecklist.astro";
+import PremiumPdfCta from "../components/PremiumPdfCta.astro";
 import { Image } from "astro:assets";
 import { getPostThumbnail } from "../lib/postThumbnails";
 
@@ -105,7 +106,7 @@ const thumb = getPostThumbnail(post.id);
 ---
 
 <BaseLayout
-  title={post.data.title}
+  title={post.data.metaTitle ?? post.data.title}
   description={post.data.description}
   type="article"
   publishedTime={post.data.pubDate}
@@ -341,6 +342,12 @@ const thumb = getPostThumbnail(post.id);
     <div class="prose mt-10 max-w-[740px]">
       <Content />
     </div>
+
+    {
+      post.data.premiumPdf && (
+        <PremiumPdfCta etsyUrl={post.data.premiumPdf.etsyUrl} />
+      )
+    }
 
     <AdSlot placement="inArticle" />
 

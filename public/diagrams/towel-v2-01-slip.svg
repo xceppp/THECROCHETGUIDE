@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 311" role="img">
+<title>Slip knot</title>
+<desc>A slip knot on the hook. It is not a stitch in the foundation count.</desc>
+<rect width="480" height="311" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<circle cx="36" cy="40" r="20" fill="#b0604a"/><text x="36" y="48" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">1</text><text x="68" y="48" font-size="24" fill="#51413C" text-anchor="start" font-weight="bold">Slip knot</text><ellipse cx="150" cy="142" rx="46" ry="32" fill="none" stroke="#6b4428" stroke-width="6"/><path d="M150 110 C190 72 230 132 200 150" fill="none" stroke="#6b4428" stroke-width="6" stroke-linecap="round"/><path d="M168 148 H318 q22 0 22 -24 q0 -22 -22 -22" fill="none" stroke="#b0604a" stroke-width="6" stroke-linecap="round"/><text x="24" y="232" font-size="22" fill="#51413C" text-anchor="start">The slip knot sits on the hook. It is</text>
+<text x="24" y="259.5" font-size="22" fill="#51413C" text-anchor="start">not counted as a stitch.</text>
+</svg>

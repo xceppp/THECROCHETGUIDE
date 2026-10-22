@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 305" role="img">
+<title>Foundation chain</title>
+<desc>How to make a chain. The drawing does not set the chain count for the strap.</desc>
+<rect width="480" height="305" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<circle cx="36" cy="40" r="20" fill="#b0604a"/><text x="36" y="48" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">2</text><text x="68" y="48" font-size="24" fill="#51413C" text-anchor="start" font-weight="bold">Make a chain</text><circle cx="36" cy="128" r="8" fill="#6b4428"/><text x="24" y="164" font-size="20" fill="#6d635a" text-anchor="start">start</text><ellipse cx="78" cy="128" rx="16" ry="10" fill="none" stroke="#6b4428" stroke-width="4"/><ellipse cx="126" cy="128" rx="16" ry="10" fill="none" stroke="#6b4428" stroke-width="4"/><ellipse cx="174" cy="128" rx="16" ry="10" fill="none" stroke="#6b4428" stroke-width="4"/><ellipse cx="222" cy="128" rx="16" ry="10" fill="none" stroke="#6b4428" stroke-width="4"/><ellipse cx="270" cy="128" rx="16" ry="10" fill="none" stroke="#6b4428" stroke-width="4"/><ellipse cx="318" cy="128" rx="16" ry="10" fill="none" stroke="#6b4428" stroke-width="4"/><ellipse cx="366" cy="128" rx="16" ry="10" fill="none" stroke="#b0604a" stroke-width="4"/><path d="M360 128 H510 q22 0 22 -24 q0 -22 -22 -22" fill="none" stroke="#b0604a" stroke-width="6" stroke-linecap="round"/><text x="24" y="198" font-size="22" fill="#51413C" text-anchor="start">Yarn over and pull through the loop.</text>
+<text x="24" y="225.5" font-size="22" fill="#51413C" text-anchor="start">Each pull is one chain. The number of</text>
+<text x="24" y="253" font-size="22" fill="#51413C" text-anchor="start">chains for this strap is not set.</text>
+</svg>

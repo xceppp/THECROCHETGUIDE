@@ -3,6 +3,11 @@ import { glob } from "astro/loaders";
 
 const postSchema = z.object({
   title: z.string(),
+  /**
+   * Browser title when it should differ from the H1.
+   * The layout still appends the site name when the result fits.
+   */
+  metaTitle: z.string().optional(),
   /** Used as the meta description and the listing excerpt. Keep under 160 chars. */
   description: z.string(),
   pubDate: z.coerce.date(),
@@ -41,6 +46,16 @@ const postSchema = z.object({
   pinTitle: z.string().optional(),
   /** Source English slug — required on translated posts. */
   translationOf: z.string().optional(),
+  /**
+   * Planned printable. Omit the field and the page stays as it is.
+   * Set etsyUrl only after a real listing exists. The component refuses
+   * any URL that is not an Etsy link.
+   */
+  premiumPdf: z
+    .object({
+      etsyUrl: z.string().url().optional(),
+    })
+    .optional(),
 });
 
 const posts = defineCollection({

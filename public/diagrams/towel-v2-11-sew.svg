@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 336" role="img">
+<title>Sew the top ring in place</title>
+<desc>The top fold is sewn to the back of the strap. The stitches do not go through the wood.</desc>
+<rect width="480" height="336" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<circle cx="36" cy="40" r="20" fill="#b0604a"/><text x="36" y="48" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">11</text><text x="68" y="48" font-size="24" fill="#51413C" text-anchor="start" font-weight="bold">Sew the top fold</text><rect x="120" y="92" width="200" height="28" rx="4" fill="#B77983"/><rect x="120" y="132" width="200" height="28" rx="4" fill="#8F5362"/><path d="M150 160 C170 82 210 82 230 112" fill="none" stroke="#51413C" stroke-width="3"/><text x="250" y="116" font-size="20" fill="#6d635a" text-anchor="start">needle</text><text x="24" y="202" font-size="22" fill="#51413C" text-anchor="start">Fold the top rows over the lower arc</text>
+<text x="24" y="229.5" font-size="22" fill="#51413C" text-anchor="start">and sew the fold to the back of the</text>
+<text x="24" y="257" font-size="22" fill="#51413C" text-anchor="start">strap. The stitches go through fabric</text>
+<text x="24" y="284.5" font-size="22" fill="#51413C" text-anchor="start">only.</text>
+</svg>

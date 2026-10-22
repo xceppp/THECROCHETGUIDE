@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 310" role="img">
+<title>Turn the row</title>
+<desc>Chain 1 and turn. The chain does not count. The first stitch is the first half double crochet.</desc>
+<rect width="480" height="310" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<circle cx="36" cy="40" r="20" fill="#b0604a"/><text x="36" y="48" font-size="22" fill="#fff" text-anchor="middle" font-weight="bold">6</text><text x="68" y="48" font-size="24" fill="#51413C" text-anchor="start" font-weight="bold">Chain 1 and turn</text><rect x="70" y="96" width="340" height="36" rx="6" fill="#f3dfd6"/><path d="M92 122 v-16 M84 114 h16" stroke="#8F5362" stroke-width="3" stroke-linecap="round"/><path d="M130 122 v-16 M122 114 h16" stroke="#8F5362" stroke-width="3" stroke-linecap="round"/><path d="M168 122 v-16 M160 114 h16" stroke="#8F5362" stroke-width="3" stroke-linecap="round"/><path d="M206 122 v-16 M198 114 h16" stroke="#8F5362" stroke-width="3" stroke-linecap="round"/><path d="M244 122 v-16 M236 114 h16" stroke="#8F5362" stroke-width="3" stroke-linecap="round"/><path d="M282 122 v-16 M274 114 h16" stroke="#8F5362" stroke-width="3" stroke-linecap="round"/><path d="M320 122 v-16 M312 114 h16" stroke="#8F5362" stroke-width="3" stroke-linecap="round"/><path d="M358 122 v-16 M350 114 h16" stroke="#8F5362" stroke-width="3" stroke-linecap="round"/><path d="M400 104 q28 -28 20 24" fill="none" stroke="#b0604a" stroke-width="5" stroke-linecap="round"/><text x="24" y="176" font-size="22" fill="#51413C" text-anchor="start">Chain 1, then turn the work. That</text>
+<text x="24" y="203.5" font-size="22" fill="#51413C" text-anchor="start">chain is not a stitch. The first half</text>
+<text x="24" y="231" font-size="22" fill="#51413C" text-anchor="start">double crochet goes into the first</text>
+<text x="24" y="258.5" font-size="22" fill="#51413C" text-anchor="start">stitch.</text>
+</svg>

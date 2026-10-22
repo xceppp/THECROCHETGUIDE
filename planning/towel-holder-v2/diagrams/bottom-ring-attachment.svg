@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" role="img" aria-labelledby="title desc">
+  <title id="title">Draft diagram of the bottom ring</title>
+  <desc id="desc">The strap covers the upper arc of the bottom ring. The lower half stays open for a towel. The seam is not approved.</desc>
+  <rect width="480" height="640" fill="#FAF6F0"/>
+  <text x="24" y="40" fill="#858F7D" font-family="Georgia, serif" font-size="22">Draft diagram. Not a verified pattern.</text>
+  <text x="24" y="78" fill="#51413C" font-family="Georgia, serif" font-size="28">Bottom ring</text>
+  <rect x="188" y="120" width="104" height="150" fill="#B77983"/>
+  <circle cx="240" cy="340" r="70" fill="none" stroke="#E4CBA8" stroke-width="20"/>
+  <path d="M176 322 A70 70 0 0 1 304 322 L304 300 L176 300 Z" fill="#B77983"/>
+  <text x="24" y="470" fill="#51413C" font-family="Georgia, serif" font-size="22">Fabric covers the upper arc.</text>
+  <text x="24" y="506" fill="#51413C" font-family="Georgia, serif" font-size="22">Lower half stays open.</text>
+  <text x="24" y="550" fill="#51413C" font-family="Georgia, serif" font-size="22">Seam and row allowance: pending.</text>
+  <text x="24" y="600" fill="#858F7D" font-family="Georgia, serif" font-size="20">Do not stitch through the wood.</text>
+</svg>
