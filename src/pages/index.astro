@@ -19,22 +19,22 @@ const withThumb = (slug: string) => {
   return post && getPostThumbnail(post.id) ? post : undefined;
 };
 
-/** One live article can sit above the curated grids. */
-const pinned =
-  posts.find((post) => post.data.pinned && getPostThumbnail(post.id)) ?? null;
+/** Garlic holder leads. The next three project cards follow in this order. */
+const pinned = withThumb("crochet-christmas-tree-garlic-holder") ?? null;
 const pinnedId = pinned?.id;
 
 const stages = await getPathStages();
 const totalSteps = stages.reduce((sum, stage) => sum + stage.steps.length, 0);
 
 /**
- * Fixed homepage cards. The two Christmas projects stay first. The rest are
- * the projects that were on the home page before the theme change.
- * The pinned lead above this grid is separate.
+ * Homepage project order: garlic holder (the lead above this grid), Christmas
+ * tree bag holder, towel holder, then the hanging plastic bag holder.
  */
 const featured = [
   "crochet-christmas-tree-garlic-holder",
   "crochet-christmas-tree-plastic-bag-holder",
+  "crochet-no-slip-kitchen-towel-holder",
+  "how-to-crochet-a-plastic-bag-holder",
   "striped-crochet-phone-crossbody-bag",
   "burgundy-iphone-18-pro-max-crochet-case",
   "halloween-crochet-wallets",

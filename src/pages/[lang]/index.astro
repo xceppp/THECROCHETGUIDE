@@ -47,10 +47,7 @@ const withThumb = async (slug: string) => {
   return post;
 };
 
-const pinned =
-  posts.find(
-    (post) => post.data.pinned && getPostThumbnail(postSlug(post, locale)),
-  ) ?? null;
+const pinned = (await withThumb("crochet-christmas-tree-garlic-holder")) ?? null;
 const pinnedId = pinned ? postSlug(pinned, locale) : undefined;
 
 const stages = await getPathStages();
@@ -59,6 +56,8 @@ const totalSteps = stages.reduce((sum, stage) => sum + stage.steps.length, 0);
 const featuredSlugs = [
   "crochet-christmas-tree-garlic-holder",
   "crochet-christmas-tree-plastic-bag-holder",
+  "crochet-no-slip-kitchen-towel-holder",
+  "how-to-crochet-a-plastic-bag-holder",
   "striped-crochet-phone-crossbody-bag",
   "burgundy-iphone-18-pro-max-crochet-case",
   "halloween-crochet-wallets",
