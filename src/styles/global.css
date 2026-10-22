@@ -333,6 +333,26 @@ html.dark .stitch-chart svg {
   border-bottom: 2px solid var(--color-terracotta);
 }
 
+article[data-article-slug="crochet-christmas-tree-plastic-bag-holder"] .article-title,
+article[data-article-slug="crochet-christmas-tree-plastic-bag-holder"] .prose > h2 {
+  color: #1e4d38;
+  border-bottom-color: #c4a574;
+}
+
+article[data-article-slug="crochet-christmas-tree-plastic-bag-holder"] .prose > h3 {
+  color: #8d3d48;
+}
+
+html.dark article[data-article-slug="crochet-christmas-tree-plastic-bag-holder"] .article-title,
+html.dark article[data-article-slug="crochet-christmas-tree-plastic-bag-holder"] .prose > h2 {
+  color: #d5e6d8;
+  border-bottom-color: #c4a574;
+}
+
+html.dark article[data-article-slug="crochet-christmas-tree-plastic-bag-holder"] .prose > h3 {
+  color: #e7b7be;
+}
+
 .prose > h3,
 .prose h3.subhead {
   font-family: var(--font-sans);

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 406" role="img">
+<title>Brown trunk rounds</title>
+<desc>Eight rounds of 24 single crochet. The bottom of the trunk stays open.</desc>
+<rect width="480" height="406" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<text x="24" y="40" font-size="24" fill="#1E4D38" text-anchor="start" font-weight="bold">Eight brown rounds, 24 sc each</text><rect x="140" y="86" width="200" height="22" rx="4" fill="#C4A484" stroke="#6B4428" stroke-width="2"/><rect x="140" y="114" width="200" height="22" rx="4" fill="#C4A484" stroke="#6B4428" stroke-width="2"/><rect x="140" y="142" width="200" height="22" rx="4" fill="#C4A484" stroke="#6B4428" stroke-width="2"/><rect x="140" y="170" width="200" height="22" rx="4" fill="#C4A484" stroke="#6B4428" stroke-width="2"/><rect x="140" y="198" width="200" height="22" rx="4" fill="#C4A484" stroke="#6B4428" stroke-width="2"/><rect x="140" y="226" width="200" height="22" rx="4" fill="#C4A484" stroke="#6B4428" stroke-width="2"/><rect x="140" y="254" width="200" height="22" rx="4" fill="#C4A484" stroke="#6B4428" stroke-width="2"/><rect x="140" y="282" width="200" height="22" rx="4" fill="#EADCC8" stroke="#6B4428" stroke-width="2"/><text x="24" y="336" font-size="20" fill="#2f2a26" text-anchor="start">T1 through T8. The bottom edge stays</text>
+<text x="24" y="361" font-size="20" fill="#2f2a26" text-anchor="start">open. That opening is the dispenser.</text>
+</svg>

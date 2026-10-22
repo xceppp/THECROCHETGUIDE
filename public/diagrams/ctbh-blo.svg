@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 303" role="img">
+<title>Back loop and front loop</title>
+<desc>The hook goes under the back loop on rounds 6, 19, and 31. The front loops are saved for the shells. Rounds 18 and 30 are worked through both loops.</desc>
+<rect width="480" height="303" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<text x="24" y="40" font-size="24" fill="#1E4D38" text-anchor="start" font-weight="bold">Back loop only, three rounds</text><path d="M80 134 H220" stroke="#1E4D38" stroke-width="10" stroke-linecap="round"/><path d="M100 122 Q140 94 180 122" fill="none" stroke="#C4A574" stroke-width="6"/><text x="240" y="114" font-size="20" fill="#2f2a26" text-anchor="start">Front loop stays free</text><text x="240" y="146" font-size="20" fill="#2f2a26" text-anchor="start">Hook under the back</text>
+<text x="240" y="171" font-size="20" fill="#2f2a26" text-anchor="start">loop</text><text x="24" y="204" font-size="20" fill="#2f2a26" text-anchor="start">BLO only on R6 (64), R19 (48), and R31</text>
+<text x="24" y="229" font-size="20" fill="#2f2a26" text-anchor="start">(32). R18 and R30 are decreases through</text>
+<text x="24" y="254" font-size="20" fill="#2f2a26" text-anchor="start">both loops.</text>
+</svg>

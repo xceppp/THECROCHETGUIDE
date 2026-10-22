@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 515" role="img">
+<title>Gauge for the Christmas tree bag holder</title>
+<desc>A 10 cm square marked 16 single crochet and 18 rounds. Circumference figures are calculated, not measured on a sample.</desc>
+<rect width="480" height="515" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<text x="24" y="40" font-size="24" fill="#1E4D38" text-anchor="start" font-weight="bold">Gauge target, not a sample</text><rect x="70" y="86" width="220" height="220" fill="none" stroke="#1E4D38" stroke-width="3"/><path d="M70 336 H290" stroke="#C4A574" stroke-width="3" marker-end="url(#ah)" marker-start="url(#ah)"/><text x="180" y="368" font-size="20" fill="#2f2a26" text-anchor="middle">10 cm across</text><text x="310" y="126" font-size="22" fill="#2f2a26" text-anchor="start">16 sc</text><text x="310" y="166" font-size="22" fill="#2f2a26" text-anchor="start">18 rounds</text><text x="24" y="416" font-size="20" fill="#2f2a26" text-anchor="start">Circumference, not diameter. 64 sc is</text>
+<text x="24" y="441" font-size="20" fill="#2f2a26" text-anchor="start">about 40 cm around. 24 sc is about 15 cm.</text>
+<text x="24" y="466" font-size="20" fill="#2f2a26" text-anchor="start">16 sc is about 10 cm.</text>
+</svg>

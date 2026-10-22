@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 378" role="img">
+<title>Trunk foundation ring</title>
+<desc>A chain of 24 joined into an untwisted ring. The joining slip stitch is not counted.</desc>
+<rect width="480" height="378" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<text x="24" y="40" font-size="24" fill="#1E4D38" text-anchor="start" font-weight="bold">Chain 24, join without a twist</text><ellipse cx="240" cy="178" rx="120" ry="48" fill="none" stroke="#6B4428" stroke-width="8"/><text x="240" y="268" font-size="20" fill="#2f2a26" text-anchor="middle">24 chains. The top of each chain faces</text>
+<text x="240" y="293" font-size="20" fill="#2f2a26" text-anchor="middle">the same way.</text><text x="24" y="318" font-size="20" fill="#2f2a26" text-anchor="start">Join with a slip stitch. That slip stitch</text>
+<text x="24" y="343" font-size="20" fill="#2f2a26" text-anchor="start">is not one of the 24 stitches.</text>
+</svg>

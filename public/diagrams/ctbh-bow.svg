@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 374" role="img">
+<title>Bow rectangle</title>
+<desc>An optional burgundy rectangle of 12 single crochet across and five rows, gathered at the center.</desc>
+<rect width="480" height="374" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<text x="24" y="40" font-size="24" fill="#1E4D38" text-anchor="start" font-weight="bold">Optional bow, 12 sc by 5 rows</text><rect x="80" y="90" width="200" height="20" fill="#8D3D48" opacity="0.85"/><rect x="80" y="116" width="200" height="20" fill="#8D3D48" opacity="0.85"/><rect x="80" y="142" width="200" height="20" fill="#8D3D48" opacity="0.85"/><rect x="80" y="168" width="200" height="20" fill="#8D3D48" opacity="0.85"/><rect x="80" y="194" width="200" height="20" fill="#8D3D48" opacity="0.85"/><text x="24" y="250" font-size="20" fill="#2f2a26" text-anchor="start">Chain 13. Single crochet 12, then four</text>
+<text x="24" y="275" font-size="20" fill="#2f2a26" text-anchor="start">more rows of 12. Pinch the middle and</text>
+<text x="24" y="300" font-size="20" fill="#2f2a26" text-anchor="start">wrap the tail 6 to 8 times. Bows are</text>
+<text x="24" y="325" font-size="20" fill="#2f2a26" text-anchor="start">decoration. They do not hold the tree.</text>
+</svg>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 357" role="img">
+<title>Hanging loop</title>
+<desc>A chain of 22 with 21 slip stitches, sewn at two points on the back, clear of the 16-stitch top opening.</desc>
+<rect width="480" height="357" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<text x="24" y="40" font-size="24" fill="#1E4D38" text-anchor="start" font-weight="bold">Hanging loop, off the hole</text><ellipse cx="240" cy="128" rx="70" ry="28" fill="none" stroke="#1E4D38" stroke-width="6"/><rect x="150" y="178" width="180" height="50" rx="6" fill="#E7F0EA" stroke="#1E4D38" stroke-width="2"/><text x="240" y="210" font-size="20" fill="#2f2a26" text-anchor="middle">16-st opening</text><text x="24" y="258" font-size="20" fill="#2f2a26" text-anchor="start">Chain 22. Slip stitch in each of the next</text>
+<text x="24" y="283" font-size="20" fill="#2f2a26" text-anchor="start">21 chains. Sew both ends to the back. Do</text>
+<text x="24" y="308" font-size="20" fill="#2f2a26" text-anchor="start">not stitch across the opening.</text>
+</svg>

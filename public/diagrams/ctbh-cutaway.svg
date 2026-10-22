@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 548" role="img">
+<title>Cutaway of the bag holder</title>
+<desc>A hollow green tube with an open 16-stitch top and an open 24-stitch brown trunk. Bags enter at the top and leave through the trunk.</desc>
+<rect width="480" height="548" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<text x="24" y="40" font-size="24" fill="#1E4D38" text-anchor="start" font-weight="bold">One hollow tube</text><path d="M170 128 L150 368 L330 368 L310 128 Z" fill="#E7F0EA" stroke="#1E4D38" stroke-width="3"/><rect x="200" y="368" width="80" height="70" fill="#EADCC8" stroke="#6B4428" stroke-width="3"/><path d="M200 438 H280" stroke="#6B4428" stroke-width="4"/><text x="24" y="118" font-size="20" fill="#2f2a26" text-anchor="start">Top stays open. 16</text>
+<text x="24" y="143" font-size="20" fill="#2f2a26" text-anchor="start">sc.</text><path d="M240 88 v28" stroke="#8D3D48" stroke-width="3" marker-end="url(#ah)"/><text x="24" y="478" font-size="20" fill="#2f2a26" text-anchor="start">Bags go in the top and out the brown</text>
+<text x="24" y="503" font-size="20" fill="#2f2a26" text-anchor="start">trunk. Do not stuff the tree. Do not</text>
+<text x="24" y="528" font-size="20" fill="#2f2a26" text-anchor="start">close the top.</text>
+</svg>
