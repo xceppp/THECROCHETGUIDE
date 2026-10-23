@@ -7,6 +7,7 @@ import AdSlot from "../../components/AdSlot.astro";
 import { getPathStages } from "../../lib/learningPath";
 import { getPostThumbnail } from "../../lib/postThumbnails";
 import { SITE } from "../../config";
+import { ETSY_SHOP_URL } from "../../data/premiumPatterns";
 import {
   DEFAULT_LOCALE,
   isLocale,
@@ -132,10 +133,16 @@ const tools = [
       </p>
       <div class="mt-8 flex flex-wrap gap-3">
         <a
-          href={localizePath("/free-patterns/", locale)}
+          href={ETSY_SHOP_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           class="rounded-full bg-terracotta px-6 py-2.5 font-medium text-paper no-underline transition-colors hover:bg-terracotta-deep"
+          data-etsy-event="etsy_shop_click"
+          data-placement="home"
+          data-destination-type="shop"
+          data-destination-url={ETSY_SHOP_URL}
         >
-          {t(locale, "nav.patterns")}
+          {t(locale, "home.getPdf")}
         </a>
         <a
           href={localizePath("/start-here/", locale)}
