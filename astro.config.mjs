@@ -325,6 +325,8 @@ export default defineConfig({
         ),
       serialize(item) {
         const slug = new URL(item.url).pathname.replace(/^\/|\/$/g, "");
+        // pubDate may include a time. Keep the calendar day or lastmod throws
+        // and the whole sitemap file is skipped.
         const day = articleLastmod[slug]?.slice(0, 10);
         if (day && /^\d{4}-\d{2}-\d{2}$/.test(day)) {
           item.lastmod = new Date(`${day}T00:00:00Z`).toISOString();
