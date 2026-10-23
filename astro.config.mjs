@@ -325,8 +325,10 @@ export default defineConfig({
         ),
       serialize(item) {
         const slug = new URL(item.url).pathname.replace(/^\/|\/$/g, "");
-        const day = articleLastmod[slug];
-        if (day) item.lastmod = new Date(`${day}T00:00:00Z`).toISOString();
+        const day = articleLastmod[slug]?.slice(0, 10);
+        if (day && /^\d{4}-\d{2}-\d{2}$/.test(day)) {
+          item.lastmod = new Date(`${day}T00:00:00Z`).toISOString();
+        }
         return item;
       },
     }),
