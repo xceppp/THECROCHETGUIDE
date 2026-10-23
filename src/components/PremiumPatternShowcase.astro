@@ -1,6 +1,6 @@
 ---
 import PremiumPatternProductCard from "./PremiumPatternProductCard.astro";
-import { destinationFor, publishedPatterns, type PremiumPattern } from "../data/premiumPatterns";
+import { publishedPatterns, type PremiumPattern } from "../data/premiumPatterns";
 import { patternHasImage } from "../lib/premiumPatternImage";
 import { DEFAULT_LOCALE, localizePath, t, type Locale } from "../i18n";
 
@@ -9,7 +9,7 @@ interface Props {
   excludeSlug?: string;
   locale?: Locale;
   title: string;
-  intro: string;
+  intro?: string;
   id?: string;
 }
 
@@ -28,7 +28,6 @@ const products: PremiumPattern[] = publishedPatterns()
   .sort((a, b) => Number(Boolean(b.featured)) - Number(Boolean(a.featured)));
 
 const collection = localizePath("/premium-patterns/", locale);
-const shopFallback = products.some((product) => destinationFor(product).type === "shop");
 ---
 
 {
@@ -36,14 +35,7 @@ const shopFallback = products.some((product) => destinationFor(product).type ===
     <section class="premium-showcase no-print" id={id} aria-labelledby={`${id}-title`}>
       <div class="premium-showcase__head">
         <h2 id={`${id}-title`}>{title ?? t(locale, "premium.homeTitle")}</h2>
-        <p>{intro ?? t(locale, "premium.homeIntro")}</p>
-        {
-          shopFallback && (
-            <p class="premium-showcase__note">
-              {t(locale, "premium.shopFallback")}
-            </p>
-          )
-        }
+        {intro && <p>{intro}</p>}
       </div>
       <div class="premium-grid__list">
         {products.map((product) => (
