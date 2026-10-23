@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet an Ear Warmer"
 description: "A ribbed band sized from the head. US terms. The chain is the width and the rows are the circumference."
+quickAnswer: "The starting chain is the width of the ribbed band. The rows are the distance around the head. Joining the strip makes the loop."
 pubDate: 2026-08-07
 updatedDate: 2026-10-12
 category: patterns

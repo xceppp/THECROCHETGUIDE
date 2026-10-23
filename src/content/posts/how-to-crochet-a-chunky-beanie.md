@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Chunky Beanie"
 description: "A bulky-yarn beanie sized from your head, with a sideways ribbed brim. Shows how to pick up the body evenly so it does not flare. US terms."
+quickAnswer: "Measure the head, work the ribbed brim sideways, then pick up the body evenly so it does not flare above the brim."
 pubDate: 2026-08-11
 updatedDate: 2026-10-12
 category: patterns

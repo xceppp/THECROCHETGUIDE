@@ -1,6 +1,7 @@
 ---
 title: "Finishing Crochet: Weaving In Ends and Blocking"
 description: "How to weave in yarn ends so they never come loose, plus when blocking is worth doing and when it does nothing at all."
+quickAnswer: "Weave each end through several stitches on the wrong side, then turn back on a different path. Block afterward only if that fiber will hold the new shape."
 pubDate: 2026-07-30
 updatedDate: 2026-10-12
 category: skills

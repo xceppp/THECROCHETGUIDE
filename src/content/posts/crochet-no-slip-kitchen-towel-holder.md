@@ -307,6 +307,8 @@ A premium PDF is planned for this holder: the row-by-row tutorial, close-up stit
 These are separate projects. They do not share this holder’s construction.
 
 - [A hanging plastic bag holder](/how-to-crochet-a-plastic-bag-holder/) for the same room, with a different shape.
+- [A Christmas tree bag holder](/crochet-christmas-tree-plastic-bag-holder/) if the bags should come out of a trunk.
+- [A garlic holder](/crochet-christmas-tree-garlic-holder/) for whole dry bulbs, loaded from the top.
 - [A bowl cozy](/how-to-crochet-a-bowl-cozy/) for the table.
 - [A mug cozy](/crochet-mug-cozy-for-beginners/) if you want a small cotton project with a known closure.
 

@@ -1,6 +1,7 @@
 ---
 title: "How a Hooded Scarf Is Folded"
 description: "How a crochet hood is folded from a rectangle, and why a 12-inch panel will not fit an adult head. US terms."
+quickAnswer: "A hood is a rectangle folded so the crown, the face opening, and the neck edge are three different edges. A 12-inch panel will not fit an adult head."
 pubDate: 2026-08-28
 updatedDate: 2026-10-12
 category: patterns

@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Phone Case for iPhone 18 Pro Max"
 description: "Size a single-crochet sleeve from the iPhone 18 Pro Max body, 3.07 by 6.43 inches, and the edge it also has to cover. US terms."
+quickAnswer: "The sleeve has to be wider than the phone body, because the fabric also wraps both edges. The body used here is 3.07 by 6.43 inches."
 pubDate: 2026-08-19
 updatedDate: 2026-10-12
 category: patterns

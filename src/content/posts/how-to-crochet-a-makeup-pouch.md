@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Makeup Pouch"
 description: "A cotton drawstring makeup pouch sized from the widest, thickest, and tallest things you carry. US terms."
+quickAnswer: "Fold and seam a single-crochet rectangle, then add an eyelet round and a cord. Size it from the widest, thickest, and tallest items you carry."
 pubDate: 2026-08-18
 updatedDate: 2026-10-12
 category: patterns

@@ -498,3 +498,5 @@ The reward of this practical project is a repeatable daily routine: fold a groce
 ## Next
 
 If mesh tension still feels unfamiliar, revisit [how to keep a consistent gauge](/crochet-gauge/). For stitch shorthand while you work the oval and straps, keep the [crochet abbreviations chart](/crochet-abbreviations-chart/) nearby. For another kitchen-scale project that practices joined rounds, see the [granny square tote](/how-to-crochet-a-granny-square-tote/).
+
+The same room can use a different holder. The [Christmas tree bag holder](/crochet-christmas-tree-plastic-bag-holder/) is a hollow tree, not this lemon tube. The [towel holder](/crochet-no-slip-kitchen-towel-holder/) hangs a towel from two rings. The [garlic holder](/crochet-christmas-tree-garlic-holder/) is a mesh pouch for whole dry bulbs. None of those stitch counts build this dispenser.

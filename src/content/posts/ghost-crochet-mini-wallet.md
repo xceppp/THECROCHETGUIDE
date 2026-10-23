@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Ghost Mini Wallet"
 description: "A white crochet ghost wallet for one ID-1 card and a folded bill, with a flap tapered by decreases and a button loop. US terms."
+quickAnswer: "This is a fixed-count white wallet for one ID-1 card and a folded bill. The flap narrows over three decrease rows and closes with a button loop."
 pubDate: 2026-09-10
 updatedDate: 2026-10-12
 category: patterns

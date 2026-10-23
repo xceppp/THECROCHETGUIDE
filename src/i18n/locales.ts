@@ -3,6 +3,14 @@ export type Locale = (typeof LOCALES)[number];
 
 export const DEFAULT_LOCALE: Locale = "en";
 
+/**
+ * Locales search engines may index. Spanish, French, and Italian stay out of
+ * this list until a language-quality review says they can be indexed. While
+ * they are omitted they stay noindex and are left out of hreflang and the
+ * sitemap. Add a code here only when that locale should be indexed.
+ */
+export const INDEXABLE_LOCALES: readonly Locale[] = ["en"];
+
 export const LOCALE_LABELS: Record<Locale, string> = {
   en: "English",
   es: "Español",

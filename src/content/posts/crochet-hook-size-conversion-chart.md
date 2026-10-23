@@ -1,6 +1,7 @@
 ---
 title: "Crochet Hook Size Chart: US Letters to Millimeters"
 description: "A complete crochet hook conversion chart covering US letter and number sizes, millimeters, legacy UK sizes, and steel hooks for thread crochet."
+quickAnswer: "Trust the millimeter size. A 4 mm hook is the US G/6, and letters can differ slightly by brand."
 pubDate: 2026-07-17
 updatedDate: 2026-10-12
 category: charts

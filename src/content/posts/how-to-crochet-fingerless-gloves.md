@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet Fingerless Gloves"
 description: "Fingerless gloves from a ribbed cuff and single-crochet rounds, sized from your wrist, knuckles, and thumb. US terms."
+quickAnswer: "Sew a ribbed cuff into a ring, work single-crochet rounds for the hand, and leave one gap for the thumb. Size it from the wrist, knuckles, and thumb."
 pubDate: 2026-08-10
 updatedDate: 2026-10-12
 category: patterns

@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Baby Blanket"
 description: "Plan a half double crochet baby blanket from a washed swatch. US terms. No buttons or ties. Not a tested blanket."
+quickAnswer: "Plan a half double crochet rectangle from a washed swatch. Leave off buttons and ties. This page is not a tested blanket."
 pubDate: 2026-08-13
 updatedDate: 2026-10-12
 category: skills

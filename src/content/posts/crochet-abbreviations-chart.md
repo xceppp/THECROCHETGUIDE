@@ -1,6 +1,7 @@
 ---
 title: "Crochet Abbreviations Chart: Every Term Explained (US & UK)"
 description: "A complete crochet abbreviations chart in plain English, plus the US-to-UK conversion table that explains why your stitches came out wrong."
+quickAnswer: "Read the chart as US terms. If the fabric is the wrong height, check US versus UK before you rip rows, because the same letters name different stitches."
 pubDate: 2026-07-21
 updatedDate: 2026-10-12
 category: charts

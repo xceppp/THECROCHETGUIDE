@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Spider (and Web)"
 description: "A two-part crochet spider with eight matched legs on the front body, where real spiders have them, and a flat web whose loops grow each round. Counts given."
+quickAnswer: "Make two body parts and sew eight matched legs on the front section. The web is flat, and its loops grow each round."
 pubDate: 2026-09-07
 updatedDate: 2026-10-12
 category: skills

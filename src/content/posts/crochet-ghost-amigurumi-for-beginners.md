@@ -1,6 +1,7 @@
 ---
 title: "Crochet Ghost Amigurumi for Beginners"
 description: "A beginner ghost two ways: a hanging ghost with a cinched head and open hem, or a standing ghost with a flat base and a front-loop skirt. Every round counted."
+quickAnswer: "Make a rounded head, then either a hanging ghost with a cinched head and open hem or a standing ghost with a flat base and a front-loop skirt."
 pubDate: 2026-09-04
 updatedDate: 2026-10-12
 category: skills

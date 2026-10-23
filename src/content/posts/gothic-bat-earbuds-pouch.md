@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Gothic Bat Earbuds Pouch"
 description: "A black crochet earbud pouch with purple bat wings, ears, a button flap, and a keychain loop. Shows how to shape and place sewn-on parts. US terms."
+quickAnswer: "The pouch is a cup sized to the case, with a button flap. Sew the purple wings and ears where they do not stop the flap from closing."
 pubDate: 2026-09-11
 updatedDate: 2026-10-12
 category: patterns

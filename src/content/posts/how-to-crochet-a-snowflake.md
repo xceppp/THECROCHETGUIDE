@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Snowflake (and Make It Stay Flat)"
 description: "Build a six-point crochet snowflake from a center ring, then stiffen and block it so it hangs flat instead of curling into a floppy spiral."
+quickAnswer: "Crochet three short rounds from a center ring for six points, then stiffen and pin every point so it dries flat."
 pubDate: 2026-09-17
 updatedDate: 2026-10-12
 category: skills

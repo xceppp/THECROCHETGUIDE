@@ -1,11 +1,14 @@
 ---
+import { existsSync } from "node:fs";
 import {
   LOCALES,
   LOCALE_LABELS,
   t,
   switchLocalePath,
   localeFromPath,
+  stripLocalePrefix,
 } from "../i18n";
+import { translationExists } from "../lib/i18nContent";
 
 interface Props {
   class?: string;
@@ -22,8 +25,15 @@ const LOCALE_SHORT: Record<(typeof LOCALES)[number], string> = {
 const { class: className = "" } = Astro.props;
 const current = localeFromPath(Astro.url.pathname);
 const barePath = Astro.url.pathname;
+const articleSlug = stripLocalePrefix(barePath).replace(/^\/+|\/+$/g, "");
+const isArticle =
+  articleSlug.length > 0 &&
+  !articleSlug.includes("/") &&
+  existsSync(`src/content/posts/${articleSlug}.md`);
 
-const options = LOCALES.map((locale) => ({
+const options = LOCALES.filter(
+  (locale) => !isArticle || translationExists(locale, articleSlug),
+).map((locale) => ({
   locale,
   short: LOCALE_SHORT[locale],
   label: LOCALE_LABELS[locale],

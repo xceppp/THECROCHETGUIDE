@@ -484,4 +484,4 @@ You may sell trees you make with your own hands from this pattern. You may not s
 
 There is a plain satisfaction in a tree that also puts the bags somewhere. Keep both openings usable, and count the decrease rounds before you admire the shells.
 
-More kitchen crochet: the [plastic bag holder](/how-to-crochet-a-plastic-bag-holder/) and the [towel holder](/crochet-no-slip-kitchen-towel-holder/).
+More kitchen crochet: the [plastic bag holder](/how-to-crochet-a-plastic-bag-holder/), the [towel holder](/crochet-no-slip-kitchen-towel-holder/), and the [garlic holder](/crochet-christmas-tree-garlic-holder/). The garlic pouch is loaded from the top. It is not this tree.

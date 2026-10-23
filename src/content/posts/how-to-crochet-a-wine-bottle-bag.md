@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Wine Bottle Bag"
 description: "A drawstring tube for a bottle you measure, with the base, sides, and cord point worked out, and a handle so you never lift it by the cord."
+quickAnswer: "Measure the bottle, work a flat base and straight sides, and add a handle. Do not lift the bottle by the drawcord."
 pubDate: 2026-08-27
 updatedDate: 2026-10-12
 category: patterns

@@ -1,6 +1,7 @@
 ---
 title: "Crochet Increases and Decreases: Shaping Explained"
 description: "How to increase and decrease in single, half double and double crochet, including the invisible decrease for amigurumi and where to place them for clean edges."
+quickAnswer: "An increase puts two stitches in one stitch. A decrease works two stitches together. The invisible decrease is for amigurumi."
 pubDate: 2026-07-27
 updatedDate: 2026-10-12
 category: skills

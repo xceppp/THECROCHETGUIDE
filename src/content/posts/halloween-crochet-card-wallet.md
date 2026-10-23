@@ -1,6 +1,7 @@
 ---
 title: "Halloween Crochet Card Wallet with Ghost (Easy Flap + Button)"
 description: "Size a single-crochet card wallet from the cards you carry: one rectangle folded into a pocket and flap, a button, and a flat ghost. Photos are illustrations."
+quickAnswer: "Fold one single-crochet rectangle into a pocket, a back, and a flap. Size the width from the cards you carry, then add a button and a flat ghost."
 pubDate: 2026-09-09
 updatedDate: 2026-10-12
 category: skills

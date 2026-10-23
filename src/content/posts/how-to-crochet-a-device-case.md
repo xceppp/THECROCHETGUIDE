@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Case for Any Device (Sleeve or Pouch)"
 description: "One method per shape: fold a flat sleeve for a laptop, book, or tablet, or work a round pouch for earbuds or a lip balm. Sized from your device. US terms."
+quickAnswer: "Measure the device. Fold a flat sleeve for a laptop, book, or tablet, or work a round pouch for earbuds or a lip balm."
 pubDate: 2026-10-08
 updatedDate: 2026-10-14
 category: patterns

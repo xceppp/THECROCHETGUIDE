@@ -1,6 +1,7 @@
 ---
 title: "Bat Amigurumi: Wings, Body and Ears"
 description: "A small stuffed bat: an oval body, two ears, and a mirrored pair of scalloped wings made by turning one wing over. Every row counted. US terms."
+quickAnswer: "The body is a small oval and the ears are tiny triangles. Make two identical wings and turn one over so the pair mirrors, then sew them on level."
 pubDate: 2026-09-08
 updatedDate: 2026-10-12
 category: skills

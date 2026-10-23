@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Fall Leaf"
 description: "A flat fall leaf worked around both sides of a chain, shaped only by stitch height. Two sizes, every stitch counted, plus veins and a stem. US terms."
+quickAnswer: "Work around both sides of a chain and change the shape only by stitch height. Two sizes are counted, then add veins and a stem."
 pubDate: 2026-09-01
 updatedDate: 2026-10-12
 category: skills

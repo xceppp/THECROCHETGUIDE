@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Bag with a Strap (Shoulder or Crossbody)"
 description: "Add a strap to a folded sleeve to make a shoulder bag or a phone crossbody. How to size the strap, attach it so it holds, and fit it after it stretches. US terms."
+quickAnswer: "Fold a sleeve for the body, then size the strap for the drop you want after cotton stretches, and sew it into more than one stitch."
 pubDate: 2026-10-12
 updatedDate: 2026-10-14
 category: patterns

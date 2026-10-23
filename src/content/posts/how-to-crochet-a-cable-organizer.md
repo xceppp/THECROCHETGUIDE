@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Cable Organizer"
 description: "A short crochet strap that holds one coiled charging cable with a button, sized from a paper strip around your coil. US terms."
+quickAnswer: "Wrap a paper strip around your coiled cable and make the buttoned strap that long. A fixed row count will miss the button or sit loose."
 pubDate: 2026-08-21
 updatedDate: 2026-10-12
 category: patterns

@@ -283,7 +283,8 @@ export default defineConfig({
   site: "https://www.crochetexplained.com",
   /**
    * English stays unprefixed. Spanish / French / Italian use /es/ /fr/ /it/.
-   * Incomplete locale pages must stay noindex until translation coverage is 100%.
+   * Spanish, French, and Italian stay noindex until a language-quality review.
+   * They are also omitted from the sitemap filter below.
    */
   i18n: {
     defaultLocale: "en",
@@ -319,10 +320,18 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      filter: (page) =>
-        !["/tools/", "/cookie-settings/", "/privacy-eu/", "/privacy-us/"].some(
-          (path) => page.includes(path),
-        ),
+      filter: (page) => {
+        const path = new URL(page).pathname;
+        // Translations stay noindex until language review, so they are not
+        // sitemap URLs. The lastmod date slice below is the repaired writer.
+        if (/^\/(es|fr|it)\//.test(path)) return false;
+        // /tools/ is the local image queue, which is noindex. The public
+        // calculators are not under that path.
+        if (path.includes("/tools/")) return false;
+        return !["/cookie-settings/", "/privacy-eu/", "/privacy-us/"].some(
+          (blocked) => path.includes(blocked),
+        );
+      },
       serialize(item) {
         const slug = new URL(item.url).pathname.replace(/^\/|\/$/g, "");
         // pubDate may include a time. Keep the calendar day or lastmod throws

@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Granny Square Tote"
 description: "Eight granny squares joined into a flat cotton tote, with the edge counts that make every seam match. US terms. Sizes are gauge estimates."
+quickAnswer: "Join eight matching granny squares into two panels, seam three sides with equal stitch counts, and add a firm top edge and two straps."
 pubDate: 2026-08-17
 updatedDate: 2026-10-12
 category: patterns

@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Tumbler Sleeve"
 description: "A cotton sleeve for a tapered travel tumbler: a sideways strip with short rows for a handled cup, or rounds with spaced increases."
+quickAnswer: "A straight strip gaps on a tapered tumbler. Use short rows for a handled cup, or rounds with spaced increases."
 pubDate: 2026-08-20
 updatedDate: 2026-10-12
 category: patterns

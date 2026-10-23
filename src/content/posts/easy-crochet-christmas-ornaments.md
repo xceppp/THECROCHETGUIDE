@@ -1,6 +1,7 @@
 ---
 title: "15 Easy Crochet Christmas Ornament Ideas"
 description: "Fifteen small Christmas ornament ideas, plus one complete flat star in US terms. Trees and snowflakes link out."
+quickAnswer: "The flat star is the full pattern. The other shapes are planning ideas, and the hanging loop matters more than the color."
 pubDate: 2026-09-24
 updatedDate: 2026-10-12
 category: patterns

@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Lace Bandana"
 description: "A granny-triangle bandana in DK cotton, grown from the middle of the long edge until it fits. US terms."
+quickAnswer: "Start the granny triangle in the middle of the long edge, not at the point, and keep adding shell rows until it fits."
 pubDate: 2026-08-24
 updatedDate: 2026-10-12
 category: patterns

@@ -1,6 +1,7 @@
 ---
 title: "Halloween Coasters: Pumpkin Circle and Granny Square Set"
 description: "A flat single-crochet pumpkin coaster with the increase math that keeps it flat, plus a granny square set. US terms."
+quickAnswer: "The pumpkin coaster is a flat single-crochet circle. The increases are what keep it flat. The granny squares are a second set."
 pubDate: 2026-09-14
 updatedDate: 2026-10-12
 category: patterns

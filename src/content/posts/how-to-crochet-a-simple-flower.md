@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Simple Flower (Beginner Appliqué)"
 description: "A flat five-petal flower: five center stitches, one petal in each. US terms. The leaf is one pass down a chain."
+quickAnswer: "Make a center of 5 single crochet, then one petal in each of those stitches. The leaf is one pass down a chain."
 pubDate: 2026-08-05
 updatedDate: 2026-10-12
 category: skills

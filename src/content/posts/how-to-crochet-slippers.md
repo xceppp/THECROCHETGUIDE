@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet Slippers"
 description: "Indoor slippers sized from your foot: a sole, a toe cap wide enough to go over the toes, and a heel wall. US terms. Crochet soles slide on hard floors."
+quickAnswer: "Measure the foot, then make a sole, a toe cap that clears the toes, and a heel wall. These are indoor slippers. Crochet soles slide on hard floors."
 pubDate: 2026-08-26
 updatedDate: 2026-10-12
 category: patterns

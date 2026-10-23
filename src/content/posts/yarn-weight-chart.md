@@ -1,6 +1,7 @@
 ---
 title: "Yarn Weight Chart: All 8 Categories, Plainly Explained"
 description: "A complete yarn weight chart from lace to jumbo, with the hook size and crochet gauge for each, and how to substitute one yarn for another safely."
+quickAnswer: "Yarn weight is how thick the strand is, not the weight of the ball. Match the Craft Yarn Council number before you substitute a yarn."
 pubDate: 2026-07-16
 updatedDate: 2026-10-12
 category: charts

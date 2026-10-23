@@ -1,6 +1,7 @@
 ---
 title: "12 Crochet Bag Charm Ideas from Scrap Yarn"
 description: "Twelve scrap-yarn bag charm ideas, plus one complete tiny heart pattern in US terms. The other shapes are ideas, not full patterns."
+quickAnswer: "Only the tiny heart is a full stitch pattern. The other eleven shapes are scrap-yarn ideas, and the loop has to be thick enough that a zipper pull does not saw through it."
 pubDate: 2026-08-31
 updatedDate: 2026-10-12
 category: patterns

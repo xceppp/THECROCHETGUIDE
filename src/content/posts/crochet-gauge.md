@@ -1,6 +1,7 @@
 ---
 title: "Crochet Gauge: How to Measure It and Fix It"
 description: "Gauge is why your hat came out too small even though you followed the pattern. How to swatch, measure properly, and adjust when you are off."
+quickAnswer: "Gauge is how many stitches and rows fit in a set measurement, almost always 4 inches. If yours differs from the pattern, the finished size changes even when the stitch count matches."
 pubDate: 2026-07-31
 updatedDate: 2026-10-12
 category: skills

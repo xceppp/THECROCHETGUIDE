@@ -1,6 +1,7 @@
 ---
 title: "Crochet Christmas Gift Ideas"
 description: "Christmas gifts you can crochet from tutorials already on this site, sorted by how long they take and who they are for."
+quickAnswer: "Pick a Christmas gift from a tutorial already on this site, sorted by how long it takes and who it is for."
 pubDate: 2026-09-28
 updatedDate: 2026-10-14
 category: patterns

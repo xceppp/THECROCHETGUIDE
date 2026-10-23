@@ -1,6 +1,7 @@
 ---
 title: "Left-Handed Crochet: How to Follow Any Pattern"
 description: "Almost every crochet tutorial is filmed right-handed. Here is how to mirror patterns, diagrams and videos so you can follow any of them left-handed."
+quickAnswer: "Left-handed crochet is a mirror of right-handed crochet, and the stitches work the same way. Flip the diagram or the video instead of inventing a second pattern. Lettering and words still need to stay in their intended direction."
 pubDate: 2026-07-20
 updatedDate: 2026-10-12
 category: skills

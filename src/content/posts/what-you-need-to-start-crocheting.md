@@ -1,6 +1,7 @@
 ---
 title: "What You Need to Start Crocheting: One Hook, One Yarn"
 description: "The single hook and single yarn worth buying first, why light solid acrylic makes stitches visible, and the popular yarns and gadgets that make learning harder."
+quickAnswer: "Start with one 5 mm aluminum hook, US H/8, and one ball of medium worsted acrylic in a light solid color so the stitches stay visible."
 pubDate: 2026-07-15
 updatedDate: 2026-10-12
 category: gear

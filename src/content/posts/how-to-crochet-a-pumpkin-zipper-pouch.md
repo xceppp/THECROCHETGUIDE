@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Pumpkin Zipper Pouch"
 description: "A small orange crochet pouch with a hand-sewn zipper and a green stem, and how a straight zipper fits a round opening. US terms."
+quickAnswer: "The pouch is a flat circle with straight sides. Sew a straight zipper across the round opening, then add the green stem."
 pubDate: 2026-09-15
 updatedDate: 2026-10-12
 category: patterns

@@ -24,7 +24,22 @@ function paramsFrom(el: Element): Record<string, string> {
   return params;
 }
 
+function analyticsAllowed(): boolean {
+  try {
+    const raw = localStorage.getItem("ce-consent");
+    const parsed = raw ? JSON.parse(raw) : null;
+    return (
+      parsed?.version === 1 &&
+      parsed?.decided === true &&
+      parsed?.analytics === true
+    );
+  } catch {
+    return false;
+  }
+}
+
 function send(eventName: string, el: Element) {
+  if (!analyticsAllowed()) return;
   try {
     const w = window as EtsyWindow;
     const params = paramsFrom(el);
@@ -211,7 +226,7 @@ function watchViews() {
       for (const entry of entries) {
         if (!entry.isIntersecting || entry.intersectionRatio < 0.45) continue;
         const el = entry.target as HTMLElement;
-        if (el.dataset.etsyViewed === "1") continue;
+        if (el.dataset.etsyViewed === "1" || !analyticsAllowed()) continue;
         el.dataset.etsyViewed = "1";
         send("etsy_offer_view", el);
         viewObserver?.unobserve(el);
@@ -235,7 +250,10 @@ export function initEtsyOffers() {
     window.addEventListener("resize", onScroll);
     const banner = document.getElementById("ce-consent");
     if (banner) {
-      new MutationObserver(onScroll).observe(banner, {
+      new MutationObserver(() => {
+        onScroll();
+        if (banner.hidden) watchViews();
+      }).observe(banner, {
         attributes: true,
         attributeFilter: ["hidden"],
       });

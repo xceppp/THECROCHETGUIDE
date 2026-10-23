@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Drawstring Bag (Any Size)"
 description: "One round-base method for every drawstring bag: a coin pouch, a candy bag, a shaped pumpkin bag. Eyelet rounds, cords, and sizing explained. US terms."
+quickAnswer: "Every size uses a flat round base, a straight tube, one row of holes, and a cord. The coin pouch, candy bag, and pumpkin bag are the same method."
 pubDate: 2026-10-09
 updatedDate: 2026-10-14
 category: patterns

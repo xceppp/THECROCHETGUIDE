@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Pumpkin, Step by Step"
 description: "A basic amigurumi pumpkin: increase, a short even section, decrease, then cinch grooves from the outside. Every round counted, with what flattens the shape."
+quickAnswer: "Increase a ball, work a short even section, decrease, then pull the grooves from the outside and add a short stem."
 pubDate: 2026-09-02
 updatedDate: 2026-10-12
 category: skills

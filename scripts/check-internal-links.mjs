@@ -1,9 +1,15 @@
+// Resolves site-root links in articles and a few hub pages.
+//   node scripts/check-internal-links.mjs
+// Asset paths such as /diagrams/name.svg are checked as files under public/.
+// They are not treated as article slugs.
 import fs from "fs";
 import path from "path";
 
 const root = process.cwd();
 const postsDir = path.join(root, "src/content/posts");
 const pagesDir = path.join(root, "src/pages");
+const publicDir = path.join(root, "public");
+
 const slugs = new Set(
   fs
     .readdirSync(postsDir)
@@ -11,6 +17,7 @@ const slugs = new Set(
     .filter((name) => !/^draft:\s*true/m.test(fs.readFileSync(path.join(postsDir, name), "utf8")))
     .map((name) => name.slice(0, -3)),
 );
+
 const pageRoutes = new Set();
 function walk(dir) {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -24,30 +31,62 @@ function walk(dir) {
   }
 }
 walk(pagesDir);
-const hrefRe = /(?:href|]\()\/([a-z0-9-]+)\/?/g;
-const broken = [];
+
+const redirects = new Set([
+  "/how-to-crochet-a-laptop-sleeve/",
+  "/how-to-crochet-a-book-sleeve/",
+  "/how-to-crochet-an-earbud-pouch/",
+  "/how-to-crochet-a-lip-balm-holder/",
+  "/how-to-crochet-a-ghost-coin-pouch/",
+  "/how-to-crochet-a-ghost-candy-bag/",
+  "/how-to-crochet-a-pumpkin-treat-bag/",
+  "/how-to-crochet-a-mini-shoulder-bag/",
+  "/how-to-crochet-a-phone-crossbody/",
+]);
+
+const linkRe = /(?:href="|\]\()(\/[^)"'\s]+)/g;
+const missingPages = [];
+const missingAssets = [];
+
+function normalize(raw) {
+  const clean = raw.split("#")[0].split("?")[0];
+  if (clean.length > 1 && clean.endsWith("/")) return clean;
+  if (/\.[a-z0-9]+$/i.test(clean)) return clean;
+  return `${clean}/`;
+}
+
 function scan(file) {
   const text = fs.readFileSync(file, "utf8");
-  for (const match of text.matchAll(hrefRe)) {
-    const slug = match[1];
-    if (slugs.has(slug) || pageRoutes.has(`/${slug}/`) || slug === "articles") continue;
-    const draft = fs.existsSync(path.join(postsDir, `${slug}.md`));
-    broken.push({ file: path.relative(root, file), slug, draft });
+  if (/^draft:\s*true/m.test(text)) return;
+  for (const match of text.matchAll(linkRe)) {
+    const target = normalize(match[1]);
+    if (target.startsWith("/diagrams/") || target.startsWith("/images/") || target.startsWith("/fonts/") || target.startsWith("/social/") || /\.(svg|png|jpe?g|webp|gif)$/i.test(target)) {
+      const asset = path.join(publicDir, target);
+      if (!fs.existsSync(asset)) {
+        missingAssets.push({ file: path.relative(root, file), target });
+      }
+      continue;
+    }
+    if (target === "/" || pageRoutes.has(target) || redirects.has(target)) continue;
+    const slug = target.replace(/^\/|\/$/g, "");
+    if (slugs.has(slug) || slug === "articles") continue;
+    missingPages.push({ file: path.relative(root, file), target });
   }
 }
+
 for (const name of fs.readdirSync(postsDir)) {
   if (name.endsWith(".md")) scan(path.join(postsDir, name));
 }
-for (const file of ["src/pages/index.astro", "src/pages/about.astro", "src/pages/start-here.astro", "src/pages/disclosures.astro"]) {
+for (const file of [
+  "src/pages/index.astro",
+  "src/pages/about.astro",
+  "src/pages/start-here.astro",
+  "src/pages/disclosures.astro",
+]) {
   scan(path.join(root, file));
 }
-const publishedDraftLinks = broken.filter((row) => {
-  const sourceText = fs.readFileSync(
-    row.file.endsWith(".md") ? path.join(root, row.file) : path.join(root, row.file),
-    "utf8",
-  );
-  const isDraft = /^draft:\s*true/m.test(sourceText);
-  return !isDraft;
-});
-console.log(`broken-looking links ${broken.length}, from non-draft sources ${publishedDraftLinks.length}`);
-for (const row of publishedDraftLinks) console.log(`${row.file} -> /${row.slug}/`);
+
+console.log(`missing pages ${missingPages.length}, missing assets ${missingAssets.length}`);
+for (const row of missingPages) console.log(`page ${row.file} -> ${row.target}`);
+for (const row of missingAssets) console.log(`asset ${row.file} -> ${row.target}`);
+if (missingPages.length || missingAssets.length) process.exitCode = 1;

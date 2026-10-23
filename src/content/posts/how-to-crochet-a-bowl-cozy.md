@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Bowl Cozy"
 description: "Plan a two-layer cotton bowl cozy from your bowl. US terms. Not heat-tested. Do not microwave it or use it as a hot pad."
+quickAnswer: "Make a two-layer cotton square and sew the four corners so it stands around a bowl. It is not heat-tested. Do not microwave it or use it as a hot pad."
 pubDate: 2026-08-25
 updatedDate: 2026-10-12
 category: patterns

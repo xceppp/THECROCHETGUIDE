@@ -1,6 +1,7 @@
 ---
 title: "How to Change Yarn Color in Crochet Cleanly"
 description: "Change colors without a visible knot or a wrong-colored turning chain, plus when to carry the old yarn up the side and when to cut it."
+quickAnswer: "Change color on the final yarn-over of the last stitch in the old color, not at the start of the next row."
 pubDate: 2026-07-29
 updatedDate: 2026-10-12
 category: skills

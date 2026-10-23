@@ -1,6 +1,7 @@
 ---
 title: "Crochet Mug Cozy for Beginners (Button Closure)"
 description: "Size a single-crochet mug cozy from your mug: a strip worked sideways, a loop that passes inside the handle, and one button. US terms."
+quickAnswer: "Work a single-crochet strip sideways around the mug, pass a chain loop inside the handle, and close it with one button."
 pubDate: 2026-08-12
 updatedDate: 2026-10-12
 category: skills

@@ -1,6 +1,7 @@
 ---
 title: "Halloween Crochet AirPods Case: Black Cat Pattern"
 description: "A free black-cat crochet cozy for an AirPods charging case, sized from Apple's published dimensions. US terms. The lid opens; take the case out to charge."
+quickAnswer: "This is a black-cat cover sized from the AirPods charging case you measure. Slide the case out to charge. The flap holds the case for carrying and comes off the lid so the case can open."
 pubDate: 2026-10-07
 updatedDate: 2026-10-14
 category: patterns

@@ -1,6 +1,7 @@
 ---
 title: "Easy Crochet Scarf for Beginners"
 description: "Plan a half double crochet scarf from your swatch. US terms. Width is the stitch count. Length is the rows. Not a tested scarf."
+quickAnswer: "The chain sets the width and the rows set the length, both from your half double crochet swatch. A slanted edge means the stitch count changed."
 pubDate: 2026-08-06
 updatedDate: 2026-10-12
 category: skills

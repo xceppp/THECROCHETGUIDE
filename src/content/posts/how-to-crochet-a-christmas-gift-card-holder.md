@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Christmas Gift Card Holder"
 description: "A small crochet pocket for one ID-1 gift card, 3.370 by 2.125 inches, folded off center so the card stays easy to pull out. US terms."
+quickAnswer: "Make a small pocket for one ID-1 card, 3.370 by 2.125 inches, and fold it off center so the card still pulls out."
 pubDate: 2026-09-25
 updatedDate: 2026-10-12
 category: patterns

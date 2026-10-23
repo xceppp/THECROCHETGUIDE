@@ -1,6 +1,7 @@
 ---
 title: "Crochet Santa Amigurumi for Beginners"
 description: "A one-piece Santa body and head, a hat, beard, and belt, with every round counted and a stitch-counting method for placing the face so it is not lopsided."
+quickAnswer: "The body and head are one piece. The face is placed by stitch count so the eyes are not one stitch off."
 pubDate: 2026-09-22
 updatedDate: 2026-10-12
 category: skills

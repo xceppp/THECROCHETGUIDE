@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Scrunchie (Beginner, One Evening)"
 description: "Crochet a strip about twice the length of a hair elastic, seam it around the elastic, and gather it. US terms. Sized from your own elastic."
+quickAnswer: "Crochet a strip about twice the length of your hair elastic, seam it into a tube around the elastic, and join the ends so it gathers."
 pubDate: 2026-08-04
 updatedDate: 2026-10-12
 category: skills

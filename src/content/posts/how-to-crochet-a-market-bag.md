@@ -1,6 +1,7 @@
 ---
 title: "How to Crochet a Market Bag"
 description: "A cotton market bag with a solid single-crochet base, mesh sides, a firm band, and handles placed by count. US terms. Not load-rated."
+quickAnswer: "Work a solid single-crochet base, mesh sides, a firm top band, and handles placed by count. The bag is not load-rated."
 pubDate: 2026-08-14
 updatedDate: 2026-10-12
 category: patterns
