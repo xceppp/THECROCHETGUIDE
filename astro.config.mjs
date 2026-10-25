@@ -118,7 +118,11 @@ function rehypeArticleRhythm() {
         const label = textOf(child).trim();
         addClass(
           child,
-          /^(?:Step|Stage)\s+\d/i.test(label) ? "step-head" : "subhead",
+          /^(?:Step|Stage|Paso|Etapa|Étape|Etape|Passo|Fase|Round|Ronda|Tour|Rang(?:ée)?|Giro|Vuelta)\b.*\d/i.test(
+            label,
+          )
+            ? "step-head"
+            : "subhead",
         );
       }
       walk(child);

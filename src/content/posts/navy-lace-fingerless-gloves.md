@@ -7,6 +7,7 @@ level: intermediate
 printable: true
 howTo: true
 tags: ["fingerless gloves", "lace", "navy"]
+quickAnswer: "A ribbed cuff, twelve shell repeats, a three-row thumb slit, and a picot edge. The counts start from your own measurements."
 glance:
   size: "Adult medium, adjustable from measurement and repeat count"
   yarn: "DK or light worsted, about 180–240 m for both gloves"
@@ -47,7 +48,11 @@ The instructions take you from measuring your hands to completing a matching pai
 | Construction | Flat sideways cuff joined into a ring; lace rounds; three turned slit rows; joined lace rounds; final border |
 | Intended fit | Adult medium, adjustable using measurement and repeat-count instructions |
 
-**A reminder about dimensions:** These are target measurements, not guaranteed dimensions from a fixed number of stitches. Change the cuff row count and the number of lace repeat stations to achieve the measurements that fit your actual hands. A photographed accessory cannot establish gauge, yarn fiber, or the exact number of stitches.
+<div class="warning">
+
+These are target measurements, not guaranteed dimensions from a fixed number of stitches. Change the cuff row count and the number of lace repeats until the measurements fit your hands. A photograph cannot establish gauge, yarn fiber, or the exact stitch count.
+
+</div>
 
 ---
 
@@ -141,6 +146,12 @@ The pattern uses [US crochet terms](/crochet-abbreviations-chart/). This is impo
 **Chain-2 space (ch-2 sp).** This is the hole under an arch of two chains, not either of the individual chain stitches. To work a shell into a ch-2 space, insert the hook under the arch and make the stitches around the chain, rather than splitting the strands of a chain.
 
 **Shell.** Work `(2 dc, ch 2, 2 dc)` in a specified stitch or ch-2 space. Count the whole group as **one motif**. The center ch-2 arch is where the shell in the next row will be placed. Unless the pattern explicitly says otherwise, the chain-1 between shells is a separator and should not receive a shell.
+
+<div class="tip">
+
+Count shell centers, not every double crochet. One shell is `(2 dc, ch 2, 2 dc)`. The next shell goes in that ch-2 center. The ch 1 between shells is only a separator.
+
+</div>
 
 <figure class="diagram">
 <img src="/diagrams/navy-gloves-shell.svg" alt="One shell is 2 dc, ch 2, 2 dc in one place. The next shell goes in that ch-2 center. The ch 1 between shells is only a separator." width="480" height="349" loading="lazy" decoding="async" />
@@ -275,6 +286,12 @@ If the opening needs to begin lower, undo this round and start shaping sooner. I
 ## 9. Form the thumb opening with a neat vertical slit
 
 A practical thumb slit is created by **temporarily changing from joined rounds to turned rows**. Rather than trying to crochet a separate thumb tube, leave the seam at the side open for several lace rows. This technique works well for fingerless mitts because the thumb needs room to pass through but does not need full coverage.
+
+<div class="tip">
+
+The thumb slit is three turned rows that are not joined. Do not chain across the gap. There is no thumb tube.
+
+</div>
 
 ### Step 1: position the thumb-side seam
 
@@ -597,6 +614,12 @@ You can generally sell objects you personally make using independently described
 ## 26. Complete condensed pattern for experienced crocheters
 
 This reference section is designed for crocheters who understand the preceding explanations and want to follow the construction without rereading the tutorial. It is **not** a substitute for measuring and fitting.
+
+<div class="tip">
+
+This block is the construction only. It does not replace measuring and trying the glove on.
+
+</div>
 
 **Cuff, make two:** With smaller hook, ch 19. Row 1: sc in second ch from hook and across (18). Rows 2–36: ch 1, turn, sc BLO across (18). Adjust row count for a comfortable wrist circumference. Join short edges to form a ring. Position seam on thumb-side edge.
 

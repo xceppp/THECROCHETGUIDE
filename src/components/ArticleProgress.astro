@@ -17,15 +17,29 @@ import type { MarkdownHeading } from "astro";
 interface Props {
   headings: MarkdownHeading[];
   minutes: number;
+  contentsLabel?: string;
+  finishedLabel?: string;
+  /** Use `{n}` for the remaining minutes. */
+  minLeftLabel?: string;
+  sectionsLabel?: string;
 }
 
-const { headings, minutes } = Astro.props;
+const {
+  headings,
+  minutes,
+  contentsLabel = "Contents",
+  finishedLabel = "Finished",
+  minLeftLabel = "{n} min left",
+  sectionsLabel = "Sections of this article",
+} = Astro.props;
 ---
 
 <div
   class="no-print fixed inset-x-0 top-0 z-40 border-b border-rule bg-paper"
   data-reader
   data-minutes={minutes}
+  data-finished={finishedLabel}
+  data-min-left={minLeftLabel}
   hidden
 >
   {/* The rail is the whole-article measure; the fill is how far in you are. */}
@@ -51,14 +65,14 @@ const { headings, minutes } = Astro.props;
       aria-expanded="false"
       aria-controls="reader-sections"
     >
-      Contents
+      {contentsLabel}
     </button>
   </div>
 
   <nav
     class="max-h-[60vh] overflow-y-auto border-t border-rule bg-paper-deep"
     id="reader-sections"
-    aria-label="Sections of this article"
+    aria-label={sectionsLabel}
     data-reader-panel
     hidden
   >
@@ -93,6 +107,8 @@ const { headings, minutes } = Astro.props;
     )!;
     const panel = host.querySelector<HTMLElement>("[data-reader-panel]")!;
     const minutes = Number(host.dataset.minutes) || 1;
+    const finishedLabel = host.dataset.finished || "Finished";
+    const minLeftLabel = host.dataset.minLeft || "{n} min left";
 
     const headings = Array.from(
       document.querySelectorAll<HTMLElement>(".prose h2[id]"),
@@ -119,7 +135,10 @@ const { headings, minutes } = Astro.props;
 
       fill.style.width = `${(ratio * 100).toFixed(1)}%`;
       const remaining = Math.ceil(minutes * (1 - ratio));
-      left.textContent = remaining <= 0 ? "Finished" : `${remaining} min left`;
+      left.textContent =
+        remaining <= 0
+          ? finishedLabel
+          : minLeftLabel.replace("{n}", String(remaining));
 
       // Hold the bar back until the title has scrolled away.
       const shouldShow = rect.top < -140;

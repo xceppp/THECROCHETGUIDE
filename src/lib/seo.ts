@@ -6,12 +6,18 @@
 export type FaqItem = { question: string; answer: string };
 export type HowToStep = { name: string; text: string };
 
-/** Pull Q&A pairs from a "## Frequently asked" section. */
+const FAQ_HEADING =
+  "Frequently asked|Preguntas frecuentes|Questions fr[eé]quentes|Foire aux questions|Domande frequenti";
+
+/** Pull Q&A pairs from the FAQ heading in English, Spanish, French, or Italian. */
 export function extractFaqItems(body: string | undefined): FaqItem[] {
   if (!body) return [];
 
   const section = body.match(
-    /##\s+Frequently asked\s*\n([\s\S]*?)(?=\n##\s+[^#]|$)/i,
+    new RegExp(
+      `##\\s+(?:${FAQ_HEADING})\\s*\\n([\\s\\S]*?)(?=\\n##\\s+[^#]|$)`,
+      "i",
+    ),
   );
   if (!section) return [];
 
@@ -30,7 +36,7 @@ export function extractFaqItems(body: string | undefined): FaqItem[] {
   return items;
 }
 
-/** Pull "## Step N" or "### Step N" blocks for HowTo schema. */
+/** Pull step headings for HowTo schema, in each site language. */
 export function extractHowToSteps(body: string | undefined): HowToStep[] {
   if (!body) return [];
 
@@ -38,7 +44,7 @@ export function extractHowToSteps(body: string | undefined): HowToStep[] {
   // `$` must mean end of string. With the multiline flag it matches the
   // blank line under the heading and the step text comes out empty.
   const stepRe =
-    /(?:^|\n)#{2,3}[ \t]+((?:Step|Stage)\s+\d+[^\n]*)\n([\s\S]*?)(?=\n#{2,3}[ \t]|$)/gi;
+    /(?:^|\n)#{2,3}[ \t]+((?:Step|Stage|Paso|Etapa|Étape|Etape|Passo|Fase)\s+\d+[^\n]*)\n([\s\S]*?)(?=\n#{2,3}[ \t]|$)/gi;
   let match: RegExpExecArray | null;
 
   while ((match = stepRe.exec(body)) !== null) {
