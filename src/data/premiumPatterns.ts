@@ -11,7 +11,7 @@ import { DEFAULT_LOCALE, t, type Locale } from "../i18n";
  * 3. Leave `etsyListingUrl` empty until the listing is live. The button
  *    then opens ETSY_SHOP_URL and is labeled as the shop, not as a listing.
  * 4. When the listing exists, set `etsyListingUrl` to the full
- *    https://www.etsy.com/listing/… URL. Any other URL is ignored.
+ *    Etsy listing URL (www.etsy.com or the shop subdomain). Any other URL is ignored.
  * 5. Add real PDF page images to `pdfPreviewImages` only after those
  *    files exist. Do not invent pages, prices, or reviews.
  * 6. Restart the dev server so the in-article slots pick up a new slug.
@@ -21,7 +21,16 @@ import { DEFAULT_LOCALE, t, type Locale } from "../i18n";
 
 export const ETSY_SHOP_URL = "https://www.etsy.com/shop/CrochetExplainedArt";
 
-const LISTING_URL = /^https:\/\/www\.etsy\.com\/listing\/\d+/;
+/** Verified listing pages. No prices or discounts are stored here. */
+export const HOME_OFFER_LISTINGS = {
+  kitchen_duo:
+    "https://crochetexplainedart.etsy.com/listing/4600598994/crochet-plastic-bag-holder-pattern-pdf",
+  seasonal_keychain_duo:
+    "https://crochetexplainedart.etsy.com/listing/4602643881/crochet-pumpkin-keychain-pattern-pdf",
+} as const;
+
+const LISTING_URL =
+  /^https:\/\/(?:www\.etsy\.com|crochetexplainedart\.etsy\.com)\/listing\/\d+/;
 
 export const PREMIUM_CATEGORIES = [
   { id: "kitchen", label: "Kitchen Crochet" },
@@ -85,6 +94,7 @@ export const PREMIUM_PATTERNS: PremiumPattern[] = [
       "Illustration of a pale yellow crochet mesh bag holder with lemon appliqués and a front opening.",
     pdfPreviewImages: [],
     articleSlug: "how-to-crochet-a-plastic-bag-holder",
+    etsyListingUrl: HOME_OFFER_LISTINGS.kitchen_duo,
     difficulty: "beginner",
     status: "published",
     featured: true,
@@ -130,6 +140,8 @@ export const PREMIUM_PATTERNS: PremiumPattern[] = [
     imageHeight: 1200,
     pdfPreviewImages: [],
     articleSlug: "crochet-christmas-tree-garlic-holder",
+    etsyListingUrl:
+      "https://crochetexplainedart.etsy.com/listing/4601094226/christmas-tree-garlic-holder-crochet",
     difficulty: "beginner",
     status: "published",
     featured: false,
@@ -151,6 +163,8 @@ export const PREMIUM_PATTERNS: PremiumPattern[] = [
       "Illustration of a dusty-rose crochet towel holder with two wooden rings.",
     pdfPreviewImages: [],
     articleSlug: "crochet-no-slip-kitchen-towel-holder",
+    etsyListingUrl:
+      "https://crochetexplainedart.etsy.com/listing/4601021162/crochet-towel-holder-pattern-pdf-no-slip",
     difficulty: "beginner",
     status: "draft",
     featured: false,

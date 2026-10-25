@@ -6,6 +6,7 @@ import type { CollectionEntry } from "astro:content";
 import {
   DEFAULT_LOCALE,
   localizePath,
+  t,
   type Locale,
 } from "../i18n";
 import { postSlug } from "../lib/i18nContent";
@@ -18,6 +19,13 @@ interface Props {
   compact?: boolean;
   /** Load this card's image immediately. */
   eager?: boolean;
+  /** Visible tutorial label inside the card link. */
+  cta?: string;
+  /** Separate Etsy listing button. Never nested inside the tutorial link. */
+  pdfHref?: string;
+  pdfLabel?: string;
+  /** Keep a button-height gap when this card sits in a row with Get PDF buttons. */
+  pdfSpace?: boolean;
   /** Locale for links and category labels. Defaults to English. */
   locale?: Locale;
 }
@@ -27,6 +35,10 @@ const {
   lead = false,
   compact = false,
   eager = false,
+  cta,
+  pdfHref,
+  pdfLabel,
+  pdfSpace = false,
   locale = DEFAULT_LOCALE,
 } = Astro.props;
 const slug = postSlug(post, locale);
@@ -62,54 +74,69 @@ const searchText = [
 <article
   class:list={[
     "group",
-    compact && "h-full min-w-0",
-    lead && !compact ? "border-b border-rule pb-8" : "",
+    compact && "flex h-full min-w-0 flex-col",
+    lead && !compact ? "lead-home border-b border-rule pb-8" : "",
   ]}
   data-slug={slug}
   data-published={post.data.pubDate.getTime()}
   data-pinned={post.data.pinned ? "true" : undefined}
   data-search={searchText}
 >
+  <div
+    class:list={[
+      lead && !compact && "lead-home__story",
+      compact && "flex min-h-0 min-w-0 flex-1 flex-col",
+    ]}
+  >
   <a
     href={href}
+    aria-label={lead && !compact ? post.data.title : undefined}
     class:list={[
       "no-underline",
       compact && "flex h-full min-w-0 flex-col gap-2",
-      !compact && thumb && "grid gap-4 sm:gap-5",
-      !compact && thumb && (lead ? "sm:grid-cols-[minmax(0,1.15fr)_minmax(0,1fr)]" : "sm:grid-cols-[9.5rem_minmax(0,1fr)] sm:items-start"),
+      !compact && thumb && !lead && "grid gap-4 sm:grid-cols-[9.5rem_minmax(0,1fr)] sm:items-start sm:gap-5",
+      lead && !compact && "lead-home__media block overflow-hidden bg-paper-deep max-sm:-mx-5 sm:border sm:border-rule",
     ]}
   >
     {
-      thumb && (
+      thumb && !lead && (
         <div
           class:list={[
             "overflow-hidden border border-rule bg-paper-deep",
             compact && "aspect-[3/2]",
-            !compact && lead && "aspect-[3/2] sm:aspect-auto sm:min-h-[14rem]",
-            !compact && !lead && "aspect-[3/2] sm:aspect-[4/3]",
+            !compact && "aspect-[3/2] sm:aspect-[4/3]",
           ]}
         >
           <Image
             src={thumb}
             alt=""
-            widths={lead && !compact ? [480, 720, 960] : [240, 360, 480]}
+            widths={[240, 360, 480]}
             sizes={
               compact
-                ? "50vw"
-                : lead
-                  ? "(min-width: 640px) 55vw, 100vw"
-                  : "(min-width: 640px) 9.5rem, 100vw"
+                ? "(min-width: 1024px) 22vw, 50vw"
+                : "(min-width: 640px) 9.5rem, 100vw"
             }
-            class:list={[
-              "h-full w-full object-cover transition-opacity group-hover:opacity-90",
-              lead && !compact ? "sm:min-h-[14rem]" : "",
-            ]}
-            loading={eager || (lead && !compact) ? "eager" : "lazy"}
+            class="h-full w-full object-cover transition-opacity group-hover:opacity-90"
+            loading={eager ? "eager" : "lazy"}
           />
         </div>
       )
     }
+    {
+      thumb && lead && !compact && (
+        <Image
+          src={thumb}
+          alt=""
+          widths={[480, 720, 960]}
+          sizes="(min-width: 640px) 55vw, 100vw"
+          class="aspect-[4/5] h-full w-full object-cover object-[center_28%] transition-opacity group-hover:opacity-90 sm:aspect-auto sm:min-h-[16rem] sm:object-center"
+          loading="eager"
+        />
+      )
+    }
 
+    {
+      !(lead && !compact) && (
     <div class="min-w-0">
       <div
         class:list={[
@@ -141,7 +168,7 @@ const searchText = [
         class:list={[
           "leading-snug tracking-tight text-ink group-hover:text-terracotta-deep",
           compact
-            ? "mt-1 line-clamp-3 font-sans text-sm font-semibold break-words"
+            ? "mt-1 line-clamp-2 min-h-10 font-sans text-sm font-semibold break-words"
             : "mt-2 font-serif",
           !compact && lead && "text-2xl sm:text-3xl",
           !compact && !lead && "text-xl",
@@ -149,6 +176,18 @@ const searchText = [
       >
         {post.data.title}
       </h2>
+      {
+        cta && (
+          <span
+            class:list={[
+              "font-semibold text-terracotta-deep underline underline-offset-2",
+              compact ? "mt-1 text-sm" : "mt-2 inline-flex min-h-11 items-center text-sm",
+            ]}
+          >
+            {cta}
+          </span>
+        )
+      }
 
       {
         !compact && (
@@ -163,5 +202,83 @@ const searchText = [
         )
       }
     </div>
+      )
+    }
   </a>
+  {
+    lead && !compact && (
+      <div class="lead-home__side flex flex-col">
+        <a href={href} class="order-2 no-underline sm:order-none">
+          <div class="hidden flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-faint sm:flex">
+            <span class="font-semibold tracking-wider text-terracotta-deep uppercase">
+              {category.label}
+            </span>
+            {
+              isHalloween && (
+                <span class="rounded-full border border-terracotta/40 bg-terracotta/10 px-2 py-0.5 font-medium tracking-wide text-terracotta-deep uppercase">
+                  Halloween
+                </span>
+              )
+            }
+            {
+              post.data.level && (
+                <span class="rounded-full border border-rule px-2 py-0.5 capitalize">
+                  {post.data.level}
+                </span>
+              )
+            }
+            <time datetime={post.data.pubDate.toISOString()}>{date}</time>
+          </div>
+          <h2 class="font-serif text-[1.65rem] leading-[1.15] tracking-tight text-ink group-hover:text-terracotta-deep sm:mt-2 sm:text-3xl sm:leading-snug">
+            {post.data.title}
+          </h2>
+        </a>
+        {
+          pdfHref && pdfLabel && (
+            <a
+              href={pdfHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="order-3 mt-3 flex h-12 w-full items-center justify-center rounded-full bg-terracotta px-6 text-base font-semibold text-paper no-underline hover:bg-terracotta-deep sm:order-none sm:mt-4 sm:h-11 sm:w-fit sm:text-sm"
+            >
+              {pdfLabel}
+              <span class="sr-only"> {t(locale, "premium.srNewTab")}</span>
+            </a>
+          )
+        }
+        {
+          cta && (
+            <a href={href} class="order-4 mt-2 text-sm font-semibold text-terracotta-deep underline underline-offset-2 sm:order-none sm:mt-3 sm:inline-flex sm:min-h-11 sm:items-center">
+              {cta}
+            </a>
+          )
+        }
+        <p class="order-5 mt-2 hidden text-base leading-relaxed text-ink-soft sm:order-none sm:block">
+          {post.data.description}
+        </p>
+      </div>
+    )
+  }
+  </div>
+  {
+    !(lead && !compact) && pdfHref && pdfLabel && (
+      <a
+        href={pdfHref}
+        target="_blank"
+        rel="noopener noreferrer"
+        class:list={[
+          "mt-3 flex h-11 items-center justify-center rounded-full bg-terracotta px-6 text-sm font-semibold text-paper no-underline hover:bg-terracotta-deep",
+          compact ? "w-full" : "w-fit",
+        ]}
+      >
+        {pdfLabel}
+        <span class="sr-only"> {t(locale, "premium.srNewTab")}</span>
+      </a>
+    )
+  }
+  {
+    !(lead && !compact) && !pdfHref && pdfSpace && (
+      <span class="mt-3 h-11" aria-hidden="true"></span>
+    )
+  }
 </article>

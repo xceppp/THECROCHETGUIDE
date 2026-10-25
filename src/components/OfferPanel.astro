@@ -1,0 +1,87 @@
+---
+import { Image } from "astro:assets";
+import kitchenArt from "../assets/offers/kitchen-duo.png";
+import seasonalArt from "../assets/offers/seasonal-duo.png";
+import { HOME_OFFER_LISTINGS } from "../data/premiumPatterns";
+import { DEFAULT_LOCALE, t, type Locale } from "../i18n";
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = DEFAULT_LOCALE } = Astro.props;
+
+const offers = [
+  {
+    id: "kitchen_duo",
+    href: HOME_OFFER_LISTINGS.kitchen_duo,
+    image: kitchenArt,
+    alt: t(locale, "offer.kitchenAlt"),
+  },
+  {
+    id: "seasonal_keychain_duo",
+    href: HOME_OFFER_LISTINGS.seasonal_keychain_duo,
+    image: seasonalArt,
+    alt: t(locale, "offer.seasonalAlt"),
+  },
+];
+---
+
+<aside
+  class="offer-panel no-print"
+  hidden
+  data-offer-panel
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="offer-panel-title"
+>
+  <div class="offer-panel__card">
+    <p id="offer-panel-title" class="sr-only">{t(locale, "offer.digital")}</p>
+    <div class="offer-panel__bar">
+      <p class="offer-panel__timer">
+        <span class="offer-panel__timer-label">{t(locale, "offer.closesIn")}</span>
+        <strong data-offer-countdown>5</strong>
+      </p>
+      <button type="button" class="offer-panel__close" data-offer-dismiss>
+        {t(locale, "offer.close")}
+      </button>
+    </div>
+    <div class="offer-panel__viewport" data-offer-viewport>
+      {
+        offers.map((offer, index) => (
+          <a
+            class="offer-panel__slide"
+            href={offer.href}
+            target="_blank"
+            rel="noopener noreferrer"
+            hidden={index !== 0}
+            data-offer-slide
+            data-offer-click
+            data-offer-id={offer.id}
+            data-offer-placement="popup"
+          >
+            <figure>
+              <Image
+                src={offer.image}
+                alt={offer.alt}
+                widths={[480, 720, 960]}
+                sizes="100vw"
+                loading="lazy"
+                data-pin-nopin="true"
+              />
+              <figcaption>{t(locale, "premium.illustration")}</figcaption>
+            </figure>
+            <span class="sr-only"> {t(locale, "premium.srNewTab")}</span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</aside>
+
+<script>
+  import { initOfferPromos } from "../scripts/offerPromos";
+
+  initOfferPromos();
+  document.addEventListener("astro:page-load", () => initOfferPromos());
+</script>

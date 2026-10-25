@@ -2,12 +2,16 @@
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PostCard from "../../components/PostCard.astro";
 import ResumeCard from "../../components/ResumeCard.astro";
-import PremiumPatternShowcase from "../../components/PremiumPatternShowcase.astro";
 import AdSlot from "../../components/AdSlot.astro";
 import { getPathStages } from "../../lib/learningPath";
 import { getPostThumbnail } from "../../lib/postThumbnails";
+import {
+  HOME_PROJECT_SLUGS,
+  MAIN_AFTER_LEAD,
+  listingForSlug,
+  pdfHrefForSlug,
+} from "../../lib/homeProjects";
 import { SITE } from "../../config";
-import { ETSY_SHOP_URL } from "../../data/premiumPatterns";
 import {
   DEFAULT_LOCALE,
   isLocale,
@@ -49,45 +53,42 @@ const withThumb = async (slug: string) => {
   return post;
 };
 
-const pinned = (await withThumb("crochet-christmas-tree-garlic-holder")) ?? null;
-const pinnedId = pinned ? postSlug(pinned, locale) : undefined;
+const projects = (
+  await Promise.all(
+    HOME_PROJECT_SLUGS.map(async (slug) => {
+      const post = await withThumb(slug);
+      if (!post) return undefined;
+      return { post, slug, listing: listingForSlug(slug) };
+    }),
+  )
+).filter((item) => item != null);
+const leadSlug = HOME_PROJECT_SLUGS[0];
+const afterLead = new Set<string>(MAIN_AFTER_LEAD);
+const leadProject = projects.find((item) => item.slug === leadSlug);
+const mainProjects = MAIN_AFTER_LEAD.map((slug) =>
+  projects.find((item) => item.slug === slug),
+).filter((item) => item != null);
+const gridProjects = [
+  ...mainProjects,
+  ...projects.filter(
+    (item) => item.listing && item.slug !== leadSlug && !afterLead.has(item.slug),
+  ),
+];
+const shown = new Set<string>([leadSlug, ...gridProjects.map((item) => item.slug)]);
+const moreProjects = projects.filter((item) => !shown.has(item.slug));
 
 const stages = await getPathStages();
-const totalSteps = stages.reduce((sum, stage) => sum + stage.steps.length, 0);
-
-const featuredSlugs = [
-  "crochet-christmas-tree-garlic-holder",
-  "crochet-christmas-tree-plastic-bag-holder",
-  "crochet-no-slip-kitchen-towel-holder",
-  "how-to-crochet-a-plastic-bag-holder",
-  "striped-crochet-phone-crossbody-bag",
-  "burgundy-iphone-18-pro-max-crochet-case",
-  "halloween-crochet-wallets",
-  "black-cat-crochet-wallet",
-  "ghost-crochet-wallet",
-  "pumpkin-crochet-wallet",
-  "spiderweb-crochet-wallet",
-  "witch-hat-crochet-wallet",
-];
-const featured = (
-  await Promise.all(featuredSlugs.map((slug) => withThumb(slug)))
-)
-  .filter((post) => post != null)
-  .filter((post) => postSlug(post, locale) !== pinnedId);
 
 const latestSlugs = [
   "how-to-crochet-a-lipstick-holder",
-  "how-to-crochet-a-strap-bag",
-  "how-to-crochet-a-drawstring-bag",
   "how-to-crochet-a-device-case",
-  "halloween-crochet-airpods-case",
+  "how-to-crochet-a-drawstring-bag",
   "crochet-christmas-gift-ideas",
 ];
 const latest = (
   await Promise.all(latestSlugs.map((slug) => withThumb(slug)))
 )
-  .filter((post) => post != null)
-  .filter((post) => postSlug(post, locale) !== pinnedId);
+  .filter((post) => post != null);
 
 const categories = localizedCategories(locale);
 
@@ -120,92 +121,67 @@ const tools = [
   description={t(locale, "site.description")}
   locale={locale}
 >
-  <section class="border-b border-rule bg-paper-deep">
-    <div class="mx-auto max-w-5xl px-6 py-14 sm:px-8 sm:py-20">
-      <p class="text-xs font-semibold tracking-wider text-terracotta-deep uppercase">
-        {SITE.name}
-      </p>
-      <h1 class="mt-3 max-w-2xl font-serif text-4xl leading-tight tracking-tight sm:text-5xl">
-        {t(locale, "site.tagline")}
+  <section class="border-b border-rule">
+    <div class="mx-auto max-w-6xl px-5 py-8 sm:px-8 sm:py-10">
+      <h1 class="font-serif text-3xl leading-tight tracking-tight sm:text-4xl">
+        {t(locale, "home.projectsTitle")}
       </h1>
-      <p class="mt-5 max-w-xl text-lg leading-relaxed text-ink-soft">
-        {t(locale, "site.description")}
-      </p>
-      <div class="mt-8 flex flex-wrap gap-3">
-        <a
-          href={ETSY_SHOP_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="rounded-full bg-terracotta px-6 py-2.5 font-medium text-paper no-underline transition-colors hover:bg-terracotta-deep"
-          data-etsy-event="etsy_shop_click"
-          data-placement="home"
-          data-destination-type="shop"
-          data-destination-url={ETSY_SHOP_URL}
-        >
-          {t(locale, "home.getPdf")}
-        </a>
-        <a
-          href={localizePath("/start-here/", locale)}
-          class="rounded-full border border-rule bg-paper px-6 py-2.5 font-medium text-ink-soft no-underline transition-colors hover:border-terracotta hover:text-terracotta-deep"
-        >
-          {t(locale, "home.startCourse")}
-        </a>
+      {
+        leadProject && (
+          <div class="mt-6">
+            <PostCard
+              post={leadProject.post}
+              lead
+              eager
+              cta={t(locale, "home.tutorialCta")}
+              pdfHref={leadProject.listing}
+              pdfLabel={t(locale, "home.pdfCta")}
+              locale={locale}
+            />
+          </div>
+        )
+      }
+      <div class="mt-8 grid grid-cols-2 items-stretch gap-4 sm:gap-5 lg:grid-cols-3">
+        {
+          gridProjects.map(({ post, slug, listing }) => (
+            <PostCard
+              post={post}
+              compact
+              cta={t(locale, "home.tutorialCta")}
+              pdfHref={listing ?? pdfHrefForSlug(slug)}
+              pdfLabel={t(locale, "home.pdfCta")}
+              locale={locale}
+            />
+          ))
+        }
       </div>
+      <h2 class="mt-12 font-serif text-2xl tracking-tight">{t(locale, "home.moreProjects")}</h2>
+      <div class="mt-6 grid grid-cols-2 items-stretch gap-4 sm:gap-5 lg:grid-cols-4">
+        {
+          moreProjects.map(({ post, slug }) => (
+            <PostCard
+              post={post}
+              compact
+              cta={t(locale, "home.tutorialCta")}
+              pdfHref={pdfHrefForSlug(slug)}
+              pdfLabel={t(locale, "home.pdfCta")}
+              locale={locale}
+            />
+          ))
+        }
+      </div>
+      <p class="mt-8">
+        <a
+          href={localizePath("/free-patterns/", locale)}
+          class="text-sm font-semibold text-terracotta-deep no-underline hover:underline"
+        >
+          {t(locale, "nav.patterns")}
+        </a>
+      </p>
     </div>
   </section>
 
   <ResumeCard />
-
-  <section class="border-b border-rule">
-    <div class="mx-auto max-w-5xl px-6 py-12 sm:px-8 sm:py-16">
-      <PremiumPatternShowcase
-        placement="home"
-        locale={locale}
-        id="home-premium-patterns"
-        title={t(locale, "premium.homeTitle")}
-      />
-    </div>
-  </section>
-
-  {
-    pinned && (
-      <section class="border-b border-rule">
-        <div class="mx-auto max-w-5xl px-6 py-12 sm:px-8 sm:py-16">
-          <h2 class="text-xs font-semibold tracking-wider text-ink-faint uppercase">
-            {t(locale, "home.pinned")}
-          </h2>
-          <div class="mt-5">
-            <PostCard post={pinned} lead eager locale={locale} />
-          </div>
-        </div>
-      </section>
-    )
-  }
-
-  {
-    featured.length > 0 && (
-      <section class="border-b border-rule">
-        <div class="mx-auto max-w-5xl px-6 py-12 sm:px-8 sm:py-16">
-          <div class="flex flex-wrap items-baseline justify-between gap-2">
-            <h2 class="font-serif text-2xl tracking-tight sm:text-3xl">
-              {t(locale, "home.featured")}
-            </h2>
-            <a
-              href={localizePath("/free-patterns/", locale)}
-              class="text-sm text-terracotta-deep no-underline hover:underline"
-            >
-              {t(locale, "nav.patterns")}
-            </a>
-          </div>
-          <div class="mt-8 grid grid-cols-1 gap-y-7 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-9">
-            {featured.map((post, index) => (
-              <PostCard post={post} compact eager={index < 3} locale={locale} />
-            ))}
-          </div>
-        </div>
-      </section>
-    )
-  }
 
   {
     stages.length > 0 && (
@@ -320,7 +296,13 @@ const tools = [
           </div>
           <div class="mt-8 grid grid-cols-1 gap-y-7 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-9">
             {latest.map((post) => (
-              <PostCard post={post} compact locale={locale} />
+              <PostCard
+                post={post}
+                compact
+                pdfHref={pdfHrefForSlug(post.id)}
+                pdfLabel={t(locale, "home.pdfCta")}
+                locale={locale}
+              />
             ))}
           </div>
         </div>
