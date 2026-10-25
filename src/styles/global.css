@@ -1775,13 +1775,225 @@ html[data-arrival-off="1"] .arrival-offer {
   }
 }
 
-/* Lemon feature: photo on the left, tutorial copy and Get PDF stacked on the right. */
+/* Homepage project chapters. Each shelf has its own palette and drawing. */
+.home-shelf {
+  border-top: 1px solid var(--color-rule);
+  background: var(--color-paper);
+}
+
+.home-shelf::before {
+  content: "";
+  display: block;
+  height: 0.35rem;
+}
+
+.home-shelf--kitchen {
+  background: #fbf6ea;
+}
+
+.home-shelf--kitchen::before {
+  background: radial-gradient(circle at 0.55rem 50%, #e2b43a 2.1px, transparent 2.3px)
+    0 50% / 1.15rem 100% repeat-x;
+}
+
+.home-shelf--everyday {
+  background: #f4f7f2;
+}
+
+.home-shelf--everyday::before {
+  background: repeating-linear-gradient(
+      90deg,
+      #7d8b72 0 0.42rem,
+      transparent 0.42rem 0.9rem
+    )
+    center / 100% 1.5px no-repeat;
+}
+
+.home-shelf--christmas {
+  background: #f3f7f4;
+}
+
+.home-shelf--christmas::before {
+  background:
+    radial-gradient(circle at 0.4rem 50%, #f4e7c5 2px, transparent 2.2px) 0 50% / 1.5rem 100% repeat-x,
+    linear-gradient(90deg, transparent, #9a3b3b 18%, #3d6b4f 50%, #9a3b3b 82%, transparent)
+      0 50% / 100% 1px no-repeat;
+}
+
+.home-shelf--halloween {
+  background:
+    radial-gradient(circle at 8% 12%, rgb(217 115 31 / 16%), transparent 28%),
+    radial-gradient(circle at 92% 80%, rgb(75 46 90 / 14%), transparent 32%),
+    #f6efe6;
+}
+
+.home-shelf--halloween::before {
+  height: 0.45rem;
+  background:
+    radial-gradient(circle at 0.45rem 0.7rem, #d9731f 2.2px, transparent 2.4px) 0 0 / 2.1rem 100% repeat-x,
+    radial-gradient(circle at 1.5rem 0.28rem, #4b2e5a 1.5px, transparent 1.7px) 0 0 / 2.1rem 100% repeat-x;
+}
+
+.home-shelf__plate {
+  margin-bottom: 0.75rem;
+  padding: 0.45rem 0.85rem 0.55rem;
+  border: 1px solid var(--color-rule);
+  border-radius: 0.85rem;
+  background: var(--color-paper);
+}
+
+.home-shelf--kitchen .home-shelf__plate {
+  border-color: #ead7a2;
+  background: linear-gradient(105deg, #fff6d8 0%, var(--color-paper) 48%);
+}
+
+.home-shelf--everyday .home-shelf__plate {
+  border-color: #d5e0cf;
+  background: linear-gradient(105deg, #e7efe3 0%, var(--color-paper) 48%);
+}
+
+.home-shelf--christmas .home-shelf__plate {
+  border-color: #d7c4c2;
+  background: linear-gradient(105deg, #e7f2ea 0%, #fff 42%, #f8eeee 100%);
+}
+
+.home-shelf--halloween .home-shelf__plate {
+  border: 1.5px dashed #d9731f;
+  border-radius: 1.35rem;
+  background: linear-gradient(115deg, #3a2a24 0%, #241c18 58%);
+  box-shadow: 0 12px 28px rgb(36 28 24 / 18%);
+}
+
+.home-shelf__kicker {
+  margin: 0;
+  color: var(--color-terracotta-deep);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.home-shelf--kitchen .home-shelf__kicker {
+  color: #8f4a37;
+}
+
+.home-shelf--everyday .home-shelf__kicker {
+  color: #5f6d56;
+}
+
+.home-shelf--christmas .home-shelf__kicker {
+  color: #7a2c2c;
+}
+
+.home-shelf--halloween .home-shelf__kicker {
+  color: #e8903a;
+}
+
+.home-shelf__title {
+  margin: 0.1rem 0 0;
+  color: var(--color-ink);
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.home-shelf--halloween .home-shelf__title {
+  color: #f6efe6;
+}
+
+.home-shelf__line {
+  margin: 0.15rem 0 0;
+  color: var(--color-ink-soft);
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+
+.home-shelf--halloween .home-shelf__line {
+  color: #e4d3c4;
+}
+
+.home-shelf article.group.flex {
+  border: 1px solid var(--color-rule);
+  border-radius: 0.95rem;
+  background: var(--color-paper);
+  padding: 0.4rem;
+}
+
+.home-shelf--kitchen article.group.flex {
+  border-color: #ead7a2;
+}
+
+.home-shelf--everyday article.group.flex {
+  border-color: #d5e0cf;
+}
+
+.home-shelf--christmas article.group.flex {
+  border-color: #d7c4c2;
+}
+
+.home-shelf--halloween article.group.flex {
+  border-color: #e7c4a4;
+}
+
+html.dark .home-shelf--kitchen {
+  background: #14110c;
+}
+
+html.dark .home-shelf--everyday {
+  background: #101210;
+}
+
+html.dark .home-shelf--christmas {
+  background: #101412;
+}
+
+html.dark .home-shelf--halloween {
+  background:
+    radial-gradient(circle at 8% 12%, rgb(217 115 31 / 22%), transparent 30%),
+    radial-gradient(circle at 92% 80%, rgb(155 122 171 / 16%), transparent 34%),
+    #120e0c;
+}
+
+html.dark .home-shelf--kitchen .home-shelf__plate {
+  border-color: #6a5420;
+  background: linear-gradient(105deg, #3a2e18 0%, #14110c 52%);
+}
+
+html.dark .home-shelf--everyday .home-shelf__plate {
+  border-color: #3d4a38;
+  background: linear-gradient(105deg, #243028 0%, #101210 52%);
+}
+
+html.dark .home-shelf--christmas .home-shelf__plate {
+  border-color: #5a3030;
+  background: linear-gradient(105deg, #1c3024 0%, #14110f 46%, #2a1818 100%);
+}
+
+html.dark .home-shelf--halloween .home-shelf__plate {
+  border-color: #e8903a;
+  background: linear-gradient(115deg, #3a2a24 0%, #1a1412 62%);
+}
+
+/* Pinned homepage cards: one photo size, copy in the same order beside it. */
+.lead-home__media img {
+  aspect-ratio: 3 / 2;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+}
+
+.lead-home__dek {
+  min-height: 4.875rem;
+}
+
 @media (min-width: 640px) {
   .lead-home {
     display: grid;
-    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-    column-gap: 2rem;
-    align-items: center;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 1.75rem;
+    align-items: start;
   }
 
   .lead-home__story {
@@ -1790,17 +2002,11 @@ html[data-arrival-off="1"] .arrival-offer {
 
   .lead-home__media {
     grid-column: 1;
-    min-height: 16rem;
-  }
-
-  .lead-home__media img {
-    height: 100%;
-    min-height: 16rem;
-    object-fit: cover;
   }
 
   .lead-home__side {
     grid-column: 2;
+    padding-top: 0.15rem;
   }
 }
 

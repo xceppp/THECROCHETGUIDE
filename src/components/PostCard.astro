@@ -95,7 +95,7 @@ const searchText = [
       "no-underline",
       compact && "flex h-full min-w-0 flex-col gap-2",
       !compact && thumb && !lead && "grid gap-4 sm:grid-cols-[9.5rem_minmax(0,1fr)] sm:items-start sm:gap-5",
-      lead && !compact && "lead-home__media block overflow-hidden bg-paper-deep max-sm:-mx-5 sm:border sm:border-rule",
+      lead && !compact && "lead-home__media block overflow-hidden rounded-[0.95rem] border border-rule bg-paper-deep",
     ]}
   >
     {
@@ -129,8 +129,8 @@ const searchText = [
           alt=""
           widths={[480, 720, 960]}
           sizes="(min-width: 640px) 55vw, 100vw"
-          class="aspect-[4/5] h-full w-full object-cover object-[center_28%] transition-opacity group-hover:opacity-90 sm:aspect-auto sm:min-h-[16rem] sm:object-center"
-          loading="eager"
+          class="aspect-[3/2] w-full object-cover object-center transition-opacity group-hover:opacity-90"
+          loading={eager ? "eager" : "lazy"}
         />
       )
     }
@@ -207,9 +207,9 @@ const searchText = [
   </a>
   {
     lead && !compact && (
-      <div class="lead-home__side flex flex-col">
-        <a href={href} class="order-2 no-underline sm:order-none">
-          <div class="hidden flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-faint sm:flex">
+      <div class="lead-home__side flex flex-col gap-3">
+        <a href={href} class="no-underline">
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-faint">
             <span class="font-semibold tracking-wider text-terracotta-deep uppercase">
               {category.label}
             </span>
@@ -229,33 +229,35 @@ const searchText = [
             }
             <time datetime={post.data.pubDate.toISOString()}>{date}</time>
           </div>
-          <h2 class="font-serif text-[1.65rem] leading-[1.15] tracking-tight text-ink group-hover:text-terracotta-deep sm:mt-2 sm:text-3xl sm:leading-snug">
+          <h2 class="mt-2 line-clamp-3 font-serif text-2xl leading-snug tracking-tight text-ink group-hover:text-terracotta-deep">
             {post.data.title}
           </h2>
         </a>
-        {
-          pdfHref && pdfLabel && (
-            <a
-              href={pdfHref}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="order-3 mt-3 flex h-12 w-full items-center justify-center rounded-full bg-terracotta px-6 text-base font-semibold text-paper no-underline hover:bg-terracotta-deep sm:order-none sm:mt-4 sm:h-11 sm:w-fit sm:text-sm"
-            >
-              {pdfLabel}
-              <span class="sr-only"> {t(locale, "premium.srNewTab")}</span>
-            </a>
-          )
-        }
-        {
-          cta && (
-            <a href={href} class="order-4 mt-2 text-sm font-semibold text-terracotta-deep underline underline-offset-2 sm:order-none sm:mt-3 sm:inline-flex sm:min-h-11 sm:items-center">
-              {cta}
-            </a>
-          )
-        }
-        <p class="order-5 mt-2 hidden text-base leading-relaxed text-ink-soft sm:order-none sm:block">
+        <p class="lead-home__dek line-clamp-3 text-base leading-relaxed text-ink-soft">
           {post.data.description}
         </p>
+        <div class="mt-1 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
+          {
+            pdfHref && pdfLabel && (
+              <a
+                href={pdfHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex h-11 w-full items-center justify-center rounded-full bg-terracotta px-6 text-sm font-semibold text-paper no-underline hover:bg-terracotta-deep sm:w-fit"
+              >
+                {pdfLabel}
+                <span class="sr-only"> {t(locale, "premium.srNewTab")}</span>
+              </a>
+            )
+          }
+          {
+            cta && (
+              <a href={href} class="inline-flex min-h-11 items-center text-sm font-semibold text-terracotta-deep underline underline-offset-2">
+                {cta}
+              </a>
+            )
+          }
+        </div>
       </div>
     )
   }

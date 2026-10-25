@@ -2,13 +2,14 @@
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PostCard from "../components/PostCard.astro";
+import HomeShelfPlate from "../components/HomeShelfPlate.astro";
 import ResumeCard from "../components/ResumeCard.astro";
 import AdSlot from "../components/AdSlot.astro";
 import { getPathStages } from "../lib/learningPath";
 import { getPostThumbnail } from "../lib/postThumbnails";
 import {
-  HOME_PROJECT_SLUGS,
-  MAIN_AFTER_LEAD,
+  HOME_SECTIONS,
+  PINNED_HOME_SLUGS,
   listingForSlug,
   pdfHrefForSlug,
 } from "../lib/homeProjects";
@@ -25,38 +26,44 @@ const withThumb = (slug: string) => {
   return post && getPostThumbnail(post.id) ? post : undefined;
 };
 
-/** Lemon alone, then garlic and the bags, then the other PDF projects. */
-const projects = HOME_PROJECT_SLUGS.map((slug) => {
+const sectionCopy = {
+  kitchen: {
+    title: "Kitchen",
+    line: "Towel and garlic holders.",
+  },
+  everyday: {
+    title: "Everyday",
+    line: "Bags and cases to carry.",
+  },
+  christmas: {
+    title: "Christmas",
+    line: "Trees, ornaments, and small gifts.",
+  },
+  halloween: {
+    title: "Halloween",
+    line: "Pumpkins, cats, wallets, and pouches.",
+  },
+} as const;
+
+const pinned = PINNED_HOME_SLUGS.map((slug) => {
   const post = withThumb(slug);
   if (!post) return undefined;
   return { post, slug, listing: listingForSlug(slug) };
 }).filter((item) => item != null);
-const leadSlug = HOME_PROJECT_SLUGS[0];
-const afterLead = new Set<string>(MAIN_AFTER_LEAD);
-const leadProject = projects.find((item) => item.slug === leadSlug);
-const mainProjects = MAIN_AFTER_LEAD.map((slug) =>
-  projects.find((item) => item.slug === slug),
-).filter((item) => item != null);
-const gridProjects = [
-  ...mainProjects,
-  ...projects.filter(
-    (item) => item.listing && item.slug !== leadSlug && !afterLead.has(item.slug),
-  ),
-];
-const shown = new Set<string>([leadSlug, ...gridProjects.map((item) => item.slug)]);
-const moreProjects = projects.filter((item) => !shown.has(item.slug));
+
+const sections = HOME_SECTIONS.map((section) => {
+  const cards = section.slugs
+    .map((slug) => {
+      const post = withThumb(slug);
+      if (!post) return undefined;
+      return { post, slug, listing: listingForSlug(slug) };
+    })
+    .filter((item) => item != null);
+  return { ...section, ...sectionCopy[section.id], cards };
+}).filter((section) => section.cards.length > 0);
 
 const stages = await getPathStages();
 const totalSteps = stages.reduce((sum, stage) => sum + stage.steps.length, 0);
-
-const latest = [
-  "how-to-crochet-a-lipstick-holder",
-  "how-to-crochet-a-device-case",
-  "how-to-crochet-a-drawstring-bag",
-  "crochet-christmas-gift-ideas",
-]
-  .map(withThumb)
-  .filter((post) => post != null);
 
 /** Interactive helpers plus the printable reference charts, in one place. */
 const tools = [
@@ -88,30 +95,17 @@ const tools = [
   description={SITE.description}
 >
   <section class="border-b border-rule">
-    <div class="mx-auto max-w-6xl px-5 py-8 sm:px-8 sm:py-10">
+    <div class="mx-auto max-w-6xl px-5 pt-8 pb-2 sm:px-8 sm:pt-10">
       <h1 class="font-serif text-3xl leading-tight tracking-tight sm:text-4xl">
         Crochet Projects You'll Love Making
       </h1>
-      {
-        leadProject && (
-          <div class="mt-6">
-            <PostCard
-              post={leadProject.post}
-              lead
-              eager
-              cta="Read the tutorial"
-              pdfHref={leadProject.listing}
-              pdfLabel="Get PDF"
-            />
-          </div>
-        )
-      }
-      <div class="mt-8 grid grid-cols-2 items-stretch gap-4 sm:gap-5 lg:grid-cols-3">
+      <div class="mt-8 flex flex-col gap-8">
         {
-          gridProjects.map(({ post, slug, listing }) => (
+          pinned.map(({ post, slug, listing }, index) => (
             <PostCard
               post={post}
-              compact
+              lead
+              eager={index === 0}
               cta="Read the tutorial"
               pdfHref={listing ?? pdfHrefForSlug(slug)}
               pdfLabel="Get PDF"
@@ -119,25 +113,37 @@ const tools = [
           ))
         }
       </div>
-      <h2 class="mt-12 font-serif text-2xl tracking-tight">More projects</h2>
-      <div class="mt-6 grid grid-cols-2 items-stretch gap-4 sm:gap-5 lg:grid-cols-4">
-        {
-          moreProjects.map(({ post, slug }) => (
-            <PostCard
-              post={post}
-              compact
-              cta="Read the tutorial"
-              pdfHref={pdfHrefForSlug(slug)}
-              pdfLabel="Get PDF"
+    </div>
+    {
+      sections.map((section) => (
+        <section class:list={["home-shelf", `home-shelf--${section.id}`]}>
+          <div class="mx-auto max-w-3xl px-5 py-4 sm:px-8 sm:py-5">
+            <HomeShelfPlate
+              kicker="Projects"
+              title={section.title}
+              line={section.line}
             />
-          ))
-        }
-      </div>
-      <p class="mt-8">
-        <a href="/free-patterns/" class="text-sm font-semibold text-terracotta-deep no-underline hover:underline">
-          All free patterns
-        </a>
-      </p>
+            <div class="grid grid-cols-2 items-stretch gap-4 sm:gap-5 lg:grid-cols-3">
+              {
+                section.cards.map(({ post, slug, listing }) => (
+                  <PostCard
+                    post={post}
+                    compact
+                    cta="Read the tutorial"
+                    pdfHref={listing ?? pdfHrefForSlug(slug)}
+                    pdfLabel="Get PDF"
+                  />
+                ))
+              }
+            </div>
+          </div>
+        </section>
+      ))
+    }
+    <div class="mx-auto max-w-6xl px-5 py-8 sm:px-8">
+      <a href="/free-patterns/" class="text-sm font-semibold text-terracotta-deep no-underline hover:underline">
+        All free patterns
+      </a>
     </div>
   </section>
 
@@ -246,37 +252,6 @@ const tools = [
       </div>
     </div>
   </section>
-
-  {/* Latest articles — newest six, no archive pager */}
-  {
-    latest.length > 0 && (
-      <section class="border-b border-rule">
-        <div class="mx-auto max-w-5xl px-6 py-12 sm:px-8 sm:py-16">
-          <div class="flex flex-wrap items-baseline justify-between gap-2">
-            <h2 class="font-serif text-2xl tracking-tight sm:text-3xl">
-              Latest from the blog
-            </h2>
-            <a
-              href="/articles/"
-              class="text-sm text-terracotta-deep no-underline hover:underline"
-            >
-              Browse all articles
-            </a>
-          </div>
-          <div class="mt-8 grid grid-cols-1 gap-y-7 sm:grid-cols-2 sm:gap-x-6 sm:gap-y-9">
-            {latest.map((post) => (
-              <PostCard
-                post={post}
-                compact
-                pdfHref={pdfHrefForSlug(post.id)}
-                pdfLabel="Get PDF"
-              />
-            ))}
-          </div>
-        </div>
-      </section>
-    )
-  }
 
   <div class="mx-auto max-w-5xl px-6 py-12 sm:px-8">
     <AdSlot placement="footer" />

@@ -1,0 +1,15 @@
+---
+interface Props {
+  kicker: string;
+  title: string;
+  line: string;
+}
+
+const { kicker, title, line } = Astro.props;
+---
+
+<header class="home-shelf__plate">
+  <p class="home-shelf__kicker">{kicker}</p>
+  <h2 class="home-shelf__title">{title}</h2>
+  <p class="home-shelf__line">{line}</p>
+</header>

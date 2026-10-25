@@ -259,7 +259,7 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
           alt={post.data.title}
           widths={[480, 720, 960]}
           sizes="(min-width: 720px) 720px, 100vw"
-          class="no-print mt-6 aspect-[3/2] w-full rounded-lg border border-rule object-cover"
+          class="article-hero no-print mt-6 aspect-[3/2] w-full rounded-lg border border-rule object-cover"
           loading="eager"
         />
       )
@@ -362,12 +362,12 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
             {
               ...grannyRoundOne,
               stitches: [...grannyRoundOne.stitches],
-              color: "#b0604a",
+              color: "var(--color-terracotta)",
             },
             {
               ...grannyRoundTwo,
               stitches: [...grannyRoundTwo.stitches],
-              color: "#2f2a26",
+              color: "currentColor",
             },
           ]}
         />

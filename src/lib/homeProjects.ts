@@ -1,4 +1,4 @@
-/** PDF listings the owner verified. The lemon holder leads the homepage. */
+/** PDF listings the owner verified. */
 export const FEATURED_PDFS = [
   {
     slug: "how-to-crochet-a-plastic-bag-holder",
@@ -32,44 +32,63 @@ export const FEATURED_PDFS = [
   },
 ] as const;
 
-/** Slugs shown in the row directly under the lemon card. */
-export const MAIN_AFTER_LEAD = [
-  "crochet-christmas-tree-garlic-holder",
+/**
+ * Full-width cards above the section shelves, in this order.
+ * Gloves, then the lemon bag holder, then the phone crossbody.
+ */
+export const PINNED_HOME_SLUGS = [
+  "navy-lace-fingerless-gloves",
+  "how-to-crochet-a-plastic-bag-holder",
   "striped-crochet-phone-crossbody-bag",
-  "how-to-crochet-a-strap-bag",
-  "halloween-crochet-airpods-case",
 ] as const;
 
-const MORE_PROJECT_SLUGS = [
-  "halloween-crochet-wallets",
-  "crochet-christmas-tree-plastic-bag-holder",
-  "pumpkin-crochet-wallet",
-  "ghost-crochet-wallet",
-  "black-cat-crochet-wallet",
-  "witch-hat-crochet-wallet",
-  "spiderweb-crochet-wallet",
-  "free-pattern-halloween-coasters",
-  "easy-crochet-christmas-ornaments",
-  "crochet-christmas-gift-ideas",
-  "how-to-crochet-a-christmas-gift-card-holder",
-  "halloween-crochet-card-wallet",
-  "how-to-crochet-a-pumpkin-zipper-pouch",
+/** Homepage projects, kept in separate sections instead of one mixed grid. */
+export const HOME_SECTIONS = [
+  {
+    id: "kitchen",
+    slugs: [
+      "crochet-no-slip-kitchen-towel-holder",
+      "crochet-christmas-tree-garlic-holder",
+    ],
+  },
+  {
+    id: "everyday",
+    slugs: [
+      "how-to-crochet-a-strap-bag",
+      "how-to-crochet-a-lipstick-holder",
+      "how-to-crochet-a-device-case",
+    ],
+  },
+  {
+    id: "christmas",
+    slugs: [
+      "how-to-crochet-a-christmas-tree",
+      "crochet-christmas-tree-plastic-bag-holder",
+      "easy-crochet-christmas-ornaments",
+      "crochet-christmas-gift-ideas",
+      "how-to-crochet-a-christmas-gift-card-holder",
+    ],
+  },
+  {
+    id: "halloween",
+    slugs: [
+      "halloween-crochet-airpods-case",
+      "how-to-crochet-a-pumpkin-step-by-step",
+      "how-to-crochet-a-drawstring-bag",
+      "halloween-crochet-wallets",
+      "pumpkin-crochet-wallet",
+      "ghost-crochet-wallet",
+      "black-cat-crochet-wallet",
+      "witch-hat-crochet-wallet",
+      "spiderweb-crochet-wallet",
+      "free-pattern-halloween-coasters",
+      "halloween-crochet-card-wallet",
+      "how-to-crochet-a-pumpkin-zipper-pouch",
+    ],
+  },
 ] as const;
 
-const featuredSlugs = FEATURED_PDFS.map((item) => item.slug);
-const leadSlug = featuredSlugs[0];
-const afterLead = new Set<string>(MAIN_AFTER_LEAD);
-const restFeatured = featuredSlugs.filter(
-  (slug) => slug !== leadSlug && !afterLead.has(slug),
-);
-
-/** Lemon bag holder first, garlic and the bags next, then the other PDFs. */
-export const HOME_PROJECT_SLUGS = [
-  leadSlug,
-  ...MAIN_AFTER_LEAD,
-  ...restFeatured,
-  ...MORE_PROJECT_SLUGS,
-] as const;
+export const HOME_PROJECT_SLUGS = HOME_SECTIONS.flatMap((section) => section.slugs);
 
 const LISTING_BY_SLUG = new Map<string, string>(
   FEATURED_PDFS.map((item) => [item.slug, item.listing]),
