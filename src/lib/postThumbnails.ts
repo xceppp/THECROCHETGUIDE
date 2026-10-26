@@ -19,7 +19,8 @@ function findBySuffix(slug: string, suffix: string): ImageMetadata | undefined {
 
 /**
  * Prefer a listing miniature (`-thumb`) when one exists, then the
- * finished-result shot, then the first step image.
+ * finished-result shot, then the first step image. Store photos use
+ * the thumb name so the cards match the shop.
  * The Halloween card wallet lead uses the multi-appliqué variations flat lay
  * as its listing miniature (ghost, pumpkin, bat, spider, cat).
  */

@@ -34,9 +34,10 @@ export const FEATURED_PDFS = [
 
 /**
  * Full-width cards above the section shelves, in this order.
- * Ten-ornament set, lemon bag holder, gloves, then the spiral tree.
+ * Snowman wink hat, ten-ornament set, lemon bag holder, gloves, then the spiral tree.
  */
 export const PINNED_HOME_SLUGS = [
+  "snowman-wink-crochet-hat",
   "10-christmas-crochet-ornament-patterns",
   "how-to-crochet-a-plastic-bag-holder",
   "navy-lace-fingerless-gloves",
@@ -64,6 +65,7 @@ export const HOME_SECTIONS = [
   {
     id: "christmas",
     slugs: [
+      "snowman-wink-crochet-hat",
       "10-christmas-crochet-ornament-patterns",
       "crochet-spiral-christmas-tree-ornament",
       "how-to-crochet-a-christmas-tree",
