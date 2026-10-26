@@ -20,7 +20,7 @@ import PremiumPatternShowcase from "../components/PremiumPatternShowcase.astro";
 import { patternForArticle } from "../data/premiumPatterns";
 import { patternHasImage } from "../lib/premiumPatternImage";
 import { Image } from "astro:assets";
-import { getPostThumbnail } from "../lib/postThumbnails";
+import { getArticleHero } from "../lib/postThumbnails";
 
 export async function getStaticPaths() {
   const posts = await getCollection("posts", ({ data }) => !data.draft);
@@ -109,7 +109,7 @@ const showGlance =
 const grannyChart =
   post.id === "halloween-granny-square-variations" ||
   post.id === "christmas-granny-square-variations";
-const thumb = getPostThumbnail(post.id);
+const thumb = getArticleHero(post.id);
 const matched = patternForArticle(post.id);
 const offer = matched && patternHasImage(matched) ? matched : undefined;
 const tutorialHeading = headings.find((heading) => heading.depth === 2);

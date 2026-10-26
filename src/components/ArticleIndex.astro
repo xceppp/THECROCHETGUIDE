@@ -54,12 +54,9 @@ const articlesHref = localizePath("/articles/", locale);
     )
   }
   <Pager current={current} last={last} />
-  <div
-    class="mt-5 grid grid-cols-1 gap-y-5 sm:grid-cols-2 sm:gap-x-5 sm:gap-y-6"
-    data-article-list
-  >
+  <div class="mt-5 divide-y divide-rule" data-article-list>
     {posts.map((post) => (
-      <PostCard post={post} compact locale={locale} />
+      <PostCard post={post} locale={locale} />
     ))}
   </div>
   <Pager current={current} last={last} />

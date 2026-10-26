@@ -381,7 +381,7 @@ Los dos guantes se **usan en espejo**, aunque los tubos se tejan con la misma se
 
 Pruébalos juntos. Alinea las muñecas y junta las manos. Los bajos de los puños deben llegar al mismo sitio, las aberturas a la misma altura y las ondas de arriba dibujar un contorno parecido. Si uno queda más largo porque la tensión se aflojó, un lavado suave y tenderlos planos puede ayudar. Si la diferencia es una fila entera de conchas, rehace el más largo. No intentes bloquear una diferencia grande de construcción.
 
-![Par a juego de guantes sin dedos de encaje azul marino](../../../assets/articles/navy-lace-fingerless-gloves-result.jpg "Ilustración. Un par a juego: puños acanalados, encaje de conchas y borde superior en picos.")
+![Par a juego de guantes sin dedos de encaje azul marino](../../../assets/articles/navy-lace-fingerless-gloves-14.jpg "Ilustración. Un par a juego: puños acanalados, encaje de conchas y borde superior en picos.")
 
 ## 15. Termina la abertura con comodidad
 

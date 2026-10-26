@@ -121,16 +121,15 @@ const tools = [
   locale={locale}
 >
   <section class="border-b border-rule">
-    <div class="mx-auto max-w-6xl px-5 pt-8 pb-2 sm:px-8 sm:pt-10">
+    <div class="mx-auto max-w-3xl px-5 pt-8 pb-2 sm:px-8 sm:pt-10">
       <h1 class="font-serif text-3xl leading-tight tracking-tight sm:text-4xl">
         {t(locale, "home.projectsTitle")}
       </h1>
-      <div class="mt-8 flex flex-col gap-8">
+      <div class="mt-6 divide-y divide-rule">
         {
           pinned.map(({ post, slug, listing }, index) => (
             <PostCard
               post={post}
-              lead
               eager={index === 0}
               cta={t(locale, "home.tutorialCta")}
               pdfHref={listing ?? pdfHrefForSlug(slug)}
@@ -150,12 +149,11 @@ const tools = [
               title={section.title}
               line={section.line}
             />
-            <div class="grid grid-cols-2 items-stretch gap-4 sm:gap-5 lg:grid-cols-3">
+            <div class="divide-y divide-rule">
               {
                 section.cards.map(({ post, slug, listing }) => (
                   <PostCard
                     post={post}
-                    compact
                     cta={t(locale, "home.tutorialCta")}
                     pdfHref={listing ?? pdfHrefForSlug(slug)}
                     pdfLabel={t(locale, "home.pdfCta")}

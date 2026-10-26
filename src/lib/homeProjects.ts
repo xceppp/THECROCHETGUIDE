@@ -34,11 +34,11 @@ export const FEATURED_PDFS = [
 
 /**
  * Full-width cards above the section shelves, in this order.
- * Gloves, then the lemon bag holder, then the spiral tree.
+ * Lemon bag holder, then the gloves, then the spiral tree.
  */
 export const PINNED_HOME_SLUGS = [
-  "navy-lace-fingerless-gloves",
   "how-to-crochet-a-plastic-bag-holder",
+  "navy-lace-fingerless-gloves",
   "crochet-spiral-christmas-tree-ornament",
 ] as const;
 

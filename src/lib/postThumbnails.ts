@@ -52,3 +52,21 @@ export function getPostThumbnail(slug: string): ImageMetadata | undefined {
     findBySuffix(slug, "-1.webp")
   );
 }
+
+/**
+ * Top image on the article page. Listing cards use `getPostThumbnail`.
+ * Navy lace keeps the worn mug photo here; its closer worn shot is the
+ * listing miniature only.
+ */
+export function getArticleHero(slug: string): ImageMetadata | undefined {
+  if (slug === "navy-lace-fingerless-gloves") {
+    return (
+      findBySuffix(slug, "-result.jpg") ??
+      findBySuffix(slug, "-result.jpeg") ??
+      findBySuffix(slug, "-result.png") ??
+      findBySuffix(slug, "-result.webp") ??
+      getPostThumbnail(slug)
+    );
+  }
+  return getPostThumbnail(slug);
+}

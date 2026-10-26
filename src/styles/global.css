@@ -1975,12 +1975,11 @@ html.dark .home-shelf--halloween .home-shelf__plate {
   background: linear-gradient(115deg, #3a2a24 0%, #1a1412 62%);
 }
 
-/* Pinned homepage cards: one photo size, copy in the same order beside it. */
+/* Pinned homepage cards: the whole photo, so a tall or square piece is not sliced off. */
 .lead-home__media img {
-  aspect-ratio: 3 / 2;
   width: 100%;
   height: auto;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
 }
 

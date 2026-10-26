@@ -392,7 +392,7 @@ The two gloves need to be **mirror worn**, even if the crochet tubes are worked 
 
 Try both on together. Align your wrists and bring your hands side by side. The cuff bottoms should reach the same point, the thumb openings should sit at equal heights, and the scalloped tops should create similar outlines. If one glove is longer because the tension relaxed during crocheting, a light wash and careful laying-flat reshape may help. If the discrepancy is an entire shell row, rework the longer glove instead of trying to block away a substantial construction difference.
 
-![A matching pair of navy lace fingerless gloves](../../assets/articles/navy-lace-fingerless-gloves-result.jpg "Illustration. A matching pair: ribbed cuffs, shell lace, and a pointed top edge.")
+![A matching pair of navy lace fingerless gloves](../../assets/articles/navy-lace-fingerless-gloves-14.jpg "Illustration. A matching pair: ribbed cuffs, shell lace, and a pointed top edge.")
 
 
 ## 13. Finish the thumb slit safely and comfortably

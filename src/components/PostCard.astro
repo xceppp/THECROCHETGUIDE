@@ -74,8 +74,7 @@ const searchText = [
 <article
   class:list={[
     "group",
-    compact && "flex h-full min-w-0 flex-col",
-    lead && !compact ? "lead-home border-b border-rule pb-8" : "",
+    lead && !compact ? "lead-home border-b border-rule pb-8" : "py-3",
   ]}
   data-slug={slug}
   data-published={post.data.pubDate.getTime()}
@@ -85,126 +84,117 @@ const searchText = [
   <div
     class:list={[
       lead && !compact && "lead-home__story",
-      compact && "flex min-h-0 min-w-0 flex-1 flex-col",
     ]}
   >
-  <a
-    href={href}
-    aria-label={lead && !compact ? post.data.title : undefined}
-    class:list={[
-      "no-underline",
-      compact && "flex h-full min-w-0 flex-col gap-2",
-      !compact && thumb && !lead && "grid gap-4 sm:grid-cols-[9.5rem_minmax(0,1fr)] sm:items-start sm:gap-5",
-      lead && !compact && "lead-home__media block overflow-hidden rounded-[0.95rem] border border-rule bg-paper-deep",
-    ]}
-  >
-    {
-      thumb && !lead && (
-        <div
-          class:list={[
-            "overflow-hidden border border-rule bg-paper-deep",
-            compact && "aspect-[3/2]",
-            !compact && "aspect-[3/2] sm:aspect-[4/3]",
-          ]}
-        >
-          <Image
-            src={thumb}
-            alt=""
-            widths={[240, 360, 480]}
-            sizes={
-              compact
-                ? "(min-width: 1024px) 22vw, 50vw"
-                : "(min-width: 640px) 9.5rem, 100vw"
-            }
-            class="h-full w-full object-cover transition-opacity group-hover:opacity-90"
-            loading={eager ? "eager" : "lazy"}
-          />
+  {
+    !(lead && !compact) && (
+      <div class="grid grid-cols-[6rem_minmax(0,1fr)] items-start gap-3">
+        {
+          thumb && (
+            <a
+              href={href}
+              class="size-24 shrink-0 overflow-hidden rounded border border-rule bg-paper-deep no-underline"
+            >
+              <Image
+                src={thumb}
+                alt=""
+                widths={[192, 256]}
+                sizes="6rem"
+                class="h-full w-full object-contain object-center transition-opacity group-hover:opacity-90"
+                loading={eager ? "eager" : "lazy"}
+              />
+            </a>
+          )
+        }
+        <div class="min-w-0">
+          <a href={href} class="block no-underline">
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-faint">
+              <span class="font-semibold tracking-wider text-terracotta-deep uppercase">
+                {category.label}
+              </span>
+              {
+                isHalloween && (
+                  <span class="rounded-full border border-terracotta/40 bg-terracotta/10 px-2 py-0.5 font-medium tracking-wide text-terracotta-deep uppercase">
+                    Halloween
+                  </span>
+                )
+              }
+              {
+                post.data.level && (
+                  <span class="rounded-full border border-rule px-2 py-0.5 capitalize">
+                    {post.data.level}
+                  </span>
+                )
+              }
+              <time datetime={post.data.pubDate.toISOString()}>{date}</time>
+            </div>
+            <h2 class="mt-1 line-clamp-2 font-serif text-lg leading-snug tracking-tight text-ink group-hover:text-terracotta-deep">
+              {post.data.title}
+            </h2>
+            <p class="mt-1 line-clamp-2 text-sm leading-relaxed text-ink-soft">
+              {post.data.description}
+            </p>
+          </a>
+          {
+            (cta || (pdfHref && pdfLabel) || pdfSpace) && (
+              <div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2">
+                {
+                  cta && (
+                    <a
+                      href={href}
+                      class="inline-flex min-h-11 items-center text-sm font-semibold text-terracotta-deep underline underline-offset-2 sm:min-h-0"
+                    >
+                      {cta}
+                    </a>
+                  )
+                }
+                {
+                  pdfHref && pdfLabel && (
+                    <a
+                      href={pdfHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex min-h-11 items-center rounded-full bg-terracotta px-3.5 text-sm font-semibold text-paper no-underline hover:bg-terracotta-deep sm:h-8 sm:min-h-0 sm:px-3"
+                    >
+                      {pdfLabel}
+                      <span class="sr-only"> {t(locale, "premium.srNewTab")}</span>
+                    </a>
+                  )
+                }
+                {
+                  !pdfHref && pdfSpace && (
+                    <span class="inline-flex h-8" aria-hidden="true"></span>
+                  )
+                }
+              </div>
+            )
+          }
         </div>
-      )
-    }
-    {
-      thumb && lead && !compact && (
-        <Image
-          src={thumb}
-          alt=""
-          widths={[480, 720, 960]}
-          sizes="(min-width: 640px) 55vw, 100vw"
-          class="aspect-[3/2] w-full object-cover object-center transition-opacity group-hover:opacity-90"
-          loading={eager ? "eager" : "lazy"}
-        />
-      )
-    }
-
-    {
-      !(lead && !compact) && (
-    <div class="min-w-0">
-      <div
-        class:list={[
-          "flex flex-wrap items-center gap-x-3 gap-y-1 text-ink-faint",
-          compact ? "text-[0.65rem]" : "text-xs",
-        ]}
-      >
-        <span class="font-semibold tracking-wider text-terracotta-deep uppercase">
-          {category.label}
-        </span>
-        {
-          !compact && isHalloween && (
-            <span class="rounded-full border border-terracotta/40 bg-terracotta/10 px-2 py-0.5 font-medium tracking-wide text-terracotta-deep uppercase">
-              Halloween
-            </span>
-          )
-        }
-        {
-          !compact && post.data.level && (
-            <span class="rounded-full border border-rule px-2 py-0.5 capitalize">
-              {post.data.level}
-            </span>
-          )
-        }
-        {!compact && <time datetime={post.data.pubDate.toISOString()}>{date}</time>}
       </div>
-
-      <h2
-        class:list={[
-          "leading-snug tracking-tight text-ink group-hover:text-terracotta-deep",
-          compact
-            ? "mt-1 line-clamp-2 min-h-10 font-sans text-sm font-semibold break-words"
-            : "mt-2 font-serif",
-          !compact && lead && "text-2xl sm:text-3xl",
-          !compact && !lead && "text-xl",
-        ]}
+    )
+  }
+  {
+    lead && !compact && (
+      <a
+        href={href}
+        aria-label={post.data.title}
+        class="lead-home__media block overflow-hidden rounded-[0.95rem] border border-rule bg-paper-deep no-underline"
       >
-        {post.data.title}
-      </h2>
-      {
-        cta && (
-          <span
-            class:list={[
-              "font-semibold text-terracotta-deep underline underline-offset-2",
-              compact ? "mt-1 text-sm" : "mt-2 inline-flex min-h-11 items-center text-sm",
-            ]}
-          >
-            {cta}
-          </span>
-        )
-      }
-
-      {
-        !compact && (
-          <p
-            class:list={[
-              "mt-2 leading-relaxed text-ink-soft",
-              lead ? "text-base" : "text-sm",
-            ]}
-          >
-            {post.data.description}
-          </p>
-        )
-      }
-    </div>
-      )
-    }
-  </a>
+        {
+          thumb && (
+            <Image
+              src={thumb}
+              alt=""
+              widths={[480, 720, 960]}
+              sizes="(min-width: 640px) 55vw, 100vw"
+              class="w-full object-contain object-center transition-opacity group-hover:opacity-90"
+              loading={eager ? "eager" : "lazy"}
+            />
+          )
+        }
+      </a>
+    )
+  }
   {
     lead && !compact && (
       <div class="lead-home__side flex flex-col gap-3">
@@ -262,25 +252,4 @@ const searchText = [
     )
   }
   </div>
-  {
-    !(lead && !compact) && pdfHref && pdfLabel && (
-      <a
-        href={pdfHref}
-        target="_blank"
-        rel="noopener noreferrer"
-        class:list={[
-          "mt-3 flex h-11 items-center justify-center rounded-full bg-terracotta px-6 text-sm font-semibold text-paper no-underline hover:bg-terracotta-deep",
-          compact ? "w-full" : "w-fit",
-        ]}
-      >
-        {pdfLabel}
-        <span class="sr-only"> {t(locale, "premium.srNewTab")}</span>
-      </a>
-    )
-  }
-  {
-    !(lead && !compact) && !pdfHref && pdfSpace && (
-      <span class="mt-3 h-11" aria-hidden="true"></span>
-    )
-  }
 </article>

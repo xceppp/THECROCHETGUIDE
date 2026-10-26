@@ -381,7 +381,7 @@ I due guanti si **indossano a specchio**, anche se i tubi sono lavorati nella st
 
 Provali insieme. Allinea i polsi e avvicina le mani. I bordi bassi dei polsini devono arrivare allo stesso punto, le aperture alla stessa altezza e gli smerli superiori disegnare contorni simili. Se un guanto è più lungo perché la tensione si è allentata, un lavaggio leggero e una messa in piano attenta possono aiutare. Se la differenza è un'intera riga di conchiglie, rifai il più lungo. Non cercare di bloccare via una differenza sostanziale di costruzione.
 
-![Paio abbinato di guanti senza dita in pizzo blu navy](../../../assets/articles/navy-lace-fingerless-gloves-result.jpg "Illustrazione. Un paio abbinato: polsini a coste, traforo a conchiglie e bordo superiore a punte.")
+![Paio abbinato di guanti senza dita in pizzo blu navy](../../../assets/articles/navy-lace-fingerless-gloves-14.jpg "Illustrazione. Un paio abbinato: polsini a coste, traforo a conchiglie e bordo superiore a punte.")
 
 ## 15. Finisci la fessura in modo comodo
 

@@ -15,7 +15,7 @@ import { CATEGORIES, SITE } from "../../config";
 import { patternForArticle } from "../../data/premiumPatterns";
 import { getEnglishPosts, getLocalizedPost, listLocalizedPosts, postSlug } from "../../lib/i18nContent";
 import { patternHasImage } from "../../lib/premiumPatternImage";
-import { getPostThumbnail } from "../../lib/postThumbnails";
+import { getArticleHero } from "../../lib/postThumbnails";
 import {
   DEFAULT_LOCALE,
   isLocale,
@@ -104,7 +104,7 @@ const showGlance = Boolean(
   entry && (glance || (entry.data.category === "patterns" && entry.data.howTo)),
 );
 const category = entry ? CATEGORIES[entry.data.category] : undefined;
-const thumb = getPostThumbnail(slug);
+const thumb = getArticleHero(slug);
 const matched = patternForArticle(slug);
 const offer = matched && patternHasImage(matched) ? matched : undefined;
 const tutorialHeading = headings.find((heading) => heading.depth === 2);

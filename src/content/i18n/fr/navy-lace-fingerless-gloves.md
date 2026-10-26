@@ -381,7 +381,7 @@ Les deux mitaines se **portent en miroir**, même si les tubes sont crochetés d
 
 Essayez-les ensemble. Alignez les poignets et mettez les mains côte à côte. Les bas des poignets doivent arriver au même endroit, les ouvertures à la même hauteur, et les festons du haut dessiner des contours proches. Si une mitaine est plus longue parce que la tension s'est relâchée, un lavage léger et une mise à plat soigneuse peuvent aider. Si l'écart est un rang entier de coquilles, refaites la plus longue. N'essayez pas de bloquer une vraie différence de construction.
 
-![Paire assortie de mitaines ajourées bleu marine](../../../assets/articles/navy-lace-fingerless-gloves-result.jpg "Illustration. Une paire assortie : poignets côtelés, ajouré de coquilles et bord supérieur en pointes.")
+![Paire assortie de mitaines ajourées bleu marine](../../../assets/articles/navy-lace-fingerless-gloves-14.jpg "Illustration. Une paire assortie : poignets côtelés, ajouré de coquilles et bord supérieur en pointes.")
 
 ## 15. Finissez la fente sans gêner
 
