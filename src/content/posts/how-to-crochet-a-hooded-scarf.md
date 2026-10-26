@@ -99,8 +99,10 @@ Try the basted assembly on, then whipstitch with relaxed tension through the pai
 
 **It sits over one ear.** The center-back fold was not matched to the scarf center, or the scarf twisted during sewing.
 
-## Care and next steps
+## Care
 
 Follow the yarn label. Support the wet piece and dry flat with the hood opened out. Recheck fit after washing. This is a sizing and construction guide; a sample must still be made and worn before reporting a confirmed size or yardage.
+
+## Next
 
 For the scarf stitch alone, use the [beginner scarf](/how-to-crochet-a-beginner-scarf/). For a smaller fitted project, see the [ear warmer](/how-to-crochet-an-ear-warmer/) or [chunky beanie](/how-to-crochet-a-chunky-beanie/).

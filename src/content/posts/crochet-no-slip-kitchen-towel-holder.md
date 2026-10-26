@@ -40,17 +40,11 @@ Cotton can scorch. Hang this only on a cool hook or a cool handle. Do not use it
 
 </div>
 
-## What We're Making: Compact Two-Ring Towel Holder
+## The strap and the two rings
 
 The crochet is a dense rectangle of half double crochet in worsted cotton, color target dusty rose. One unfinished light wooden ring sits at each end of that rectangle. The strap is the short link between them.
 
 There is no third ring, no pair of rings next to each other, and no fold that drapes across a kitchen bar. An older idea for this page did that. Those instructions do not build the holder in the picture.
-
-## Why This Design Is Useful
-
-The towel stays off the counter, and it stays off a hot oven door, because the holder hangs from a cool hook instead of wrapping the oven handle. The two rings split the work. The top ring meets the hook. The bottom ring meets the towel.
-
-That is the intention. The strap holds a ring only if the fabric actually traps it, and the towel stays only if it fits the opening. Those two things still have to be checked on a sample.
 
 ## Intended shape, without stitch counts
 
@@ -164,7 +158,7 @@ Fasten off only when the length matches the approved sample. If the seam is the 
 <figcaption>Diagram. The same stitch count on every row. That count is not set yet.</figcaption>
 </figure>
 
-## Attaching the Top Wooden Ring
+## How the top ring is meant to sit
 
 The top ring hangs on the hook. The strap has to hold the ring without covering the wood the hook needs.
 
@@ -186,7 +180,7 @@ A seam that is too short lets the ring slide out sideways. That is why no stitch
 <figcaption>Diagram. Sew the fold to the back of the strap. The needle does not go through the wood.</figcaption>
 </figure>
 
-## Attaching the Bottom Wooden Ring
+## How the bottom ring is meant to sit
 
 The bottom ring carries the towel. The strap covers the upper arc. The lower half stays open.
 
@@ -199,7 +193,7 @@ Use the same method as the top, mirrored. A sewn fold is again the first sample.
 <figcaption>Diagram. The strap covers the upper arc. The lower half stays open for the towel.</figcaption>
 </figure>
 
-## Securing and Hiding Yarn Ends
+## When to weave the ends
 
 Weave ends after the rings are on, so a tail you still need for sewing is not buried early. The site’s notes are in [Weaving In Ends](/weaving-in-ends-and-blocking/).
 
@@ -247,7 +241,7 @@ A wider or longer strap needs a new swatch and a new check that each ring still 
 
 Cotton can be washed. A long soak with wooden rings has not been tried on this assembly. Until a sample has been washed, the careful version is: wash cool, dry flat, keep the holder off heat, and do not refinish the rings with a slick varnish.
 
-## Frequently Asked Questions
+## Frequently asked
 
 ### Are the two rings side by side?
 
@@ -265,7 +259,7 @@ That is the aim. It is not a result. It depends on the inner size of the bottom 
 
 Only when the oven is cold and the bar itself stays cool. Do not hang it where the handle heats up.
 
-## More Crochet Kitchen Projects
+## Kitchen projects that are not this holder
 
 These are separate projects. They do not share this holder’s construction.
 
