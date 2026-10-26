@@ -11,6 +11,7 @@ import PremiumPatternPreview from "../../components/PremiumPatternPreview.astro"
 import EtsyStickyBar from "../../components/EtsyStickyBar.astro";
 import PremiumPatternClose from "../../components/PremiumPatternClose.astro";
 import PremiumPatternShowcase from "../../components/PremiumPatternShowcase.astro";
+import ArticleShare from "../../components/ArticleShare.astro";
 import { CATEGORIES, SITE } from "../../config";
 import { patternForArticle } from "../../data/premiumPatterns";
 import { getEnglishPosts, getLocalizedPost, listLocalizedPosts, postSlug } from "../../lib/i18nContent";
@@ -128,6 +129,9 @@ const levelLabel = entry?.data.level
   ? t(locale, `card.level.${entry.data.level}` as UiKey)
   : "";
 const socialImage = new URL(`/social/${slug}-og.jpg`, SITE.url).href;
+const pinSrc = entry?.data.pinImage ?? `/social/${slug}-pin.jpg`;
+const pinImageUrl = new URL(pinSrc, SITE.url).href;
+const shareUrl = new URL(localizePath(`/${slug}/`, locale), SITE.url).href;
 const localizedPosts = entry ? await listLocalizedPosts(locale) : [];
 const related = entry
   ? localizedPosts
@@ -293,6 +297,16 @@ const related = entry
             />
           )}
 
+          <ArticleShare
+            place="intro"
+            title={entry.data.title}
+            description={entry.data.description}
+            canonicalUrl={shareUrl}
+            pinImageUrl={pinImageUrl}
+            slug={slug}
+            locale={locale}
+          />
+
           {showGlance && (
             <section class="no-print mt-6 rounded-lg border border-rule bg-paper-deep px-5 py-4">
               <h2 class="text-xs font-semibold tracking-wider text-ink-faint uppercase">
@@ -380,6 +394,16 @@ const related = entry
           <div class="prose mt-10 max-w-[740px]" id="free-tutorial">
             <Content />
           </div>
+
+          <ArticleShare
+            place="end"
+            title={entry.data.title}
+            description={entry.data.description}
+            canonicalUrl={shareUrl}
+            pinImageUrl={pinImageUrl}
+            slug={slug}
+            locale={locale}
+          />
 
           {offer && <PremiumPatternPreview product={offer} articleSlug={slug} locale={locale} />}
           <script is:inline>
