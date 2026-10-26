@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 511" role="img">
+<title>Snowman head</title>
+<desc>Snowman head. Increase to 18, work 18 single crochet, then decrease to 12 and 6.</desc>
+<rect width="480" height="511" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<text x="20" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Snowman head</text><circle cx="240" cy="210" r="16.25" fill="none" stroke="#c9bfb3" stroke-width="1.5" /><circle cx="240" cy="210" r="37.91666666666667" fill="none" stroke="#c9bfb3" stroke-width="1.5" /><circle cx="240" cy="210" r="59.583333333333336" fill="none" stroke="#c9bfb3" stroke-width="1.5" /><circle cx="240" cy="210" r="81.25" fill="none" stroke="#c9bfb3" stroke-width="1.5" /><circle cx="240" cy="210" r="102.91666666666667" fill="none" stroke="#c9bfb3" stroke-width="1.5" /><circle cx="240" cy="210" r="124.58333333333334" fill="none" stroke="#b0604a" stroke-width="2" /><circle cx="240.0" cy="85.4" r="5" fill="#7d8b72"/><circle cx="347.9" cy="147.7" r="5" fill="#7d8b72"/><circle cx="347.9" cy="272.3" r="5" fill="#7d8b72"/><circle cx="240.0" cy="334.6" r="5" fill="#7d8b72"/><circle cx="132.1" cy="272.3" r="5" fill="#7d8b72"/><circle cx="132.1" cy="147.7" r="5" fill="#7d8b72"/><text x="240" y="219" font-size="26" fill="#2f2a26" text-anchor="middle" font-weight="bold">6</text><text x="20" y="374" font-size="22" fill="#2f2a26" text-anchor="start" font-weight="bold">Round 9: dec × 6 (6)</text><text x="20" y="411.5" font-size="20" fill="#6d635a" text-anchor="start">Green dots: decreases, 2 stitches worked</text>
+<text x="20" y="436.5" font-size="20" fill="#6d635a" text-anchor="start">as 1.</text><text x="20" y="467.5" font-size="20" fill="#6d635a" text-anchor="start">Sew the closed head centered on the body.</text>
+</svg>

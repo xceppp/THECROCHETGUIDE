@@ -116,3 +116,7 @@ Make ten sc, completing the tenth with color B on its final pull-through; ch 1 i
 **How do I avoid a pile of ends on stripes?** Use even-numbered stripes so the next color is waiting at the same edge, and carry the narrow stripes up the side instead of cutting them.
 
 **Why does the color change look like a step?** You are in a spiral. Joined rounds give stripes a straight join.
+
+## Where the change is used
+
+The [striped phone bag](/striped-crochet-phone-crossbody-bag/) changes color on a schedule of whole rows. The [Christmas granny squares](/christmas-granny-square-variations/) and the [Halloween granny squares](/halloween-granny-square-variations/) change color at the end of a round. The stitches themselves are the five on [basic stitches](/basic-crochet-stitches/).

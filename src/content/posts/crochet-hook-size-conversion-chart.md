@@ -126,3 +126,7 @@ Skip this on a coaster. On a sweater, it saves a project that does not fit. If y
 **What does the ½ mean in K/10½?** It is a size name, not a fraction of anything measurable. K/10½ is 6.5 mm.
 
 **Which hook should I learn on?** A 5 mm (H/8) with a medium worsted yarn in a light, solid color. Big enough to see what your hands are doing, and light yarn shows the stitch so you can tell when something has gone wrong.
+
+## Where the millimeter is used
+
+The yarn that usually matches each hook is on the [yarn-weight chart](/yarn-weight-chart/). Whether that hook actually fits your hands is settled by a swatch, on [crochet gauge](/crochet-gauge/). The one-hook shopping list for a first project is [what you need to start](/what-you-need-to-start-crocheting/).

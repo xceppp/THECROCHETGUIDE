@@ -133,3 +133,7 @@ Some designers count the starting `ch 3` on a double-crochet row as the first st
 **Why symbols instead of words?** Stitch diagrams, common in Japanese patterns and lace, draw the motif.
 
 **Do I need to memorize this?** No. About fifteen show up in the first month. Look the rest up.
+
+## Where to use the chart
+
+[How to read a crochet pattern](/how-to-read-a-crochet-pattern/) is the page for brackets, repeats, and asterisks in a real line of instructions. The five stitches those abbreviations name are on [basic stitches](/basic-crochet-stitches/). Whether a starting chain counts is on [the turning chain](/crochet-turning-chain/).

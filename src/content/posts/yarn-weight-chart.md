@@ -95,3 +95,7 @@ If a project needs six hundred yards and the replacement yarn has one hundred si
 **Why is my hat too big when I followed the pattern exactly?** Almost always gauge. Your tension is looser than the designer's, so go down a hook size. [Gauge is covered here](/crochet-gauge/).
 
 **Can I hold two thin yarns together to make a thicker one?** Yes. Two strands of DK held together behave roughly like a chunky. Swatch it, because the result is never exactly what the arithmetic suggests.
+
+## Where the weight number is used
+
+A bulky (category 5) hat with its own hook is the [chunky beanie](/how-to-crochet-a-chunky-beanie/). The millimeter that usually matches each row of this chart is on the [hook-size chart](/crochet-hook-size-conversion-chart/). What to buy for a first ball, before any of those projects, is [what you need to start](/what-you-need-to-start-crocheting/).

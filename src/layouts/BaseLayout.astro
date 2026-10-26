@@ -13,7 +13,6 @@ import { getThemeClass, getThemeId } from "../lib/seasonalTheme";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 import CookieConsent from "../components/CookieConsent.astro";
-import OfferPanel from "../components/OfferPanel.astro";
 import {
   DEFAULT_LOCALE,
   INDEXABLE_LOCALES,
@@ -205,8 +204,6 @@ const themeColor =
           document.documentElement.dataset.theme = dark ? "dark" : "light";
           var arrivalUntil = Number(localStorage.getItem("ce-etsy-arrival-until") || 0);
           if (arrivalUntil > Date.now()) document.documentElement.dataset.arrivalOff = "1";
-          var offerUntil = Number(localStorage.getItem("ce-offer-panel-until") || 0);
-          if (offerUntil > Date.now()) document.documentElement.dataset.offerPanelOff = "1";
         } catch (_) {}
       })();
     </script>
@@ -459,7 +456,6 @@ const themeColor =
       <slot />
     </main>
     <Footer halloween={halloween} locale={locale} />
-    <OfferPanel locale={locale} />
     <CookieConsent />
     <script>
       import { initEtsyOffers } from "../scripts/etsyOffers";

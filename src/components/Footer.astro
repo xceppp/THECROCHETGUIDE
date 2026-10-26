@@ -1,7 +1,7 @@
 ---
-import { SITE, SOCIALS } from "../config";
-import { ETSY_SHOP_URL } from "../data/premiumPatterns";
+import { SITE } from "../config";
 import HalloweenIcon from "./HalloweenIcon.astro";
+import SiteFollow from "./SiteFollow.astro";
 import {
   localeFromPath,
   localizedCategories,
@@ -86,45 +86,7 @@ const legal = [
       </div>
     </div>
 
-    {
-      SOCIALS.length > 0 && (
-        <ul class="mt-8 flex flex-wrap gap-4 text-sm">
-          {SOCIALS.map((social) => (
-            <li>
-              <a
-                href={social.url}
-                class="text-ink-soft no-underline hover:text-terracotta-deep"
-                rel="noopener noreferrer"
-                target="_blank"
-              >
-                {social.name}
-              </a>
-            </li>
-          ))}
-        </ul>
-      )
-    }
-
-    <div class="premium-footer no-print">
-      <p class="font-serif text-xl text-ink">{t(locale, "footer.shopTitle")}</p>
-      <p class="mt-2 max-w-xl text-sm leading-relaxed text-ink-soft">
-        {t(locale, "footer.shopBody")}
-      </p>
-      <a
-        class="premium-cta premium-footer__cta"
-        href={ETSY_SHOP_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        data-etsy-event="etsy_shop_click"
-        data-placement="site_footer"
-        data-destination-type="shop"
-        data-destination-url={ETSY_SHOP_URL}
-      >
-        {t(locale, "footer.shopCta")}
-        <span aria-hidden="true"> ↗</span>
-        <span class="sr-only"> (opens in a new tab)</span>
-      </a>
-    </div>
+    <SiteFollow locale={locale} />
 
     <p class="mt-8 text-xs text-ink-faint">
       © {year} {SITE.name}. {t(locale, "footer.rights")}

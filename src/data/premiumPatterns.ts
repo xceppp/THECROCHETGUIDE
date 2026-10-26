@@ -19,7 +19,7 @@ import { DEFAULT_LOCALE, t, type Locale } from "../i18n";
  * Draft and archived entries stay off the site.
  */
 
-export const ETSY_SHOP_URL = "https://www.etsy.com/shop/CrochetExplainedArt";
+export const ETSY_SHOP_URL = "https://crochetexplainedart.etsy.com";
 
 /** Verified listing pages. No prices or discounts are stored here. */
 export const HOME_OFFER_LISTINGS = {

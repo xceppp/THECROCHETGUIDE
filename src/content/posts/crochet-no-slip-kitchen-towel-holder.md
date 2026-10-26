@@ -1,26 +1,38 @@
 ---
-title: "How to Crochet a Compact No-Slip Kitchen Towel Holder"
-metaTitle: "Crochet Kitchen Towel Holder Pattern"
-description: "A compact cotton crochet towel holder with two wooden rings, one above the other. Assembly counts are still being checked. US terms."
+title: "Planning a Compact Kitchen Towel Holder"
+metaTitle: "Kitchen Towel Holder Planning Guide"
+description: "A planning guide for a cotton towel holder with two wooden rings. Chain count, row counts, and the ring seam are not set."
 pubDate: 2026-10-21
 category: patterns
 level: beginner
 howTo: false
 printable: false
 tags: ["towel holder", "kitchen", "cotton", "beginner"]
-quickAnswer: "A short cotton strap with one wooden ring above it and one below. The top ring hangs on a cool hook. The bottom ring holds the towel. Stitch counts and the seam are not set yet."
+quickAnswer: "This is a planning guide, not a finished pattern. One wooden ring sits above a short cotton strap and one sits below. The chain count, the row counts, and the ring seam are not set."
 glance:
   yarn: "Worsted cotton, dusty rose. Amount not weighed yet."
   hook: "4.0 mm to start, then whatever hits gauge"
 ---
 
-A towel on a smooth hook has nothing to hold it. This holder is a short dusty-rose cotton strap with one wooden ring at the top and one wooden ring at the bottom. The top ring is for a cool hook. The bottom ring is for the towel.
+This page plans a short dusty-rose cotton strap with one wooden ring at the top and one wooden ring at the bottom. The top ring is for a cool hook. The bottom ring is for the towel. It is not a pattern you can finish from the numbers on this page.
 
 ![Compact dusty-rose crochet towel holder with one wooden ring above the strap and one below, hanging from a cabinet hook, with a striped towel through the bottom ring](../../assets/articles/crochet-no-slip-kitchen-towel-holder-result.jpg "Illustration. One wooden ring above the strap, one below, towel through the bottom ring.")
 
 The rings are stacked. They are not side by side, and the strap does not fold over the rail. In the illustration, the hook passes through bare wood at the top of the upper ring, the strap covers the lower arc of that ring, and the towel passes through the open bottom of the lower ring.
 
-US terms. US half double crochet is UK half treble. Stitch names are in the [abbreviations chart](/crochet-abbreviations-chart/). The picture is an illustration of the intended holder. Chain count, row count, and the ring seam are not finished, so this is not yet a pattern you can complete from the numbers alone. “No-slip” is the name of the project, not a tested claim.
+US terms. US half double crochet is UK half treble. Stitch names are in the [abbreviations chart](/crochet-abbreviations-chart/). The picture is an illustration of the intended holder. “No-slip” is the name of the project, not a tested claim.
+
+<div class="warning">
+
+This page still needs a finished sample before it can be a complete pattern. Three numbers are missing, and they are not guessed here:
+
+- The foundation chain count, which sets the strap width.
+- The row count for each band: the rows that close over the top ring, the visible strap between the rings, and the rows that close over the bottom ring.
+- The ring seam: whether those extra rows are folded and sewn, or crocheted around the ring, and how many stitches that seam uses.
+
+Until a sample settles those three, stop after the swatch. Do not copy a chain or a row count from a different towel holder.
+
+</div>
 
 <div class="warning">
 
@@ -40,7 +52,7 @@ The towel stays off the counter, and it stays off a hot oven door, because the h
 
 That is the intention. The strap holds a ring only if the fabric actually traps it, and the towel stays only if it fits the opening. Those two things still have to be checked on a sample.
 
-## Finished Product and Construction Overview
+## Intended shape, without stitch counts
 
 The shape, before any row numbers:
 
@@ -85,60 +97,17 @@ Painted or varnished rings are a poor match for the illustration, and a slick fi
 
 The strap is planned in plain half double crochet through both loops. The full chart is [Crochet Abbreviations](/crochet-abbreviations-chart/).
 
-## How to Make a Slip Knot
+## Stitches this strap uses
 
-This starts the yarn. It is not a stitch in the foundation count.
+The strap is half double crochet through both loops. The slip knot, the chain, and the stitch itself are in [the five basic stitches](/basic-crochet-stitches/). This page does not repeat those lessons, because the missing piece is the count, not the stitch.
 
-1. Lay the yarn over itself to make a loop.
-2. Pull a second loop of working yarn through that loop.
-3. Put the second loop on the hook and tug the tail until it sits on the hook without slack.
-
-![A hand making a dusty rose slip knot on an aluminum crochet hook](../../assets/articles/crochet-no-slip-kitchen-towel-holder-slipknot.jpg "Illustration. The slip knot sits on the hook. It is not a counted stitch.")
-
-<figure class="diagram">
-<img src="/diagrams/towel-v2-01-slip.svg" alt="Diagram of a slip knot sitting on a crochet hook." width="480" height="311" loading="lazy" decoding="async" />
-<figcaption>Diagram. The slip knot starts the yarn. It is not a stitch.</figcaption>
-</figure>
-
-## How to Crochet a Foundation Chain
-
-1. Yarn over.
-2. Pull the yarn through the loop on the hook. That is one chain.
-3. Repeat for the chain the sample eventually sets.
-
-Do not start from a chain count copied off a different towel holder. This strap’s chain is still open, because the width has not been measured from a swatch against the illustration.
+Start with a slip knot. It is not a counted stitch. Then chain until a swatch against the rings sets the width. That chain count is not published yet.
 
 ![A short dusty rose foundation chain on a crochet hook](../../assets/articles/crochet-no-slip-kitchen-towel-holder-chain.jpg "Illustration. A foundation chain in the strap color. The chain count is not set.")
 
 <figure class="diagram">
 <img src="/diagrams/towel-v2-02-chain.svg" alt="Diagram of a crochet foundation chain on a hook, without a set stitch count." width="480" height="305" loading="lazy" decoding="async" />
 <figcaption>Diagram. Each pull through the loop is one chain. The strap’s chain count is not set.</figcaption>
-</figure>
-
-## How to Make Half Double Crochet
-
-This is the stitch the strap is planned in. The longer lesson is [the five basic stitches](/basic-crochet-stitches/).
-
-1. Yarn over.
-2. Insert the hook under both loops of the stitch, or under the chain on row 1.
-3. Yarn over and pull up a loop. Three loops are on the hook.
-4. Yarn over and pull through all three loops. One loop stays. That is one half double crochet.
-
-![A hand working half double crochet into a short dusty rose rectangle](../../assets/articles/crochet-no-slip-kitchen-towel-holder-hdc.jpg "Illustration. Half double crochet in the strap yarn. Row count is not set.")
-
-<figure class="diagram">
-<img src="/diagrams/towel-v2-03-insert.svg" alt="Diagram of a hook yarn-over, then inserted into a stitch." width="480" height="315" loading="lazy" decoding="async" />
-<figcaption>Diagram. Yarn over, then insert the hook.</figcaption>
-</figure>
-
-<figure class="diagram">
-<img src="/diagrams/towel-v2-04-loops.svg" alt="Diagram of three yarn loops on a crochet hook." width="480" height="289" loading="lazy" decoding="async" />
-<figcaption>Diagram. Three loops are on the hook.</figcaption>
-</figure>
-
-<figure class="diagram">
-<img src="/diagrams/towel-v2-05-finish.svg" alt="Diagram of pulling yarn through all three loops to finish one half double crochet." width="480" height="307" loading="lazy" decoding="async" />
-<figcaption>Diagram. Pull through all three. One loop left is one half double crochet.</figcaption>
 </figure>
 
 At the end of a row, chain 1 and turn. That chain does not count as a stitch. The first half double crochet of the new row goes into the first stitch. More on edges is in [The Turning Chain](/crochet-turning-chain/).
@@ -176,9 +145,9 @@ Until those bands are known, stop at the swatch. The illustration shows a compac
 <figcaption>Diagram. Pale bands fold over the rings. Their row counts are not set.</figcaption>
 </figure>
 
-## Making the Rectangular Strap: Row-by-Row Instructions
+## Strap shape, without a row count
 
-The row list is waiting on the swatch. What is already fixed is the shape of the work, not the numbers.
+These lines describe the fabric once a sample exists. They are not a row list you can follow today.
 
 - Foundation chain: not set.
 - Row 1: half double crochet in the second chain from the hook and in each chain across. The count has to match on every later row.
@@ -295,12 +264,6 @@ That is the aim. It is not a result. It depends on the inner size of the bottom 
 ### Can I hang it on the oven?
 
 Only when the oven is cold and the bar itself stays cool. Do not hang it where the handle heats up.
-
-## Crochet Explained Premium Printable PDF
-
-Prefer a Printable Step-by-Step Pattern?
-
-A premium PDF is planned for this holder: the row-by-row tutorial, close-up stitch guidance, assembly references, and a printable sheet. That file is not for sale. There is no listing link until a sample is approved and a real Etsy address exists.
 
 ## More Crochet Kitchen Projects
 

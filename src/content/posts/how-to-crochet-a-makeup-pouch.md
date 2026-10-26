@@ -170,4 +170,4 @@ Finished pouches, yes. Do not republish the rows as your pattern.
 
 ## Next
 
-A pouch with a zipper instead of a cord is the [pumpkin zipper pouch](/how-to-crochet-a-pumpkin-zipper-pouch/). The same rectangle with a strap is the [strap bag](/how-to-crochet-a-strap-bag/).
+A pouch with a zipper instead of a cord is the [pumpkin zipper pouch](/how-to-crochet-a-pumpkin-zipper-pouch/). A sleeve for one lipstick, not this drawstring, is the [lipstick holder](/how-to-crochet-a-lipstick-holder/). The same rectangle with a strap is the [strap bag](/how-to-crochet-a-strap-bag/).

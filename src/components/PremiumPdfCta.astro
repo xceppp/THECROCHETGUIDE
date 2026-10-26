@@ -6,25 +6,33 @@ interface Props {
 
 const { etsyUrl } = Astro.props;
 const listing =
-  etsyUrl && /^https:\/\/(www\.)?etsy\.com\//i.test(etsyUrl) ? etsyUrl : undefined;
+  etsyUrl &&
+  /^https:\/\/(?:www\.etsy\.com|crochetexplainedart\.etsy\.com)\/listing\/\d+/i.test(etsyUrl)
+    ? etsyUrl
+    : undefined;
 ---
 
 <aside class="pdf-cta" aria-labelledby="pdf-cta-title">
   <p class="kicker">Crochet Explained</p>
   <h2 id="pdf-cta-title">Prefer a Printable Step-by-Step Pattern?</h2>
-  <p>
-    A premium PDF is planned for this holder. The planned file would gather a
-    complete illustrated row-by-row tutorial, close-up stitch guidance, assembly
-    references, and printable instructions.
-  </p>
-  <p>
-    It is not available, not tested, and not for sale. No listing link is shown
-    until an approved sample and a real Etsy URL are supplied.
-  </p>
   {
-    listing && (
+    listing ? (
+      <>
+        <p>
+          The link opens an Etsy listing for a digital PDF pattern. Nothing is
+          shipped, and the free instructions on this page stay on this page.
+        </p>
+        <p>
+          <a href={listing} target="_blank" rel="noopener noreferrer">
+            Browse the printable pattern on Etsy
+            <span class="sr-only"> (opens in a new tab)</span>
+          </a>
+        </p>
+      </>
+    ) : (
       <p>
-        <a href={listing} target="_blank" rel="noopener noreferrer">Get the PDF Pattern</a>
+        A printable PDF is not linked here until the listing is a real Etsy
+        pattern page. The free instructions above are the complete article.
       </p>
     )
   }

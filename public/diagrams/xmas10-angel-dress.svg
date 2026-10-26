@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 308" role="img">
+<title>Angel dress</title>
+<desc>Angel dress counts: 6, 12, 12, 18, 18, 24 for four rounds, then 30 and 30. The bottom stays open.</desc>
+<rect width="480" height="308" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<text x="20" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Angel dress</text><rect x="270" y="71" width="60" height="24" rx="4" fill="#f6efe6" stroke="#c9bfb3"/><text x="20" y="91" font-size="20" fill="#6d635a">R1</text><text x="140" y="91" font-size="20" fill="#2f2a26" text-anchor="end">6</text><rect x="240" y="101" width="120" height="24" rx="4" fill="#f6efe6" stroke="#c9bfb3"/><text x="20" y="121" font-size="20" fill="#6d635a">R2–3</text><text x="140" y="121" font-size="20" fill="#2f2a26" text-anchor="end">12</text><rect x="210" y="131" width="180" height="24" rx="4" fill="#f6efe6" stroke="#c9bfb3"/><text x="20" y="151" font-size="20" fill="#6d635a">R4–5</text><text x="140" y="151" font-size="20" fill="#2f2a26" text-anchor="end">18</text><rect x="180" y="161" width="240" height="24" rx="4" fill="#f6efe6" stroke="#c9bfb3"/><text x="20" y="181" font-size="20" fill="#6d635a">R6–9</text><text x="140" y="181" font-size="20" fill="#2f2a26" text-anchor="end">24</text><rect x="150" y="191" width="300" height="24" rx="4" fill="#f6efe6" stroke="#c9bfb3"/><text x="20" y="211" font-size="20" fill="#6d635a">R10–11</text><text x="140" y="211" font-size="20" fill="#2f2a26" text-anchor="end">30</text><text x="20" y="242" font-size="20" fill="#6d635a" text-anchor="start">The wide edge stays open. Do not stuff the</text>
+<text x="20" y="267" font-size="20" fill="#6d635a" text-anchor="start">skirt.</text>
+</svg>

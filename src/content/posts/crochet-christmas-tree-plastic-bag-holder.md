@@ -484,4 +484,4 @@ You may sell trees you make with your own hands from this pattern. You may not s
 
 There is a plain satisfaction in a tree that also puts the bags somewhere. Keep both openings usable, and count the decrease rounds before you admire the shells.
 
-More kitchen crochet: the [plastic bag holder](/how-to-crochet-a-plastic-bag-holder/), the [towel holder](/crochet-no-slip-kitchen-towel-holder/), and the [garlic holder](/crochet-christmas-tree-garlic-holder/). The garlic pouch is loaded from the top. It is not this tree.
+More kitchen crochet: the [plastic bag holder](/how-to-crochet-a-plastic-bag-holder/), the [towel holder](/crochet-no-slip-kitchen-towel-holder/), and the [garlic holder](/crochet-christmas-tree-garlic-holder/). The garlic pouch is loaded from the top. It is not this tree. A cone without a bag opening is [how to crochet a Christmas tree](/how-to-crochet-a-christmas-tree/). Flat hanging pieces, with their own counts, are on [easy Christmas ornaments](/easy-crochet-christmas-ornaments/) and the [ten-ornament set](/10-christmas-crochet-ornament-patterns/).

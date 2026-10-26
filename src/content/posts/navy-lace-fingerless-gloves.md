@@ -549,15 +549,7 @@ Move your thumb away from the hand and toward the little finger. Observe the thu
 
 Finally, remove the glove and put it on again without arranging each shell. A well-fitted everyday mitt should settle naturally with only a small adjustment. If you must tug hard at the cuff every time or repeatedly push the thumb opening back into place, make the appropriate fit changes before completing the matching second glove.
 
-## 23. How to photograph the finished gloves
-
-Deep navy can appear nearly black in flat indoor lighting, so use soft daylight that reveals the embossed structure. Place the gloves on a warm wood surface, light linen, or pale stone background. A simple ceramic mug, wool sleeve, or a few leaves can communicate the lifestyle mood without hiding the crochet work. For a tutorial, photograph both the back of the hand and the palm side, because the thumb slit is not always visible from above.
-
-Take several useful process photographs: the BLO ribbing strip, its joined seam, the 36-sc foundation ring, the first shell round, the visible shell centers, the three-row thumb gap before rejoining, the completed upper border, and the pair worn on hands. A close-up of the shell motif on a contrasting background will help learners recognize the repeating stitch. The reference image is a design guide, not evidence of the exact stitches used here, so label project photographs as your own sample only when you have actually made and photographed that sample.
-
-For a premium tutorial, a clear technical image is more useful than a dozen attractive photographs showing the same finished glove. Show the correct hook insertion points, the difference between the shell-center arch and connector chain, and the top and bottom of the thumb opening. Those images directly reduce mistakes.
-
-## 24. Care, storage, and long-term wear
+## 23. Care, storage, and long-term wear
 
 Store gloves clean and completely dry. Lay them flat or fold the cuffs gently instead of hanging them from their lace tops. Hanging can stretch the chain arches and change their shape. If you carry the mitts in a bag, place them away from exposed zippers, key rings, and rough hook-and-loop closures that can snag the decorative picots.
 
@@ -655,13 +647,3 @@ This block is the construction only. It does not replace measuring and trying th
 - [ ] The top scallops are secure and do not constrict finger movement.
 - [ ] No loose stitch markers or exposed long tails remain.
 - [ ] The yarn care information is available to the wearer.
-
-## A handmade accessory with personality
-
-The most satisfying part of this project is the transformation: a simple ribbed strip becomes a wearable cuff, then a ring of small openwork shells grows into a lace hand covering. Each construction stage builds on the last. Once you know how to size the cuff and count the shells, you can make the design in another shade, lengthen it for winter, or change the upper border for a different mood.
-
-Most importantly, use the reference as an aesthetic target while trusting the measurements of the person who will actually wear the gloves. Similar-looking crochet can be constructed in several ways, and comfortable fit is not something a photograph can guarantee. Take care over the thumb slit, check every shell count, and give yourself permission to refine the first glove before completing the second. A pair that looks beautiful **and** moves naturally with the hands is the true success of this pattern.
-
-**Crochet Explained** — Beautiful patterns, made simple, one thoughtful stitch at a time.
-
-*© 2026 Crochet Explained. Original instructional article. All measurements are approximate; this is an independently developed similar-look design inspired by the supplied reference image.*

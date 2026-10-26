@@ -128,3 +128,7 @@ Use two ten-stitch rectangles in the actual yarn. Clip their corresponding edges
 **Can I use a knot instead?** It holds, then works its way to the surface as a hard bump. Woven ends are barely slower.
 
 **Do I have to block?** No. Skip it for acrylic blankets and toys. For wool garments, lace, and granny squares, it is the largest improvement you can make in the finishing.
+
+## Where finishing shows up
+
+Squares that need a block before they will seam are the [granny square tote](/how-to-crochet-a-granny-square-tote/) and the [Halloween coasters](/free-pattern-halloween-coasters/). A large piece with many ends is the [beginner scarf](/how-to-crochet-a-beginner-scarf/). The stitch you are fastening off is one of the five on [basic stitches](/basic-crochet-stitches/).

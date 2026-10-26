@@ -78,7 +78,10 @@ export const GTM_CONTAINER_ID = "GTM-5PCLM4W5";
  */
 export const SOCIALS = [
   { name: "Pinterest", url: "https://www.pinterest.com/crochetexplained/" },
-  { name: "Facebook", url: "https://www.facebook.com/crochetexplained/" },
+  {
+    name: "Facebook",
+    url: "https://www.facebook.com/profile.php?id=61595168916878",
+  },
 ] as const;
 
 export type CategoryId = "charts" | "skills" | "patterns" | "gear";

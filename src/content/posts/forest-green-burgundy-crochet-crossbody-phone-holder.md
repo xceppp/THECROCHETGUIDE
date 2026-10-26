@@ -278,7 +278,7 @@ These are starting points at **20 sc per 10 cm**. They are not fits for a named 
 - Each clasp holds a folded strap end that does not pull out.
 - Tails are woven in two directions.
 
-A different pouch on this site, the [striped phone bag](/striped-crochet-phone-crossbody-bag/), is two flat panels and a flap. This one is a spiral tube with an open top. The [phone-case lesson](/how-to-crochet-a-phone-case/) is a sleeve without a strap.
+A different pouch on this site, the [striped phone bag](/striped-crochet-phone-crossbody-bag/), is two flat panels and a flap. This one is a spiral tube with an open top. The [phone-case lesson](/how-to-crochet-a-phone-case/) is a sleeve without a strap. A closed sleeve is the [device case](/how-to-crochet-a-device-case/). A sewn-on strap, with its own length, is the [strap bag](/how-to-crochet-a-strap-bag/).
 
 ## Frequently asked
 

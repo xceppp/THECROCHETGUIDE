@@ -123,3 +123,7 @@ Write the stitch, hook in millimeters, yarn, measured width, measured height, an
 **My gauge matches and the item is still the wrong size.** Check the pattern's finished measurements against the person. A correct gauge can still be a size meant for someone else.
 
 **What if only my row gauge is off?** Keep the stitch gauge and work the length in inches. Recalculate only where the pattern shapes from a row count.
+
+## Where gauge decides the size
+
+A scarf that is worked to a measurement is the [beginner scarf](/how-to-crochet-a-beginner-scarf/). Hook millimeters for the swatch are on the [hook-size chart](/crochet-hook-size-conversion-chart/). The yarn category those hooks assume is on the [yarn-weight chart](/yarn-weight-chart/). The calculator linked above only compares a swatch you have already measured.

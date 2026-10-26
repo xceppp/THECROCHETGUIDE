@@ -416,10 +416,6 @@ Try the full bag over your shoulder using a temporary tape-measure strap, then r
 - [ ] The narrow crocheted strap has adequate reinforcement for intended light use.
 - [ ] All tails are woven in, and the empty bag has been gently tested over a soft surface.
 
-## A little handmade accessory with big personality
-
-The charm of this cream-and-terracotta phone bag comes from its restraint. You need just a basic stitch, two colors, a well-planned opening, and a secure strap solution. Make the swatch, measure your own phone, and keep the stripes aligned. The result is a personalized handmade piece that brings the cozy look of the inspiration photo into a repeatable, clearly documented crochet project.
-
-The same single crochet is on [basic stitches](/basic-crochet-stitches/). Gauge is covered on [crochet gauge](/crochet-gauge/), and the abbreviations match the [abbreviations chart](/crochet-abbreviations-chart/). A simpler open sleeve is the [phone case](/how-to-crochet-a-phone-case/). Strap length and a sewn-on strap are on the [strap bag](/how-to-crochet-a-strap-bag/). Ends are finished the way [weaving in ends](/weaving-in-ends-and-blocking/) describes.
+The same single crochet is on [basic stitches](/basic-crochet-stitches/). Gauge is covered on [crochet gauge](/crochet-gauge/), and the abbreviations match the [abbreviations chart](/crochet-abbreviations-chart/). A simpler open sleeve is the [phone case](/how-to-crochet-a-phone-case/). A closed sleeve without this strap is the [device case](/how-to-crochet-a-device-case/). A spiral tube in two colors is the [forest-green phone holder](/forest-green-burgundy-crochet-crossbody-phone-holder/). A fitted case for one large phone is the [burgundy phone case](/burgundy-iphone-18-pro-max-crochet-case/). Strap length and a sewn-on strap are on the [strap bag](/how-to-crochet-a-strap-bag/). Ends are finished the way [weaving in ends](/weaving-in-ends-and-blocking/) describes.
 
 ---

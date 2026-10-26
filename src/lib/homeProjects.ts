@@ -63,6 +63,7 @@ export const HOME_SECTIONS = [
   {
     id: "christmas",
     slugs: [
+      "10-christmas-crochet-ornament-patterns",
       "crochet-spiral-christmas-tree-ornament",
       "how-to-crochet-a-christmas-tree",
       "crochet-christmas-tree-plastic-bag-holder",

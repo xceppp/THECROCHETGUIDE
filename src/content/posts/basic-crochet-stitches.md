@@ -14,7 +14,7 @@ quickAnswer: "Learn the five US stitches from shortest to tallest: slip stitch, 
 
 Almost everything in crochet is five stitches. Shells, bobbles, clusters, and puffs are these five combined. Learn them shortest to tallest. Names are **US terms**.
 
-Use medium worsted in a light solid color and a 5 mm (H/8) hook. Dark yarn and variegated yarn hide the structure you need to see.
+Use medium worsted in a light solid color and a 5 mm (H/8) hook. Dark yarn and variegated yarn hide the structure you need to see. The short shopping list is [what you need to start](/what-you-need-to-start-crocheting/). When you want patterns written by other people, the [guide to free patterns](/where-to-find-free-crochet-patterns/) says where those live and what not to copy.
 
 
 ![A cream crochet swatch showing basic stitches beside a hook](../../assets/articles/basic-crochet-stitches-result.jpg "Illustration. Five stitches build almost everything — learn them in height order.")

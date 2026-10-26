@@ -21,6 +21,7 @@ import { patternForArticle } from "../data/premiumPatterns";
 import { patternHasImage } from "../lib/premiumPatternImage";
 import { Image } from "astro:assets";
 import { getArticleHero } from "../lib/postThumbnails";
+import ArticleShare from "../components/ArticleShare.astro";
 
 export async function getStaticPaths() {
   const posts = await getCollection("posts", ({ data }) => !data.draft);
@@ -97,6 +98,8 @@ const socialImage = new URL(
   SITE.url,
 ).href;
 const pinSrc = post.data.pinImage ?? `/social/${post.id}-pin.jpg`;
+const pinImageUrl = new URL(pinSrc, SITE.url).href;
+const canonicalUrl = new URL(`/${post.id}/`, SITE.url).href;
 const pinDescription = `${post.data.pinTitle ?? post.data.title} | ${post.data.description}`;
 
 const patternHeading = toc.find((heading) =>
@@ -271,6 +274,15 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
       )
     }
 
+    <ArticleShare
+      place="intro"
+      title={post.data.title}
+      description={post.data.description}
+      canonicalUrl={canonicalUrl}
+      pinImageUrl={pinImageUrl}
+      slug={post.id}
+    />
+
     {
       showGlance && (
         <section class="no-print mt-6 rounded-lg border border-rule bg-paper-deep px-5 py-4">
@@ -377,6 +389,15 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
     <div class="prose mt-10 max-w-[740px]" id="free-tutorial">
       <Content />
     </div>
+
+    <ArticleShare
+      place="end"
+      title={post.data.title}
+      description={post.data.description}
+      canonicalUrl={canonicalUrl}
+      pinImageUrl={pinImageUrl}
+      slug={post.id}
+    />
 
     {offer && <PremiumPatternPreview product={offer} articleSlug={post.id} />}
     <script is:inline>

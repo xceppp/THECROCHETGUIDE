@@ -134,3 +134,7 @@ At 18 stitches, (sc 2, inc) six times uses all 18 and produces 24. At 24 stitche
 **Can I increase and decrease in the same row?** Yes. Add on one side and remove on the other, and the width stays the same while the shape moves. That is a dart, a waist, or a curve.
 
 **Do increases and decreases work the same in rounds?** The stitch is identical. In rows they usually sit near the edges. In rounds they are spread around.
+
+## Where the shaping is used
+
+A flat circle is the start of [crochet in the round](/crochet-in-the-round/). The same six-increase start is the body of the [beginner pumpkin](/how-to-crochet-a-pumpkin-step-by-step/) and the [beginner ghost](/crochet-ghost-amigurumi-for-beginners/). The single crochet those rounds are made of is on [basic stitches](/basic-crochet-stitches/).

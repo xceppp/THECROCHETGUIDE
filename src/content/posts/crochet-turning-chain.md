@@ -120,3 +120,7 @@ Neither changes your stitch count. Both stand in for the `ch 3` and count as the
 **Why do my patterns disagree?** There is no enforced standard. Read the first row of each new pattern rather than assuming it matches the last one.
 
 **Does the turning chain count in my stitch total?** Only if the pattern says it counts as a stitch. If it does, include it. This is why a count can look wrong when it is actually right.
+
+## Where the chain height matters
+
+Each stitch height, and the chain that usually starts it, is practiced on [basic stitches](/basic-crochet-stitches/). The abbreviations for those chains are on the [abbreviations chart](/crochet-abbreviations-chart/). Left-handed work uses the other vertical strand for a stacked start, which is covered on [left-handed crochet](/left-handed-crochet/).

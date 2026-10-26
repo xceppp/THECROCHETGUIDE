@@ -1,0 +1,59 @@
+---
+import { SOCIALS } from "../config";
+import { ETSY_SHOP_URL } from "../data/premiumPatterns";
+import { DEFAULT_LOCALE, t, type Locale } from "../i18n";
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = DEFAULT_LOCALE } = Astro.props;
+const pinterest = SOCIALS.find((social) => social.name === "Pinterest")?.url;
+const facebook = SOCIALS.find((social) => social.name === "Facebook")?.url;
+
+const links = [
+  { href: pinterest, label: t(locale, "footer.pinterest"), mark: "pinterest" },
+  { href: facebook, label: t(locale, "footer.facebook"), mark: "facebook" },
+  { href: ETSY_SHOP_URL, label: t(locale, "footer.etsy"), shop: true, mark: "etsy" },
+].filter((link) => link.href);
+---
+
+<nav class="mt-8 border-t border-rule pt-6" aria-labelledby="site-follow-title">
+  <h2 id="site-follow-title" class="font-serif text-lg text-ink">
+    {t(locale, "footer.followTitle")}
+  </h2>
+  <ul class="mt-3 space-y-2 text-sm">
+    {
+      links.map((link) => (
+        <li>
+          <a
+            href={link.href}
+            class="inline-flex items-center gap-2 text-ink-soft underline decoration-rule underline-offset-2 hover:text-terracotta-deep"
+            rel="noopener noreferrer"
+            target="_blank"
+            data-etsy-event={link.shop ? "etsy_shop_click" : undefined}
+            data-placement={link.shop ? "site_footer" : undefined}
+            data-destination-type={link.shop ? "shop" : undefined}
+            data-destination-url={link.shop ? ETSY_SHOP_URL : undefined}
+          >
+            {link.mark === "pinterest" && (
+              <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12c0 4.15 2.58 7.68 6.22 9.12-.09-.78-.16-1.97.03-2.82.18-.74 1.14-5.05 1.14-5.05s-.29-.58-.29-1.44c0-1.35.78-2.36 1.76-2.36.83 0 1.23.62 1.23 1.37 0 .84-.53 2.09-.81 3.25-.23.97.49 1.76 1.45 1.76 1.74 0 2.91-2.24 2.91-4.89 0-2.02-1.36-3.53-3.83-3.53-2.79 0-4.53 2.08-4.53 4.4 0 .87.26 1.48.66 1.96.18.21.2.3.14.54l-.25.98c-.08.31-.26.42-.6.25-1.12-.46-1.64-1.7-1.64-3.09 0-2.3 1.94-5.06 5.78-5.06 3.08 0 5.11 2.23 5.11 4.63 0 3.16-1.76 5.53-4.35 5.53-1.07 0-2.08-.58-2.42-1.24l-.66 2.52c-.24.93-.89 2.09-1.32 2.8A10 10 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z" />
+              </svg>
+            )}
+            {link.mark === "facebook" && (
+              <svg class="h-4 w-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="currentColor" d="M14.2 21v-7.2h2.4l.36-2.8h-2.76V9.3c0-.81.22-1.36 1.39-1.36H17V5.42A18 18 0 0 0 14.9 5.3C12.7 5.3 11.2 6.64 11.2 9.02v1.98H8.8v2.8h2.4V21h3z" />
+              </svg>
+            )}
+            {link.label}
+            <span class="sr-only"> (opens in a new tab)</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+  <p class="mt-3 max-w-xl text-sm leading-relaxed text-ink-soft">
+    {t(locale, "footer.etsyNote")}
+  </p>
+</nav>

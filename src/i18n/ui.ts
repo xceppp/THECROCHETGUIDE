@@ -131,7 +131,12 @@ const en = {
   "footer.shopTitle": "Love our free tutorials?",
   "footer.shopBody":
     "Explore our collection of printable premium crochet patterns on Etsy.",
-  "footer.shopCta": "Get the PDF Pattern",
+  "footer.followTitle": "Follow Crochet Explained",
+  "footer.pinterest": "Explore more crochet inspiration on Pinterest.",
+  "footer.facebook": "Join our crochet community on Facebook.",
+  "footer.etsy": "Browse our printable crochet patterns on Etsy.",
+  "footer.etsyNote": "Etsy listings here are digital PDF patterns, not finished items.",
+  "footer.shopCta": "Browse our printable crochet patterns on Etsy.",
   "consent.title": "Cookies and privacy",
   "consent.body":
     "We use cookies for analytics and ads if you allow them. You can change your choice anytime.",
@@ -345,7 +350,12 @@ const es: Record<UiKey, string> = {
   "footer.shopTitle": "¿Te gustan los tutoriales gratis?",
   "footer.shopBody":
     "Mira la colección de patrones de crochet imprimibles en Etsy.",
-  "footer.shopCta": "Obtener el patrón PDF",
+  "footer.followTitle": "Sigue a Crochet Explained",
+  "footer.pinterest": "Explora más inspiración de crochet en Pinterest.",
+  "footer.facebook": "Únete a nuestra comunidad de crochet en Facebook.",
+  "footer.etsy": "Mira nuestros patrones de crochet imprimibles en Etsy.",
+  "footer.etsyNote": "Los anuncios de Etsy son patrones PDF digitales, no objetos terminados.",
+  "footer.shopCta": "Mira nuestros patrones de crochet imprimibles en Etsy.",
   "consent.title": "Cookies y privacidad",
   "consent.body":
     "Usamos cookies para analítica y anuncios si lo permites. Puedes cambiar tu elección en cualquier momento.",
@@ -557,7 +567,12 @@ const fr: Record<UiKey, string> = {
   "footer.shopTitle": "Vous aimez les tutoriels gratuits ?",
   "footer.shopBody":
     "Découvrez les patrons de crochet imprimables sur Etsy.",
-  "footer.shopCta": "Obtenir le modèle PDF",
+  "footer.followTitle": "Suivez Crochet Explained",
+  "footer.pinterest": "Explorez plus d'inspiration crochet sur Pinterest.",
+  "footer.facebook": "Rejoignez notre communauté crochet sur Facebook.",
+  "footer.etsy": "Parcourez nos modèles de crochet imprimables sur Etsy.",
+  "footer.etsyNote": "Les fiches Etsy sont des modèles PDF numériques, pas des objets finis.",
+  "footer.shopCta": "Parcourez nos modèles de crochet imprimables sur Etsy.",
   "consent.title": "Cookies et confidentialité",
   "consent.body":
     "Nous utilisons des cookies pour l’analytique et la publicité si vous les autorisez. Vous pouvez changer d’avis à tout moment.",
@@ -769,7 +784,12 @@ const it: Record<UiKey, string> = {
   "footer.shopTitle": "Ti piacciono i tutorial gratuiti?",
   "footer.shopBody":
     "Scopri la raccolta di modelli di uncinetto stampabili su Etsy.",
-  "footer.shopCta": "Ottieni lo schema PDF",
+  "footer.followTitle": "Segui Crochet Explained",
+  "footer.pinterest": "Scopri altra ispirazione all'uncinetto su Pinterest.",
+  "footer.facebook": "Unisciti alla nostra comunità di uncinetto su Facebook.",
+  "footer.etsy": "Sfoglia i nostri schemi di uncinetto stampabili su Etsy.",
+  "footer.etsyNote": "Le schede Etsy sono schemi PDF digitali, non oggetti finiti.",
+  "footer.shopCta": "Sfoglia i nostri schemi di uncinetto stampabili su Etsy.",
   "consent.title": "Cookie e privacy",
   "consent.body":
     "Usiamo cookie per analytics e annunci se li consenti. Puoi cambiare scelta in qualsiasi momento.",

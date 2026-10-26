@@ -203,4 +203,4 @@ You can, but the hand stitch count then comes from the rib's row gauge, and the 
 
 ## Next
 
-The same back-loop rib, as a band around the head, is the [ear warmer](/how-to-crochet-an-ear-warmer/). [Increases and decreases](/crochet-increase-decrease/) explains how to spread the round 2 increases evenly, and [crochet in the round](/crochet-in-the-round/) covers joined rounds versus spirals.
+The same back-loop rib, as a band around the head, is the [ear warmer](/how-to-crochet-an-ear-warmer/). A lace pair with its own repeat is the [navy fingerless gloves](/navy-lace-fingerless-gloves/). [Increases and decreases](/crochet-increase-decrease/) explains how to spread the round 2 increases evenly, and [crochet in the round](/crochet-in-the-round/) covers joined rounds versus spirals.

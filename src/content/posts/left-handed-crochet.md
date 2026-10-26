@@ -120,3 +120,7 @@ Mirror hook movements and the direction you travel along stitches. Keep garment 
 **Are there left-handed patterns?** A few designers publish them, but you do not need them. Standard patterns work with the swaps above, and for most beginner projects there is nothing to swap.
 
 **Why was I told to trace the diagrams?** A printed diagram cannot flip itself, so tracing or a mirror was the only way to see it reversed. A mirrored video or a mirror beside the screen does the same job with less effort.
+
+## Where to practice the mirror
+
+The five stitches, worked in the opposite direction, are on [basic stitches](/basic-crochet-stitches/). Symbol charts use the names on the [abbreviations chart](/crochet-abbreviations-chart/). The turning-chain page notes which vertical strand a left-handed stacked stitch uses, on [the turning chain](/crochet-turning-chain/).
