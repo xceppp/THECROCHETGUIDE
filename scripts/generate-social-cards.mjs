@@ -68,7 +68,8 @@ async function findHero(slug) {
 }
 
 await mkdir(outDir, { recursive: true });
-const files = (await readdir(postsDir)).filter((name) => name.endsWith(".md"));
+const only = process.argv[2];
+const files = (await readdir(postsDir)).filter((name) => name.endsWith(".md") && (!only || name === `${only}.md`));
 let made = 0;
 
 for (const file of files) {

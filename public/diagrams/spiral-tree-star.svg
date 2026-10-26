@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 606" role="img">
+<title>Star: 10 sc, then 20, then 5 points</title>
+<desc>Round 1 is 10 single crochet in a magic ring. Round 2 is 2 single crochet in each stitch, 20 single crochet. Mark every 4 stitches, five groups. Each point is a slip stitch in the first of the four, chain 6, then slip stitch, single crochet, half double, double, and treble back down that chain, then slip stitch in the next 3 stitches. Five points use all 20 stitches.</desc>
+<rect width="480" height="606" fill="#fdfaf6"/>
+<style>text{font-family:Georgia,"Times New Roman",serif}</style>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b0604a"/></marker></defs>
+<text x="20" y="44" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">Star: 10 sc, then 20, then 5</text>
+<text x="20" y="74" font-size="24" fill="#2f2a26" text-anchor="start" font-weight="bold">points</text><path d="M168.0 118.0 L192.7 192.0 L270.7 192.6 L207.9 239.0 L231.5 313.4 L168.0 268.0 L104.5 313.4 L128.1 239.0 L65.3 192.6 L143.3 192.0 L168.0 118.0 Z" fill="#fbf7ef" stroke="#2f2a26" stroke-width="3"/><circle cx="168" cy="226" r="28" fill="#f6efe6" stroke="#b0604a" stroke-width="3"/><text x="168" y="234" font-size="22" fill="#8f4a37" text-anchor="middle" font-weight="bold">20</text><text x="20" y="364" font-size="20" fill="#2f2a26" text-anchor="start">Round 1: 10 sc in a magic ring. Join.</text><text x="20" y="395" font-size="20" fill="#2f2a26" text-anchor="start">Round 2: 2 sc in each stitch. (20 sc).</text>
+<text x="20" y="420" font-size="20" fill="#2f2a26" text-anchor="start">Mark every 4.</text><text x="20" y="451" font-size="20" fill="#2f2a26" text-anchor="start">Each point: sl st in the first of 4, ch 6.</text><text x="20" y="482" font-size="20" fill="#2f2a26" text-anchor="start">Back down the chain: sl st, sc, hdc, dc,</text>
+<text x="20" y="507" font-size="20" fill="#2f2a26" text-anchor="start">tr.</text><text x="20" y="538" font-size="20" fill="#2f2a26" text-anchor="start">Then sl st in the next 3 stitches. Repeat</text>
+<text x="20" y="563" font-size="20" fill="#2f2a26" text-anchor="start">5 times.</text>
+</svg>

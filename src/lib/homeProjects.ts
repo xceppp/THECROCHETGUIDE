@@ -34,12 +34,12 @@ export const FEATURED_PDFS = [
 
 /**
  * Full-width cards above the section shelves, in this order.
- * Gloves, then the lemon bag holder, then the phone crossbody.
+ * Gloves, then the lemon bag holder, then the spiral tree.
  */
 export const PINNED_HOME_SLUGS = [
   "navy-lace-fingerless-gloves",
   "how-to-crochet-a-plastic-bag-holder",
-  "striped-crochet-phone-crossbody-bag",
+  "crochet-spiral-christmas-tree-ornament",
 ] as const;
 
 /** Homepage projects, kept in separate sections instead of one mixed grid. */
@@ -54,6 +54,7 @@ export const HOME_SECTIONS = [
   {
     id: "everyday",
     slugs: [
+      "striped-crochet-phone-crossbody-bag",
       "how-to-crochet-a-strap-bag",
       "how-to-crochet-a-lipstick-holder",
       "how-to-crochet-a-device-case",
@@ -62,6 +63,7 @@ export const HOME_SECTIONS = [
   {
     id: "christmas",
     slugs: [
+      "crochet-spiral-christmas-tree-ornament",
       "how-to-crochet-a-christmas-tree",
       "crochet-christmas-tree-plastic-bag-holder",
       "easy-crochet-christmas-ornaments",
