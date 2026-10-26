@@ -34,9 +34,10 @@ export const FEATURED_PDFS = [
 
 /**
  * Full-width cards above the section shelves, in this order.
- * Lemon bag holder, then the gloves, then the spiral tree.
+ * Ten-ornament set, lemon bag holder, gloves, then the spiral tree.
  */
 export const PINNED_HOME_SLUGS = [
+  "10-christmas-crochet-ornament-patterns",
   "how-to-crochet-a-plastic-bag-holder",
   "navy-lace-fingerless-gloves",
   "crochet-spiral-christmas-tree-ornament",
