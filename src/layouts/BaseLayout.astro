@@ -194,6 +194,21 @@ const themeColor =
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {
+      /* Pinterest and Google crawl the homepage head early. Keep these near
+         the top so claim / Search Console checks see them immediately. */
+      PINTEREST_DOMAIN_VERIFY && (
+        <meta name="p:domain_verify" content={PINTEREST_DOMAIN_VERIFY} />
+      )
+    }
+    {
+      GOOGLE_SITE_VERIFICATION && (
+        <meta
+          name="google-site-verification"
+          content={GOOGLE_SITE_VERIFICATION}
+        />
+      )
+    }
     {/* Apply theme before paint so the first frame is not a light→dark flash. */}
     <script is:inline>
       (function () {
@@ -287,20 +302,6 @@ const themeColor =
       name="twitter:image:alt"
       content={imageAlt ?? `${SITE.name} — ${t(locale, "site.tagline")}`}
     />
-
-    {
-      PINTEREST_DOMAIN_VERIFY && (
-        <meta name="p:domain_verify" content={PINTEREST_DOMAIN_VERIFY} />
-      )
-    }
-    {
-      GOOGLE_SITE_VERIFICATION && (
-        <meta
-          name="google-site-verification"
-          content={GOOGLE_SITE_VERIFICATION}
-        />
-      )
-    }
 
     <link
       rel="alternate"
