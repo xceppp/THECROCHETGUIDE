@@ -58,6 +58,7 @@ const isHalloween = post.data.tags.some(
   (tag) => tag.toLowerCase() === "halloween",
 );
 const thumb = getPostThumbnail(slug);
+const sizeLine = post.data.glance?.size;
 /** Prefer the locale URL when a translation exists; otherwise open English. */
 const href = isTranslated
   ? localizePath(`/${slug}/`, locale)
@@ -65,6 +66,7 @@ const href = isTranslated
 const searchText = [
   post.data.title,
   post.data.description,
+  sizeLine ?? "",
   category.label,
   post.data.level ?? "",
   ...post.data.tags,
@@ -74,7 +76,7 @@ const searchText = [
 <article
   class:list={[
     "group",
-    lead && !compact ? "lead-home border-b border-rule pb-8" : "py-3",
+    lead && !compact ? "lead-home border-b border-rule pb-8" : "py-4 lg:py-6",
   ]}
   data-slug={slug}
   data-published={post.data.pubDate.getTime()}
@@ -88,18 +90,18 @@ const searchText = [
   >
   {
     !(lead && !compact) && (
-      <div class="grid grid-cols-[6rem_minmax(0,1fr)] items-start gap-3">
+      <div class="grid grid-cols-[6rem_minmax(0,1fr)] items-start gap-3 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-5 lg:grid-cols-[10rem_minmax(0,1fr)] lg:gap-6">
         {
           thumb && (
             <a
               href={href}
-              class="size-24 shrink-0 overflow-hidden rounded border border-rule bg-paper-deep no-underline"
+              class="size-24 shrink-0 overflow-hidden rounded border border-rule bg-paper-deep no-underline sm:size-32 lg:size-40"
             >
               <Image
                 src={thumb}
                 alt=""
-                widths={[192, 256]}
-                sizes="6rem"
+                widths={[192, 256, 320]}
+                sizes="(min-width: 1024px) 10rem, (min-width: 640px) 8rem, 6rem"
                 class="h-full w-full object-contain object-center transition-opacity group-hover:opacity-90"
                 loading={eager ? "eager" : "lazy"}
               />
@@ -108,7 +110,7 @@ const searchText = [
         }
         <div class="min-w-0">
           <a href={href} class="block no-underline">
-            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-faint">
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-faint lg:text-sm">
               <span class="font-semibold tracking-wider text-terracotta-deep uppercase">
                 {category.label}
               </span>
@@ -128,21 +130,29 @@ const searchText = [
               }
               <time datetime={post.data.pubDate.toISOString()}>{date}</time>
             </div>
-            <h2 class="mt-1 line-clamp-2 font-serif text-lg leading-snug tracking-tight text-ink group-hover:text-terracotta-deep">
+            <h2 class="mt-1 line-clamp-2 font-serif text-lg leading-snug tracking-tight text-ink group-hover:text-terracotta-deep sm:text-xl lg:mt-2 lg:text-2xl">
               {post.data.title}
             </h2>
-            <p class="mt-1 line-clamp-2 text-sm leading-relaxed text-ink-soft">
-              {post.data.description}
-            </p>
+            {
+              sizeLine ? (
+                <p class="mt-1 line-clamp-2 text-sm leading-relaxed text-ink-soft lg:mt-2 lg:line-clamp-3 lg:text-base">
+                  {sizeLine}
+                </p>
+              ) : (
+                <p class="mt-1 line-clamp-2 text-sm leading-relaxed text-ink-soft lg:mt-2 lg:line-clamp-3 lg:text-base">
+                  {post.data.description}
+                </p>
+              )
+            }
           </a>
           {
             (cta || (pdfHref && pdfLabel) || pdfSpace) && (
-              <div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2">
+              <div class="mt-2 flex flex-wrap items-center gap-x-3 gap-y-2 lg:mt-4 lg:gap-x-4">
                 {
                   cta && (
                     <a
                       href={href}
-                      class="inline-flex min-h-11 items-center text-sm font-semibold text-terracotta-deep underline underline-offset-2 sm:min-h-0"
+                      class="inline-flex min-h-11 items-center text-sm font-semibold text-terracotta-deep underline underline-offset-2 sm:min-h-0 lg:text-base"
                     >
                       {cta}
                     </a>
@@ -154,7 +164,7 @@ const searchText = [
                       href={pdfHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      class="inline-flex min-h-11 items-center rounded-full bg-terracotta px-3.5 text-sm font-semibold text-paper no-underline hover:bg-terracotta-deep sm:h-8 sm:min-h-0 sm:px-3"
+                      class="inline-flex min-h-11 items-center rounded-full bg-terracotta px-3.5 text-sm font-semibold text-paper no-underline hover:bg-terracotta-deep sm:h-8 sm:min-h-0 sm:px-3 lg:h-10 lg:px-5 lg:text-base"
                     >
                       {pdfLabel}
                       <span class="sr-only"> {t(locale, "premium.srNewTab")}</span>
@@ -163,7 +173,7 @@ const searchText = [
                 }
                 {
                   !pdfHref && pdfSpace && (
-                    <span class="inline-flex h-8" aria-hidden="true"></span>
+                    <span class="inline-flex h-8 lg:h-10" aria-hidden="true"></span>
                   )
                 }
               </div>
@@ -224,7 +234,7 @@ const searchText = [
           </h2>
         </a>
         <p class="lead-home__dek line-clamp-3 text-base leading-relaxed text-ink-soft">
-          {post.data.description}
+          {sizeLine ?? post.data.description}
         </p>
         <div class="mt-1 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
           {

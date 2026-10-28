@@ -23,6 +23,8 @@ glance:
   yarn: "Worsted orange, plus un reste marron ou vert"
   hook: "Un ou deux numéros plus petit que l'étiquette"
   yardage: "Non pesé. Une petite quantité."
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4602643881/crochet-pumpkin-keychain-pattern-pdf"
 translationOf: "how-to-crochet-a-pumpkin-step-by-step"
 ---
 

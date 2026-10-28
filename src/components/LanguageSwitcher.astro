@@ -12,6 +12,10 @@ import { translationExists } from "../lib/i18nContent";
 
 interface Props {
   class?: string;
+  /** Compact codes for the desktop masthead; full labels for the mobile menu. */
+  variant?: "compact" | "menu";
+  /** Unique select id when more than one switcher is on the page. */
+  id?: string;
 }
 
 /** Short codes keep the desktop masthead on one line. */
@@ -22,7 +26,11 @@ const LOCALE_SHORT: Record<(typeof LOCALES)[number], string> = {
   it: "IT",
 };
 
-const { class: className = "" } = Astro.props;
+const {
+  class: className = "",
+  variant = "compact",
+  id = variant === "menu" ? "lang-switcher-menu" : "lang-switcher-select",
+} = Astro.props;
 const current = localeFromPath(Astro.url.pathname);
 const barePath = Astro.url.pathname;
 const articleSlug = stripLocalePrefix(barePath).replace(/^\/+|\/+$/g, "");
@@ -40,37 +48,71 @@ const options = LOCALES.filter(
   href: switchLocalePath(barePath, locale),
   current: locale === current,
 }));
+
+const isMenu = variant === "menu";
 ---
 
-<div class:list={["lang-switcher relative shrink-0", className]}>
-  <label class="sr-only" for="lang-switcher-select">{t(current, "lang.label")}</label>
-  <select
-    id="lang-switcher-select"
-    class="lang-switcher__select w-[3.75rem] cursor-pointer appearance-none rounded-sm border border-rule bg-paper py-1 pl-2 pr-6 text-xs font-medium tracking-wide text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta"
-    aria-label={t(current, "lang.switchTo")}
-    title={t(current, "lang.label")}
-    data-lang-switcher
-  >
-    {
-      options.map((opt) => (
-        <option value={opt.href} selected={opt.current} lang={opt.locale}>
-          {opt.short}
-        </option>
-      ))
-    }
-  </select>
-  <span
-    class="pointer-events-none absolute inset-y-0 right-1.5 flex items-center text-[0.65rem] text-ink-faint"
-    aria-hidden="true"
-  >
-    ▾
-  </span>
-</div>
+{
+  isMenu ? (
+    <div class:list={["lang-switcher", className]}>
+      <p class="px-1 text-xs font-semibold tracking-wider text-ink-faint uppercase">
+        {t(current, "lang.label")}
+      </p>
+      <ul class="mt-2 space-y-0.5" role="list">
+        {options.map((opt) => (
+          <li>
+            <a
+              href={opt.href}
+              lang={opt.locale}
+              hreflang={opt.locale}
+              aria-current={opt.current ? "true" : undefined}
+              class:list={[
+                "flex items-center justify-between rounded-lg px-3 py-2.5 no-underline transition-colors hover:bg-paper-deep",
+                opt.current
+                  ? "bg-paper-deep font-medium text-terracotta-deep"
+                  : "text-ink",
+              ]}
+            >
+              <span>{opt.label}</span>
+              <span class="text-xs tracking-wide text-ink-faint">{opt.short}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  ) : (
+    <div class:list={["lang-switcher relative shrink-0", className]}>
+      <label class="sr-only" for={id}>
+        {t(current, "lang.label")}
+      </label>
+      <select
+        id={id}
+        class="lang-switcher__select w-[3.75rem] cursor-pointer appearance-none rounded-sm border border-rule bg-paper py-1 pl-2 pr-6 text-xs font-medium tracking-wide text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-terracotta"
+        aria-label={t(current, "lang.switchTo")}
+        title={t(current, "lang.label")}
+        data-lang-switcher
+      >
+        {options.map((opt) => (
+          <option value={opt.href} selected={opt.current} lang={opt.locale}>
+            {opt.short}
+          </option>
+        ))}
+      </select>
+      <span
+        class="pointer-events-none absolute inset-y-0 right-1.5 flex items-center text-[0.65rem] text-ink-faint"
+        aria-hidden="true"
+      >
+        ▾
+      </span>
+    </div>
+  )
+}
 
 <script>
-  const select = document.querySelector<HTMLSelectElement>("[data-lang-switcher]");
-  select?.addEventListener("change", () => {
-    const href = select.value;
-    if (href) window.location.assign(href);
+  document.querySelectorAll<HTMLSelectElement>("[data-lang-switcher]").forEach((select) => {
+    select.addEventListener("change", () => {
+      const href = select.value;
+      if (href) window.location.assign(href);
+    });
   });
 </script>

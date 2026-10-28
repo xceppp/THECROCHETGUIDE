@@ -15,6 +15,8 @@ glance:
   yarn: "Worsted, catégorie 4. Environ 120–150 g de violet et 35–50 g de blanc"
   hook: "5,0 mm (H/8), ou le crochet qui donne l'échantillon"
   yardage: "Quantités de planification, pas un bonnet pesé une fois fini"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4603572277/winking-snowman-crochet-hat-pattern-pdf"
 translationOf: "snowman-wink-crochet-hat"
 ---
 

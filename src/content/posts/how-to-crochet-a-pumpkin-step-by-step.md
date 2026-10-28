@@ -24,6 +24,8 @@ glance:
   yarn: "Worsted, orange, plus brown or green scrap"
   hook: "One or two sizes smaller than the label"
   yardage: "Not weighed. A small amount."
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4602643881/crochet-pumpkin-keychain-pattern-pdf"
 ---
 
 A crochet pumpkin is a stuffed ball, slightly squashed, with grooves pulled in from the outside and a short stem on top. The ball is the same basic shape behind most amigurumi, which is why this is a good first one. The grooves are a finishing trick, not a stitch.

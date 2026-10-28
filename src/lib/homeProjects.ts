@@ -35,6 +35,21 @@ export const FEATURED_PDFS = [
     listing:
       "https://crochetexplainedart.etsy.com/listing/4604881041/crochet-ear-warmer-pattern-pdf-twisted",
   },
+  {
+    slug: "snowman-wink-crochet-hat",
+    listing:
+      "https://crochetexplainedart.etsy.com/listing/4603572277/winking-snowman-crochet-hat-pattern-pdf",
+  },
+  {
+    slug: "navy-lace-fingerless-gloves",
+    listing:
+      "https://crochetexplainedart.etsy.com/listing/4602919232/crochet-fingerless-gloves-pattern-pdf",
+  },
+  {
+    slug: "10-christmas-crochet-ornament-patterns",
+    listing:
+      "https://crochetexplainedart.etsy.com/listing/4603437262/10-christmas-crochet-ornament-patterns",
+  },
 ] as const;
 
 /**
@@ -102,6 +117,18 @@ export const HOME_SECTIONS = [
 ] as const;
 
 export const HOME_PROJECT_SLUGS = HOME_SECTIONS.flatMap((section) => section.slugs);
+
+/** Flat homepage list: pinned first, then remaining shelf projects once each. */
+export const FLAT_HOME_SLUGS = (() => {
+  const seen = new Set<string>();
+  const out: string[] = [];
+  for (const slug of [...PINNED_HOME_SLUGS, ...HOME_PROJECT_SLUGS]) {
+    if (seen.has(slug)) continue;
+    seen.add(slug);
+    out.push(slug);
+  }
+  return out;
+})();
 
 const LISTING_BY_SLUG = new Map<string, string>(
   FEATURED_PDFS.map((item) => [item.slug, item.listing]),

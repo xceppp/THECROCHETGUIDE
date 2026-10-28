@@ -13,6 +13,8 @@ glance:
   yarn: "DK or light worsted, about 180–240 m for both gloves"
   hook: "4.0 mm (G/6) for the lace; 3.5 mm (E/4) for the cuff"
   yardage: "180–240 m, plus swatches and longer cuffs"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4602919232/crochet-fingerless-gloves-pattern-pdf"
 ---
 
 *A detailed, measurement-led pattern inspired by the reference photograph, with a stretchy vertical-rib cuff, an airy shell-lace hand, a thumb opening, and a softly pointed decorative top edge.*

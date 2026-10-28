@@ -15,6 +15,8 @@ glance:
   yarn: "Worsted, categoría 4. Unos 120–150 g morados y 35–50 g blancos"
   hook: "5,0 mm (H/8), o el ganchillo que dé la muestra"
   yardage: "Cantidades de planificación, no un gorro pesado al terminar"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4603572277/winking-snowman-crochet-hat-pattern-pdf"
 translationOf: "snowman-wink-crochet-hat"
 ---
 

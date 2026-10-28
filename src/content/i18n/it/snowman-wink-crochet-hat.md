@@ -15,6 +15,8 @@ glance:
   yarn: "Worsted, categoria 4. Circa 120–150 g di viola e 35–50 g di bianco"
   hook: "5,0 mm (H/8), o l'uncinetto che dà il campione"
   yardage: "Quantità di progetto, non un cappello pesato a fine lavoro"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4603572277/winking-snowman-crochet-hat-pattern-pdf"
 translationOf: "snowman-wink-crochet-hat"
 ---
 

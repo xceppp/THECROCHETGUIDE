@@ -12,6 +12,8 @@ glance:
   size: "About 5–12 cm, depending on the ornament and your gauge"
   yarn: "Sport or DK cotton or cotton blend, in a shared holiday palette"
   hook: "2.5–3.5 mm, for a firm fabric"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4603437262/10-christmas-crochet-ornament-patterns"
 ---
 
 You will make a gingerbread man, Christmas tree, snowman, reindeer, Santa face, candy cane, mini stocking, wrapped present, angel, and snowflake. Hang them on a tree, tie one to a gift, or make a set.

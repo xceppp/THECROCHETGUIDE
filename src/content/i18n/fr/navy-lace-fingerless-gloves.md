@@ -13,6 +13,8 @@ glance:
   yarn: "DK ou worsted léger, environ 180–240 m pour la paire"
   hook: "4,0 mm (G/6) pour l'ajouré ; 3,5 mm (E/4) pour le poignet"
   yardage: "180–240 m, plus les échantillons et les poignets plus longs"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4602919232/crochet-fingerless-gloves-pattern-pdf"
 translationOf: "navy-lace-fingerless-gloves"
 ---
 

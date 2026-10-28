@@ -15,6 +15,8 @@ glance:
   yarn: "Worsted, category 4. About 120–150 g purple and 35–50 g white"
   hook: "5.0 mm (H/8), or the hook that hits the swatch"
   yardage: "Planning amounts, not a weighed finished hat"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4603572277/winking-snowman-crochet-hat-pattern-pdf"
 ---
 
 A winter hat can start as a flat rectangle. This one is purple half double crochet with a white band along one long edge. The band becomes the snowman face: one open eye, one wink, an orange nose, and a crooked smile. A pompom covers the gathered crown.
