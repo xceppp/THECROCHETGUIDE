@@ -34,9 +34,10 @@ export const FEATURED_PDFS = [
 
 /**
  * Full-width cards above the section shelves, in this order.
- * Snowman wink hat, ten-ornament set, lemon bag holder, gloves, then the spiral tree.
+ * Twist ear warmer, snowman wink hat, ten-ornament set, lemon bag holder, gloves, then the spiral tree.
  */
 export const PINNED_HOME_SLUGS = [
+  "elegant-twist-crochet-ear-warmer",
   "snowman-wink-crochet-hat",
   "10-christmas-crochet-ornament-patterns",
   "how-to-crochet-a-plastic-bag-holder",

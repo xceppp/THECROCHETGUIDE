@@ -6,6 +6,7 @@ category: patterns
 level: beginner
 printable: true
 howTo: true
+pinned: true
 tags: ["ear warmer", "headband", "winter", "beginner"]
 quickAnswer: "Chain 17 for 16 half double crochet. Work back-loop rows to 90, 95, or 103, fold both short ends, nest the four layers, sew, and turn the twist right side out."
 glance:
