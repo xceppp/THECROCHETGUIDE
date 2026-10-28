@@ -15,6 +15,8 @@ glance:
   yarn: "Worsted, categoria 4. Circa 100–160 yd"
   hook: "5,0 mm (H/8), o l'uncinetto che dà il campione"
   yardage: "Intervallo di progetto, non una fascia pesata a fine lavoro"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4604881041/crochet-ear-warmer-pattern-pdf-twisted"
 translationOf: "elegant-twist-crochet-ear-warmer"
 ---
 

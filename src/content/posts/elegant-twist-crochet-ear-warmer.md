@@ -15,6 +15,8 @@ glance:
   yarn: "Worsted, category 4. About 100–160 yd"
   hook: "5.0 mm (H/8), or the hook that hits the swatch"
   yardage: "Planning range, not a weighed finished band"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4604881041/crochet-ear-warmer-pattern-pdf-twisted"
 ---
 
 A flat seam at the back of a headband is easy to hide. This pattern puts the interest at the front instead. You crochet a ribbed strip, fold both short ends, nest four layers, and sew once. Turned right side out, that join reads as a soft twist. No separate knot, no increases, no appliqué.

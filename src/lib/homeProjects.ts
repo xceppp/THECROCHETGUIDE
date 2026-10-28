@@ -30,6 +30,11 @@ export const FEATURED_PDFS = [
     listing:
       "https://crochetexplainedart.etsy.com/listing/4602655633/christmas-tree-crochet-keyring-pdf",
   },
+  {
+    slug: "elegant-twist-crochet-ear-warmer",
+    listing:
+      "https://crochetexplainedart.etsy.com/listing/4604881041/crochet-ear-warmer-pattern-pdf-twisted",
+  },
 ] as const;
 
 /**

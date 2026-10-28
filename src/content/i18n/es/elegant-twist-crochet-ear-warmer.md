@@ -15,6 +15,8 @@ glance:
   yarn: "Worsted, categoría 4. Unos 100–160 yd"
   hook: "5,0 mm (H/8), o el ganchillo que dé la muestra"
   yardage: "Rango de planificación, no una cinta pesada al terminar"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4604881041/crochet-ear-warmer-pattern-pdf-twisted"
 translationOf: "elegant-twist-crochet-ear-warmer"
 ---
 
