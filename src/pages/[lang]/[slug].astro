@@ -11,6 +11,7 @@ import PremiumPatternPreview from "../../components/PremiumPatternPreview.astro"
 import EtsyStickyBar from "../../components/EtsyStickyBar.astro";
 import PremiumPatternClose from "../../components/PremiumPatternClose.astro";
 import PremiumPatternShowcase from "../../components/PremiumPatternShowcase.astro";
+import PremiumPdfCta from "../../components/PremiumPdfCta.astro";
 import ArticleShare from "../../components/ArticleShare.astro";
 import { CATEGORIES, SITE } from "../../config";
 import { patternForArticle } from "../../data/premiumPatterns";
@@ -430,6 +431,10 @@ const related = entry
               title={t(locale, "premium.moreTitle")}
               intro={t(locale, "premium.moreIntro")}
             />
+          )}
+
+          {entry.data.premiumPdf && !offer && (
+            <PremiumPdfCta etsyUrl={entry.data.premiumPdf.etsyUrl} />
           )}
 
           <AdSlot placement="inArticle" />
