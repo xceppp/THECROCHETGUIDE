@@ -66,6 +66,7 @@ export const HOME_SECTIONS = [
     id: "christmas",
     slugs: [
       "snowman-wink-crochet-hat",
+      "elegant-twist-crochet-ear-warmer",
       "10-christmas-crochet-ornament-patterns",
       "crochet-spiral-christmas-tree-ornament",
       "how-to-crochet-a-christmas-tree",
