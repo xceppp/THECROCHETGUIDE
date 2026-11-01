@@ -1,0 +1,70 @@
+---
+import { getCollection, type CollectionEntry } from "astro:content";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import BlogFeedEntry from "../../components/BlogFeedEntry.astro";
+import BlogPager from "../../components/BlogPager.astro";
+import AdSlot from "../../components/AdSlot.astro";
+import { BLOG_PAGE_SIZE, orderHomeFeed } from "../../lib/blogFeed";
+import { SITE } from "../../config";
+
+export async function getStaticPaths() {
+  const allPosts = orderHomeFeed(
+    await getCollection("posts", ({ data }) => !data.draft),
+  );
+  const lastPage = Math.max(1, Math.ceil(allPosts.length / BLOG_PAGE_SIZE));
+  return Array.from({ length: Math.max(0, lastPage - 1) }, (_, index) => {
+    const n = index + 2;
+    const start = (n - 1) * BLOG_PAGE_SIZE;
+    return {
+      params: { n: String(n) },
+      props: {
+        current: n,
+        lastPage,
+        posts: allPosts.slice(start, start + BLOG_PAGE_SIZE),
+      },
+    };
+  });
+}
+
+interface Props {
+  current: number;
+  lastPage: number;
+  posts: CollectionEntry<"posts">[];
+}
+
+const { current, lastPage, posts } = Astro.props;
+---
+
+<BaseLayout
+  title={`Page ${current} | ${SITE.name}`}
+  description={`Page ${current} of crochet tutorials, charts, and free patterns on Crochet Explained.`}
+>
+  <section class="border-b border-rule">
+    <div class="mx-auto max-w-[820px] px-5 py-10 sm:px-8 sm:py-14">
+      <header class="mb-10 border-b border-rule pb-8">
+        <p class="text-sm text-ink-faint">
+          <a href="/" class="text-ink-soft no-underline hover:underline">Home</a>
+          <span aria-hidden="true" class="mx-2">/</span>
+          Page {current}
+        </p>
+        <h1 class="mt-2 font-serif text-3xl leading-tight tracking-tight text-ink sm:text-4xl">
+          Latest articles
+        </h1>
+      </header>
+
+      <div class="blog-feed">
+        {
+          posts.map((post, index) => (
+            <BlogFeedEntry post={post} eager={index === 0} />
+          ))
+        }
+      </div>
+
+      <BlogPager current={current} last={lastPage} />
+    </div>
+  </section>
+
+  <div class="mx-auto max-w-[820px] px-5 py-10 sm:px-8">
+    <AdSlot placement="footer" />
+  </div>
+</BaseLayout>

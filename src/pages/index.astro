@@ -1,31 +1,17 @@
 ---
 import { getCollection } from "astro:content";
 import BaseLayout from "../layouts/BaseLayout.astro";
-import PostCard from "../components/PostCard.astro";
+import BlogFeedEntry from "../components/BlogFeedEntry.astro";
+import BlogPager from "../components/BlogPager.astro";
 import AdSlot from "../components/AdSlot.astro";
-import { getPostThumbnail } from "../lib/postThumbnails";
-import {
-  FLAT_HOME_SLUGS,
-  listingForSlug,
-  pdfHrefForSlug,
-} from "../lib/homeProjects";
+import { BLOG_PAGE_SIZE, orderHomeFeed } from "../lib/blogFeed";
 import { SITE } from "../config";
 
-const posts = (await getCollection("posts", ({ data }) => !data.draft)).sort(
-  (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime(),
+const allPosts = orderHomeFeed(
+  await getCollection("posts", ({ data }) => !data.draft),
 );
-const byId = new Map(posts.map((post) => [post.id, post]));
-
-const withThumb = (slug: string) => {
-  const post = byId.get(slug);
-  return post && getPostThumbnail(post.id) ? post : undefined;
-};
-
-const cards = FLAT_HOME_SLUGS.map((slug) => {
-  const post = withThumb(slug);
-  if (!post) return undefined;
-  return { post, slug, listing: listingForSlug(slug) };
-}).filter((item) => item != null);
+const lastPage = Math.max(1, Math.ceil(allPosts.length / BLOG_PAGE_SIZE));
+const posts = allPosts.slice(0, BLOG_PAGE_SIZE);
 ---
 
 <BaseLayout
@@ -33,80 +19,21 @@ const cards = FLAT_HOME_SLUGS.map((slug) => {
   description={SITE.description}
 >
   <section class="border-b border-rule">
-    <div class="mx-auto max-w-3xl px-5 pt-8 pb-8 sm:px-8 sm:pt-10 sm:pb-10 lg:max-w-5xl lg:pt-12 lg:pb-12">
-      <h1 class="font-serif text-3xl leading-tight tracking-tight sm:text-4xl lg:text-5xl">
-        Crochet Projects You'll Love Making
-      </h1>
-      <label class="mt-5 block text-sm text-ink-soft lg:mt-7">
-        <span class="sr-only">Search projects</span>
-        <input
-          type="search"
-          autocomplete="off"
-          placeholder="Search projects…"
-          class="w-full appearance-none rounded-md border border-rule bg-paper px-3 py-2.5 text-base text-ink lg:px-4 lg:py-3.5 lg:text-lg"
-          data-home-search
-        />
-      </label>
-      <p class="mt-2 text-sm text-ink-soft" data-home-search-status hidden></p>
-      <div class="mt-4 divide-y divide-rule" data-home-list>
+    <div class="mx-auto max-w-[820px] px-5 py-8 sm:px-8 sm:py-10">
+      <h1 class="sr-only">{SITE.name}</h1>
+      <div class="blog-feed">
         {
-          cards.map(({ post, slug, listing }, index) => (
-            <PostCard
-              post={post}
-              eager={index === 0}
-              cta="Read the tutorial"
-              pdfHref={listing ?? pdfHrefForSlug(slug)}
-              pdfLabel="Get PDF"
-            />
+          posts.map((post, index) => (
+            <BlogFeedEntry post={post} eager={index === 0} />
           ))
         }
       </div>
-      <script>
-        import { articleMatchesQuery } from "../lib/articleSort";
 
-        const input = document.querySelector<HTMLInputElement>("[data-home-search]");
-        const list = document.querySelector<HTMLElement>("[data-home-list]");
-        const status = document.querySelector<HTMLElement>("[data-home-search-status]");
-        if (input && list) {
-          const cards = Array.from(list.querySelectorAll<HTMLElement>("article[data-search]"));
-          const paint = () => {
-            const query = input.value;
-            let shown = 0;
-            for (const card of cards) {
-              const haystack = card.getAttribute("data-search") ?? "";
-              const match = articleMatchesQuery(haystack, query);
-              card.hidden = !match;
-              if (match) shown += 1;
-            }
-            if (status) {
-              const trimmed = query.trim();
-              if (!trimmed) {
-                status.hidden = true;
-                status.textContent = "";
-              } else if (shown === 0) {
-                status.hidden = false;
-                status.textContent = "No projects match.";
-              } else {
-                status.hidden = true;
-                status.textContent = "";
-              }
-            }
-          };
-          input.addEventListener("input", paint);
-        }
-      </script>
-      <p class="mt-8">
-        <a
-          href="/free-patterns/"
-          class="text-sm font-semibold text-terracotta-deep no-underline hover:underline"
-        >
-          All free patterns
-        </a>
-      </p>
+      <BlogPager current={1} last={lastPage} />
     </div>
   </section>
 
-  <div class="mx-auto max-w-5xl px-6 py-12 sm:px-8">
+  <div class="mx-auto max-w-[820px] px-5 py-10 sm:px-8">
     <AdSlot placement="footer" />
   </div>
 </BaseLayout>

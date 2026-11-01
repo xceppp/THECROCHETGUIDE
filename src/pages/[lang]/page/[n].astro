@@ -1,0 +1,92 @@
+---
+import type { CollectionEntry } from "astro:content";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import BlogFeedEntry from "../../../components/BlogFeedEntry.astro";
+import BlogPager from "../../../components/BlogPager.astro";
+import AdSlot from "../../../components/AdSlot.astro";
+import { BLOG_PAGE_SIZE, orderHomeFeed } from "../../../lib/blogFeed";
+import { SITE } from "../../../config";
+import {
+  DEFAULT_LOCALE,
+  isLocale,
+  LOCALES,
+  localizePath,
+  t,
+  type Locale,
+} from "../../../i18n";
+import { listPostsForLocale } from "../../../lib/i18nContent";
+
+export async function getStaticPaths() {
+  const locales = LOCALES.filter((l) => l !== DEFAULT_LOCALE);
+  const paths = [];
+  for (const lang of locales) {
+    const allPosts = orderHomeFeed(await listPostsForLocale(lang), lang);
+    const lastPage = Math.max(1, Math.ceil(allPosts.length / BLOG_PAGE_SIZE));
+    for (let n = 2; n <= lastPage; n += 1) {
+      const start = (n - 1) * BLOG_PAGE_SIZE;
+      paths.push({
+        params: { lang, n: String(n) },
+        props: {
+          locale: lang,
+          current: n,
+          lastPage,
+          posts: allPosts.slice(start, start + BLOG_PAGE_SIZE),
+        },
+      });
+    }
+  }
+  return paths;
+}
+
+interface Props {
+  locale: Locale;
+  current: number;
+  lastPage: number;
+  posts: Array<CollectionEntry<"posts"> | CollectionEntry<"postsI18n">>;
+}
+
+const { locale, current, lastPage, posts } = Astro.props;
+if (!isLocale(locale) || locale === DEFAULT_LOCALE) {
+  return Astro.redirect("/");
+}
+---
+
+<BaseLayout
+  title={`${t(locale, "home.pageTitle", { n: current })} | ${SITE.name}`}
+  description={t(locale, "site.description")}
+  locale={locale}
+>
+  <section class="border-b border-rule">
+    <div class="mx-auto max-w-[820px] px-5 py-10 sm:px-8 sm:py-14">
+      <header class="mb-10 border-b border-rule pb-8">
+        <p class="text-sm text-ink-faint">
+          <a
+            href={localizePath("/", locale)}
+            class="text-ink-soft no-underline hover:underline"
+          >
+            {t(locale, "nav.home")}
+          </a>
+          <span aria-hidden="true" class="mx-2">/</span>
+          {t(locale, "home.pageTitle", { n: current })}
+        </p>
+        <h1 class="mt-2 font-serif text-3xl leading-tight tracking-tight text-ink sm:text-4xl">
+          {t(locale, "home.latest")}
+        </h1>
+      </header>
+
+      <div class="blog-feed">
+        {
+          posts.map((post, index) => (
+            <BlogFeedEntry post={post} eager={index === 0} locale={locale} />
+          ))
+        }
+      </div>
+
+      <BlogPager current={current} last={lastPage} locale={locale} />
+    </div>
+  </section>
+
+  <div class="mx-auto max-w-[820px] px-5 py-10 sm:px-8">
+    <AdSlot placement="footer" />
+  </div>
+</BaseLayout>

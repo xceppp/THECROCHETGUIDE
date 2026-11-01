@@ -8,12 +8,14 @@ const en = {
   "site.tagline": "Clear crochet answers, charts and tutorials",
   "site.description":
     "Free crochet charts, conversion tables and step-by-step tutorials written in plain English. No fluff, no guesswork.",
+  "nav.home": "Home",
   "nav.startHere": "Start Here",
   "nav.tutorials": "Tutorials",
   "nav.charts": "Charts & Tools",
-  "nav.patterns": "Free Patterns",
+  "nav.patterns": "Crochet Patterns",
   "nav.gear": "Hooks & Yarn",
   "nav.about": "About",
+  "nav.contact": "Contact",
   "nav.premium": "Premium PDFs",
   "nav.main": "Main",
   "nav.menu": "Menu",
@@ -47,10 +49,20 @@ const en = {
   "home.browseAll": "Browse all articles",
   "home.startCourse": "Start the beginner course",
   "home.getPdf": "Get Your PDF",
-  "home.projectsTitle": "Crochet Projects You'll Love Making",
+  "home.projectsTitle": "Crochet Explained",
+  "home.projectsIntro":
+    "Free crochet tutorials, charts, and patterns written in plain English.",
   "home.tutorialCta": "Read the tutorial",
+  "home.continueReading": "Continue Reading →",
   "home.pdfCta": "Get PDF",
   "home.moreProjects": "More projects",
+  "home.pageTitle": "Page {n}",
+  "pdf.wantTitle": "Want to make this project?",
+  "pdf.wantBody":
+    "If you'd prefer detailed, printable step-by-step instructions, the PDF pattern is also available.",
+  "pdf.viewLink": "View the Printable PDF Pattern →",
+  "pdf.noListing":
+    "A printable PDF is not linked here until the listing is a real Etsy pattern page. The free instructions above are the complete article.",
   "home.section.kicker": "Projects",
   "home.section.kitchen": "Kitchen",
   "home.section.kitchen.line": "Towel and garlic holders.",
@@ -136,7 +148,7 @@ const en = {
   "footer.disclosures": "Disclosures",
   "footer.contact": "Contact",
   "footer.cookies": "Cookie settings",
-  "footer.about": "About",
+  "footer.about": "About Crochet Explained",
   "footer.rights": "All rights reserved.",
   "footer.shopTitle": "Love our free tutorials?",
   "footer.shopBody":
@@ -147,6 +159,8 @@ const en = {
   "footer.etsy": "Browse our printable crochet patterns on Etsy.",
   "footer.etsyNote": "Etsy listings here are digital PDF patterns, not finished items.",
   "footer.shopCta": "Browse our printable crochet patterns on Etsy.",
+  "footer.aboutBlurb":
+    "Clear crochet answers, charts, and step-by-step tutorials for beginners and makers who want plain English instructions.",
   "consent.title": "Cookies and privacy",
   "consent.body":
     "We use cookies for analytics and ads if you allow them. You can change your choice anytime.",
@@ -237,12 +251,14 @@ const es: Record<UiKey, string> = {
   "site.tagline": "Respuestas claras de crochet, tablas y tutoriales",
   "site.description":
     "Tablas de crochet, conversiones y tutoriales paso a paso en español claro. Sin relleno ni adivinanzas.",
+  "nav.home": "Inicio",
   "nav.startHere": "Empieza aquí",
   "nav.tutorials": "Tutoriales",
   "nav.charts": "Tablas y herramientas",
-  "nav.patterns": "Patrones gratis",
+  "nav.patterns": "Patrones de crochet",
   "nav.gear": "Ganchillos e hilos",
   "nav.about": "Acerca de",
+  "nav.contact": "Contacto",
   "nav.premium": "PDFs premium",
   "nav.main": "Principal",
   "nav.menu": "Menú",
@@ -276,10 +292,20 @@ const es: Record<UiKey, string> = {
   "home.browseAll": "Ver todos los artículos",
   "home.startCourse": "Empezar el curso para principiantes",
   "home.getPdf": "Consigue tu PDF",
-  "home.projectsTitle": "Proyectos de crochet que querrás hacer",
+  "home.projectsTitle": "Crochet Explained",
+  "home.projectsIntro":
+    "Tutoriales, tablas y patrones de crochet gratis, escritos en un español claro.",
   "home.tutorialCta": "Leer el tutorial",
+  "home.continueReading": "Seguir leyendo →",
   "home.pdfCta": "Obtener el PDF",
   "home.moreProjects": "Más proyectos",
+  "home.pageTitle": "Página {n}",
+  "pdf.wantTitle": "¿Quieres hacer este proyecto?",
+  "pdf.wantBody":
+    "Si prefieres instrucciones detalladas e imprimibles paso a paso, el patrón en PDF también está disponible.",
+  "pdf.viewLink": "Ver el patrón PDF imprimible →",
+  "pdf.noListing":
+    "Aquí no hay un PDF enlazado hasta que el anuncio sea una página real de Etsy. Las instrucciones gratuitas de arriba son el artículo completo.",
   "home.section.kicker": "Proyectos",
   "home.section.kitchen": "Cocina",
   "home.section.kitchen.line": "Soportes para toallas y ajos.",
@@ -365,7 +391,7 @@ const es: Record<UiKey, string> = {
   "footer.disclosures": "Avisos",
   "footer.contact": "Contacto",
   "footer.cookies": "Configuración de cookies",
-  "footer.about": "Acerca de",
+  "footer.about": "Acerca de Crochet Explained",
   "footer.rights": "Todos los derechos reservados.",
   "footer.shopTitle": "¿Te gustan los tutoriales gratis?",
   "footer.shopBody":
@@ -376,6 +402,8 @@ const es: Record<UiKey, string> = {
   "footer.etsy": "Mira nuestros patrones de crochet imprimibles en Etsy.",
   "footer.etsyNote": "Los anuncios de Etsy son patrones PDF digitales, no objetos terminados.",
   "footer.shopCta": "Mira nuestros patrones de crochet imprimibles en Etsy.",
+  "footer.aboutBlurb":
+    "Respuestas claras de crochet, tablas y tutoriales paso a paso para principiantes y makers que quieren instrucciones en lenguaje sencillo.",
   "consent.title": "Cookies y privacidad",
   "consent.body":
     "Usamos cookies para analítica y anuncios si lo permites. Puedes cambiar tu elección en cualquier momento.",
@@ -464,12 +492,14 @@ const fr: Record<UiKey, string> = {
   "site.tagline": "Réponses claires au crochet, tableaux et tutoriels",
   "site.description":
     "Tableaux de crochet, conversions et tutoriels pas à pas en français clair. Sans remplissage ni approximations.",
+  "nav.home": "Accueil",
   "nav.startHere": "Commencer ici",
   "nav.tutorials": "Tutoriels",
   "nav.charts": "Tableaux et outils",
-  "nav.patterns": "Modèles gratuits",
+  "nav.patterns": "Modèles de crochet",
   "nav.gear": "Crochets et fils",
   "nav.about": "À propos",
+  "nav.contact": "Contact",
   "nav.premium": "PDFs premium",
   "nav.main": "Principal",
   "nav.menu": "Menu",
@@ -503,10 +533,20 @@ const fr: Record<UiKey, string> = {
   "home.browseAll": "Parcourir tous les articles",
   "home.startCourse": "Commencer le cours débutant",
   "home.getPdf": "Obtenez votre PDF",
-  "home.projectsTitle": "Des projets de crochet que vous aurez plaisir à réaliser",
+  "home.projectsTitle": "Crochet Explained",
+  "home.projectsIntro":
+    "Tutoriels, tableaux et modèles de crochet gratuits, écrits en français clair.",
   "home.tutorialCta": "Lire le tutoriel",
+  "home.continueReading": "Lire la suite →",
   "home.pdfCta": "Obtenir le PDF",
   "home.moreProjects": "Autres projets",
+  "home.pageTitle": "Page {n}",
+  "pdf.wantTitle": "Envie de réaliser ce projet ?",
+  "pdf.wantBody":
+    "Si vous préférez des instructions imprimables détaillées pas à pas, le modèle PDF est aussi disponible.",
+  "pdf.viewLink": "Voir le modèle PDF imprimable →",
+  "pdf.noListing":
+    "Aucun PDF n’est lié ici tant que l’annonce n’est pas une vraie page Etsy. Les instructions gratuites ci-dessus forment l’article complet.",
   "home.section.kicker": "Projets",
   "home.section.kitchen": "Cuisine",
   "home.section.kitchen.line": "Supports pour torchons et ail.",
@@ -592,7 +632,7 @@ const fr: Record<UiKey, string> = {
   "footer.disclosures": "Mentions",
   "footer.contact": "Contact",
   "footer.cookies": "Paramètres des cookies",
-  "footer.about": "À propos",
+  "footer.about": "À propos de Crochet Explained",
   "footer.rights": "Tous droits réservés.",
   "footer.shopTitle": "Vous aimez les tutoriels gratuits ?",
   "footer.shopBody":
@@ -603,6 +643,8 @@ const fr: Record<UiKey, string> = {
   "footer.etsy": "Parcourez nos modèles de crochet imprimables sur Etsy.",
   "footer.etsyNote": "Les fiches Etsy sont des modèles PDF numériques, pas des objets finis.",
   "footer.shopCta": "Parcourez nos modèles de crochet imprimables sur Etsy.",
+  "footer.aboutBlurb":
+    "Réponses claires au crochet, tableaux et tutoriels pas à pas pour les débutants et les créateurs qui veulent des instructions en français simple.",
   "consent.title": "Cookies et confidentialité",
   "consent.body":
     "Nous utilisons des cookies pour l’analytique et la publicité si vous les autorisez. Vous pouvez changer d’avis à tout moment.",
@@ -691,12 +733,14 @@ const it: Record<UiKey, string> = {
   "site.tagline": "Risposte chiare all’uncinetto, tabelle e tutorial",
   "site.description":
     "Tabelle per uncinetto, conversioni e tutorial passo passo in italiano chiaro. Senza riempitivi né indovinelli.",
+  "nav.home": "Home",
   "nav.startHere": "Inizia qui",
   "nav.tutorials": "Tutorial",
   "nav.charts": "Tabelle e strumenti",
-  "nav.patterns": "Schemi gratis",
+  "nav.patterns": "Schemi all'uncinetto",
   "nav.gear": "Uncini e filati",
   "nav.about": "Chi siamo",
+  "nav.contact": "Contatti",
   "nav.premium": "PDF premium",
   "nav.main": "Principale",
   "nav.menu": "Menu",
@@ -730,10 +774,20 @@ const it: Record<UiKey, string> = {
   "home.browseAll": "Sfoglia tutti gli articoli",
   "home.startCourse": "Inizia il corso per principianti",
   "home.getPdf": "Prendi il tuo PDF",
-  "home.projectsTitle": "Progetti all'uncinetto che ti piacerà realizzare",
+  "home.projectsTitle": "Crochet Explained",
+  "home.projectsIntro":
+    "Tutorial, tabelle e schemi all'uncinetto gratuiti, scritti in italiano chiaro.",
   "home.tutorialCta": "Leggi il tutorial",
+  "home.continueReading": "Continua a leggere →",
   "home.pdfCta": "Ottieni il PDF",
   "home.moreProjects": "Altri progetti",
+  "home.pageTitle": "Pagina {n}",
+  "pdf.wantTitle": "Vuoi fare questo progetto?",
+  "pdf.wantBody":
+    "Se preferisci istruzioni dettagliate e stampabili passo passo, lo schema PDF è disponibile anche così.",
+  "pdf.viewLink": "Vedi lo schema PDF stampabile →",
+  "pdf.noListing":
+    "Qui non c'è un PDF collegato finché l'inserzione non è una pagina Etsy reale. Le istruzioni gratuite sopra sono l'articolo completo.",
   "home.section.kicker": "Progetti",
   "home.section.kitchen": "Cucina",
   "home.section.kitchen.line": "Portaoggetti per asciugamani e aglio.",
@@ -819,7 +873,7 @@ const it: Record<UiKey, string> = {
   "footer.disclosures": "Informative",
   "footer.contact": "Contatti",
   "footer.cookies": "Impostazioni cookie",
-  "footer.about": "Chi siamo",
+  "footer.about": "Informazioni su Crochet Explained",
   "footer.rights": "Tutti i diritti riservati.",
   "footer.shopTitle": "Ti piacciono i tutorial gratuiti?",
   "footer.shopBody":
@@ -830,6 +884,8 @@ const it: Record<UiKey, string> = {
   "footer.etsy": "Sfoglia i nostri schemi di uncinetto stampabili su Etsy.",
   "footer.etsyNote": "Le schede Etsy sono schemi PDF digitali, non oggetti finiti.",
   "footer.shopCta": "Sfoglia i nostri schemi di uncinetto stampabili su Etsy.",
+  "footer.aboutBlurb":
+    "Risposte chiare sull'uncinetto, tabelle e tutorial passo passo per principianti e maker che vogliono istruzioni in italiano semplice.",
   "consent.title": "Cookie e privacy",
   "consent.body":
     "Usiamo cookie per analytics e annunci se li consenti. Puoi cambiare scelta in qualsiasi momento.",

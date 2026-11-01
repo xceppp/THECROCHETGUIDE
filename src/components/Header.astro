@@ -32,14 +32,7 @@ const isActive = (href: string) => {
   return path === href || path.startsWith(href);
 };
 
-/**
- * "Start Here" is the funnel entrance, so it is pulled out of the link row and
- * shown as the one button in the header. The rest stay plain text, which keeps
- * the bar quiet enough to read as a masthead rather than a toolbar.
- */
 const nav = localizedNav(locale);
-const cta = nav.find((item) => item.href === localizePath("/start-here/", locale));
-const links = nav.filter((item) => item.href !== localizePath("/start-here/", locale));
 const homeHref = localizePath("/", locale);
 
 /** Subtle seasonal accent on a few browse links — not a nav redesign. */
@@ -64,31 +57,6 @@ const searchIndex = localizedPosts.map((post) => {
     text: [post.data.title, post.data.description, cat, ...post.data.tags]
       .join(" ")
       .toLowerCase(),
-  };
-});
-
-/** Mobile drawer lists only the three reference charts. */
-const CHART_SLUGS = [
-  "crochet-abbreviations-chart",
-  "crochet-hook-size-conversion-chart",
-  "yarn-weight-chart",
-] as const;
-const postsBySlug = new Map(
-  localizedPosts.map((post) => {
-    const slug =
-      locale === DEFAULT_LOCALE
-        ? post.id
-        : post.id.includes("/")
-          ? post.id.slice(post.id.indexOf("/") + 1)
-          : post.id;
-    return [slug, post] as const;
-  }),
-);
-const chartLinks = CHART_SLUGS.map((slug) => {
-  const post = postsBySlug.get(slug);
-  return {
-    href: localizePath(`/${slug}/`, locale),
-    label: post?.data.title ?? slug,
   };
 });
 ---
@@ -122,41 +90,27 @@ const chartLinks = CHART_SLUGS.map((slug) => {
     <div class="ml-auto flex min-w-0 flex-nowrap items-center gap-1.5 sm:gap-2.5">
       {/* Desktop masthead must stay one line: compact gaps + nowrap labels. */}
       <nav aria-label={t(locale, "nav.main")} class="hidden min-w-0 lg:block">
-        <ul class="flex flex-nowrap items-center gap-x-2 text-[0.75rem] xl:gap-x-3.5 xl:text-[0.8125rem]">
+        <ul class="flex flex-nowrap items-center gap-x-3 text-[0.8125rem] xl:gap-x-4">
           {
-            links.map((item) => (
+            nav.map((item) => (
               <li class="shrink-0">
                 <a
                   href={item.href}
                   aria-current={isActive(item.href) ? "page" : undefined}
                   class:list={[
-                    "inline-flex items-center gap-1 whitespace-nowrap no-underline transition-colors hover:text-terracotta-deep",
+                    "inline-flex items-center gap-1 whitespace-nowrap no-underline transition-colors hover:text-ink",
                     isActive(item.href)
-                      ? "text-terracotta-deep underline decoration-1 underline-offset-4"
+                      ? "text-ink underline decoration-1 underline-offset-4"
                       : "text-ink-soft",
                   ]}
                 >
                   {halloween && halloweenNavHrefs.has(item.href) && (
-                    <HalloweenIcon class="text-terracotta-deep" />
+                    <HalloweenIcon class="text-ink-soft" />
                   )}
                   {item.label}
                 </a>
               </li>
             ))
-          }
-          {
-            cta && (
-              <li class="flex shrink-0 items-center gap-x-3 xl:gap-x-4">
-                <span class="h-4 w-px bg-rule" aria-hidden="true" />
-                <a
-                  href={cta.href}
-                  aria-current={isActive(cta.href) ? "page" : undefined}
-                  class="whitespace-nowrap rounded-full bg-terracotta px-3 py-1.5 font-medium text-paper no-underline transition-colors hover:bg-terracotta-deep"
-                >
-                  {cta.label}
-                </a>
-              </li>
-            )
           }
         </ul>
       </nav>
@@ -253,7 +207,7 @@ const chartLinks = CHART_SLUGS.map((slug) => {
 
       <ul class="border-t border-rule pt-2">
         {
-          chartLinks.map((item) => (
+          nav.map((item) => (
             <li>
               <a
                 href={item.href}
@@ -261,7 +215,7 @@ const chartLinks = CHART_SLUGS.map((slug) => {
                 class:list={[
                   "block rounded-lg px-4 py-3 no-underline transition-colors hover:bg-paper-deep",
                   isActive(item.href)
-                    ? "bg-paper-deep font-medium text-terracotta-deep"
+                    ? "bg-paper-deep font-medium text-ink"
                     : "text-ink",
                 ]}
               >

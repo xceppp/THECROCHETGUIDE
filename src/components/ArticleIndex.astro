@@ -1,9 +1,10 @@
 ---
 import type { CollectionEntry } from "astro:content";
-import PostCard from "./PostCard.astro";
+import BlogFeedEntry from "./BlogFeedEntry.astro";
 import Pager from "./Pager.astro";
 import ArticleToolbar from "./ArticleToolbar.astro";
 import { DEFAULT_LOCALE, localizePath, type Locale } from "../i18n";
+import { articlePageHref } from "../lib/articlePages";
 
 interface Props {
   posts: Array<CollectionEntry<"posts"> | CollectionEntry<"postsI18n">>;
@@ -46,20 +47,52 @@ const articlesHref = localizePath("/articles/", locale);
   {
     !browse && last > 1 && (
       <p class="mt-2 text-sm text-ink-soft">
-        <a href={articlesHref} class="text-terracotta-deep no-underline hover:underline">
+        <a href={articlesHref} class="text-ink underline underline-offset-2">
           All articles
         </a>
         has the full list. The cards below are the twelve newest.
       </p>
     )
   }
-  <Pager current={current} last={last} />
-  <div class="mt-5 divide-y divide-rule" data-article-list>
-    {posts.map((post) => (
-      <PostCard post={post} locale={locale} />
+  <div class="mt-8 blog-feed" data-article-list>
+    {posts.map((post, index) => (
+      <BlogFeedEntry post={post} eager={index === 0} locale={locale} />
     ))}
   </div>
-  <Pager current={current} last={last} />
+  {
+    browse ? (
+      <Pager current={current} last={last} />
+    ) : (
+      last > 1 && (
+        <nav class="mt-10 flex flex-wrap items-baseline justify-center gap-x-4 gap-y-2 border-t border-rule pt-8 text-sm" aria-label="Article pages">
+          {current > 1 ? (
+            <a href={articlePageHref(current - 1)} class="text-ink-soft no-underline hover:underline">← Previous</a>
+          ) : (
+            <span class="text-ink-faint">← Previous</span>
+          )}
+          {Array.from({ length: last }, (_, index) => index + 1).map((page) => (
+            <a
+              href={articlePageHref(page)}
+              aria-current={page === current ? "page" : undefined}
+              class:list={[
+                "no-underline",
+                page === current
+                  ? "font-medium text-ink underline underline-offset-4"
+                  : "text-ink-soft hover:underline",
+              ]}
+            >
+              {page}
+            </a>
+          ))}
+          {current < last ? (
+            <a href={articlePageHref(current + 1)} class="text-ink-soft no-underline hover:underline">Next →</a>
+          ) : (
+            <span class="text-ink-faint">Next →</span>
+          )}
+        </nav>
+      )
+    )
+  }
 </section>
 
 {

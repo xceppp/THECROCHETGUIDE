@@ -67,13 +67,11 @@ export function localizedCategories(locale: Locale) {
 
 export function localizedNav(locale: Locale) {
   return [
-    { label: t(locale, "nav.startHere"), href: localizePath("/start-here/", locale) },
-    { label: t(locale, "nav.tutorials"), href: localizePath("/tutorials/", locale) },
-    { label: t(locale, "nav.charts"), href: localizePath("/charts/", locale) },
+    { label: t(locale, "nav.home"), href: localizePath("/", locale) },
     { label: t(locale, "nav.patterns"), href: localizePath("/free-patterns/", locale) },
-    { label: t(locale, "nav.premium"), href: localizePath("/premium-patterns/", locale) },
-    { label: t(locale, "nav.gear"), href: localizePath("/gear/", locale) },
+    { label: t(locale, "nav.tutorials"), href: localizePath("/tutorials/", locale) },
     { label: t(locale, "nav.about"), href: localizePath("/about/", locale) },
+    { label: t(locale, "nav.contact"), href: localizePath("/contact/", locale) },
   ];
 }
 

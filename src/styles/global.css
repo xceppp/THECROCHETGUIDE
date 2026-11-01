@@ -33,14 +33,14 @@
    -------------------------------------------------------------------------- */
 @theme {
   --color-paper: #ffffff;
-  --color-paper-deep: #f5f5f5;
-  --color-ink: #2f2a26;
-  --color-ink-soft: #6d635a;
-  --color-ink-faint: #9a9088;
-  --color-terracotta: #b0604a;
-  --color-terracotta-deep: #8f4a37;
-  --color-sage: #7d8b72;
-  --color-rule: #e6ddd1;
+  --color-paper-deep: #f7f7f7;
+  --color-ink: #222222;
+  --color-ink-soft: #555555;
+  --color-ink-faint: #888888;
+  --color-terracotta: #555555;
+  --color-terracotta-deep: #333333;
+  --color-sage: #666666;
+  --color-rule: #e5e5e5;
 
   --font-serif: "DM Serif Display", Georgia, "Iowan Old Style", "Palatino Linotype",
     Palatino, "Times New Roman", serif;

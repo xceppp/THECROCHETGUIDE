@@ -6,11 +6,6 @@ import AdSlot from "../../components/AdSlot.astro";
 import ArticleProgress from "../../components/ArticleProgress.astro";
 import StageChecklist from "../../components/StageChecklist.astro";
 import StructuredData from "../../components/StructuredData.astro";
-import PremiumArrivalCard from "../../components/PremiumArrivalCard.astro";
-import PremiumPatternPreview from "../../components/PremiumPatternPreview.astro";
-import EtsyStickyBar from "../../components/EtsyStickyBar.astro";
-import PremiumPatternClose from "../../components/PremiumPatternClose.astro";
-import PremiumPatternShowcase from "../../components/PremiumPatternShowcase.astro";
 import PremiumPdfCta from "../../components/PremiumPdfCta.astro";
 import ArticleShare from "../../components/ArticleShare.astro";
 import { CATEGORIES, SITE } from "../../config";
@@ -42,6 +37,7 @@ export async function getStaticPaths() {
     "disclosures",
     "free-patterns",
     "gear",
+    "page",
     "premium-patterns",
     "privacy-policy",
     "start-here",
@@ -109,8 +105,6 @@ const category = entry ? CATEGORIES[entry.data.category] : undefined;
 const thumb = getArticleHero(slug);
 const matched = patternForArticle(slug);
 const offer = matched && patternHasImage(matched) ? matched : undefined;
-const tutorialHeading = headings.find((heading) => heading.depth === 2);
-const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutorial";
 const dateFormat = {
   month: "long",
   day: "numeric",
@@ -203,17 +197,9 @@ const related = entry
           sectionsLabel={t(locale, "article.sections")}
         />
       )}
-      <div
-        class:list={[
-          "mx-auto flex max-w-6xl items-start gap-10 px-5 py-10 sm:px-8 sm:py-14",
-          offer && "has-arrival",
-        ]}
-      >
+      <div class="mx-auto flex max-w-[980px] items-start gap-10 px-5 py-10 sm:px-8 sm:py-14">
         <article
-          class:list={[
-            "min-w-0 max-w-[740px] flex-1",
-            offer && "has-arrival-article",
-          ]}
+          class="min-w-0 max-w-[820px] flex-1"
           data-article-slug={slug}
         >
           <nav aria-label="Breadcrumb" class="no-print text-xs text-ink-faint">
@@ -234,15 +220,6 @@ const related = entry
           <header class="mt-4">
             <h1 class="article-title">{entry.data.title}</h1>
           </header>
-
-          {offer && (
-            <PremiumArrivalCard
-              product={offer}
-              articleSlug={slug}
-              tutorialHref={tutorialHref}
-              locale={locale}
-            />
-          )}
 
           <div class="article-intro">
             {entry.data.quickAnswer && (
@@ -293,7 +270,7 @@ const related = entry
               alt={entry.data.title}
               widths={[480, 720, 960]}
               sizes="(min-width: 720px) 720px, 100vw"
-              class="article-hero no-print mt-6 aspect-[3/2] w-full rounded-lg border border-rule object-cover"
+              class="article-hero no-print mt-6 aspect-[3/2] w-full border border-rule object-cover"
               loading="eager"
             />
           )}
@@ -406,36 +383,14 @@ const related = entry
             locale={locale}
           />
 
-          {offer && <PremiumPatternPreview product={offer} articleSlug={slug} locale={locale} />}
-          <script is:inline>
-            (function () {
-              function place(kind, selector) {
-                var mount = document.querySelector('[data-premium-mount="' + kind + '"]');
-                var node = document.querySelector(selector);
-                if (!mount) return;
-                if (node) mount.replaceWith(node);
-                else mount.remove();
-              }
-              place("top", "[data-placement='article_top']");
-              place("preview", "[data-placement='article_middle']");
-            })();
-          </script>
-          {offer && <EtsyStickyBar product={offer} articleSlug={slug} locale={locale} />}
-          {offer && <PremiumPatternClose product={offer} articleSlug={slug} locale={locale} />}
-          {offer && (
-            <PremiumPatternShowcase
-              placement="article_end"
-              excludeSlug={slug}
-              locale={locale}
-              id="more-premium-patterns"
-              title={t(locale, "premium.moreTitle")}
-              intro={t(locale, "premium.moreIntro")}
-            />
-          )}
-
-          {entry.data.premiumPdf && !offer && (
-            <PremiumPdfCta etsyUrl={entry.data.premiumPdf.etsyUrl} />
-          )}
+          {
+            (offer?.etsyListingUrl || entry.data.premiumPdf?.etsyUrl) && (
+              <PremiumPdfCta
+                etsyUrl={offer?.etsyListingUrl ?? entry.data.premiumPdf?.etsyUrl}
+                locale={locale}
+              />
+            )
+          }
 
           <AdSlot placement="inArticle" />
 

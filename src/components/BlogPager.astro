@@ -1,0 +1,57 @@
+---
+import { blogPageHref } from "../lib/blogFeed";
+import { DEFAULT_LOCALE, localizePath, type Locale } from "../i18n";
+
+interface Props {
+  current: number;
+  last: number;
+  locale?: Locale;
+}
+
+const { current, last, locale = DEFAULT_LOCALE } = Astro.props;
+const pages = Array.from({ length: last }, (_, index) => index + 1);
+const localeRoot =
+  locale === DEFAULT_LOCALE ? "" : localizePath("/", locale).replace(/\/$/, "");
+
+function hrefFor(page: number) {
+  return blogPageHref(page, localeRoot);
+}
+---
+
+{
+  last > 1 && (
+    <nav
+      class="mt-10 flex flex-wrap items-baseline justify-center gap-x-4 gap-y-2 border-t border-rule pt-8 text-sm"
+      aria-label="Article pages"
+    >
+      {current > 1 ? (
+        <a href={hrefFor(current - 1)} class="text-ink-soft no-underline hover:underline">
+          ← Previous
+        </a>
+      ) : (
+        <span class="text-ink-faint">← Previous</span>
+      )}
+      {pages.map((page) => (
+        <a
+          href={hrefFor(page)}
+          aria-current={page === current ? "page" : undefined}
+          class:list={[
+            "no-underline",
+            page === current
+              ? "font-medium text-ink underline underline-offset-4"
+              : "text-ink-soft hover:underline",
+          ]}
+        >
+          {page}
+        </a>
+      ))}
+      {current < last ? (
+        <a href={hrefFor(current + 1)} class="text-ink-soft no-underline hover:underline">
+          Next →
+        </a>
+      ) : (
+        <span class="text-ink-faint">Next →</span>
+      )}
+    </nav>
+  )
+}

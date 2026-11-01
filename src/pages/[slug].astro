@@ -12,11 +12,6 @@ import StructuredData from "../components/StructuredData.astro";
 import StitchChart from "../components/StitchChart.astro";
 import StageChecklist from "../components/StageChecklist.astro";
 import PremiumPdfCta from "../components/PremiumPdfCta.astro";
-import PremiumArrivalCard from "../components/PremiumArrivalCard.astro";
-import PremiumPatternPreview from "../components/PremiumPatternPreview.astro";
-import EtsyStickyBar from "../components/EtsyStickyBar.astro";
-import PremiumPatternClose from "../components/PremiumPatternClose.astro";
-import PremiumPatternShowcase from "../components/PremiumPatternShowcase.astro";
 import { patternForArticle } from "../data/premiumPatterns";
 import { patternHasImage } from "../lib/premiumPatternImage";
 import { Image } from "astro:assets";
@@ -115,8 +110,6 @@ const grannyChart =
 const thumb = getArticleHero(post.id);
 const matched = patternForArticle(post.id);
 const offer = matched && patternHasImage(matched) ? matched : undefined;
-const tutorialHeading = headings.find((heading) => heading.depth === 2);
-const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutorial";
 ---
 
 <BaseLayout
@@ -135,17 +128,9 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
 
   {/* Only course steps carry the slug, so opening a standalone article never
       counts toward progress. */}
-  <div
-    class:list={[
-      "mx-auto flex max-w-6xl items-start gap-10 px-5 py-10 sm:px-8 sm:py-14",
-      offer && "has-arrival",
-    ]}
-  >
+  <div class="mx-auto flex max-w-[980px] items-start gap-10 px-5 py-10 sm:px-8 sm:py-14">
   <article
-    class:list={[
-      "min-w-0 max-w-[740px] flex-1",
-      offer && "has-arrival-article",
-    ]}
+    class="min-w-0 max-w-[820px] flex-1"
     data-article-slug={post.id}
     data-course-slug={step ? post.id : undefined}
   >
@@ -190,16 +175,6 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
         {post.data.title}
       </h1>
     </header>
-
-    {
-      offer && (
-        <PremiumArrivalCard
-          product={offer}
-          articleSlug={post.id}
-          tutorialHref={tutorialHref}
-        />
-      )
-    }
 
     <div class="article-intro">
       {
@@ -262,7 +237,7 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
           alt={post.data.title}
           widths={[480, 720, 960]}
           sizes="(min-width: 720px) 720px, 100vw"
-          class="article-hero no-print mt-6 aspect-[3/2] w-full rounded-lg border border-rule object-cover"
+          class="article-hero no-print mt-6 aspect-[3/2] w-full border border-rule object-cover"
           loading="eager"
         />
       )
@@ -399,42 +374,11 @@ const tutorialHref = tutorialHeading ? `#${tutorialHeading.slug}` : "#free-tutor
       slug={post.id}
     />
 
-    {offer && <PremiumPatternPreview product={offer} articleSlug={post.id} />}
-    <script is:inline>
-      (function () {
-        function place(kind, selector) {
-          var mount = document.querySelector('[data-premium-mount="' + kind + '"]');
-          var node = document.querySelector(selector);
-          if (!mount) return;
-          if (node) mount.replaceWith(node);
-          else mount.remove();
-        }
-        place("top", "[data-placement='article_top']");
-        place("preview", "[data-placement='article_middle']");
-      })();
-    </script>
-    {offer && <EtsyStickyBar product={offer} articleSlug={post.id} />}
-
     {
-      offer && (
-        <PremiumPatternClose product={offer} articleSlug={post.id} />
-      )
-    }
-    {
-      offer && (
-        <PremiumPatternShowcase
-          placement="article_end"
-          excludeSlug={post.id}
-          id="more-premium-patterns"
-          title="More premium patterns"
-          intro="Other printable editions from the same collection."
+      (offer?.etsyListingUrl || post.data.premiumPdf?.etsyUrl) && (
+        <PremiumPdfCta
+          etsyUrl={offer?.etsyListingUrl ?? post.data.premiumPdf?.etsyUrl}
         />
-      )
-    }
-
-    {
-      post.data.premiumPdf && !offer && (
-        <PremiumPdfCta etsyUrl={post.data.premiumPdf.etsyUrl} />
       )
     }
 

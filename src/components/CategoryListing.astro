@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import PostCard from "./PostCard.astro";
+import BlogFeedEntry from "./BlogFeedEntry.astro";
 import AdSlot from "./AdSlot.astro";
 import ArticleToolbar from "./ArticleToolbar.astro";
 import { CATEGORIES, type CategoryId } from "../config";
@@ -45,12 +45,9 @@ const posts = await listPostsForLocale(locale, category);
     {
       posts.length > 0 ? (
         <>
-          <div
-            class="mt-8 divide-y divide-rule"
-            data-article-list
-          >
-            {posts.map((post) => (
-              <PostCard post={post} locale={locale} />
+          <div class="mt-8 blog-feed" data-article-list>
+            {posts.map((post, index) => (
+              <BlogFeedEntry post={post} eager={index === 0} locale={locale} />
             ))}
           </div>
           {

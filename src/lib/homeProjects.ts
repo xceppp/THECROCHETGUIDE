@@ -53,16 +53,18 @@ export const FEATURED_PDFS = [
 ] as const;
 
 /**
- * Full-width cards above the section shelves, in this order.
- * Twist ear warmer, snowman wink hat, ten-ornament set, lemon bag holder, gloves, then the spiral tree.
+ * Homepage lead order. Remaining posts follow by newest date.
+ * Snowman, lemon bag holder, navy gloves, striped phone bag, twist headband,
+ * AirPods cat case, then black cat wallet.
  */
 export const PINNED_HOME_SLUGS = [
-  "elegant-twist-crochet-ear-warmer",
   "snowman-wink-crochet-hat",
-  "10-christmas-crochet-ornament-patterns",
   "how-to-crochet-a-plastic-bag-holder",
   "navy-lace-fingerless-gloves",
-  "crochet-spiral-christmas-tree-ornament",
+  "striped-crochet-phone-crossbody-bag",
+  "elegant-twist-crochet-ear-warmer",
+  "halloween-crochet-airpods-case",
+  "black-cat-crochet-wallet",
 ] as const;
 
 /** Homepage projects, kept in separate sections instead of one mixed grid. */
