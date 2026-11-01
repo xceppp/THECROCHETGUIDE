@@ -1,43 +1,72 @@
 ---
 /**
- * First visit to the snowman hat article: full promo image.
- * Any click sends the visitor to the Etsy listing once and remembers
- * that in localStorage so later visits open the free article normally.
+ * Snowman hat PDF funnel (localStorage):
+ * 1) First visit — promo image; any click goes to Etsy (`etsy`).
+ * 2) Return — "Did you get the PDF?" dialog with benefits + continue.
+ * 3) After continue (`done`) — free article only, no more prompts.
  */
 import { Image } from "astro:assets";
 import promo from "../assets/articles/snowman-wink-pdf-promo.png";
 
 interface Props {
   etsyUrl: string;
-  /** Stable key so return visits skip the gate. */
-  storageKey?: string;
 }
 
-const {
-  etsyUrl,
-  storageKey = "ce-pdf-gate:snowman-wink-crochet-hat",
-} = Astro.props;
+const { etsyUrl } = Astro.props;
+
+const benefits = [
+  {
+    title: "Step-by-step instructions",
+    detail: "Easy to follow with detailed photos.",
+  },
+  {
+    title: "6 sizes included",
+    detail: "From 3–6 months to Adult S/M.",
+  },
+  {
+    title: "Yarn and measurements",
+    detail: "Complete list and sized details.",
+  },
+  {
+    title: "Helpful tips and tricks",
+    detail: "For a neat, professional result.",
+  },
+  {
+    title: "Personal support",
+    detail: "Help at every step if you get stuck.",
+  },
+  {
+    title: "Instant download",
+    detail: "Get your pattern right after purchase.",
+  },
+] as const;
 ---
 
-{
-  /*
-    Inline script must run before paint so returning visitors never flash
-    the promo. First-time visitors get class pdf-gate-pending on <html>.
-  */
-}
 <style is:global>
-  html.pdf-gate-pending [data-pdf-gate-article] {
+  html.pdf-gate-pending [data-pdf-gate-article],
+  html.pdf-gate-return [data-pdf-gate-article] {
     display: none !important;
   }
+
   html:not(.pdf-gate-pending) .pdf-first-gate {
+    display: none !important;
+  }
+
+  html:not(.pdf-gate-return) .pdf-return-dialog {
     display: none !important;
   }
 </style>
 
 <script is:inline>
   try {
-    if (!localStorage.getItem("ce-pdf-gate:snowman-wink-crochet-hat")) {
+    var _ceSnowmanGate = localStorage.getItem(
+      "ce-pdf-gate:snowman-wink-crochet-hat",
+    );
+    /* "1" is the older click flag from the first gate version. */
+    if (!_ceSnowmanGate) {
       document.documentElement.classList.add("pdf-gate-pending");
+    } else if (_ceSnowmanGate === "etsy" || _ceSnowmanGate === "1") {
+      document.documentElement.classList.add("pdf-gate-return");
     }
   } catch (_) {
     /* Private mode / blocked storage: skip the gate. */
@@ -53,7 +82,6 @@ const {
       id="pdf-first-gate-link"
       class="pdf-first-gate__link block no-underline"
       href={etsyUrl}
-      data-storage-key={storageKey}
     >
       <Image
         src={promo}
@@ -68,36 +96,311 @@ const {
   </div>
 </section>
 
+<dialog
+  id="pdf-return-dialog"
+  class="pdf-return-dialog no-print"
+  aria-labelledby="pdf-return-title"
+>
+  <div class="pdf-return-dialog__panel">
+    <p class="pdf-return-dialog__eyebrow">Winking Snowman Hat · Printable PDF</p>
+    <h2 id="pdf-return-title" class="pdf-return-dialog__title">
+      Did you grab your PDF yet?
+    </h2>
+
+    <div class="pdf-return-dialog__ribbon" aria-hidden="true">
+      What you get in the PDF
+    </div>
+
+    <ul class="pdf-return-dialog__benefits">
+      {
+        benefits.map((item) => (
+          <li>
+            <span class="pdf-return-dialog__check" aria-hidden="true"></span>
+            <span>
+              <strong>{item.title}</strong>
+              <span class="pdf-return-dialog__detail"> — {item.detail}</span>
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+
+    <p class="pdf-return-dialog__tagline">
+      More than a pattern — a complete crochet guide with support.
+    </p>
+
+    <a
+      href={etsyUrl}
+      id="pdf-return-etsy"
+      class="pdf-return-dialog__cta"
+    >
+      Get my PDF
+    </a>
+
+    <button type="button" id="pdf-return-continue" class="pdf-return-dialog__continue">
+      Continue to the free article
+    </button>
+  </div>
+</dialog>
+
+<style>
+  .pdf-return-dialog {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    margin: 0;
+    max-width: none;
+    max-height: none;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    padding: 0.75rem;
+    background:
+      radial-gradient(
+        ellipse 80% 60% at 50% 20%,
+        rgb(124 107 168 / 0.28),
+        transparent 55%
+      ),
+      rgb(47 42 38 / 0.55);
+    color: var(--color-ink);
+  }
+
+  .pdf-return-dialog[open] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .pdf-return-dialog__panel {
+    position: relative;
+    width: min(100%, 24rem);
+    overflow: hidden;
+    padding: 1.05rem 1rem 0.85rem;
+    border: 1px solid rgb(124 107 168 / 0.35);
+    border-radius: 0.95rem;
+    background:
+      linear-gradient(180deg, #f7f3fb 0%, var(--color-paper) 42%, #f4efe8 100%);
+    box-shadow:
+      0 0 0 1px rgb(255 255 255 / 0.55) inset,
+      0 18px 50px rgb(47 42 38 / 0.28);
+  }
+
+  .pdf-return-dialog__panel::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: 0.28rem;
+    border-radius: 0.95rem 0.95rem 0 0;
+    background: linear-gradient(
+      90deg,
+      #7c6ba8 0%,
+      #9b87c7 45%,
+      var(--color-terracotta) 100%
+    );
+  }
+
+  .pdf-return-dialog__eyebrow {
+    margin: 0.1rem 0 0;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: #6f5f96;
+  }
+
+  .pdf-return-dialog__title {
+    margin: 0.25rem 0 0;
+    font-family: Georgia, "Palatino Linotype", Palatino, serif;
+    font-size: 1.35rem;
+    line-height: 1.2;
+    color: var(--color-ink);
+  }
+
+  .pdf-return-dialog__ribbon {
+    margin: 0.65rem 0 0;
+    padding: 0.3rem 0.6rem;
+    border-radius: 999px;
+    background: linear-gradient(90deg, #7c6ba8, #9080b8);
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-align: center;
+    text-transform: uppercase;
+  }
+
+  .pdf-return-dialog__benefits {
+    margin: 0.55rem 0 0;
+    padding: 0.55rem 0.6rem;
+    list-style: none;
+    display: grid;
+    gap: 0.28rem;
+    border: 1px solid rgb(124 107 168 / 0.18);
+    border-radius: 0.7rem;
+    background: rgb(255 255 255 / 0.72);
+  }
+
+  .pdf-return-dialog__benefits li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.45rem;
+    align-items: baseline;
+    font-size: 0.78rem;
+    line-height: 1.3;
+  }
+
+  .pdf-return-dialog__check {
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 999px;
+    background: linear-gradient(145deg, #7c6ba8, #5f5088);
+  }
+
+  .pdf-return-dialog__benefits strong {
+    font-weight: 600;
+    color: var(--color-ink);
+  }
+
+  .pdf-return-dialog__detail {
+    color: var(--color-ink-soft);
+  }
+
+  .pdf-return-dialog__tagline {
+    margin: 0.55rem 0 0;
+    font-family: Georgia, "Palatino Linotype", Palatino, serif;
+    font-size: 0.8rem;
+    font-style: italic;
+    line-height: 1.35;
+    text-align: center;
+    color: var(--color-ink-soft);
+  }
+
+  .pdf-return-dialog__cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0.7rem 0 0;
+    min-height: 2.55rem;
+    padding: 0.55rem 1rem;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #8b79b8 0%, #6a598f 100%);
+    color: #fff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    text-align: center;
+    text-decoration: none;
+    box-shadow:
+      0 1px 0 rgb(255 255 255 / 0.25) inset,
+      0 8px 18px rgb(106 89 143 / 0.32);
+    transition:
+      transform 0.15s ease,
+      filter 0.15s ease;
+  }
+
+  .pdf-return-dialog__cta:hover {
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+    color: #fff;
+    text-decoration: none;
+  }
+
+  .pdf-return-dialog__cta:active {
+    transform: translateY(0);
+  }
+
+  .pdf-return-dialog__continue {
+    display: block;
+    width: 100%;
+    margin: 0.55rem 0 0;
+    border: 0;
+    background: transparent;
+    color: var(--color-ink-faint);
+    font-size: 0.72rem;
+    line-height: 1.35;
+    text-align: center;
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+    cursor: pointer;
+  }
+
+  .pdf-return-dialog__continue:hover {
+    color: var(--color-ink-soft);
+  }
+</style>
+
 <script>
   const GATE_KEY = "ce-pdf-gate:snowman-wink-crochet-hat";
 
-  function releaseGate() {
-    document.documentElement.classList.remove("pdf-gate-pending");
-  }
-
-  function alreadyPassed() {
+  function gateValue(): string | null {
     try {
-      return Boolean(localStorage.getItem(GATE_KEY));
+      return localStorage.getItem(GATE_KEY);
     } catch {
-      return true;
+      return "done";
     }
   }
 
-  if (alreadyPassed()) releaseGate();
+  function setGate(value: string) {
+    try {
+      localStorage.setItem(GATE_KEY, value);
+    } catch {
+      /* ignore */
+    }
+  }
 
-  /** Browser back from Etsy may restore a cached pending page. */
-  window.addEventListener("pageshow", () => {
-    if (alreadyPassed()) releaseGate();
+  function awaitingReturn(value: string | null) {
+    return value === "etsy" || value === "1";
+  }
+
+  function syncClasses() {
+    const root = document.documentElement;
+    const value = gateValue();
+    root.classList.toggle("pdf-gate-pending", !value);
+    root.classList.toggle("pdf-gate-return", awaitingReturn(value));
+  }
+
+  function showReturnDialog() {
+    const dialog = document.getElementById("pdf-return-dialog");
+    if (!(dialog instanceof HTMLDialogElement)) return;
+    if (!dialog.open) dialog.showModal();
+  }
+
+  function hideReturnDialog() {
+    const dialog = document.getElementById("pdf-return-dialog");
+    if (dialog instanceof HTMLDialogElement && dialog.open) dialog.close();
+  }
+
+  function applyState() {
+    syncClasses();
+    if (awaitingReturn(gateValue())) showReturnDialog();
+    else hideReturnDialog();
+  }
+
+  applyState();
+  window.addEventListener("pageshow", applyState);
+
+  const promoLink = document.getElementById("pdf-first-gate-link");
+  if (promoLink instanceof HTMLAnchorElement) {
+    promoLink.addEventListener("click", () => {
+      setGate("etsy");
+    });
+  }
+
+  const continueBtn = document.getElementById("pdf-return-continue");
+  continueBtn?.addEventListener("click", () => {
+    setGate("done");
+    hideReturnDialog();
+    syncClasses();
   });
 
-  const link = document.getElementById("pdf-first-gate-link");
-  if (link instanceof HTMLAnchorElement) {
-    link.addEventListener("click", () => {
-      try {
-        localStorage.setItem(GATE_KEY, "1");
-      } catch {
-        /* ignore */
-      }
+  /** Keep the overlay until they choose continue; Escape still counts as continue. */
+  const dialog = document.getElementById("pdf-return-dialog");
+  if (dialog instanceof HTMLDialogElement) {
+    dialog.addEventListener("cancel", (event) => {
+      event.preventDefault();
+      setGate("done");
+      hideReturnDialog();
+      syncClasses();
     });
   }
 </script>

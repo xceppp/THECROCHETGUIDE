@@ -25,6 +25,16 @@ function findBySuffix(slug: string, suffix: string): ImageMetadata | undefined {
  * as its listing miniature (ghost, pumpkin, bat, spider, cat).
  */
 export function getPostThumbnail(slug: string): ImageMetadata | undefined {
+  /** Snowman listing uses the marketing promo, not the plain hat shot. */
+  if (slug === "snowman-wink-crochet-hat") {
+    return (
+      findBySuffix(slug, "-thumb.png") ??
+      findBySuffix(slug, "-thumb.webp") ??
+      findBySuffix(slug, "-thumb.jpg") ??
+      findBySuffix(slug, "-thumb.jpeg")
+    );
+  }
+
   const listing =
     findBySuffix(slug, "-thumb.jpg") ??
     findBySuffix(slug, "-thumb.jpeg") ??
@@ -61,6 +71,16 @@ export function getPostThumbnail(slug: string): ImageMetadata | undefined {
  */
 export function getArticleHero(slug: string): ImageMetadata | undefined {
   if (slug === "navy-lace-fingerless-gloves") {
+    return (
+      findBySuffix(slug, "-result.jpg") ??
+      findBySuffix(slug, "-result.jpeg") ??
+      findBySuffix(slug, "-result.png") ??
+      findBySuffix(slug, "-result.webp") ??
+      getPostThumbnail(slug)
+    );
+  }
+  /** Keep the finished hat on the article; the promo is the listing thumb. */
+  if (slug === "snowman-wink-crochet-hat") {
     return (
       findBySuffix(slug, "-result.jpg") ??
       findBySuffix(slug, "-result.jpeg") ??
