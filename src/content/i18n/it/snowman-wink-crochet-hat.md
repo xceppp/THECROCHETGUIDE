@@ -22,11 +22,11 @@ translationOf: "snowman-wink-crochet-hat"
 
 Un cappello invernale può cominciare da un rettangolo piatto. Questo è a mezza maglia alta viola, con una fascia bianca lungo un lato lungo. Quella fascia diventa il viso: un occhio aperto, un occhiolino, un naso arancione e un sorriso storto. Un pompon copre la corona stretta.
 
-Le misure sotto vengono dal campione scritto, non da un pezzo finito, e le immagini sono illustrazioni.
+Le misure sotto vengono dal campione scritto, non da un pezzo finito. La foto iniziale mostra l'aspetto previsto. Le immagini dei passaggi sono illustrazioni.
 
 Termini USA. La half double crochet americana è la mezza maglia alta. I nomi sono nella [tabella delle abbreviazioni](/crochet-abbreviations-chart/).
 
-![Cappello viola all'uncinetto, viso bianco, un occhiolino, naso arancione e un pompon lilla](../../../assets/articles/snowman-wink-crochet-hat-result.jpg "Illustrazione. Il cappello previsto: fascia bianca, un occhiolino e un pompon sulla corona stretta.")
+![Cappello viola intenso all'uncinetto, viso bianco, un occhiolino, naso arancione e un pompon lavanda su una coperta crema](../../../assets/articles/snowman-wink-crochet-hat-result.jpg "Il cappello previsto: corona viola intensa, fascia bianca con un occhiolino e pompon lavanda.")
 
 ## Cosa fai
 

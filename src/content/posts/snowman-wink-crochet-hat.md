@@ -21,11 +21,11 @@ premiumPdf:
 
 A winter hat can start as a flat rectangle. This one is purple half double crochet with a white band along one long edge. The band becomes the snowman face: one open eye, one wink, an orange nose, and a crooked smile. A pompom covers the gathered crown.
 
-The sizes below are worked out from the written gauge rather than from a finished sample, and the pictures are illustrations.
+The sizes below are worked out from the written gauge rather than from a finished sample. The lead photo shows the intended look. The step pictures are illustrations.
 
 US terms. US half double crochet is UK half treble. Stitch names are in the [abbreviations chart](/crochet-abbreviations-chart/).
 
-![A purple crochet beanie with a white snowman face, one wink, an orange nose, and a large lilac pompom](../../assets/articles/snowman-wink-crochet-hat-result.jpg "Illustration. The intended hat: a white face band, one wink, and a pompom on a gathered crown.")
+![A deep purple crochet beanie with a white snowman face, one wink, an orange nose, and a large lavender pompom on a cream blanket](../../assets/articles/snowman-wink-crochet-hat-result.jpg "The intended hat: deep purple crown, white face band with one wink, and a lavender pompom.")
 
 ## What you are making
 

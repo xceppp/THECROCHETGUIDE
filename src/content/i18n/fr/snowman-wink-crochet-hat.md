@@ -22,11 +22,11 @@ translationOf: "snowman-wink-crochet-hat"
 
 Un bonnet d'hiver peut commencer par un rectangle à plat. Celui-ci est en demi-bride violette, avec une bande blanche le long d'un grand côté. Cette bande devient le visage : un œil ouvert, un clin d'œil, un nez orange et un sourire de travers. Un pompon couvre la couronne froncée.
 
-Les mesures ci-dessous viennent de l'échantillon écrit, pas d'une pièce finie, et les images sont des illustrations.
+Les mesures ci-dessous viennent de l'échantillon écrit, pas d'une pièce finie. La photo d'ouverture montre l'aspect prévu. Les images des étapes sont des illustrations.
 
 Termes US. La half double crochet américaine est la demi-bride. Les noms sont dans le [tableau des abréviations](/crochet-abbreviations-chart/).
 
-![Bonnet violet au crochet, visage blanc, un clin d'œil, nez orange et un grand pompon lilas](../../../assets/articles/snowman-wink-crochet-hat-result.jpg "Illustration. Le bonnet prévu : bande blanche, un clin d'œil et un pompon sur la couronne froncée.")
+![Bonnet violet profond au crochet, visage blanc, un clin d'œil, nez orange et un grand pompon lavande sur une couverture crème](../../../assets/articles/snowman-wink-crochet-hat-result.jpg "Le bonnet prévu : couronne violet profond, bande blanche avec un clin d'œil et pompon lavande.")
 
 ## Ce que vous faites
 
