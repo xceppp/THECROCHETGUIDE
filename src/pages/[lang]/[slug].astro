@@ -7,11 +7,13 @@ import ArticleProgress from "../../components/ArticleProgress.astro";
 import StageChecklist from "../../components/StageChecklist.astro";
 import StructuredData from "../../components/StructuredData.astro";
 import PremiumPdfCta from "../../components/PremiumPdfCta.astro";
+import SnowmanPdfGate from "../../components/SnowmanPdfGate.astro";
 import ArticleShare from "../../components/ArticleShare.astro";
 import { CATEGORIES, SITE } from "../../config";
 import { patternForArticle } from "../../data/premiumPatterns";
 import { getEnglishPosts, getLocalizedPost, listLocalizedPosts, postSlug } from "../../lib/i18nContent";
 import { patternHasImage } from "../../lib/premiumPatternImage";
+import { listingForSlug } from "../../lib/homeProjects";
 import { getArticleHero } from "../../lib/postThumbnails";
 import {
   DEFAULT_LOCALE,
@@ -105,6 +107,10 @@ const category = entry ? CATEGORIES[entry.data.category] : undefined;
 const thumb = getArticleHero(slug);
 const matched = patternForArticle(slug);
 const offer = matched && patternHasImage(matched) ? matched : undefined;
+const snowmanPdfUrl =
+  slug === "snowman-wink-crochet-hat"
+    ? (entry?.data.premiumPdf?.etsyUrl ?? listingForSlug(slug))
+    : undefined;
 const dateFormat = {
   month: "long",
   day: "numeric",
@@ -187,6 +193,8 @@ const related = entry
       tags={entry.data.tags}
       section={categoryLabel(locale, entry.data.category)}
     >
+      {snowmanPdfUrl && <SnowmanPdfGate etsyUrl={snowmanPdfUrl} />}
+      <div data-pdf-gate-article={snowmanPdfUrl ? "" : undefined}>
       {toc.length > 2 && (
         <ArticleProgress
           headings={toc}
@@ -458,6 +466,7 @@ const related = entry
             </ol>
           </nav>
         )}
+      </div>
       </div>
     </BaseLayout>
   )
