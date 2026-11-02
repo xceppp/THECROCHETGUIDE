@@ -10,6 +10,7 @@ import {
   type Locale,
 } from "../i18n";
 import { postSlug } from "../lib/i18nContent";
+import { isMostReadSlug } from "../lib/blogFeed";
 
 interface Props {
   post: CollectionEntry<"posts"> | CollectionEntry<"postsI18n">;
@@ -19,6 +20,7 @@ interface Props {
 
 const { post, eager = false, locale = DEFAULT_LOCALE } = Astro.props;
 const slug = postSlug(post, locale);
+const mostRead = isMostReadSlug(slug);
 const isTranslated =
   locale === DEFAULT_LOCALE || post.id.startsWith(`${locale}/`);
 const category = CATEGORIES[post.data.category];
@@ -65,14 +67,21 @@ const searchText = [
     )
   }
   <header class="mt-5">
-    <p class="text-sm text-ink-faint">
+    <p class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-ink-faint">
+      {
+        mostRead && (
+          <span class="rounded-full bg-terracotta px-2.5 py-0.5 text-xs font-semibold tracking-wide text-paper uppercase">
+            {t(locale, "home.mostRead")}
+          </span>
+        )
+      }
       <a
         href={localizePath(`/${category.slug}/`, locale)}
         class="text-ink-soft no-underline hover:underline"
       >
         {category.label}
       </a>
-      <span aria-hidden="true" class="mx-2">·</span>
+      <span aria-hidden="true">·</span>
       <time datetime={post.data.pubDate.toISOString()}>{date}</time>
     </p>
     <h2 class="mt-2 font-serif text-2xl leading-snug tracking-tight text-ink sm:text-3xl">

@@ -2,44 +2,18 @@
 /**
  * Snowman hat PDF funnel (localStorage):
  * 1) First visit — promo image; any click goes to Etsy (`etsy`).
- * 2) Return — "Did you get the PDF?" dialog with benefits + continue.
+ * 2) Return — designed popup; CTA → Etsy, X / continue → free article (`done`).
  * 3) After continue (`done`) — free article only, no more prompts.
  */
 import { Image } from "astro:assets";
 import promo from "../assets/articles/snowman-wink-pdf-promo.png";
+import popup from "../assets/articles/snowman-wink-pdf-popup.png";
 
 interface Props {
   etsyUrl: string;
 }
 
 const { etsyUrl } = Astro.props;
-
-const benefits = [
-  {
-    title: "Step-by-step instructions",
-    detail: "Easy to follow with detailed photos.",
-  },
-  {
-    title: "6 sizes included",
-    detail: "From 3–6 months to Adult S/M.",
-  },
-  {
-    title: "Yarn and measurements",
-    detail: "Complete list and sized details.",
-  },
-  {
-    title: "Helpful tips and tricks",
-    detail: "For a neat, professional result.",
-  },
-  {
-    title: "Personal support",
-    detail: "Help at every step if you get stuck.",
-  },
-  {
-    title: "Instant download",
-    detail: "Get your pattern right after purchase.",
-  },
-] as const;
 ---
 
 <style is:global>
@@ -85,7 +59,7 @@ const benefits = [
     >
       <Image
         src={promo}
-        alt="Get your Winking Snowman Hat crochet PDF pattern on Etsy"
+        alt="Winking Snowman Hat crochet PDF — 25% off today. Click to open the Etsy listing."
         widths={[480, 720, 960, 1200]}
         sizes="(min-width: 840px) 800px, 100vw"
         class="h-auto w-full"
@@ -102,44 +76,45 @@ const benefits = [
   aria-labelledby="pdf-return-title"
 >
   <div class="pdf-return-dialog__panel">
-    <p class="pdf-return-dialog__eyebrow">Winking Snowman Hat · Printable PDF</p>
-    <h2 id="pdf-return-title" class="pdf-return-dialog__title">
-      Did you grab your PDF yet?
+    <h2 id="pdf-return-title" class="sr-only">
+      Wait. Grab your Winking Snowman Hat pattern.
     </h2>
 
-    <div class="pdf-return-dialog__ribbon" aria-hidden="true">
-      What you get in the PDF
+    <div class="pdf-return-dialog__art">
+      <Image
+        src={popup}
+        alt="25% off today: Winking Snowman Hat crochet PDF with bonus video tutorial. Six sizes, instant download."
+        widths={[480, 720, 960]}
+        sizes="(min-width: 480px) 26rem, 92vw"
+        class="pdf-return-dialog__image"
+        loading="eager"
+        decoding="sync"
+      />
+
+      <button
+        type="button"
+        id="pdf-return-close"
+        class="pdf-return-dialog__hotspot pdf-return-dialog__hotspot--close"
+        aria-label="Close and continue to the free article"
+      >
+      </button>
+
+      <a
+        href={etsyUrl}
+        id="pdf-return-etsy"
+        class="pdf-return-dialog__hotspot pdf-return-dialog__hotspot--cta"
+        aria-label="Get my 25% off pattern on Etsy"
+      >
+      </a>
+
+      <button
+        type="button"
+        id="pdf-return-continue"
+        class="pdf-return-dialog__hotspot pdf-return-dialog__hotspot--continue"
+        aria-label="Continue to the free article"
+      >
+      </button>
     </div>
-
-    <ul class="pdf-return-dialog__benefits">
-      {
-        benefits.map((item) => (
-          <li>
-            <span class="pdf-return-dialog__check" aria-hidden="true"></span>
-            <span>
-              <strong>{item.title}</strong>
-              <span class="pdf-return-dialog__detail"> — {item.detail}</span>
-            </span>
-          </li>
-        ))
-      }
-    </ul>
-
-    <p class="pdf-return-dialog__tagline">
-      More than a pattern — a complete crochet guide with support.
-    </p>
-
-    <a
-      href={etsyUrl}
-      id="pdf-return-etsy"
-      class="pdf-return-dialog__cta"
-    >
-      Get my PDF
-    </a>
-
-    <button type="button" id="pdf-return-continue" class="pdf-return-dialog__continue">
-      Continue to the free article
-    </button>
   </div>
 </dialog>
 
@@ -155,13 +130,7 @@ const benefits = [
     height: 100%;
     border: 0;
     padding: 0.75rem;
-    background:
-      radial-gradient(
-        ellipse 80% 60% at 50% 20%,
-        rgb(124 107 168 / 0.28),
-        transparent 55%
-      ),
-      rgb(47 42 38 / 0.55);
+    background: rgb(47 42 38 / 0.58);
     color: var(--color-ink);
   }
 
@@ -173,159 +142,65 @@ const benefits = [
 
   .pdf-return-dialog__panel {
     position: relative;
-    width: min(100%, 24rem);
+    width: min(100%, 26rem);
     overflow: hidden;
-    padding: 1.05rem 1rem 0.85rem;
-    border: 1px solid rgb(124 107 168 / 0.35);
-    border-radius: 0.95rem;
-    background:
-      linear-gradient(180deg, #f7f3fb 0%, var(--color-paper) 42%, #f4efe8 100%);
-    box-shadow:
-      0 0 0 1px rgb(255 255 255 / 0.55) inset,
-      0 18px 50px rgb(47 42 38 / 0.28);
+    border-radius: 1.15rem;
+    box-shadow: 0 22px 56px rgb(47 42 38 / 0.38);
   }
 
-  .pdf-return-dialog__panel::before {
-    content: "";
-    position: absolute;
-    inset: 0 0 auto;
-    height: 0.28rem;
-    border-radius: 0.95rem 0.95rem 0 0;
-    background: linear-gradient(
-      90deg,
-      #7c6ba8 0%,
-      #9b87c7 45%,
-      var(--color-terracotta) 100%
-    );
+  .pdf-return-dialog__art {
+    position: relative;
+    display: block;
+    line-height: 0;
   }
 
-  .pdf-return-dialog__eyebrow {
-    margin: 0.1rem 0 0;
-    font-size: 0.65rem;
-    font-weight: 600;
-    letter-spacing: 0.07em;
-    text-transform: uppercase;
-    color: #6f5f96;
-  }
-
-  .pdf-return-dialog__title {
-    margin: 0.25rem 0 0;
-    font-family: Georgia, "Palatino Linotype", Palatino, serif;
-    font-size: 1.35rem;
-    line-height: 1.2;
-    color: var(--color-ink);
-  }
-
-  .pdf-return-dialog__ribbon {
-    margin: 0.65rem 0 0;
-    padding: 0.3rem 0.6rem;
-    border-radius: 999px;
-    background: linear-gradient(90deg, #7c6ba8, #9080b8);
-    color: #fff;
-    font-size: 0.65rem;
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    text-align: center;
-    text-transform: uppercase;
-  }
-
-  .pdf-return-dialog__benefits {
-    margin: 0.55rem 0 0;
-    padding: 0.55rem 0.6rem;
-    list-style: none;
-    display: grid;
-    gap: 0.28rem;
-    border: 1px solid rgb(124 107 168 / 0.18);
-    border-radius: 0.7rem;
-    background: rgb(255 255 255 / 0.72);
-  }
-
-  .pdf-return-dialog__benefits li {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    gap: 0.45rem;
-    align-items: baseline;
-    font-size: 0.78rem;
-    line-height: 1.3;
-  }
-
-  .pdf-return-dialog__check {
-    width: 0.55rem;
-    height: 0.55rem;
-    border-radius: 999px;
-    background: linear-gradient(145deg, #7c6ba8, #5f5088);
-  }
-
-  .pdf-return-dialog__benefits strong {
-    font-weight: 600;
-    color: var(--color-ink);
-  }
-
-  .pdf-return-dialog__detail {
-    color: var(--color-ink-soft);
-  }
-
-  .pdf-return-dialog__tagline {
-    margin: 0.55rem 0 0;
-    font-family: Georgia, "Palatino Linotype", Palatino, serif;
-    font-size: 0.8rem;
-    font-style: italic;
-    line-height: 1.35;
-    text-align: center;
-    color: var(--color-ink-soft);
-  }
-
-  .pdf-return-dialog__cta {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 0.7rem 0 0;
-    min-height: 2.55rem;
-    padding: 0.55rem 1rem;
-    border-radius: 999px;
-    background: linear-gradient(180deg, #8b79b8 0%, #6a598f 100%);
-    color: #fff;
-    font-size: 0.95rem;
-    font-weight: 600;
-    letter-spacing: 0.01em;
-    text-align: center;
-    text-decoration: none;
-    box-shadow:
-      0 1px 0 rgb(255 255 255 / 0.25) inset,
-      0 8px 18px rgb(106 89 143 / 0.32);
-    transition:
-      transform 0.15s ease,
-      filter 0.15s ease;
-  }
-
-  .pdf-return-dialog__cta:hover {
-    filter: brightness(1.05);
-    transform: translateY(-1px);
-    color: #fff;
-    text-decoration: none;
-  }
-
-  .pdf-return-dialog__cta:active {
-    transform: translateY(0);
-  }
-
-  .pdf-return-dialog__continue {
+  .pdf-return-dialog__image {
     display: block;
     width: 100%;
-    margin: 0.55rem 0 0;
+    height: auto;
+  }
+
+  .pdf-return-dialog__hotspot {
+    position: absolute;
+    z-index: 2;
+    margin: 0;
+    padding: 0;
     border: 0;
     background: transparent;
-    color: var(--color-ink-faint);
-    font-size: 0.72rem;
-    line-height: 1.35;
-    text-align: center;
-    text-decoration: underline;
-    text-underline-offset: 0.16em;
     cursor: pointer;
   }
 
-  .pdf-return-dialog__continue:hover {
-    color: var(--color-ink-soft);
+  .pdf-return-dialog__hotspot:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 2px;
+    border-radius: 0.5rem;
+  }
+
+  /* Circular X in the top-right of the artwork. */
+  .pdf-return-dialog__hotspot--close {
+    top: 1.6%;
+    right: 2.2%;
+    width: 9.5%;
+    aspect-ratio: 1;
+    border-radius: 999px;
+  }
+
+  /* Purple CTA: Get My 25% Off Pattern. */
+  .pdf-return-dialog__hotspot--cta {
+    left: 8%;
+    right: 8%;
+    top: 74.5%;
+    height: 7.8%;
+    border-radius: 999px;
+    text-decoration: none;
+  }
+
+  /* Underlined "Continue to the free article" line. */
+  .pdf-return-dialog__hotspot--continue {
+    left: 18%;
+    right: 18%;
+    top: 83.2%;
+    height: 4.2%;
   }
 </style>
 
@@ -370,6 +245,12 @@ const benefits = [
     if (dialog instanceof HTMLDialogElement && dialog.open) dialog.close();
   }
 
+  function finishGate() {
+    setGate("done");
+    hideReturnDialog();
+    syncClasses();
+  }
+
   function applyState() {
     syncClasses();
     if (awaitingReturn(gateValue())) showReturnDialog();
@@ -386,21 +267,21 @@ const benefits = [
     });
   }
 
-  const continueBtn = document.getElementById("pdf-return-continue");
-  continueBtn?.addEventListener("click", () => {
-    setGate("done");
-    hideReturnDialog();
-    syncClasses();
-  });
+  document
+    .getElementById("pdf-return-continue")
+    ?.addEventListener("click", finishGate);
+  document
+    .getElementById("pdf-return-close")
+    ?.addEventListener("click", finishGate);
 
-  /** Keep the overlay until they choose continue; Escape still counts as continue. */
   const dialog = document.getElementById("pdf-return-dialog");
   if (dialog instanceof HTMLDialogElement) {
     dialog.addEventListener("cancel", (event) => {
       event.preventDefault();
-      setGate("done");
-      hideReturnDialog();
-      syncClasses();
+      finishGate();
+    });
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) finishGate();
     });
   }
 </script>
