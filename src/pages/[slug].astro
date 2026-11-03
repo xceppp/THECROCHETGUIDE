@@ -13,7 +13,7 @@ import StitchChart from "../components/StitchChart.astro";
 import StageChecklist from "../components/StageChecklist.astro";
 import PremiumPdfCta from "../components/PremiumPdfCta.astro";
 import SnowmanPdfGate from "../components/SnowmanPdfGate.astro";
-import LemonBagGate from "../components/LemonBagGate.astro";
+import LemonPdfGate from "../components/LemonPdfGate.astro";
 import { patternForArticle } from "../data/premiumPatterns";
 import { patternHasImage } from "../lib/premiumPatternImage";
 import { listingForSlug } from "../lib/homeProjects";
@@ -141,7 +141,7 @@ const lemonPdfUrl =
   }
   {
     lemonPdfUrl && (
-      <LemonBagGate etsyUrl={lemonPdfUrl} />
+      <LemonPdfGate etsyUrl={lemonPdfUrl} />
     )
   }
 
