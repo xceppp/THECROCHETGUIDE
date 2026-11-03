@@ -7,7 +7,10 @@ import { DEFAULT_LOCALE, type Locale } from "../i18n";
 export const BLOG_PAGE_SIZE = 10;
 
 /** Slugs shown with a Most read badge on the blog index. */
-export const MOST_READ_SLUGS = ["snowman-wink-crochet-hat"] as const;
+export const MOST_READ_SLUGS = [
+  "snowman-wink-crochet-hat",
+  "how-to-crochet-a-plastic-bag-holder",
+] as const;
 
 export function isMostReadSlug(slug: string): boolean {
   return (MOST_READ_SLUGS as readonly string[]).includes(slug);

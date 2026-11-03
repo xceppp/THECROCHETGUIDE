@@ -13,6 +13,7 @@ import StitchChart from "../components/StitchChart.astro";
 import StageChecklist from "../components/StageChecklist.astro";
 import PremiumPdfCta from "../components/PremiumPdfCta.astro";
 import SnowmanPdfGate from "../components/SnowmanPdfGate.astro";
+import LemonBagGate from "../components/LemonBagGate.astro";
 import { patternForArticle } from "../data/premiumPatterns";
 import { patternHasImage } from "../lib/premiumPatternImage";
 import { listingForSlug } from "../lib/homeProjects";
@@ -116,6 +117,10 @@ const snowmanPdfUrl =
   post.id === "snowman-wink-crochet-hat"
     ? (post.data.premiumPdf?.etsyUrl ?? listingForSlug(post.id))
     : undefined;
+const lemonPdfUrl =
+  post.id === "how-to-crochet-a-plastic-bag-holder"
+    ? (post.data.premiumPdf?.etsyUrl ?? listingForSlug(post.id))
+    : undefined;
 ---
 
 <BaseLayout
@@ -134,8 +139,16 @@ const snowmanPdfUrl =
       <SnowmanPdfGate etsyUrl={snowmanPdfUrl} />
     )
   }
+  {
+    lemonPdfUrl && (
+      <LemonBagGate etsyUrl={lemonPdfUrl} />
+    )
+  }
 
-  <div data-pdf-gate-article={snowmanPdfUrl ? "" : undefined}>
+  <div
+    data-pdf-gate-article={snowmanPdfUrl ? "" : undefined}
+    data-lemon-pdf-gate-article={lemonPdfUrl ? "" : undefined}
+  >
   {/* Only worth a reading bar when there is enough article to get lost in. */}
   {toc.length > 2 && <ArticleProgress headings={toc} minutes={minutes} />}
 

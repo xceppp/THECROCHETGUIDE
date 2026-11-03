@@ -1,0 +1,326 @@
+---
+/**
+ * Lemon bag holder PDF funnel (localStorage):
+ * 1) First visit — promo image; click goes to Etsy (`etsy`).
+ * 2) Return — popup with same art; CTA → Etsy, X / continue → free article (`done`).
+ * 3) After continue (`done`) — free article only, no more prompts.
+ */
+import { Image } from "astro:assets";
+import promo from "../assets/articles/lemon-bag-holder-pdf-promo.png";
+
+interface Props {
+  etsyUrl: string;
+}
+
+const { etsyUrl } = Astro.props;
+const GATE_KEY = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
+---
+
+<style is:global>
+  html.lemon-pdf-gate-pending [data-lemon-pdf-gate-article],
+  html.lemon-pdf-gate-return [data-lemon-pdf-gate-article] {
+    display: none !important;
+  }
+
+  html:not(.lemon-pdf-gate-pending) .lemon-pdf-first-gate {
+    display: none !important;
+  }
+
+  html:not(.lemon-pdf-gate-return) .lemon-pdf-return-dialog {
+    display: none !important;
+  }
+</style>
+
+<script is:inline define:vars={{ GATE_KEY }}>
+  try {
+    var _ceLemonGate = localStorage.getItem(GATE_KEY);
+    if (!_ceLemonGate) {
+      document.documentElement.classList.add("lemon-pdf-gate-pending");
+    } else if (_ceLemonGate === "etsy" || _ceLemonGate === "1") {
+      document.documentElement.classList.add("lemon-pdf-gate-return");
+    }
+  } catch (_) {
+    /* Private mode / blocked storage: skip the gate. */
+  }
+</script>
+
+<section
+  class="lemon-pdf-first-gate no-print"
+  aria-label="Get the printable PDF pattern"
+>
+  <div class="mx-auto max-w-[820px] px-5 py-8 sm:px-8 sm:py-10">
+    <a
+      id="lemon-pdf-first-gate-link"
+      class="block no-underline"
+      href={etsyUrl}
+    >
+      <Image
+        src={promo}
+        alt="Crochet Lemon Bag Holder PDF pattern. Click to open the Etsy listing."
+        widths={[480, 720, 960, 1200]}
+        sizes="(min-width: 840px) 800px, 100vw"
+        class="h-auto w-full"
+        loading="eager"
+        decoding="sync"
+      />
+    </a>
+  </div>
+</section>
+
+<dialog
+  id="lemon-pdf-return-dialog"
+  class="lemon-pdf-return-dialog no-print"
+  aria-labelledby="lemon-pdf-return-title"
+>
+  <div class="lemon-pdf-return-dialog__panel">
+    <button
+      type="button"
+      id="lemon-pdf-return-close"
+      class="lemon-pdf-return-dialog__close"
+      aria-label="Close and continue to the free article"
+    >
+      <span aria-hidden="true">×</span>
+    </button>
+
+    <h2 id="lemon-pdf-return-title" class="sr-only">
+      Get the Lemon Bag Holder PDF pattern
+    </h2>
+
+    <div class="lemon-pdf-return-dialog__art">
+      <Image
+        src={promo}
+        alt="Crochet Lemon Bag Holder: 13-page PDF, step-by-step photos, beginner-friendly. Instant download on Etsy."
+        widths={[480, 720, 960]}
+        sizes="(min-width: 480px) 28rem, 92vw"
+        class="lemon-pdf-return-dialog__image"
+        loading="eager"
+        decoding="sync"
+      />
+
+      <a
+        href={etsyUrl}
+        id="lemon-pdf-return-etsy"
+        class="lemon-pdf-return-dialog__hotspot lemon-pdf-return-dialog__hotspot--cta"
+        aria-label="Get the PDF pattern on Etsy"
+      >
+      </a>
+
+      <a
+        href={etsyUrl}
+        class="lemon-pdf-return-dialog__hotspot lemon-pdf-return-dialog__hotspot--instant"
+        aria-label="Instant download on Etsy"
+      >
+      </a>
+    </div>
+
+    <button
+      type="button"
+      id="lemon-pdf-return-continue"
+      class="lemon-pdf-return-dialog__continue"
+    >
+      Continue to the free article
+    </button>
+  </div>
+</dialog>
+
+<style>
+  .lemon-pdf-return-dialog {
+    position: fixed;
+    inset: 0;
+    z-index: 80;
+    margin: 0;
+    max-width: none;
+    max-height: none;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    padding: 0.75rem;
+    background: rgb(47 42 38 / 0.58);
+    color: var(--color-ink);
+  }
+
+  .lemon-pdf-return-dialog[open] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .lemon-pdf-return-dialog__panel {
+    position: relative;
+    width: min(100%, 28rem);
+    overflow: hidden;
+    border-radius: 1.15rem;
+    background: #fffdf8;
+    box-shadow: 0 22px 56px rgb(47 42 38 / 0.38);
+  }
+
+  .lemon-pdf-return-dialog__close {
+    position: absolute;
+    top: 0.55rem;
+    right: 0.55rem;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.1rem;
+    height: 2.1rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: rgb(47 42 38 / 0.72);
+    color: #fff;
+    font-size: 1.45rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+
+  .lemon-pdf-return-dialog__close:hover {
+    background: rgb(47 42 38 / 0.88);
+  }
+
+  .lemon-pdf-return-dialog__art {
+    position: relative;
+    display: block;
+    line-height: 0;
+  }
+
+  .lemon-pdf-return-dialog__image {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .lemon-pdf-return-dialog__hotspot {
+    position: absolute;
+    z-index: 2;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    text-decoration: none;
+  }
+
+  .lemon-pdf-return-dialog__hotspot:focus-visible {
+    outline: 2px solid #5f8f3a;
+    outline-offset: 2px;
+    border-radius: 999px;
+  }
+
+  .lemon-pdf-return-dialog__hotspot--cta {
+    left: 42%;
+    right: 5%;
+    top: 79.5%;
+    height: 6.5%;
+    border-radius: 999px;
+  }
+
+  .lemon-pdf-return-dialog__hotspot--instant {
+    left: 42%;
+    right: 8%;
+    top: 87%;
+    height: 4.2%;
+    border-radius: 999px;
+  }
+
+  .lemon-pdf-return-dialog__continue {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0.85rem 1rem 1rem;
+    border: 0;
+    background: #fffdf8;
+    color: var(--color-ink-faint);
+    font-size: 0.8rem;
+    line-height: 1.35;
+    text-align: center;
+    text-decoration: underline;
+    text-underline-offset: 0.16em;
+    cursor: pointer;
+  }
+
+  .lemon-pdf-return-dialog__continue:hover {
+    color: var(--color-ink-soft);
+  }
+</style>
+
+<script define:vars={{ GATE_KEY }}>
+  function gateValue() {
+    try {
+      return localStorage.getItem(GATE_KEY);
+    } catch {
+      return "done";
+    }
+  }
+
+  function setGate(value) {
+    try {
+      localStorage.setItem(GATE_KEY, value);
+    } catch {
+      /* ignore */
+    }
+  }
+
+  function awaitingReturn(value) {
+    return value === "etsy" || value === "1";
+  }
+
+  function syncClasses() {
+    const root = document.documentElement;
+    const value = gateValue();
+    root.classList.toggle("lemon-pdf-gate-pending", !value);
+    root.classList.toggle("lemon-pdf-gate-return", awaitingReturn(value));
+  }
+
+  function showReturnDialog() {
+    const dialog = document.getElementById("lemon-pdf-return-dialog");
+    if (!(dialog instanceof HTMLDialogElement)) return;
+    if (!dialog.open) dialog.showModal();
+  }
+
+  function hideReturnDialog() {
+    const dialog = document.getElementById("lemon-pdf-return-dialog");
+    if (dialog instanceof HTMLDialogElement && dialog.open) dialog.close();
+  }
+
+  function finishGate() {
+    setGate("done");
+    hideReturnDialog();
+    syncClasses();
+  }
+
+  function applyState() {
+    syncClasses();
+    if (awaitingReturn(gateValue())) showReturnDialog();
+    else hideReturnDialog();
+  }
+
+  applyState();
+  window.addEventListener("pageshow", applyState);
+
+  const promoLink = document.getElementById("lemon-pdf-first-gate-link");
+  if (promoLink instanceof HTMLAnchorElement) {
+    promoLink.addEventListener("click", () => {
+      setGate("etsy");
+    });
+  }
+
+  document
+    .getElementById("lemon-pdf-return-continue")
+    ?.addEventListener("click", finishGate);
+  document
+    .getElementById("lemon-pdf-return-close")
+    ?.addEventListener("click", finishGate);
+
+  const dialog = document.getElementById("lemon-pdf-return-dialog");
+  if (dialog instanceof HTMLDialogElement) {
+    dialog.addEventListener("cancel", (event) => {
+      event.preventDefault();
+      finishGate();
+    });
+    dialog.addEventListener("click", (event) => {
+      if (event.target === dialog) finishGate();
+    });
+  }
+</script>

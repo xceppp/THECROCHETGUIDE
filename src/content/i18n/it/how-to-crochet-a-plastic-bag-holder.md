@@ -18,6 +18,9 @@ glance:
   yarn: "Worsted cotton in pale yellow, lemon yellow, and sage-olive"
   hook: "5.0 mm, or the hook that matches the gauge"
   yardage: "A shopping estimate of 160–220 g total, not a weighed sample"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4600598994/crochet-plastic-bag-holder-pattern-pdf"
+translationOf: "how-to-crochet-a-plastic-bag-holder"
 ---
 
 Plastic grocery bags are useful to reuse, but they rarely stay tidy when pushed into a kitchen drawer. A hanging crochet dispenser gives them a dedicated place and keeps the retrieval point visible. This tutorial builds **one** product only: the pale buttercream yellow open-square mesh holder in the opening illustration — solid bands at top and bottom, a reinforced horizontal oval on the lower front, two integrated straps that meet on one cabinet knob, and three stuffed lemon appliqués with sage-olive leaves.

@@ -8,6 +8,7 @@ import StageChecklist from "../../components/StageChecklist.astro";
 import StructuredData from "../../components/StructuredData.astro";
 import PremiumPdfCta from "../../components/PremiumPdfCta.astro";
 import SnowmanPdfGate from "../../components/SnowmanPdfGate.astro";
+import LemonBagGate from "../../components/LemonBagGate.astro";
 import ArticleShare from "../../components/ArticleShare.astro";
 import { CATEGORIES, SITE } from "../../config";
 import { patternForArticle } from "../../data/premiumPatterns";
@@ -111,6 +112,10 @@ const snowmanPdfUrl =
   slug === "snowman-wink-crochet-hat"
     ? (entry?.data.premiumPdf?.etsyUrl ?? listingForSlug(slug))
     : undefined;
+const lemonPdfUrl =
+  slug === "how-to-crochet-a-plastic-bag-holder"
+    ? (entry?.data.premiumPdf?.etsyUrl ?? listingForSlug(slug))
+    : undefined;
 const dateFormat = {
   month: "long",
   day: "numeric",
@@ -194,7 +199,11 @@ const related = entry
       section={categoryLabel(locale, entry.data.category)}
     >
       {snowmanPdfUrl && <SnowmanPdfGate etsyUrl={snowmanPdfUrl} />}
-      <div data-pdf-gate-article={snowmanPdfUrl ? "" : undefined}>
+      {lemonPdfUrl && <LemonBagGate etsyUrl={lemonPdfUrl} />}
+      <div
+        data-pdf-gate-article={snowmanPdfUrl ? "" : undefined}
+        data-lemon-pdf-gate-article={lemonPdfUrl ? "" : undefined}
+      >
       {toc.length > 2 && (
         <ArticleProgress
           headings={toc}

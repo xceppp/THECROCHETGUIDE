@@ -18,6 +18,8 @@ glance:
   yarn: "Coton worsted jaune pâle, jaune citron et vert sauge"
   hook: "5,0 mm, ou le crochet qui donne la jauge"
   yardage: "Estimation d'achat 160–220 g au total, pas un échantillon pesé"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4600598994/crochet-plastic-bag-holder-pattern-pdf"
 translationOf: "how-to-crochet-a-plastic-bag-holder"
 ---
 
