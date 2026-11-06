@@ -1,9 +1,10 @@
 ---
 /**
  * Lemon bag holder PDF funnel (localStorage):
- * 1) First visit — promo image; click goes to Etsy (`etsy`).
- * 2) Return — popup with same art; CTA → Etsy, X / continue → free article (`done`).
+ * 1) First visit — full promo is one Etsy hit target (`etsy`).
+ * 2) Return — whole popup art goes to Etsy; only X / continue open the free article.
  * 3) After continue (`done`) — free article only, no more prompts.
+ * Mobile: backdrop taps also send the visitor to Etsy.
  */
 import { Image } from "astro:assets";
 import promo from "../assets/articles/lemon-bag-holder-pdf-promo.png";
@@ -48,12 +49,12 @@ const GATE_KEY = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
   class="lemon-pdf-first-gate no-print"
   aria-label="Get the printable PDF pattern"
 >
-  <div class="mx-auto max-w-[820px] px-5 py-8 sm:px-8 sm:py-10">
-    <a
-      id="lemon-pdf-first-gate-link"
-      class="block no-underline"
-      href={etsyUrl}
-    >
+  <a
+    id="lemon-pdf-first-gate-link"
+    class="lemon-pdf-first-gate__link"
+    href={etsyUrl}
+  >
+    <span class="lemon-pdf-first-gate__frame">
       <Image
         src={promo}
         alt="Crochet Lemon Bag Holder PDF pattern. Click to open the Etsy listing."
@@ -63,14 +64,15 @@ const GATE_KEY = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
         loading="eager"
         decoding="sync"
       />
-    </a>
-  </div>
+    </span>
+  </a>
 </section>
 
 <dialog
   id="lemon-pdf-return-dialog"
   class="lemon-pdf-return-dialog no-print"
   aria-labelledby="lemon-pdf-return-title"
+  data-etsy-url={etsyUrl}
 >
   <div class="lemon-pdf-return-dialog__panel">
     <button
@@ -86,7 +88,12 @@ const GATE_KEY = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
       Get the Lemon Bag Holder PDF pattern
     </h2>
 
-    <div class="lemon-pdf-return-dialog__art">
+    <a
+      href={etsyUrl}
+      id="lemon-pdf-return-etsy"
+      class="lemon-pdf-return-dialog__image-link"
+      aria-label="Get the Lemon Bag Holder PDF on Etsy"
+    >
       <Image
         src={promo}
         alt="Crochet Lemon Bag Holder: 13-page PDF, step-by-step photos, beginner-friendly. Instant download on Etsy."
@@ -96,22 +103,7 @@ const GATE_KEY = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
         loading="eager"
         decoding="sync"
       />
-
-      <a
-        href={etsyUrl}
-        id="lemon-pdf-return-etsy"
-        class="lemon-pdf-return-dialog__hotspot lemon-pdf-return-dialog__hotspot--cta"
-        aria-label="Get the PDF pattern on Etsy"
-      >
-      </a>
-
-      <a
-        href={etsyUrl}
-        class="lemon-pdf-return-dialog__hotspot lemon-pdf-return-dialog__hotspot--instant"
-        aria-label="Instant download on Etsy"
-      >
-      </a>
-    </div>
+    </a>
 
     <button
       type="button"
@@ -124,6 +116,20 @@ const GATE_KEY = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
 </dialog>
 
 <style>
+  .lemon-pdf-first-gate__link {
+    display: block;
+    min-height: 100dvh;
+    padding: 1.5rem 1.25rem 2.5rem;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .lemon-pdf-first-gate__frame {
+    display: block;
+    margin: 0 auto;
+    max-width: 820px;
+  }
+
   .lemon-pdf-return-dialog {
     position: fixed;
     inset: 0;
@@ -137,6 +143,7 @@ const GATE_KEY = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
     padding: 0.75rem;
     background: rgb(47 42 38 / 0.58);
     color: var(--color-ink);
+    cursor: pointer;
   }
 
   .lemon-pdf-return-dialog[open] {
@@ -152,6 +159,7 @@ const GATE_KEY = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
     border-radius: 1.15rem;
     background: #fffdf8;
     box-shadow: 0 22px 56px rgb(47 42 38 / 0.38);
+    cursor: default;
   }
 
   .lemon-pdf-return-dialog__close {
@@ -179,49 +187,18 @@ const GATE_KEY = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
     background: rgb(47 42 38 / 0.88);
   }
 
-  .lemon-pdf-return-dialog__art {
-    position: relative;
+  .lemon-pdf-return-dialog__image-link {
     display: block;
     line-height: 0;
+    text-decoration: none;
+    cursor: pointer;
   }
 
   .lemon-pdf-return-dialog__image {
     display: block;
     width: 100%;
     height: auto;
-  }
-
-  .lemon-pdf-return-dialog__hotspot {
-    position: absolute;
-    z-index: 2;
-    margin: 0;
-    padding: 0;
-    border: 0;
-    background: transparent;
-    cursor: pointer;
-    text-decoration: none;
-  }
-
-  .lemon-pdf-return-dialog__hotspot:focus-visible {
-    outline: 2px solid #5f8f3a;
-    outline-offset: 2px;
-    border-radius: 999px;
-  }
-
-  .lemon-pdf-return-dialog__hotspot--cta {
-    left: 42%;
-    right: 5%;
-    top: 79.5%;
-    height: 6.5%;
-    border-radius: 999px;
-  }
-
-  .lemon-pdf-return-dialog__hotspot--instant {
-    left: 42%;
-    right: 8%;
-    top: 87%;
-    height: 4.2%;
-    border-radius: 999px;
+    pointer-events: none;
   }
 
   .lemon-pdf-return-dialog__continue {
@@ -290,6 +267,11 @@ const GATE_KEY = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
     syncClasses();
   }
 
+  function goToEtsy(url) {
+    setGate("etsy");
+    window.location.assign(url);
+  }
+
   function applyState() {
     syncClasses();
     if (awaitingReturn(gateValue())) showReturnDialog();
@@ -308,19 +290,33 @@ const GATE_KEY = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
 
   document
     .getElementById("lemon-pdf-return-continue")
-    ?.addEventListener("click", finishGate);
+    ?.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      finishGate();
+    });
   document
     .getElementById("lemon-pdf-return-close")
-    ?.addEventListener("click", finishGate);
+    ?.addEventListener("click", (event) => {
+      event.preventDefault();
+      event.stopPropagation();
+      finishGate();
+    });
 
   const dialog = document.getElementById("lemon-pdf-return-dialog");
   if (dialog instanceof HTMLDialogElement) {
+    const etsyUrl = dialog.dataset.etsyUrl || "";
+
     dialog.addEventListener("cancel", (event) => {
       event.preventDefault();
       finishGate();
     });
+
+    /** Backdrop / empty space → Etsy (especially useful on mobile). */
     dialog.addEventListener("click", (event) => {
-      if (event.target === dialog) finishGate();
+      if (event.target !== dialog || !etsyUrl) return;
+      event.preventDefault();
+      goToEtsy(etsyUrl);
     });
   }
 </script>
