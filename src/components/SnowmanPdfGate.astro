@@ -1,20 +1,23 @@
 ---
 /**
- * Snowman hat PDF funnel (localStorage):
- * 1) First visit — full promo is one Etsy hit target (`etsy`).
- * 2) Return — whole popup art goes to Etsy; only X / continue open the free article.
- * 3) After continue (`done`) — free article only, no more prompts.
- * Mobile: backdrop taps also send the visitor to Etsy.
+ * Snowman hat PDF funnel (localStorage visit counter):
+ * Visits 1–3 → force Etsy (promo on first, return popup after).
+ * Visit 4+ → free article (`done`).
+ * Close / Escape / backdrop / whole image → Etsy while still gated.
  */
 import { Image } from "astro:assets";
 import promo from "../assets/articles/snowman-wink-pdf-promo.png";
 import popup from "../assets/articles/snowman-wink-pdf-popup.png";
+import { ETSY_PDF_UNLOCK_VISIT } from "../lib/etsyPdfFunnel";
 
 interface Props {
   etsyUrl: string;
 }
 
 const { etsyUrl } = Astro.props;
+const GATE_KEY = "ce-pdf-gate:snowman-wink-crochet-hat";
+/** Free article unlocks on this visit number. */
+const UNLOCK_VISIT = ETSY_PDF_UNLOCK_VISIT;
 ---
 
 <style is:global>
@@ -34,13 +37,30 @@ const { etsyUrl } = Astro.props;
 
 <script is:inline>
   try {
-    var _ceSnowmanGate = localStorage.getItem(
-      "ce-pdf-gate:snowman-wink-crochet-hat",
-    );
-    /* "1" is the older click flag from the first gate version. */
-    if (!_ceSnowmanGate) {
+    var _gateKey = "ce-pdf-gate:snowman-wink-crochet-hat";
+    var _unlock = 4;
+    var _raw = localStorage.getItem(_gateKey);
+    var _visits = 0;
+    if (_raw === "done") {
+      _visits = _unlock;
+    } else if (_raw === "etsy" || _raw === "1") {
+      /* Older flag → treat as visit 2 so the return popup still shows. */
+      _visits = 2;
+    } else {
+      _visits = parseInt(_raw || "0", 10);
+      if (isNaN(_visits) || _visits < 0) _visits = 0;
+    }
+
+    if (_visits < _unlock) {
+      _visits += 1;
+      localStorage.setItem(_gateKey, String(_visits));
+    }
+
+    if (_visits >= _unlock) {
+      localStorage.setItem(_gateKey, "done");
+    } else if (_visits <= 1) {
       document.documentElement.classList.add("pdf-gate-pending");
-    } else if (_ceSnowmanGate === "etsy" || _ceSnowmanGate === "1") {
+    } else {
       document.documentElement.classList.add("pdf-gate-return");
     }
   } catch (_) {
@@ -60,7 +80,7 @@ const { etsyUrl } = Astro.props;
     <span class="pdf-first-gate__frame">
       <Image
         src={promo}
-        alt="Winking Snowman Hat crochet PDF — 25% off today. Click to open the Etsy listing."
+        alt="Winking Snowman Hat crochet PDF — 75% off. Click to open the Etsy listing."
         widths={[480, 720, 960, 1200]}
         sizes="(min-width: 840px) 800px, 100vw"
         class="h-auto w-full"
@@ -76,6 +96,8 @@ const { etsyUrl } = Astro.props;
   class="pdf-return-dialog no-print"
   aria-labelledby="pdf-return-title"
   data-etsy-url={etsyUrl}
+  data-gate-key={GATE_KEY}
+  data-unlock-visit={String(UNLOCK_VISIT)}
 >
   <div class="pdf-return-dialog__panel">
     <h2 id="pdf-return-title" class="sr-only">
@@ -91,7 +113,7 @@ const { etsyUrl } = Astro.props;
       >
         <Image
           src={popup}
-          alt="25% off today: Winking Snowman Hat crochet PDF with bonus video tutorial. Six sizes, instant download."
+          alt="75% off: Winking Snowman Hat crochet PDF with bonus video tutorial. Six sizes, instant download."
           widths={[480, 720, 960]}
           sizes="(min-width: 480px) 26rem, 92vw"
           class="pdf-return-dialog__image"
@@ -100,21 +122,13 @@ const { etsyUrl } = Astro.props;
         />
       </a>
 
-      <button
-        type="button"
+      <a
+        href={etsyUrl}
         id="pdf-return-close"
         class="pdf-return-dialog__hotspot pdf-return-dialog__hotspot--close"
-        aria-label="Close and continue to the free article"
+        aria-label="Get the PDF on Etsy"
       >
-      </button>
-
-      <button
-        type="button"
-        id="pdf-return-continue"
-        class="pdf-return-dialog__hotspot pdf-return-dialog__hotspot--continue"
-        aria-label="Continue to the free article"
-      >
-      </button>
+      </a>
     </div>
   </div>
 </dialog>
@@ -161,6 +175,7 @@ const { etsyUrl } = Astro.props;
     width: min(100%, 26rem);
     overflow: hidden;
     border-radius: 1.15rem;
+    background: #fffdf8;
     box-shadow: 0 22px 56px rgb(47 42 38 / 0.38);
     cursor: default;
   }
@@ -192,6 +207,7 @@ const { etsyUrl } = Astro.props;
     border: 0;
     background: transparent;
     cursor: pointer;
+    text-decoration: none;
   }
 
   .pdf-return-dialog__hotspot:focus-visible {
@@ -200,119 +216,90 @@ const { etsyUrl } = Astro.props;
     border-radius: 0.5rem;
   }
 
-  /* Circular X in the top-right of the artwork. */
   .pdf-return-dialog__hotspot--close {
-    top: 1.6%;
-    right: 2.2%;
-    width: 9.5%;
+    top: 1.2%;
+    right: 1.8%;
+    width: 10%;
     aspect-ratio: 1;
     border-radius: 999px;
-  }
-
-  /* Underlined "Continue to the free article" line. */
-  .pdf-return-dialog__hotspot--continue {
-    left: 18%;
-    right: 18%;
-    top: 83.2%;
-    height: 4.2%;
   }
 </style>
 
 <script>
-  const GATE_KEY = "ce-pdf-gate:snowman-wink-crochet-hat";
+  const dialog = document.getElementById("pdf-return-dialog");
+  const GATE_KEY =
+    (dialog instanceof HTMLElement && dialog.dataset.gateKey) ||
+    "ce-pdf-gate:snowman-wink-crochet-hat";
+  const UNLOCK_VISIT = Number(
+    (dialog instanceof HTMLElement && dialog.dataset.unlockVisit) || "4",
+  );
 
-  function gateValue(): string | null {
+  function readVisits(): number {
     try {
-      return localStorage.getItem(GATE_KEY);
+      const raw = localStorage.getItem(GATE_KEY);
+      if (raw === "done") return UNLOCK_VISIT;
+      if (raw === "etsy" || raw === "1") return 2;
+      const n = parseInt(raw || "0", 10);
+      return Number.isFinite(n) && n > 0 ? n : 0;
     } catch {
-      return "done";
+      return UNLOCK_VISIT;
     }
   }
 
-  function setGate(value: string) {
-    try {
-      localStorage.setItem(GATE_KEY, value);
-    } catch {
-      /* ignore */
-    }
-  }
-
-  function awaitingReturn(value: string | null) {
-    return value === "etsy" || value === "1";
+  function isUnlocked(): boolean {
+    return readVisits() >= UNLOCK_VISIT;
   }
 
   function syncClasses() {
     const root = document.documentElement;
-    const value = gateValue();
-    root.classList.toggle("pdf-gate-pending", !value);
-    root.classList.toggle("pdf-gate-return", awaitingReturn(value));
+    const visits = readVisits();
+    if (visits >= UNLOCK_VISIT) {
+      root.classList.remove("pdf-gate-pending", "pdf-gate-return");
+      return;
+    }
+    root.classList.toggle("pdf-gate-pending", visits <= 1);
+    root.classList.toggle("pdf-gate-return", visits > 1);
   }
 
   function showReturnDialog() {
-    const dialog = document.getElementById("pdf-return-dialog");
     if (!(dialog instanceof HTMLDialogElement)) return;
     if (!dialog.open) dialog.showModal();
   }
 
   function hideReturnDialog() {
-    const dialog = document.getElementById("pdf-return-dialog");
     if (dialog instanceof HTMLDialogElement && dialog.open) dialog.close();
   }
 
-  function finishGate() {
-    setGate("done");
-    hideReturnDialog();
-    syncClasses();
-  }
-
   function goToEtsy(url: string) {
-    setGate("etsy");
     window.location.assign(url);
   }
 
   function applyState() {
     syncClasses();
-    if (awaitingReturn(gateValue())) showReturnDialog();
+    if (isUnlocked()) {
+      hideReturnDialog();
+      return;
+    }
+    if (readVisits() > 1) showReturnDialog();
     else hideReturnDialog();
   }
 
   applyState();
   window.addEventListener("pageshow", applyState);
 
-  const promoLink = document.getElementById("pdf-first-gate-link");
-  if (promoLink instanceof HTMLAnchorElement) {
-    promoLink.addEventListener("click", () => {
-      setGate("etsy");
-    });
-  }
+  const etsyUrl =
+    dialog instanceof HTMLElement ? (dialog.dataset.etsyUrl ?? "") : "";
 
-  document
-    .getElementById("pdf-return-continue")
-    ?.addEventListener("click", (event) => {
-      event.preventDefault();
-      event.stopPropagation();
-      finishGate();
-    });
-  document
-    .getElementById("pdf-return-close")
-    ?.addEventListener("click", (event) => {
-      event.preventDefault();
-      event.stopPropagation();
-      finishGate();
-    });
-
-  const dialog = document.getElementById("pdf-return-dialog");
   if (dialog instanceof HTMLDialogElement) {
-    const etsyUrl = dialog.dataset.etsyUrl ?? "";
-
+    /** Escape → Etsy while gated. */
     dialog.addEventListener("cancel", (event) => {
       event.preventDefault();
-      finishGate();
+      if (!isUnlocked() && etsyUrl) goToEtsy(etsyUrl);
     });
 
-    /** Backdrop / empty space → Etsy (especially useful on mobile). */
+    /** Backdrop → Etsy while gated. */
     dialog.addEventListener("click", (event) => {
-      if (event.target !== dialog || !etsyUrl) return;
+      if (event.target !== dialog || !etsyUrl || isUnlocked()) return;
       event.preventDefault();
       goToEtsy(etsyUrl);
     });

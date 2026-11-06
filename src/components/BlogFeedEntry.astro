@@ -11,6 +11,11 @@ import {
 } from "../i18n";
 import { postSlug } from "../lib/i18nContent";
 import { isMostReadSlug } from "../lib/blogFeed";
+import {
+  ETSY_PDF_UNLOCK_VISIT,
+  etsyPdfFunnelKey,
+  etsyPdfFunnelUrl,
+} from "../lib/etsyPdfFunnel";
 
 interface Props {
   post: CollectionEntry<"posts"> | CollectionEntry<"postsI18n">;
@@ -34,9 +39,14 @@ const date = post.data.pubDate.toLocaleDateString(
   },
 );
 const thumb = getPostThumbnail(slug);
-const href = isTranslated
+const articleHref = isTranslated
   ? localizePath(`/${slug}/`, locale)
   : `/${slug}/`;
+const funnelKey = etsyPdfFunnelKey(slug);
+const funnelEtsy =
+  etsyPdfFunnelUrl(slug) ?? post.data.premiumPdf?.etsyUrl ?? undefined;
+/** While gated, feed links point at Etsy. JS rewrites to the article after unlock. */
+const href = funnelKey && funnelEtsy ? funnelEtsy : articleHref;
 const searchText = [
   post.data.title,
   post.data.description,
@@ -51,10 +61,18 @@ const searchText = [
   data-slug={slug}
   data-published={post.data.pubDate.getTime()}
   data-search={searchText}
+  data-etsy-funnel-key={funnelKey}
+  data-etsy-funnel-url={funnelEtsy}
+  data-etsy-funnel-article={funnelKey ? articleHref : undefined}
+  data-etsy-funnel-unlock={funnelKey ? String(ETSY_PDF_UNLOCK_VISIT) : undefined}
 >
   {
     thumb && (
-      <a href={href} class="blog-entry__media block overflow-hidden no-underline">
+      <a
+        href={href}
+        class="blog-entry__media blog-entry__etsy-funnel block overflow-hidden no-underline"
+        rel={funnelEtsy ? "noopener noreferrer" : undefined}
+      >
         <Image
           src={thumb}
           alt=""
@@ -85,7 +103,11 @@ const searchText = [
       <time datetime={post.data.pubDate.toISOString()}>{date}</time>
     </p>
     <h2 class="mt-2 font-serif text-2xl leading-snug tracking-tight text-ink sm:text-3xl">
-      <a href={href} class="text-ink no-underline hover:underline">
+      <a
+        href={href}
+        class="blog-entry__etsy-funnel text-ink no-underline hover:underline"
+        rel={funnelEtsy ? "noopener noreferrer" : undefined}
+      >
         {post.data.title}
       </a>
     </h2>
@@ -96,9 +118,94 @@ const searchText = [
   <p class="mt-4">
     <a
       href={href}
-      class="text-sm font-medium text-ink no-underline hover:underline"
+      class="blog-entry__etsy-funnel text-sm font-medium text-ink no-underline hover:underline"
+      rel={funnelEtsy ? "noopener noreferrer" : undefined}
     >
       {t(locale, "home.continueReading")}
     </a>
   </p>
 </article>
+
+<script>
+  const UNLOCK_DEFAULT = 4;
+
+  function readVisits(key: string, unlock: number): number {
+    try {
+      const raw = localStorage.getItem(key);
+      if (raw === "done") return unlock;
+      if (raw === "etsy" || raw === "1") return 2;
+      const n = parseInt(raw || "0", 10);
+      return Number.isFinite(n) && n > 0 ? n : 0;
+    } catch {
+      return unlock;
+    }
+  }
+
+  function writeVisits(key: string, visits: number, unlock: number) {
+    try {
+      if (visits >= unlock) localStorage.setItem(key, "done");
+      else localStorage.setItem(key, String(visits));
+    } catch {
+      /* ignore */
+    }
+  }
+
+  function syncFunnelLinks(entry: HTMLElement) {
+    const key = entry.dataset.etsyFunnelKey;
+    const etsy = entry.dataset.etsyFunnelUrl;
+    const article = entry.dataset.etsyFunnelArticle;
+    const unlock = Number(entry.dataset.etsyFunnelUnlock || UNLOCK_DEFAULT);
+    if (!key || !etsy || !article) return;
+
+    const unlocked = readVisits(key, unlock) >= unlock;
+    const href = unlocked ? article : etsy;
+    for (const link of entry.querySelectorAll<HTMLAnchorElement>(
+      "a.blog-entry__etsy-funnel",
+    )) {
+      link.href = href;
+      if (unlocked) link.removeAttribute("rel");
+      else link.setAttribute("rel", "noopener noreferrer");
+    }
+  }
+
+  function onFunnelClick(event: MouseEvent) {
+    const link = (event.target as Element | null)?.closest?.(
+      "a.blog-entry__etsy-funnel",
+    );
+    if (!(link instanceof HTMLAnchorElement)) return;
+    const entry = link.closest<HTMLElement>("[data-etsy-funnel-key]");
+    if (!entry) return;
+
+    const key = entry.dataset.etsyFunnelKey;
+    const etsy = entry.dataset.etsyFunnelUrl;
+    const article = entry.dataset.etsyFunnelArticle;
+    const unlock = Number(entry.dataset.etsyFunnelUnlock || UNLOCK_DEFAULT);
+    if (!key || !etsy || !article) return;
+
+    event.preventDefault();
+    let visits = readVisits(key, unlock);
+    if (visits >= unlock) {
+      window.location.assign(article);
+      return;
+    }
+
+    visits += 1;
+    writeVisits(key, visits, unlock);
+    if (visits >= unlock) {
+      window.location.assign(article);
+      return;
+    }
+    window.location.assign(etsy);
+  }
+
+  function boot() {
+    for (const entry of document.querySelectorAll<HTMLElement>(
+      "[data-etsy-funnel-key]",
+    )) {
+      syncFunnelLinks(entry);
+    }
+    document.addEventListener("click", onFunnelClick);
+  }
+
+  boot();
+</script>
