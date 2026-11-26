@@ -68,6 +68,7 @@ export const FEATURED_PDFS = [
  * striped phone bag, twist headband, AirPods cat case, black cat wallet.
  */
 export const PINNED_HOME_SLUGS = [
+  "crochet-christmas-tree-hat",
   "crochet-rose-bouquet-collection",
   "floral-crochet-alphabet-a-to-z",
   "snowman-wink-crochet-hat",

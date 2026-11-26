@@ -242,4 +242,4 @@ The loop farther from you as the row faces you. The front loop is the one closer
 
 ## Next
 
-A ribbed hat worked in rounds, with a brim and a crown decrease, is the [chunky beanie](/how-to-crochet-a-chunky-beanie/). A band with no crown is the [ear warmer](/how-to-crochet-an-ear-warmer/). Small winter pieces that are not hats are in the [ten Christmas ornaments](/10-christmas-crochet-ornament-patterns/). If the back-loop rows keep changing width, swatch again with [crochet gauge](/crochet-gauge/) before you add the rest of the length.
+A ribbed hat worked in rounds, with a brim and a crown decrease, is the [chunky beanie](/how-to-crochet-a-chunky-beanie/). A band with no crown is the [ear warmer](/how-to-crochet-an-ear-warmer/). For a holiday beanie with six snowy ruffle tiers, see the [crochet Christmas tree hat](/crochet-christmas-tree-hat/). Small winter pieces that are not hats are in the [ten Christmas ornaments](/10-christmas-crochet-ornament-patterns/). If the back-loop rows keep changing width, swatch again with [crochet gauge](/crochet-gauge/) before you add the rest of the length.
