@@ -110,4 +110,4 @@ Yes for this petal. The three doubles are what make the lobe. Single crochet in 
 
 ## Next
 
-The ring that starts the center is practiced on [crochet in the round](/crochet-in-the-round/). A flat motif with a different count, six points instead of five petals, is the [snowflake](/how-to-crochet-a-snowflake/).
+The ring that starts the center is practiced on [crochet in the round](/crochet-in-the-round/). A flat motif with a different count, six points instead of five petals, is the [snowflake](/how-to-crochet-a-snowflake/). For letter appliqués that use this flower as trim, see the [floral crochet alphabet A to Z](/floral-crochet-alphabet-a-to-z/). For wired stem roses instead of a flat appliqué, see the [crochet rose bouquet collection](/crochet-rose-bouquet-collection/).
