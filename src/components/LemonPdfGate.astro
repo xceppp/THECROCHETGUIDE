@@ -1,13 +1,11 @@
 ---
 /**
- * Lemon bag holder PDF funnel (localStorage visit counter):
- * Visits 1–3 → force Etsy (promo on first, return popup after).
- * Visit 4+ → free article (`done`).
- * Close / Escape / backdrop / whole image → Etsy while still gated.
+ * Lemon bag holder PDF funnel — always force Etsy.
+ * First visit → promo. Later visits → return popup.
+ * Close / Escape / backdrop / image → Etsy. Free article never unlocks.
  */
 import { Image } from "astro:assets";
 import promo from "../assets/articles/lemon-bag-holder-pdf-promo.png";
-import { ETSY_PDF_UNLOCK_VISIT } from "../lib/etsyPdfFunnel";
 
 interface Props {
   etsyUrl: string;
@@ -15,7 +13,6 @@ interface Props {
 
 const { etsyUrl } = Astro.props;
 const GATE_KEY = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
-const UNLOCK_VISIT = ETSY_PDF_UNLOCK_VISIT;
 ---
 
 <style is:global>
@@ -36,32 +33,25 @@ const UNLOCK_VISIT = ETSY_PDF_UNLOCK_VISIT;
 <script is:inline>
   try {
     var _gateKey = "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
-    var _unlock = 4;
     var _raw = localStorage.getItem(_gateKey);
     var _visits = 0;
-    if (_raw === "done") {
-      _visits = _unlock;
-    } else if (_raw === "etsy" || _raw === "1") {
+    if (_raw === "done" || _raw === "etsy" || _raw === "1") {
       _visits = 2;
     } else {
       _visits = parseInt(_raw || "0", 10);
       if (isNaN(_visits) || _visits < 0) _visits = 0;
     }
 
-    if (_visits < _unlock) {
-      _visits += 1;
-      localStorage.setItem(_gateKey, String(_visits));
-    }
+    _visits += 1;
+    localStorage.setItem(_gateKey, String(_visits));
 
-    if (_visits >= _unlock) {
-      localStorage.setItem(_gateKey, "done");
-    } else if (_visits <= 1) {
+    if (_visits <= 1) {
       document.documentElement.classList.add("lemon-pdf-gate-pending");
     } else {
       document.documentElement.classList.add("lemon-pdf-gate-return");
     }
   } catch (_) {
-    /* Private mode / blocked storage: skip the gate. */
+    document.documentElement.classList.add("lemon-pdf-gate-pending");
   }
 </script>
 
@@ -94,7 +84,6 @@ const UNLOCK_VISIT = ETSY_PDF_UNLOCK_VISIT;
   aria-labelledby="lemon-pdf-return-title"
   data-etsy-url={etsyUrl}
   data-gate-key={GATE_KEY}
-  data-unlock-visit={String(UNLOCK_VISIT)}
 >
   <div class="lemon-pdf-return-dialog__panel">
     <h2 id="lemon-pdf-return-title" class="sr-only">
@@ -231,33 +220,21 @@ const UNLOCK_VISIT = ETSY_PDF_UNLOCK_VISIT;
   const GATE_KEY =
     (dialog instanceof HTMLElement && dialog.dataset.gateKey) ||
     "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder";
-  const UNLOCK_VISIT = Number(
-    (dialog instanceof HTMLElement && dialog.dataset.unlockVisit) || "4",
-  );
 
   function readVisits(): number {
     try {
       const raw = localStorage.getItem(GATE_KEY);
-      if (raw === "done") return UNLOCK_VISIT;
-      if (raw === "etsy" || raw === "1") return 2;
+      if (raw === "done" || raw === "etsy" || raw === "1") return 2;
       const n = parseInt(raw || "0", 10);
       return Number.isFinite(n) && n > 0 ? n : 0;
     } catch {
-      return UNLOCK_VISIT;
+      return 1;
     }
-  }
-
-  function isUnlocked(): boolean {
-    return readVisits() >= UNLOCK_VISIT;
   }
 
   function syncClasses() {
     const root = document.documentElement;
     const visits = readVisits();
-    if (visits >= UNLOCK_VISIT) {
-      root.classList.remove("lemon-pdf-gate-pending", "lemon-pdf-gate-return");
-      return;
-    }
     root.classList.toggle("lemon-pdf-gate-pending", visits <= 1);
     root.classList.toggle("lemon-pdf-gate-return", visits > 1);
   }
@@ -277,10 +254,6 @@ const UNLOCK_VISIT = ETSY_PDF_UNLOCK_VISIT;
 
   function applyState() {
     syncClasses();
-    if (isUnlocked()) {
-      hideReturnDialog();
-      return;
-    }
     if (readVisits() > 1) showReturnDialog();
     else hideReturnDialog();
   }
@@ -294,11 +267,11 @@ const UNLOCK_VISIT = ETSY_PDF_UNLOCK_VISIT;
   if (dialog instanceof HTMLDialogElement) {
     dialog.addEventListener("cancel", (event) => {
       event.preventDefault();
-      if (!isUnlocked() && etsyUrl) goToEtsy(etsyUrl);
+      if (etsyUrl) goToEtsy(etsyUrl);
     });
 
     dialog.addEventListener("click", (event) => {
-      if (event.target !== dialog || !etsyUrl || isUnlocked()) return;
+      if (event.target !== dialog || !etsyUrl) return;
       event.preventDefault();
       goToEtsy(etsyUrl);
     });

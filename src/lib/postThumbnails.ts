@@ -28,10 +28,10 @@ export function getPostThumbnail(slug: string): ImageMetadata | undefined {
   /** Snowman listing uses the marketing promo, not the plain hat shot. */
   if (slug === "snowman-wink-crochet-hat") {
     return (
-      findBySuffix(slug, "-thumb.png") ??
-      findBySuffix(slug, "-thumb.webp") ??
       findBySuffix(slug, "-thumb.jpg") ??
-      findBySuffix(slug, "-thumb.jpeg")
+      findBySuffix(slug, "-thumb.jpeg") ??
+      findBySuffix(slug, "-thumb.png") ??
+      findBySuffix(slug, "-thumb.webp")
     );
   }
 

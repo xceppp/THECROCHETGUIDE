@@ -50,14 +50,26 @@ export const FEATURED_PDFS = [
     listing:
       "https://crochetexplainedart.etsy.com/listing/4603437262/10-christmas-crochet-ornament-patterns",
   },
+  {
+    slug: "floral-crochet-alphabet-a-to-z",
+    listing:
+      "https://crochetexplainedart.etsy.com/listing/4614383986/crochet-alphabet-keychain-pattern-pdf",
+  },
+  {
+    slug: "crochet-rose-bouquet-collection",
+    listing:
+      "https://crochetexplainedart.etsy.com/listing/4624701317/crochet-flower-bouquet-pattern-pdf-9",
+  },
 ] as const;
 
 /**
  * Homepage lead order. Remaining posts follow by newest date.
- * Snowman, lemon bag holder, navy gloves, striped phone bag, twist headband,
- * AirPods cat case, then black cat wallet.
+ * Floral alphabet first, then snowman, lemon bag holder, navy gloves,
+ * striped phone bag, twist headband, AirPods cat case, black cat wallet.
  */
 export const PINNED_HOME_SLUGS = [
+  "crochet-rose-bouquet-collection",
+  "floral-crochet-alphabet-a-to-z",
   "snowman-wink-crochet-hat",
   "how-to-crochet-a-plastic-bag-holder",
   "navy-lace-fingerless-gloves",

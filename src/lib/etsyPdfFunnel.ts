@@ -1,13 +1,12 @@
-import { listingForSlug } from "./homeProjects";
+import { FEATURED_PDFS, listingForSlug } from "./homeProjects";
 
-/** Articles that force Etsy traffic for the first N homepage/article visits. */
-export const ETSY_PDF_UNLOCK_VISIT = 4;
-
-const FUNNEL_KEYS: Record<string, string> = {
-  "snowman-wink-crochet-hat": "ce-pdf-gate:snowman-wink-crochet-hat",
-  "how-to-crochet-a-plastic-bag-holder":
-    "ce-pdf-gate:how-to-crochet-a-plastic-bag-holder",
-};
+/**
+ * Homepage / feed clicks for every featured PDF article always open Etsy.
+ * Snowman / lemon article pages stay gated forever (no free unlock).
+ */
+const FUNNEL_KEYS: Record<string, string> = Object.fromEntries(
+  FEATURED_PDFS.map((item) => [item.slug, `ce-pdf-gate:${item.slug}`]),
+);
 
 export function etsyPdfFunnelKey(slug: string): string | undefined {
   return FUNNEL_KEYS[slug];

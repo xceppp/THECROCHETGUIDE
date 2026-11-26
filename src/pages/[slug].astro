@@ -12,14 +12,17 @@ import StructuredData from "../components/StructuredData.astro";
 import StitchChart from "../components/StitchChart.astro";
 import StageChecklist from "../components/StageChecklist.astro";
 import PremiumPdfCta from "../components/PremiumPdfCta.astro";
-import SnowmanPdfGate from "../components/SnowmanPdfGate.astro";
-import LemonPdfGate from "../components/LemonPdfGate.astro";
+import ForcedEtsyGate from "../components/ForcedEtsyGate.astro";
 import { patternForArticle } from "../data/premiumPatterns";
 import { patternHasImage } from "../lib/premiumPatternImage";
 import { listingForSlug } from "../lib/homeProjects";
 import { Image } from "astro:assets";
 import { getArticleHero } from "../lib/postThumbnails";
 import ArticleShare from "../components/ArticleShare.astro";
+import snowmanPromo from "../assets/articles/snowman-wink-pdf-promo.jpg";
+import floralPromo from "../assets/articles/floral-crochet-alphabet-a-to-z-pdf-promo.jpg";
+import rosePromo from "../assets/articles/crochet-rose-bouquet-collection-pdf-promo.jpg";
+import lemonPromo from "../assets/articles/lemon-bag-holder-pdf-promo.png";
 
 export async function getStaticPaths() {
   const posts = await getCollection("posts", ({ data }) => !data.draft);
@@ -113,14 +116,39 @@ const grannyChart =
 const thumb = getArticleHero(post.id);
 const matched = patternForArticle(post.id);
 const offer = matched && patternHasImage(matched) ? matched : undefined;
-const snowmanPdfUrl =
-  post.id === "snowman-wink-crochet-hat"
-    ? (post.data.premiumPdf?.etsyUrl ?? listingForSlug(post.id))
-    : undefined;
-const lemonPdfUrl =
-  post.id === "how-to-crochet-a-plastic-bag-holder"
-    ? (post.data.premiumPdf?.etsyUrl ?? listingForSlug(post.id))
-    : undefined;
+const forcedEtsy = (() => {
+  const url = post.data.premiumPdf?.etsyUrl ?? listingForSlug(post.id);
+  if (!url) return undefined;
+  if (post.id === "snowman-wink-crochet-hat") {
+    return {
+      url,
+      promo: snowmanPromo,
+      alt: "Winking Snowman Beanie crochet PDF pattern. Click to open the Etsy listing.",
+    };
+  }
+  if (post.id === "floral-crochet-alphabet-a-to-z") {
+    return {
+      url,
+      promo: floralPromo,
+      alt: "Floral Alphabet A to Z crochet PDF pattern. Click to open the Etsy listing.",
+    };
+  }
+  if (post.id === "crochet-rose-bouquet-collection") {
+    return {
+      url,
+      promo: rosePromo,
+      alt: "Rose Bouquet Collection crochet PDF pattern. Click to open the Etsy listing.",
+    };
+  }
+  if (post.id === "how-to-crochet-a-plastic-bag-holder") {
+    return {
+      url,
+      promo: lemonPromo,
+      alt: "Lemon bag holder crochet PDF pattern. Click to open the Etsy listing.",
+    };
+  }
+  return undefined;
+})();
 ---
 
 <BaseLayout
@@ -135,20 +163,16 @@ const lemonPdfUrl =
   section={category.label}
 >
   {
-    snowmanPdfUrl && (
-      <SnowmanPdfGate etsyUrl={snowmanPdfUrl} />
-    )
-  }
-  {
-    lemonPdfUrl && (
-      <LemonPdfGate etsyUrl={lemonPdfUrl} />
+    forcedEtsy && (
+      <ForcedEtsyGate
+        etsyUrl={forcedEtsy.url}
+        promo={forcedEtsy.promo}
+        alt={forcedEtsy.alt}
+      />
     )
   }
 
-  <div
-    data-pdf-gate-article={snowmanPdfUrl ? "" : undefined}
-    data-lemon-pdf-gate-article={lemonPdfUrl ? "" : undefined}
-  >
+  <div data-forced-etsy-hide={forcedEtsy ? "" : undefined}>
   {/* Only worth a reading bar when there is enough article to get lost in. */}
   {toc.length > 2 && <ArticleProgress headings={toc} minutes={minutes} />}
 

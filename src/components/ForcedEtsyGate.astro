@@ -1,0 +1,66 @@
+---
+/**
+ * Hard Etsy force: hide the free article and send the visitor to the listing.
+ * Promo image is the only on-page fallback if the redirect is blocked.
+ */
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+
+interface Props {
+  etsyUrl: string;
+  promo: ImageMetadata;
+  alt: string;
+}
+
+const { etsyUrl, promo, alt } = Astro.props;
+---
+
+<style is:global>
+  html.forced-etsy-gate [data-forced-etsy-hide] {
+    display: none !important;
+  }
+</style>
+
+<script is:inline define:vars={{ etsyUrl }}>
+  document.documentElement.classList.add("forced-etsy-gate");
+  try {
+    window.location.replace(etsyUrl);
+  } catch (_) {
+    /* stay on promo fallback */
+  }
+</script>
+
+<section
+  class="forced-etsy-gate no-print"
+  aria-label="Get the printable PDF pattern on Etsy"
+>
+  <a class="forced-etsy-gate__link" href={etsyUrl} rel="noopener noreferrer">
+    <span class="forced-etsy-gate__frame">
+      <Image
+        src={promo}
+        alt={alt}
+        widths={[480, 720, 960, 1200]}
+        sizes="(min-width: 840px) 800px, 100vw"
+        class="h-auto w-full"
+        loading="eager"
+        decoding="sync"
+      />
+    </span>
+  </a>
+</section>
+
+<style>
+  .forced-etsy-gate__link {
+    display: block;
+    min-height: 100dvh;
+    padding: 1.5rem 1.25rem 2.5rem;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .forced-etsy-gate__frame {
+    display: block;
+    margin: 0 auto;
+    max-width: 820px;
+  }
+</style>
