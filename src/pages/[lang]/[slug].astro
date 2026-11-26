@@ -19,6 +19,7 @@ import snowmanPromo from "../../assets/articles/snowman-wink-pdf-promo.jpg";
 import floralPromo from "../../assets/articles/floral-crochet-alphabet-a-to-z-pdf-promo.jpg";
 import rosePromo from "../../assets/articles/crochet-rose-bouquet-collection-pdf-promo.jpg";
 import lemonPromo from "../../assets/articles/lemon-bag-holder-pdf-promo.png";
+import christmasTreePromo from "../../assets/articles/crochet-christmas-tree-hat-pdf-promo.jpg";
 import {
   DEFAULT_LOCALE,
   isLocale,
@@ -140,6 +141,13 @@ const forcedEtsy = (() => {
       url,
       promo: lemonPromo,
       alt: "Lemon bag holder crochet PDF pattern. Click to open the Etsy listing.",
+    };
+  }
+  if (slug === "crochet-christmas-tree-hat") {
+    return {
+      url,
+      promo: christmasTreePromo,
+      alt: "Snowdrift Christmas Tree Hat crochet PDF pattern. Click to open the Etsy listing.",
     };
   }
   return undefined;

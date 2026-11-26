@@ -60,6 +60,11 @@ export const FEATURED_PDFS = [
     listing:
       "https://crochetexplainedart.etsy.com/listing/4624701317/crochet-flower-bouquet-pattern-pdf-9",
   },
+  {
+    slug: "crochet-christmas-tree-hat",
+    listing:
+      "https://crochetexplainedart.etsy.com/listing/4626308433/christmas-tree-hat-crochet-pattern",
+  },
 ] as const;
 
 /**

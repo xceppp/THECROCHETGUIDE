@@ -28,6 +28,8 @@ glance:
   yarn: "Worsted (category 4), white plus red and green accents"
   hook: "5.0 mm (H/8), optional 4.5 mm and 5.5 mm for fit tweaks"
   yardage: "About 175–240 yd white, 20–30 yd red, plus green for ornaments"
+premiumPdf:
+  etsyUrl: "https://crochetexplainedart.etsy.com/listing/4626308433/christmas-tree-hat-crochet-pattern"
 ---
 
 A crochet Christmas tree hat is a holiday beanie that looks like a snowy tree on your head. This Snowdrift version uses a stretchy white ribbed brim, a tapered crown, and six ruffled branches worked straight into the crown, so you do not sew the tiers on. Each branch gets a red garland and green ornaments. It is a festive Christmas crochet project for adult medium heads, not a flat tree ornament or a green cone hat with a brown stump.
