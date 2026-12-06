@@ -65,8 +65,6 @@ Traduzione:
 2. scendere alla fine del punto precedente.
 3. Ripeti. Rende una linea solida che può seguire qualsiasi direzione.
 
-#
-
 ## Dimensioni e manometro
 16 mb e 20 file a 4 pollici. Misurare la metà di un orologio da 5 pollici prima di iniziare; il   CEPROT0035   spiega perché i bordi si trovano.
 
@@ -89,14 +87,10 @@ Traduzione:
 ## Come leggere le tre zone
 Questo portafoglio è un rettangolo nero che cambia lavoro in due righe marcate, quindi si restringe in un punto.
 
-#
-
 #### Chiama il pezzo prima di contarlo
 1. Non è un web si uncinetto in filato bianco.
 2. Non è un giro doily piegato in una tasca.
 3. Il web è backstitch sul pattino dopo che il punto esiste.
-
-#
 
 #### Larghezza dal calibro di esempio
 1. Al calibro esempio, 16 uncinetto singolo uguale 4 pollici, quindi un punto è un quarto di pollice.
@@ -147,8 +141,6 @@ Traduzione:
 2. Metti il secondo marcatore nell'ultimo punto della riga 26. Quel segnapunti è la piega superiore, la linea tra la schiena e la patta.
 3. Le righe da 1 a 13 e le righe da 14 a 26 sono lo stesso tessuto: 17 uncinetto singolo, nessuna diminuzione, nessun cambiamento di colore.
 4. I marcatori sono l'unica differenza.
-
-#
 
 #### Dopo la piega, la riga 1 è il cerchio
 1. Dopo la piega, riga 1 è il bordo anteriore superiore, non il fondo. Leggilo due volte prima di cucire.
@@ -253,8 +245,6 @@ Traduzione:
 6. La sezione delle dimensioni è 1.6 pollici goccia è la lunghezza della carta del pattino, non una coordinata del pulsante.
 
 ## Che cosa il web dovrebbe assomigliare
-#
-
 #### Piegare chiuso prima di spilla riga 27
 1. Piegare righe da 1 a 13 in su e piegare il pattino giù prima di segnare nulla.
 2. Vuoi che il pattino come si siede quando il portafoglio è chiuso, quindi il punto 2 è sullo stesso bordo ogni volta che conti.
@@ -319,8 +309,6 @@ Traduzione:
 ## Il modello
 
 ### Passo 1: il rettangolo diritto
-#
-
  CEPROT0000 
 
 Usa il nero.
@@ -339,10 +327,6 @@ Usa il nero.
 4. Non avviare il punto fino a quando entrambi i marcatori sono nel lavoro.
 
 ### Passo 2: il punto, una riga di diminuzione alla volta
-#
-
-#
-
 Una diminuzione utilizza due punti per farne uno. Tirare un anello nel primo punto, tirare su un anello nel successivo, filato sopra, tirare attraverso tutti e tre i cappi.
 
 1. Catena 1, gira. Diminuire i primi 2 punti. Uncinetto singolo nel prossimo 13, contando loro. Diminuire gli ultimi 2. Conta la fila: 15.
@@ -370,12 +354,8 @@ Una diminuzione utilizza due punti per farne uno. Tirare un anello nel primo pun
 | 33 | 3 | L'uncinetto singolo centrale non è più incentrato |
 | 34 | 1 | sc3tog was a two-together, quindi rimangono due punti |
 
-#
-
 ### Passo 3: l'anello del pulsante
  CEPROT0002  
-
-#
 
 1. Catena 8 da un punto al punto.
 2. Slip cucire indietro nello stesso punto, così le catene formano un anello.
@@ -383,18 +363,12 @@ Una diminuzione utilizza due punti per farne uno. Tirare un anello nel primo pun
 4. Se cade attraverso, tirare il loop fuori e catena 7. Se non passerà, catena 9 o 10. Rimani dentro da 7 a 10 catene.
 5. Fissare e tessere la coda nel punto.
 
-#
-
 #### La coda non è un parlato
 1. Avvicinatevi al punto.
 2. Indossare quella coda prima che il filato bianco entri.
 3. Una coda nera sinistra sotto il punto legge come un extra parlato una volta che le cinque linee bianche si incontrano lì.
 
 ### Passo 4: segnare le cinque estremità dei raggi
-#
-
-#
-
 1. Piegare le righe da 1 a 13 in su. Piegare il pattino giù sopra di loro. Stai guardando la patta come si si siederà quando il portafoglio è chiuso.
 2. Sulla riga 27, contare i punti dallo stesso bordo ogni volta. Mettere un perno nel punto 2, punto 5, punto 8, punto 11, e punto 14.
 3. Il punto 8 è al centro. Il mezzo ha parlato correrà direttamente dal punto a quel perno.
@@ -467,8 +441,6 @@ Abdomen.
 ### Passo 6: piegare, cucire i lati, quindi contrassegnare il pulsante
  CEPROT0005  
 
-#
-
 1. Piegare tra la riga 13 e la riga 14, lato destro fuori. Coppia la prima riga 13 con la riga posteriore 14, riga 12 con la riga 15, e continuare a andare fino alla prima riga 1 incontra la riga posteriore 26. La riga 1 è ora il bordo anteriore superiore, non il fondo.
 2. La patta, le righe da 27 a 34, rimane libera. Non cucirlo.
 3. Unire il nero alla piega inferiore su un lato. Catena 1.
@@ -486,8 +458,6 @@ Abdomen.
 
 ## Ordine che mantiene il web sulla patta
 Il web, il ragno, le cuciture laterali, e il pulsante sono facili da fare in un ordine che appartiene ad un oggetto diverso: un'immagine cucita su un quadrato, poi piegata comunque sembra migliore. Questo modello ha un ordine fisso perché il pattino ha un lato destro su, i raggi hanno una fila 27, e il pulsante deve perdere la tasca.
-
-#
 
 #### Finitura 17 punti attraverso la riga 26
 1. Terminare le righe 17-stitch attraverso la riga 26 prima di diminuire.
@@ -524,8 +494,6 @@ Il web, il ragno, le cuciture laterali, e il pulsante sono facili da fare in un 
 4. Allontanatevi. Ripeti dall'altra parte.
 5. Conte 13 due volte.
 6. Le estremità della riga del pattino sono sopra la piega superiore e rimangono senza lavoro.
-
-#
 
 #### Segnare il pulsante sulla pila che porterai
 1. Metti le carte che vuoi portare.

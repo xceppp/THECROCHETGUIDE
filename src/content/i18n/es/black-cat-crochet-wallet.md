@@ -20,7 +20,7 @@ translationOf: "black-cat-crochet-wallet"
 
 Un gato negro es la billetera de Halloween que la gente reconoce desde el otro lado de la habitación, y ésta está diseñada para que el bolsillo no tenga ninguna costura lateral. Trabajas alrededor de ambos lados de una cadena inicial, lo que convierte la cadena en el pliegue inferior. Luego crece una solapa desde la mitad posterior, dos pequeños triángulos se convierten en orejas en el pliegue y un chasquido lo mantiene cerrado.
 
-Esta página es uno de los cinco patrones del [Halloween crochet wallet collection](/halloween-crochet-wallets/). La habilidad que enseña es trabajar en ambos lados de una cadena de base, que es también la forma en que comienzan muchos estuches de lápices y cuerpos de amigurumi. Las rondas unidas, a diferencia de una espiral continua, se tratan en [crochet in the round](/crochet-in-the-round/). La cadena 1 que comienza cada vuelta y cada fila de solapas es el mismo punto sin punto explicado en [turning chains](/crochet-turning-chain/).
+Esta página es uno de los cinco patrones de la [colección de carteras de Halloween a ganchillo](/halloween-crochet-wallets/). La habilidad que enseña es trabajar en ambos lados de una cadena de base, que es también la forma en que comienzan muchos estuches de lápices y cuerpos de amigurumi. Las rondas unidas, a diferencia de una espiral continua, se tratan en [tejer en redondo](/crochet-in-the-round/). La cadena 1 que comienza cada vuelta y cada fila de solapas es el mismo punto sin punto explicado en [cadenetas de vuelta](/crochet-turning-chain/).
 
 El tamaño final y el ajuste de la tarjeta aquí se calculan a partir del calibre de ejemplo en lugar de medirse a partir de una billetera terminada, así que haga una muestra rápida del calibre y deslice una tarjeta bancaria real en la ronda 10 para verificar el ajuste. Una tarjeta bancaria estándar de EE. UU. mide 3,370 por 2,125 pulgadas, el tamaño ISO/IEC 7810 ID-1.
 
@@ -80,12 +80,12 @@ Al girar el tubo, se colocaría una cresta en el exterior de cada dos rondas y s
 
 Estas pulgadas son el calibre aplicado al número de puntadas. No se midieron en una billetera cosida. Su muestra decide si se desliza una tarjeta de 3,370 por 2,125 pulgadas.
 
-| What you are measuring | Count at the example gauge | Figured size |
+| Qué estás midiendo | Conteo con la tensión de ejemplo | Tamaño calculado |
 | --- | --- | --- |
-| One face, outside width | 16 stitches at 4 sc per inch | 4.0 in |
-| Inside width, after the side folds take a little | same 16, pressed flat | about 3.8 in |
-| Outside height | 12 rounds at 5 rounds per inch | 2.4 in |
-| Inside depth | same 12 rounds | about 2.3 in |
+| Una cara, ancho exterior | 16 puntos a 4 pb por pulgada | 4.0 pulg. |
+| Ancho interior, después de lo que ocupan los pliegues laterales | los mismos 16, aplanados | unas 3.8 pulg. |
+| Altura exterior | 12 vueltas a 5 vueltas por pulgada | 2.4 pulg. |
+| Profundidad interior | las mismas 12 vueltas | unas 2.3 pulg. |
 
 ## Cómo se ve la tela firme antes de comenzar el tubo
 
@@ -95,11 +95,11 @@ Estas pulgadas son el calibre aplicado al número de puntadas. No se midieron en
 2. Pellizca la tela. Debe tener una forma plana y aun así dejar entrar una tarjeta.
 3. Rechace ambos extremos y luego cambie el anzuelo. No estires los puntos más para dividir la diferencia.
 
-| What you see | What it does to the wallet | What to change |
+| Qué ves | Qué le hace a la cartera | Qué cambiar |
 | --- | --- | --- |
-| Soft, loose single crochet | The opening gapes, the flap misses the snap, and the three-row ears wilt | A smaller hook |
-| Tight single crochet with no give | The card will not enter at round 10, and the flap buckles over the rim | A larger hook |
-| 16 stitches already under 3.75 in | The card is tight at the stated counts | A larger hook, or the chain-18 option in the gauge warning |
+| Punto bajo blando y flojo | La abertura se abre, la solapa no alcanza el broche y las orejas de tres filas se caen | Un ganchillo más pequeño |
+| Punto bajo apretado y sin elasticidad | La tarjeta no entra en la vuelta 10 y la solapa se abomba sobre el borde | Un ganchillo más grande |
+| 16 puntos que ya miden menos de 3.75 pulg. | La tarjeta queda justa con los conteos indicados | Un ganchillo más grande, o la opción de cadena de 18 del aviso de tensión |
 
 <div class="warning">
 
@@ -161,7 +161,7 @@ La tabla de abreviaturas lo llama sc3tog. Es únicamente la última fila de cada
 
 <div class="tip">
 
-Cerrar los bucles en pares, de la misma manera que se cierran algunos puntos de racimo, crea un nudo más voluminoso y la punta se inclina. [Increases and decreases](/crochet-increase-decrease/) muestra el recuento de bucles si la punta de cuatro bucles es nueva. Los recuentos de billetera no cambian si ya conoce el movimiento.
+Cerrar los bucles en pares, de la misma manera que se cierran algunos puntos de racimo, crea un nudo más voluminoso y la punta se inclina. [Aumentos y disminuciones](/crochet-increase-decrease/) muestra el recuento de bucles si la punta de cuatro bucles es nueva. Los recuentos de billetera no cambian si ya conoce el movimiento.
 
 </div>
 
@@ -180,9 +180,9 @@ Si ese primer punto bajo pasa al siguiente punto, el punto de unión permanece v
 
 ##Materiales
 
-- **Hilo de estambre (CYC 4)**, negro. El algodón o una mezcla de algodón mantiene la forma de un bolsillo mejor que el acrílico suave, pero el acrílico funciona. Consulte el [yarn weight chart](/yarn-weight-chart/).
+- **Hilo de estambre (CYC 4)**, negro. El algodón o una mezcla de algodón mantiene la forma de un bolsillo mejor que el acrílico suave, pero el acrílico funciona. Consulte la [tabla de grosores de hilo](/yarn-weight-chart/).
 - **Retales** de oro o amarillo para los ojos, rosa para la nariz y blanco o gris claro para los bigotes. Tanto el hilo de estambre como el de hilo más fino sirven para bordar.
-- Gancho **US G/6 (4.0 mm)**, o el tamaño que proporcione el calibre a continuación. Es más pequeño de lo que sugieren intencionalmente la mayoría de las bandas de pelotas de estambre. Una billetera necesita una tela firme. [Hook size chart](/crochet-hook-size-conversion-chart/).
+- Gancho **US G/6 (4.0 mm)**, o el tamaño que proporcione el calibre a continuación. Es más pequeño de lo que sugieren intencionalmente la mayoría de las bandas de pelotas de estambre. Una billetera necesita una tela firme. [Tabla de tamaños de ganchillo](/crochet-hook-size-conversion-chart/).
 - **Un broche para coser**, 3/8 pulg. (10 mm) e hilo de coser negro.
 - Aguja de tapiz, tijeras, marcador de puntos y una tarjeta para probar el ajuste.
 
@@ -190,19 +190,19 @@ Si ese primer punto bajo pasa al siguiente punto, el punto de unión permanece v
 
 ## Abreviaturas y puntos
 
-Términos estadounidenses. El punto bajo de EE. UU. es el punto alto del Reino Unido. Lista completa en el [abbreviations chart](/crochet-abbreviations-chart/).
+Términos estadounidenses. El punto bajo de EE. UU. es el punto alto del Reino Unido. Lista completa en la [tabla de abreviaturas](/crochet-abbreviations-chart/).
 
-| Abbreviation | Meaning |
+| Abreviatura | Significado |
 | --- | --- |
-| ch | chain |
-| sc | single crochet |
-| sl st | slip stitch |
-| sc2tog | single crochet two together: pull up a loop in each of 2 stitches, yarn over, pull through all 3 loops. One stitch fewer. |
-| sc3tog | single crochet three together: the same with 3 stitches. Two stitches fewer. |
-| rnd | round |
-| st(s) | stitch(es) |
+| ch | cadeneta |
+| sc | punto bajo |
+| sl st | punto raso |
+| sc2tog | dos puntos bajos juntos: saca una lazada en cada uno de 2 puntos, echa hebra y pasa por las 3 lazadas. Un punto menos. |
+| sc3tog | tres puntos bajos juntos: lo mismo con 3 puntos. Dos puntos menos. |
+| rnd | vuelta |
+| st(s) | punto(s) |
 
-**Trabajando el otro lado de una cadena.** Después del último punto a lo largo de la parte superior de la cadena, gire el trabajo para que la parte inferior de la cadena quede hacia arriba. Cada cadena tiene una sun solo bucle libre allí. Inserta el gancho debajo de ese bucle para cada punto. Ver [basic stitches](/basic-crochet-stitches/) si el punto bajo es nuevo.
+**Trabajando el otro lado de una cadena.** Después del último punto a lo largo de la parte superior de la cadena, gire el trabajo para que la parte inferior de la cadena quede hacia arriba. Cada cadena tiene una sun solo bucle libre allí. Inserta el gancho debajo de ese bucle para cada punto. Ver [puntos básicos](/basic-crochet-stitches/) si el punto bajo es nuevo.
 
 **Rondas unidas.** Al final de cada ronda, desliza el punto en el primer punto bajo. Haz 1 cadena, que no cuenta como punto, y haz el primer punto bajo de la siguiente vuelta en el mismo punto de la unión. No te gires.
 
@@ -247,7 +247,7 @@ El patrón dice que en el ejemplo de calibre, la solapa terminada cubre aproxima
 <figcaption>Diagrama. Ambos lados de la cadena forman la vuelta 1. La cadena se convierte en el pliegue inferior.</figcaption>
 </figure>
 
-![The black pocket with a card started inside, before the ears and face](../../../assets/articles/black-cat-crochet-wallet-pocket.jpg "Ilustración.")
+![El bolsillo negro con una tarjeta a medio meter, antes de las orejas y la cara](../../../assets/articles/black-cat-crochet-wallet-pocket.jpg "Ilustración.")
 
 Usa negro.
 
@@ -261,7 +261,7 @@ Usa negro.
 
 <figure class="diagram">
 <img src="/diagrams/cat-wallet-turn.svg" alt="El extremo con nudo corredizo de la cadena de 17, con puntos bajos en la parte superior e inferior. Correcto: el último punto bajo de arriba y el primero de abajo van en la misma cadena, la que está al lado del nudo corredizo, dando 16 a cada lado y 32 en redondo. Error común: el primer punto de la parte inferior pasa a la siguiente cadena, dejando 15 debajo y 31 en redondo. Trabajar la cadena saltada junto al anzuelo produce el error opuesto, 33." width="480" height="711" loading="lazy" decoding="async" />
-<figcaption>The turn at the end of the chain. The last sc on top and the first sc underneath share one chain.</figcaption>
+<figcaption>Diagrama. El giro al final de la cadena. El último pb de arriba y el primer pb de abajo comparten una cadeneta.</figcaption>
 </figure>
 
 #### Los dos extremos no son la misma cadena.
@@ -270,11 +270,11 @@ Usa negro.
 2. Encuentra el extremo al lado del nudo corredizo. Esa es la cadena compartida. El último punto superior y el primer punto inferior viven allí.
 3. Deténgase y nombre el error antes de continuar.
 
-| Count | What happened |
+| Conteo | Qué pasó |
 | --- | --- |
-| 33 | The skipped chain next to the hook was worked. An extra stitch is piled on the fold. |
-| 32 | The shared chain was used on both faces. This is the round. |
-| 31 | The underside started one chain too late, or two chains were skipped at the start. One bend has a stitch on the top only. |
+| 33 | Se tejió la cadeneta saltada junto al ganchillo. Hay un punto de más amontonado en el pliegue. |
+| 32 | La cadeneta compartida se usó en ambas caras. Esta es la vuelta. |
+| 31 | La parte inferior empezó una cadeneta tarde, o se saltaron dos cadenetas al principio. Una curva tiene punto solo arriba. |
 
 #### Mira la pieza desde arriba.
 
@@ -296,7 +296,7 @@ Un agujero en el extremo del nudo corredizo significa que la parte inferior inic
 
 ### Paso 2: doce rondas, contadas cada vez
 
-![A black pocket of 32 single crochet each round, before the ears or the face.](../../../assets/articles/black-cat-step-2.jpg "Ilustración. A black pocket of 32 single crochet each round, before the ears or the face.")
+![Un bolsillo negro de 32 puntos bajos por vuelta, antes de las orejas o la cara.](../../../assets/articles/black-cat-step-2.jpg "Ilustración. Un bolsillo negro de 32 puntos bajos por vuelta, antes de las orejas o la cara.")
 
 <figure class="diagram">
 <img src="/diagrams/cat-step-rounds.svg" alt="Cada ronda es 1 cadena, 32 puntos bajos, punto deslizado hasta el primer punto. No te gires. Prueba una carta en la ronda 10." width="480" height="322" loading="lazy" decoding="async" />
@@ -318,11 +318,11 @@ Haga esto para la ronda 2, luego la misma lista para las rondas 3 a 12. No gire.
 3. Saca la tarjeta antes de las rondas 11 y 12.
 4. No rematar después de la vuelta 12. El hilo de trabajo permanece puesto para la solapa.
 
-| What the card does | What to do |
+| Qué hace la tarjeta | Qué hacer |
 | --- | --- |
-| Lies flat, with a little room at each side | Keep going |
-| Will not enter, or touches both folds | Start over on a larger hook. More rounds will not add width. |
-| Swims in the tube | Start over on a smaller hook |
+| Queda plana, con un poco de espacio a cada lado | Sigue |
+| No entra, o toca ambos pliegues | Empieza de nuevo con un ganchillo más grande. Más vueltas no añaden ancho. |
+| Baila dentro del tubo | Empieza de nuevo con un ganchillo más pequeño |
 
 <div class="tip">
 
@@ -357,7 +357,7 @@ Tejer con la cartulina adentro dobla los pliegues laterales. Los siguientes punt
 
 ### Paso 3: marca 16 puntos para la solapa
 
-![The flap rises from the back. It is not closed yet.](../../../assets/articles/black-cat-step-3.jpg "Ilustración. The flap rises from the back. It is not closed yet.")
+![La solapa sale de la parte trasera. Todavía no está cerrada.](../../../assets/articles/black-cat-step-3.jpg "Ilustración. La solapa sale de la parte trasera. Todavía no está cerrada.")
 
 <figure class="diagram">
 <img src="/diagrams/cat-wallet-flap.svg" alt="Diagrama. Vista lateral del bolsillo con la solapa que se levanta desde atrás y se dobla hacia adelante, y un broche en la parte delantera. Hileras de solapas como se trabajó: las hileras 1 a 7 son 16 puntos, la hilera 8 son 14 y la hilera 9 son 12, cada una con una disminución en ambos extremos." width="480" height="556" loading="lazy" decoding="async" />
@@ -379,13 +379,13 @@ Al marcar un tubo redondo, se coloca el "pliegue lateral" donde se pellizcan los
 
 </div>
 
-**Row 1.** Cadena 1. No cuenta. Teje un punto bajo en el mismo punto que la unión y luego en los siguientes 15 puntos. Doblar. Cuenta 16.
+**Fila 1.** Cadena 1. No cuenta. Teje un punto bajo en el mismo punto que la unión y luego en los siguientes 15 puntos. Doblar. Cuenta 16.
 
-**Rows 2 through 7.** Cada fila: 1 cadena, punto bajo en cada punto, girar, contar 16.
+**Filas 2 a 7.** Cada fila: 1 cadena, punto bajo en cada punto, girar, contar 16.
 
-**Row 8.** Cadena 1. Disminuir sobre los primeros 2 puntos. Punto bajo en los siguientes 12. Disminuir en los últimos 2. Girar. Cuenta 14. Las matemáticas son2 + 12 + 2 = 16 puntos usados ​​de la fila de abajo.
+**Fila 8.** Cadena 1. Disminuir sobre los primeros 2 puntos. Punto bajo en los siguientes 12. Disminuir en los últimos 2. Girar. Cuenta 14. Las matemáticas son2 + 12 + 2 = 16 puntos usados ​​de la fila de abajo.
 
-**Row 9.** Cadena 1. Disminución, punto bajo en los siguientes 10, disminución. Cuente 12. Eso usa 2 + 10 + 2 = 14.
+**Fila 9.** Cadena 1. Disminución, punto bajo en los siguientes 10, disminución. Cuente 12. Eso usa 2 + 10 + 2 = 14.
 
 Rematar y dejar una cola de unos 6 centímetros de largo. Dobla la solapa sobre la abertura. En el indicador de ejemplo, cubre aproximadamente 1,6 pulgadas del frente y deja visible el tercio inferior.
 
@@ -400,12 +400,12 @@ Rematar y dejar una cola de unos 6 centímetros de largo. Dobla la solapa sobre 
 2. Cuente 16 al final de cada fila. La cadena 1 no está incluida.
 3. Mire el borde lateral después de la fila 7. Debe ser una tira recta en todo el ancho de la espalda, con una cadena de 1 protuberancia al comienzo de cada fila y sin escalones.
 
-| Row count | Usual cause |
+| Conteo de la fila | Causa habitual |
 | --- | --- |
-| 17 | A single crochet was worked into the turning chain |
-| 15 | The first or last V was skipped. The first V is the one under the turning chain. The last V sits on the edge and tilts. |
-| Wider at the top than at the rim | Increases crept in. Row 8 will not land. |
-| Narrower than the rim | Decreases crept in. Pull back. |
+| 17 | Se tejió un punto bajo en la cadeneta de vuelta |
+| 15 | Se saltó la primera o la última V. La primera V es la que queda bajo la cadeneta de vuelta. La última V está en el borde y se inclina. |
+| Más ancha arriba que en el borde | Se colaron aumentos. La fila 8 no cuadrará. |
+| Más estrecha que el borde | Se colaron disminuciones. Deshaz. |
 
 #### Fila 8, una disminución en cada extremo.
 
@@ -446,7 +446,7 @@ Si numeras las filas mientras la solapa aún está levantada, la fila 9 estará 
 <figcaption>Diagrama. 1 + 5 + 4 + 5 + 1 = 16, por lo que las orejas quedan simétricamente.</figcaption>
 </figure>
 
-![Two small black ears on the top fold of the wallet](../../../assets/articles/black-cat-crochet-wallet-ears.jpg "Ilustración.")
+![Dos pequeñas orejas negras en el pliegue superior de la cartera](../../../assets/articles/black-cat-crochet-wallet-ears.jpg "Ilustración.")
 
 Haz 2 en negro. Deje una cola de aproximadamente 10 pulgadas de largo al comienzo de cada uno, para coser.
 
@@ -481,11 +481,11 @@ La cola inicial es el hilo de coser. Aproximadamente 10 pulgadas. Coser con una 
 3. Disminuir sobre los puntos 4 y 5.
 4. Cuente 3. El punto central debe quedar sobre el centro de la fila 1, con un paso en cada extremo.
 
-| What you count | What it means |
+| Qué cuentas | Qué significa |
 | --- | --- |
-| 5 | The decreases were plain stitches |
-| 3 | This is the row |
-| 1 | A decrease ate more than two stitches at an end |
+| 5 | Las disminuciones se tejieron como puntos normales |
+| 3 | Esta es la fila |
+| 1 | Una disminución se comió más de dos puntos en un extremo |
 
 #### La fila 3 es la punta.
 
@@ -514,7 +514,7 @@ La altura en el calibre de ejemplo es de aproximadamente 0,6 pulgadas, que son 3
 <figcaption>Diagrama. Cuente los puntos y las filas de la solapa antes del primer punto del bordado.</figcaption>
 </figure>
 
-![Close view of the gold eyes, pink nose, and three whiskers on each side](../../../assets/articles/black-cat-crochet-wallet-face.jpg "Ilustración.")
+![Vista de cerca de los ojos dorados, la nariz rosa y tres bigotes a cada lado](../../../assets/articles/black-cat-crochet-wallet-face.jpg "Ilustración.")
 
 1. Cierre la solapa antes del primer punto de bordado. La fila 1 ahora está en el pliegue superior. Las filas 8 y 9, las más estrechas, están en la parte inferior de la solapa.
 2. Cuente a través de la solapa cerrada desde el mismo borde cada vez. Las filas 1 a 7 tienen 16 puntos. La fila 8 tiene 14, por lo que el centro no tiene el mismo número de puntos que la fila 1.
@@ -579,7 +579,7 @@ Una nariz densa y satinada cubre el lugar donde deberían comenzar los bigotes. 
 
 ### Paso 6: orejas en el pliegue
 
-![Two black triangles on the top edge of a black rectangle](../../../assets/articles/cat-ears-illustration.jpg "Ilustración. Two ears on the fold, with a gap between them.")
+![Dos triángulos negros en el borde superior de un rectángulo negro](../../../assets/articles/cat-ears-illustration.jpg "Ilustración. Dos orejas en el pliegue, con un espacio entre ellas.")
 
 <figure class="diagram">
 <img src="/diagrams/cat-step-ears-on.svg" alt="Saltar 1 punto, oreja sobre 5, espacio de 4, oreja sobre 5, saltar 1. Las bases no deben tapar la abertura." width="480" height="244" loading="lazy" decoding="async" />
@@ -594,13 +594,13 @@ Una nariz densa y satinada cubre el lugar donde deberían comenzar los bigotes. 
 
 #### Los números de puntadas en el pliegue.
 
-| Fold stitches | What sits there |
+| Puntos del pliegue | Qué va ahí |
 | --- | --- |
-| 1 | Skip |
-| 2 through 6 | First ear |
-| 7 through 10 | Gap. The nose, between stitches 8 and 9, sits under the middle of this gap. |
-| 11 through 15 | Second ear |
-| 16 | Skip |
+| 1 | Saltar |
+| 2 a 6 | Primera oreja |
+| 7 a 10 | Espacio. La nariz, entre los puntos 8 y 9, queda bajo el centro de este espacio. |
+| 11 a 15 | Segunda oreja |
+| 16 | Saltar |
 
 <div class="tip">
 
@@ -629,7 +629,7 @@ Una base que une la abertura atrapa la pared frontal. Luego, la solapa se detien
 
 ### Paso 7: el chasquido
 
-![Mark the snap with a card inside, then sew the front wall only.](../../../assets/articles/black-cat-step-7.jpg "Ilustración. Mark the snap with a card inside, then sew the front wall only.")
+![Marca el broche con una tarjeta dentro y luego cose solo la pared delantera.](../../../assets/articles/black-cat-step-7.jpg "Ilustración. Marca el broche con una tarjeta dentro y luego cose solo la pared delantera.")
 
 <figure class="diagram">
 <img src="/diagrams/cat-step-snap.svg" alt="Marcar con una tarjeta en el interior. Bola debajo de la solapa de la fila 8 en su centro. Enchufe en el frente en la marca, solo por el frente." width="480" height="244" loading="lazy" decoding="async" />
@@ -671,14 +671,14 @@ Una puntada que ingresa al tubo frotará la tarjeta y se mostrará en el interio
 
 ### Paso 8: colas
 
-![Weave each tail inside the tube, then change direction once.](../../../assets/articles/black-cat-step-8.jpg "Ilustración. Weave each tail inside the tube, then change direction once.")
+![Esconde cada cola dentro del tubo y luego cambia de dirección una vez.](../../../assets/articles/black-cat-step-8.jpg "Ilustración. Esconde cada cola dentro del tubo y luego cambia de dirección una vez.")
 
 <figure class="diagram">
 <img src="/diagrams/cat-step-tails.svg" alt="Pasa cada cola dentro del tubo a lo largo de un pliegue, luego cambia de dirección una vez antes de cortarlo." width="480" height="244" loading="lazy" decoding="async" />
 <figcaption>Diagrama. Tejer dentro del tubo, luego girar la cola una vez.</figcaption>
 </figure>
 
-Entreteje las colas dentro del tubo a lo largo de un pliegue, luego cambia de dirección una vez, como en [weaving in ends](/weaving-in-ends-and-blocking/).
+Entreteje las colas dentro del tubo a lo largo de un pliegue, luego cambia de dirección una vez, como en [esconder las colas](/weaving-in-ends-and-blocking/).
 
 <figure class="diagram">
 <img src="/diagrams/cat-wallet-finished.svg" alt="Diagrama a escala. La billetera cerrada mide aproximadamente 4 pulgadas de ancho y 2,4 pulgadas de alto con orejas arriba. El bolsillo abierto con una tarjeta ID-1 dibujada en el interior, de aproximadamente 3,8 pulgadas de ancho y 2,3 pulgadas de profundidad en el interior sobre papel." width="480" height="652" loading="lazy" decoding="async" />
@@ -707,11 +707,11 @@ Al tejer una cola a lo largo de la abertura, o a lo largo de la parte inferior d
 
 #### Si una etapa sucedió demasiado pronto
 
-| What already happened | What to do | What does not change |
+| Qué ya pasó | Qué hacer | Qué no cambia |
 | --- | --- | --- |
-| The face was stitched before the flap was folded | Pick it out. Count again with the flap closed. | The stitch counts |
-| The snap was sewn before the card test, and the tube is tight | Rip the socket out, change hooks, and start over | The stitch counts |
-| An ear landed on the front rim | Move it to the back fold once you know which 16 stitches are the back | The stitch counts |
+| La cara se bordó antes de doblar la solapa | Quítala. Vuelve a contar con la solapa cerrada. | Los conteos de puntos |
+| El broche se cosió antes de la prueba de la tarjeta y el tubo queda justo | Arranca la hembra del broche, cambia de ganchillo y empieza de nuevo | Los conteos de puntos |
+| Una oreja quedó en el borde delantero | Pásala al pliegue trasero cuando sepas qué 16 puntos son la parte trasera | Los conteos de puntos |
 
 ##Hazlo tuyo
 
@@ -732,7 +732,7 @@ Al tejer una cola a lo largo de la abertura, o a lo largo de la parte inferior d
 
 ## Errores comunes y correcciones
 
-**Round 1 has 31 or 33 stitches.** Se trabajó la cadena omitida, o se saltó la primera cadena del otro lado. El primer punto bajo de la parte inferior va en la misma cadena que el último de arriba.
+**La vuelta 1 tiene 31 o 33 puntos.** Se trabajó la cadena omitida, o se saltó la primera cadena del otro lado. El primer punto bajo de la parte inferior va en la misma cadena que el último de arriba.
 
 **La unión se inclina.** Puede ocurrir una ligera inclinación incluso con el conteo correcto de rondas unidas. Cuente 32 puntos, excluya el punto raso de unión y ch 1, y trabaje el primer pb en el mismo punto que la unión. Establezca la posición de la solapa desde los pliegues laterales reales, no desde una costura que se haya desviado.
 
@@ -744,7 +744,7 @@ Al tejer una cola a lo largo de la abertura, o a lo largo de la parte inferior d
 
 **El broche no se juntará.** La solapa estaba cerrada sin apretar cuando la marcaste. Marcar con una tarjeta dentro de la billetera.
 
-**Row 8 comes out to 13 or 15.** Se disminuyó un extremo y el otro no, o una disminución se comió tres puntos.
+**La fila 8 da 13 o 15.** Se disminuyó un extremo y el otro no, o una disminución se comió tres puntos.
 
 1. La fila de abajo tiene 16.
 2. Disminuir en el par de puntos 1–2.
@@ -787,7 +787,7 @@ No. Sus espaldas se presionan contra el bolsillo y atrapan las cartas. El bordad
 
 ### ¿Es amigable para los zurdos?
 
-Sí. Las rondas viajan en sentido contrario. Los recuentos y la ubicación no cambian. Consulte [left-handed crochet](/left-handed-crochet/).
+Sí. Las rondas viajan en sentido contrario. Los recuentos y la ubicación no cambian. Consulte [ganchillo para zurdos](/left-handed-crochet/).
 
 ### ¿Puedo vender lo que hago?
 
@@ -864,11 +864,11 @@ Puede ser así en un lavado, si el hilo de bordar no destiñe.
 
 Cada billetera del conjunto enseña una construcción diferente:
 
-- [Ghost crochet wallet](/ghost-crochet-wallet/): dos paneles perfilados y dobladillo festoneado
-- [Pumpkin crochet wallet](/pumpkin-crochet-wallet/): punto elástico lateral hacia atrás y lengüeta en forma de hoja
-- [Witch hat crochet wallet](/witch-hat-crochet-wallet/): un divisor interior y un ojal trabajado
-- [Spiderweb crochet wallet](/spiderweb-crochet-wallet/): solapa puntiaguda y red bordada
+- [Cartera de fantasma a ganchillo](/ghost-crochet-wallet/): dos paneles perfilados y dobladillo festoneado
+- [Cartera de calabaza a ganchillo](/pumpkin-crochet-wallet/): punto elástico lateral hacia atrás y lengüeta en forma de hoja
+- [Cartera de sombrero de bruja a ganchillo](/witch-hat-crochet-wallet/): un divisor interior y un ojal trabajado
+- [Cartera de telaraña a ganchillo](/spiderweb-crochet-wallet/): solapa puntiaguda y red bordada
 
-Para dimensionar una billetera con solapa para cualquier pila de tarjetas, consulte el [Halloween card wallet](/halloween-crochet-card-wallet/). Las disminuciones se explican en [increases and decreases](/crochet-increase-decrease/).
+Para dimensionar una billetera con solapa para cualquier pila de tarjetas, consulte el [tarjetero de Halloween](/halloween-crochet-card-wallet/). Las disminuciones se explican en [aumentos y disminuciones](/crochet-increase-decrease/).
 
 La billetera para gatos se reduce a una ronda tejida alrededor de ambos lados de una cadena. Cuenta 32 al final de cada vuelta, prueba la tarjeta en la vuelta 10 y borda con la solapa cerrada.

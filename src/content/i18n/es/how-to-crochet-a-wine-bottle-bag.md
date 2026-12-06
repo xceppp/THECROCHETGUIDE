@@ -24,7 +24,7 @@ El patrón es simple, pero es alto, y dos cosas se confunden con facilidad. La b
 
 Términos EE. UU. El punto bajo EE. UU. es el punto bajo UK. [Abreviaturas](/crochet-abbreviations-chart/). Las imágenes son ilustraciones. Ninguna funda de esta página fue tejida ni probada en botella. Las medidas de botella abajo son un ejemplo inventado.
 
-![Una funda verde salvia con cordón alrededor de una botella lisa](../../../assets/articles/how-to-crochet-a-wine-bottle-bag-result.jpg "Illustración. Tubo y cordón. No es ajuste probado en botella real.")
+![Una funda verde salvia con cordón alrededor de una botella lisa](../../../assets/articles/how-to-crochet-a-wine-bottle-bag-result.jpg "Ilustración. Tubo y cordón. No es ajuste probado en botella real.")
 
 
 ## Mide la botella

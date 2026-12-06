@@ -26,11 +26,11 @@ Ces cinq ont été dimensionnés sur papier par rapport à une carte bancaire st
 1. Tous cinq sont prévus pour du fil worsted et un crochet US G/6 (4,0 mm).
 2. Faites un échantillon simple en maille serrée. Il vérifie l’échantillon que le chat, le fantôme, le chapeau et la toile supposent.
 3. Ne considérez pas cet échantillon comme la preuve qu’une carte entrera.
-4. Ne servez pas de cet échantillon pour la citrouille. La citrouille se travaille en boucle arrière uniquement.
+4. Ne vous servez pas de cet échantillon pour la citrouille. La citrouille se travaille en boucle arrière uniquement.
 5. Chaque modèle indique la rangée où glisser une vraie carte.
 
 <figure class="diagram">
-<img src="/diagrams/halloween-wallets-compare.svg" alt="Diagram. The five wallets side by side. Black cat: a seamless tube with ears and a snap. Ghost: two shaped panels joined by one edging round. Pumpkin: sideways ribs, folded, with a leaf tab. Witch hat: three zones, an inner divider, and a buttonhole. Spiderweb: a pointed flap with embroidery and a loop." width="480" height="684" loading="lazy" decoding="async" />
+<img src="/diagrams/halloween-wallets-compare.svg" alt="Schéma. Les cinq porte-cartes côte à côte. Chat noir : un tube sans couture avec oreilles et pression. Fantôme : deux panneaux modelés joints par un tour de bordure. Citrouille : côtes travaillées de côté, pliées, avec un onglet feuille. Chapeau de sorcière : trois zones, une cloison intérieure et une boutonnière. Toile d’araignée : un rabat pointu brodé et une boucle." width="480" height="684" loading="lazy" decoding="async" />
 <figcaption>Schéma. Cinq constructions. Les côtes de la citrouille sont en boucle arrière uniquement, donc l’échantillon en hauteur diffère.</figcaption>
 </figure>
 
@@ -65,7 +65,7 @@ Ces cinq ont été dimensionnés sur papier par rapport à une carte bancaire st
 1. Ouvrez le [porte-cartes chapeau de sorcière](/witch-hat-crochet-wallet/).
 2. Niveau : intermédiaire.
 3. Travaillez un rectangle violet avec une boutonnière intégrée.
-4. Ajoutez une cloison intérieure pour deux poches, et une appliqué chapeau noir et orange.
+4. Ajoutez une cloison intérieure pour deux poches, et un appliqué chapeau noir et orange.
 
 #### Toile d’araignée
 
@@ -153,7 +153,7 @@ Si vous avez besoin d’un porte-cartes pour un nombre précis de cartes, ou vou
 
 <div class="warning">
 
-Un échantillon conforme ne signifie que que la taille de maille est dans la plage. Coutures, assemblages et rabat modifient encore l’ouverture. Glissez une vraie carte à l’étape indiquée par chaque modèle avant de coudre la fermeture.
+Un échantillon conforme signifie seulement que la taille de maille est dans la plage. Coutures, assemblages et rabat modifient encore l’ouverture. Glissez une vraie carte à l’étape indiquée par chaque modèle avant de coudre la fermeture.
 
 </div>
 
@@ -202,775 +202,775 @@ Un échantillon conforme ne signifie que que la taille de maille est dans la pla
 2. C’est pourquoi le crochet est plus petit que la plupart des étiquettes worsted le suggèrent.
 3. Si l’échantillon est mou et laisse de grands trous, descendez d’un crochet même si le nombre de mailles est proche.
 
-## What is actually different about the five builds
+## Ce qui distingue vraiment les cinq constructions
 
-#### Do not copy a count from one page onto another
+#### Ne recopiez pas un compte d’une page sur une autre
 
-1. The five wallets share a holiday and a card size. They do not share a construction.
-2. If you copy the cat's round count onto the witch hat rectangle, you will not get a wider cat.
-3. You will get a rectangle with the wrong number of rows and no divider.
-4. Each linked page owns its counts.
-5. This page is the comparison. Choose one build, then follow that page without mixing it with the others.
+1. Les cinq porte-cartes partagent une fête et une taille de carte. Ils ne partagent pas une construction.
+2. Si vous recopiez le nombre de tours du chat sur le rectangle du chapeau de sorcière, vous n’obtiendrez pas un chat plus large.
+3. Vous obtiendrez un rectangle avec un mauvais nombre de rangées et sans cloison.
+4. Chaque page liée détient ses propres comptes.
+5. Cette page sert à comparer. Choisissez une construction, puis suivez sa page sans la mélanger avec les autres.
 
 <figure class="diagram">
-<img src="/diagrams/wallets-hub-guide-builds.svg" alt="Five wallet builds: a cat tube with no side seams, two ghost panels, sideways pumpkin ribs with one fold, a witch hat rectangle in three zones, and a spiderweb rectangle with a pointed flap." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. Five builds. The stitch counts stay on each pattern page and do not travel with you.</figcaption>
+<img src="/diagrams/wallets-hub-guide-builds.svg" alt="Cinq constructions de porte-cartes : un tube chat sans couture latérale, deux panneaux fantôme, des côtes de citrouille travaillées de côté avec un pli, un rectangle chapeau de sorcière en trois zones, et un rectangle toile d’araignée à rabat pointu." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Schéma. Cinq constructions. Les nombres de mailles restent sur chaque page de modèle et ne voyagent pas avec vous.</figcaption>
 </figure>
 
-#### The black cat is a tube
+#### Le chat noir est un tube
 
-1. Chain and work along both sides of that chain, so the chain becomes the bottom fold and the pocket has no side seams to sew.
-2. Grow the flap from the back half of the last round.
-3. Sew the ears as separate triangles on the fold.
-4. Close with a snap.
-5. The new skill is working both sides of a chain and then stopping the tube so a flap can start.
-6. Round joins can drift. The cat pattern tells you to set the flap from the side folds you can see, not from a seam that has leaned.
-7. Read [black cat crochet wallet](/black-cat-crochet-wallet/) for the round-by-round counts.
-8. Do not invent a new round count on this page to make it deeper.
-9. If the card test at the round that pattern names is too shallow, that page is where an extra round is explained.
+1. Faites une chaîne et travaillez le long de ses deux côtés : la chaîne devient le pli du bas et la poche n’a aucune couture latérale à coudre.
+2. Faites pousser le rabat depuis la moitié arrière du dernier tour.
+3. Cousez les oreilles, deux triangles séparés, sur le pli.
+4. Fermez avec une pression.
+5. La nouvelle technique consiste à travailler les deux côtés d’une chaîne, puis à arrêter le tube pour commencer un rabat.
+6. Les raccords de tours peuvent dériver. Le modèle chat vous dit de placer le rabat à partir des plis latéraux visibles, pas d’un raccord qui a penché.
+7. Lisez le [porte-cartes chat noir](/black-cat-crochet-wallet/) pour les comptes tour par tour.
+8. N’inventez pas sur cette page un nouveau nombre de tours pour l’approfondir.
+9. Si le test carte, au tour indiqué par ce modèle, montre une poche trop peu profonde, c’est cette page qui explique le tour supplémentaire.
 
-#### What the cat tube should look like before any ear
+#### À quoi doit ressembler le tube chat avant les oreilles
 
-1. See a flat tube.
-2. See the same number of stitches on the front face and the back face.
-3. See the starting chain acting as the bottom, and an open top.
-4. If you see two seams already, you folded a rectangle and sewed it. That is a different wallet.
-5. If the tube twists, the return side of the chain was worked with the fabric flipped.
-6. Lay it flat with the join at one side fold before you pick the 16 stitches the flap will grow from.
-7. A flap that starts in the middle of a face will close crooked even if every later row is counted correctly.
+1. Vous voyez un tube à plat.
+2. Vous voyez le même nombre de mailles sur la face avant et sur la face arrière.
+3. Vous voyez la chaîne de départ servir de fond, et un haut ouvert.
+4. Si vous voyez déjà deux coutures, vous avez plié un rectangle et l’avez cousu. C’est un autre porte-cartes.
+5. Si le tube vrille, le côté retour de la chaîne a été travaillé avec le tissu retourné.
+6. Posez-le à plat, raccord sur un pli latéral, avant de choisir les 16 mailles d’où partira le rabat.
+7. Un rabat qui part du milieu d’une face fermera de travers, même si chaque rangée suivante est bien comptée.
 
 <div class="tip">
 
-The face is embroidered with the flap closed, so row 1 of the flap is at the top fold and the shorter rows are at the bottom edge. Stitching the face while the flap stands up puts the eyes near the snap. Gold eyes, a small nose, and whiskers stay on the flap only. Thread on the underside of the flap rubs the front of the wallet every time it opens, so the cat pattern keeps those carries short and unknotted.
+Le visage se brode rabat fermé : la rangée 1 du rabat est au pli du haut et les rangées plus courtes sont au bord inférieur. Broder le visage rabat dressé place les yeux près de la pression. Les yeux dorés, le petit nez et les moustaches restent uniquement sur le rabat. Le fil sous le rabat frotte le devant du porte-cartes à chaque ouverture, c’est pourquoi le modèle chat garde ces passages de fil courts et sans nœud.
 
 </div>
 
-#### The ghost is two panels and one joining round
+#### Le fantôme, c’est deux panneaux et un tour d’assemblage
 
-1. There is no flap.
-2. The face is the outside of the taller back panel, above the pocket, so cards sit behind the ghost's middle and do not stretch the embroidery.
-3. The front panel is shorter. Its top edge is the pocket opening and stays unworked.
-4. One edging round joins the layers, scallops the hem, and climbs the head.
-5. The snap is hidden inside, sewn while both panels are still flat.
-6. That order is the whole difficulty.
-7. If you join first and embroider second, the face yarn is trapped between layers or the opening gets sewn shut while you are trying to reach the inside.
+1. Il n’y a pas de rabat.
+2. Le visage est sur l’extérieur du panneau arrière, plus haut, au-dessus de la poche : les cartes se logent derrière le milieu du fantôme et n’étirent pas la broderie.
+3. Le panneau avant est plus court. Son bord supérieur forme l’ouverture de la poche et reste non travaillé.
+4. Un seul tour de bordure assemble les épaisseurs, festonne l’ourlet et remonte autour de la tête.
+5. La pression est cachée à l’intérieur, cousue pendant que les deux panneaux sont encore à plat.
+6. Toute la difficulté tient dans cet ordre.
+7. Si vous assemblez d’abord et brodez ensuite, le fil du visage se retrouve coincé entre les épaisseurs, ou l’ouverture se coud pendant que vous essayez d’atteindre l’intérieur.
 
-#### Match the ghost panels before the round
+#### Accordez les panneaux du fantôme avant le tour
 
-1. Read [ghost crochet wallet](/ghost-crochet-wallet/) before you chain either panel.
-2. Match the hems and the stitch counts while both pieces are separate.
-3. If the numbers match and one panel is still wider on a ruler, remake the odd panel.
-4. Do not stretch it to fit. A stretched panel springs back and the scallops pucker.
-5. The joining round has a place where you must switch from working through both layers to working through the back panel alone.
-6. That place is the top of the front panel. Mark it before you start the round.
-7. Slide a card in before the round, too.
-8. If the card will not pass, the clips are pinching the opening. Move them to the sides.
+1. Lisez le [porte-cartes fantôme](/ghost-crochet-wallet/) avant de monter la chaîne de l’un ou l’autre panneau.
+2. Accordez les ourlets et les nombres de mailles tant que les deux pièces sont séparées.
+3. Si les nombres concordent mais qu’un panneau reste plus large à la règle, refaites le panneau différent.
+4. Ne l’étirez pas pour l’ajuster. Un panneau étiré se rétracte et les festons froncent.
+5. Le tour d’assemblage comporte un endroit où vous passez du travail à travers les deux épaisseurs au travail dans le seul panneau arrière.
+6. Cet endroit est le haut du panneau avant. Marquez-le avant de commencer le tour.
+7. Glissez aussi une carte avant le tour.
+8. Si la carte ne passe pas, les pinces pincent l’ouverture. Déplacez-les sur les côtés.
 
-#### Why the ghost takes the longest
+#### Pourquoi le fantôme prend le plus de temps
 
-1. The ghost takes longest of the five because of that round, not because the panels are hard.
-2. Straight rows are straight rows.
-3. The round is where a missed skip ruins the four scallops, and where one careless stitch across the front's top edge deletes the pocket.
-4. The [ghost mini wallet](/ghost-crochet-mini-wallet/) is the other ghost on this site: a smaller flap-style piece, a folded rectangle, not these two panels.
-5. Do not mix their counts.
-6. If you want the most character and you can follow a counted round, make this one.
-7. If you want a flap, you are looking at the mini, or at the cat, the witch hat, or the spiderweb.
+1. Le fantôme est le plus long des cinq à cause de ce tour, pas parce que les panneaux sont difficiles.
+2. Des rangées droites restent des rangées droites.
+3. C’est dans ce tour qu’une maille sautée oubliée ruine les quatre festons, et qu’une seule maille distraite sur le bord supérieur du devant supprime la poche.
+4. Le [mini porte-cartes fantôme](/ghost-crochet-mini-wallet/) est l’autre fantôme du site : une pièce plus petite à rabat, un rectangle plié, pas ces deux panneaux.
+5. Ne mélangez pas leurs comptes.
+6. Si vous voulez le plus de caractère et savez suivre un tour compté, faites celui-ci.
+7. Si vous voulez un rabat, regardez plutôt le mini, ou le chat, le chapeau de sorcière ou la toile d’araignée.
 
 <div class="warning">
 
-One stitch across the front panel's top edge deletes the pocket. Mark that edge before the joining round.
+Une seule maille sur le bord supérieur du panneau avant supprime la poche. Marquez ce bord avant le tour d’assemblage.
 
 </div>
 
-#### The pumpkin is sideways ribbing, folded once
+#### La citrouille, ce sont des côtes travaillées de côté, pliées une fois
 
-1. The rows run across the width you will fold in half.
-2. Back-loop stitches leave a raised rib on the surface.
-3. Those ribs run up and down after you turn the piece the right way, which is why it reads as a pumpkin instead of as a striped rectangle.
-4. There is no flap rectangle.
-5. A green leaf tab comes over the opening, a rolled stem anchors that tab, and a snap closes it.
-6. Embroider the face before the fold, on the half that will be the front.
-7. Leave the tab's landing rectangle empty so you do not stitch the fold shut.
+1. Les rangées traversent la largeur que vous plierez en deux.
+2. Les mailles en boucle arrière laissent une côte en relief à la surface.
+3. Une fois la pièce tournée dans le bon sens, ces côtes sont verticales : c’est pourquoi on y voit une citrouille plutôt qu’un rectangle rayé.
+4. Il n’y a pas de rectangle de rabat.
+5. Un onglet feuille vert passe sur l’ouverture, une tige roulée ancre cet onglet, et une pression le ferme.
+6. Brodez le visage avant le pli, sur la moitié qui sera le devant.
+7. Laissez vide le rectangle où se pose l’onglet, pour ne pas coudre le pli fermé.
 
-#### Stop the pumpkin on a measurement
+#### Arrêtez la citrouille sur une mesure
 
-1. Read [pumpkin crochet wallet](/pumpkin-crochet-wallet/) for the row instructions.
-2. This hub will not restate them as a second pattern.
-3. What matters for the choice is the fabric. Back-loop rows are a different gauge from plain single crochet.
-4. The four other wallets can share one plain swatch. The pumpkin cannot.
-5. Work until the piece measures 4.25 inches, and stop on an even row, instead of trusting a row count copied from a plain-single-crochet swatch.
-6. If you stop at a number you remember from the witch hat, the pumpkin will be the wrong width and the ribs will not match the face chart on that page.
+1. Lisez le [porte-cartes citrouille](/pumpkin-crochet-wallet/) pour les instructions de rangées.
+2. Cette page ne les reprend pas comme second modèle.
+3. Ce qui compte pour choisir, c’est le tissu. Les rangées en boucle arrière n’ont pas le même échantillon que la maille serrée simple.
+4. Les quatre autres porte-cartes peuvent partager un même échantillon simple. Pas la citrouille.
+5. Travaillez jusqu’à ce que la pièce mesure 4,25 pouces et arrêtez sur une rangée paire, au lieu de vous fier à un nombre de rangées tiré d’un échantillon en maille serrée simple.
+6. Si vous vous arrêtez à un nombre retenu du chapeau de sorcière, la citrouille n’aura pas la bonne largeur et les côtes ne correspondront pas à la grille du visage de cette page.
 
-| Pumpkin check | Right | Wrong |
+| Contrôle citrouille | Juste | Faux |
 | --- | --- | --- |
-| Width | Work to 4.25 inches, stop on an even row | A row count borrowed from the witch hat or the plain swatch |
-| Fold | Right side out, ribs and face outside, two rims open at the top | A second fold, or the face on the inside |
-| Seams | Side seams only, loose enough that a card still slides | A tight whipstitch that binds the card at the edge |
+| Largeur | Travailler jusqu’à 4,25 pouces, arrêter sur une rangée paire | Un nombre de rangées emprunté au chapeau de sorcière ou à l’échantillon simple |
+| Pli | Endroit dehors, côtes et visage à l’extérieur, deux bords ouverts en haut | Un second pli, ou le visage à l’intérieur |
+| Coutures | Coutures latérales seulement, assez souples pour qu’une carte glisse encore | Un point de surjet serré qui bloque la carte au bord |
 
-1. Fold right side out so the ribs and the face stay outside.
-2. The two rims meet at the top and stay open.
-3. The side seams are the only seams.
-4. A tight whipstitch makes a card bind at the edge even when the width on paper looked fine.
-5. After the seams, slide a card in again.
-6. If it sticks, loosen those stitches.
-7. Do not add a second fold.
+1. Pliez endroit dehors pour garder les côtes et le visage à l’extérieur.
+2. Les deux bords se rejoignent en haut et restent ouverts.
+3. Les coutures latérales sont les seules coutures.
+4. Un point de surjet serré bloque la carte au bord, même quand la largeur semblait bonne sur papier.
+5. Après les coutures, glissez de nouveau une carte.
+6. Si elle accroche, desserrez ces points.
+7. N’ajoutez pas de second pli.
 
-#### The witch hat is one rectangle in three zones, plus a divider
+#### Le chapeau de sorcière est un rectangle en trois zones, plus une cloison
 
-1. Front, back, and flap are rows of the same piece, not three fabrics sewn end to end.
-2. A buttonhole is worked into a flap row.
-3. An inner divider, a row shorter than the front so it hides under the rim, makes two pockets of the same plan size: cards on one side, folded cash or a pass on the other.
-4. The side seams go through three layers where the divider is present and through two layers past it.
-5. The hat is an appliqué sewn to the flap, and it has to stay clear of the buttonhole.
+1. Le devant, le dos et le rabat sont des rangées de la même pièce, pas trois tissus cousus bout à bout.
+2. Une boutonnière se travaille dans une rangée du rabat.
+3. Une cloison intérieure, plus courte d’une rangée que le devant pour se cacher sous le bord, forme deux poches de même taille prévue : les cartes d’un côté, des billets pliés ou un titre de transport de l’autre.
+4. Les coutures latérales traversent trois épaisseurs là où se trouve la cloison, et deux épaisseurs au-delà.
+5. Le chapeau est un appliqué cousu sur le rabat, et il doit laisser la boutonnière dégagée.
 
-#### The skill you are choosing on the witch hat
+#### La technique que vous choisissez avec le chapeau de sorcière
 
-1. Read [witch hat crochet wallet](/witch-hat-crochet-wallet/) for the zone row numbers and the buttonhole row.
-2. The skill is a hole made of chains and skipped stitches, then a return row that puts the stitch count back, then a seam that does not leave a gap under the divider.
-3. A gap at the bottom of the divider lets a card slip from one pocket into the other.
-4. The pattern tells you to test one card in each pocket before you trust the seam.
-5. The hat is decoration with a placement rule: if the brim covers the hole, the button cannot pass.
-6. Pin the hat with the flap closed, the way it will be worn, and look at the hole before you sew the brim down.
+1. Lisez le [porte-cartes chapeau de sorcière](/witch-hat-crochet-wallet/) pour les numéros de rangées de chaque zone et la rangée de boutonnière.
+2. La technique : un trou fait de mailles en l’air et de mailles sautées, puis une rangée retour qui rétablit le nombre de mailles, puis une couture qui ne laisse aucun jour sous la cloison.
+3. Un jour au bas de la cloison laisse une carte glisser d’une poche à l’autre.
+4. Le modèle vous demande de tester une carte dans chaque poche avant de vous fier à la couture.
+5. Le chapeau est une décoration avec une règle de placement : si le bord du chapeau couvre le trou, le bouton ne peut pas passer.
+6. Épinglez le chapeau rabat fermé, tel qu’il sera porté, et regardez le trou avant de coudre le bord.
 
-#### The spiderweb is one rectangle, a pointed flap, and surface embroidery
+#### La toile d’araignée, c’est un rectangle, un rabat pointu et une broderie de surface
 
-1. The crochet is plain single crochet until the flap.
-2. On the flap, both ends decrease on every row until you have a point.
-3. A chain loop at that point is the closure, because a buttonhole cannot sit in the last few stitches of a point.
-4. The web is backstitch on the closed flap: spokes and rings in white, then a small purple spider.
-5. Sew the button where the loop actually lands, with cards inside, through the front wall only.
+1. Le crochet est en maille serrée simple jusqu’au rabat.
+2. Sur le rabat, les deux extrémités diminuent à chaque rangée jusqu’à former une pointe.
+3. Une boucle de mailles en l’air à cette pointe sert de fermeture, car une boutonnière ne tient pas dans les dernières mailles d’une pointe.
+4. La toile est brodée au point arrière sur le rabat fermé : rayons et cercles en blanc, puis une petite araignée violette.
+5. Cousez le bouton là où la boucle tombe vraiment, cartes à l’intérieur, à travers la paroi avant seulement.
 
-#### Choose the spiderweb when you would rather draw
+#### Choisissez la toile d’araignée si vous préférez dessiner
 
-1. Read [spiderweb crochet wallet](/spiderweb-crochet-wallet/) for the decrease rows and the loop.
-2. Choose this one when you would rather draw with a needle than shape a tube or join two panels.
-3. The crochet has to be even enough that the spokes do not wobble, and firm enough that a button does not tear out.
-4. It does not have to teach you rounds, ribbing, or a three-layer seam.
-5. If you embroider before the flap's closed direction is fixed, the web will be upside down when the wallet shuts.
-6. Close the flap, see which face is outside, and then stitch.
+1. Lisez le [porte-cartes toile d’araignée](/spiderweb-crochet-wallet/) pour les rangées de diminution et la boucle.
+2. Choisissez celui-ci si vous préférez dessiner à l’aiguille plutôt que modeler un tube ou assembler deux panneaux.
+3. Le crochet doit être assez régulier pour que les rayons ne tremblent pas, et assez ferme pour qu’un bouton ne s’arrache pas.
+4. Il n’a pas à vous apprendre les tours, les côtes ou une couture à trois épaisseurs.
+5. Si vous brodez avant que le sens du rabat fermé soit fixé, la toile sera à l’envers quand le porte-cartes se ferme.
+6. Fermez le rabat, regardez quelle face est à l’extérieur, puis brodez.
 
-| Build | Fabric path | Closure | When the face goes on |
+| Construction | Parcours du tissu | Fermeture | Quand poser le visage |
 | --- | --- | --- | --- |
-| Cat | Tube, both sides of a chain | Snap | Flap closed |
-| Ghost | Two panels, one edging round | Hidden snap | Back panel, before the join |
-| Pumpkin | Sideways back-loop ribs, one fold | Leaf tab and snap | Before the fold, off the tab's rectangle |
-| Witch hat | One rectangle, three zones, divider | Worked buttonhole | Flap closed, hat clear of the hole |
-| Spiderweb | Rectangle, then decreases to a point | Chain loop | After you know which way the point hangs |
+| Chat | Tube, deux côtés d’une chaîne | Pression | Rabat fermé |
+| Fantôme | Deux panneaux, un tour de bordure | Pression cachée | Panneau arrière, avant l’assemblage |
+| Citrouille | Côtes boucle arrière de côté, un pli | Onglet feuille et pression | Avant le pli, hors du rectangle de l’onglet |
+| Chapeau de sorcière | Un rectangle, trois zones, cloison | Boutonnière travaillée | Rabat fermé, chapeau loin du trou |
+| Toile d’araignée | Rectangle, puis diminutions jusqu’à une pointe | Boucle de mailles en l’air | Une fois connu le sens dans lequel pend la pointe |
 
-## How to see the gauge, including the pumpkin's
+## Lire l’échantillon, y compris celui de la citrouille
 
 <figure class="diagram">
-<img src="/diagrams/wallets-hub-guide-gauge.svg" alt="Two swatches. Plain single crochet at 16 stitches and 20 rows to 4 inches for four wallets. A back-loop swatch with ribs for the pumpkin, worked to 4.25 inches." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. Four wallets share the plain swatch. The pumpkin needs its own back-loop swatch.</figcaption>
+<img src="/diagrams/wallets-hub-guide-gauge.svg" alt="Deux échantillons. Maille serrée simple à 16 mailles et 20 rangées pour 4 pouces pour quatre porte-cartes. Un échantillon en boucle arrière avec côtes pour la citrouille, travaillé jusqu’à 4,25 pouces." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Schéma. Quatre porte-cartes partagent l’échantillon simple. La citrouille demande son propre échantillon en boucle arrière.</figcaption>
 </figure>
 
-#### Measure the middle, not the edge
+#### Mesurez le milieu, pas le bord
 
-1. Make a single crochet swatch about 5 inches square on the US G/6 (4.0 mm) hook.
-2. Measure the middle 4 inches, not the edge, the way the [gauge guide](/crochet-gauge/) describes.
-3. The edge lies. The middle is the fabric.
-4. If that middle is 16 stitches and 20 rows, the cat, ghost, witch hat, and spiderweb are at the gauge those patterns assume.
-5. If you count 17 or 18 stitches in that 4 inches, each stitch is smaller than the plan and the same counts will make a narrower wallet. Go up a hook size and swatch again.
-6. If you count 14 or 15, each stitch is larger and the wallet will come out wide and soft. Go down a hook size.
-7. Do not fix a 14-stitch gauge by crocheting tighter on the next row. Tension you force for one row will not hold for a whole wallet.
+1. Faites un échantillon en maille serrée d’environ 5 pouces carrés au crochet US G/6 (4,0 mm).
+2. Mesurez les 4 pouces du milieu, pas le bord, comme l’explique le [guide échantillon](/crochet-gauge/).
+3. Le bord trompe. Le milieu, c’est le tissu.
+4. Si ce milieu donne 16 mailles et 20 rangées, le chat, le fantôme, le chapeau de sorcière et la toile d’araignée sont à l’échantillon supposé par ces modèles.
+5. Si vous comptez 17 ou 18 mailles sur ces 4 pouces, chaque maille est plus petite que prévu et les mêmes comptes donneront un porte-cartes plus étroit. Montez d’une taille de crochet et refaites un échantillon.
+6. Si vous en comptez 14 ou 15, chaque maille est plus grande et le porte-cartes sortira large et mou. Descendez d’une taille de crochet.
+7. Ne corrigez pas un échantillon à 14 mailles en crochetant plus serré à la rangée suivante. Une tension forcée sur une rangée ne tiendra pas sur tout un porte-cartes.
 
-#### Stitch gauge and row gauge can fail separately
+#### L’échantillon en mailles et l’échantillon en rangées peuvent dévier séparément
 
-1. You can have 16 stitches and 18 rows, or 16 stitches and 22 rows.
-2. The width plan can be right while the depth plan moves.
-3. On the cat, depth is rounds.
-4. On the ghost, depth is the front panel's rows plus what the hem join takes.
-5. On the witch hat and the spiderweb, depth is the front and back row blocks.
-6. If your row gauge is off, do not rewrite those blocks on this page.
-7. Make the wallet at the pattern's row counts, run the card test that pattern names, and use that pattern's own note if the card sticks out the top.
-8. A hub chart of new row counts would disagree with the pages you are about to follow.
+1. Vous pouvez avoir 16 mailles et 18 rangées, ou 16 mailles et 22 rangées.
+2. La largeur prévue peut être juste pendant que la profondeur prévue bouge.
+3. Sur le chat, la profondeur se compte en tours.
+4. Sur le fantôme, la profondeur correspond aux rangées du panneau avant plus ce que prend l’assemblage de l’ourlet.
+5. Sur le chapeau de sorcière et la toile d’araignée, la profondeur correspond aux blocs de rangées du devant et du dos.
+6. Si votre échantillon en rangées est décalé, ne réécrivez pas ces blocs sur cette page.
+7. Faites le porte-cartes avec les nombres de rangées du modèle, faites le test carte qu’il indique, et suivez la note propre à ce modèle si la carte dépasse en haut.
+8. Un tableau de nouveaux nombres de rangées sur cette page contredirait les pages que vous allez suivre.
 
-#### Swatch the pumpkin a second time
+#### Faites un second échantillon pour la citrouille
 
-1. The pumpkin is the exception you swatch twice.
-2. Back-loop single crochet often has a different row gauge from plain single crochet, because the hook is under one loop and the fabric packs differently.
-3. Make a second small swatch in the back loop only.
-4. Use it to see how many rows you need to reach a measured 4.25 inches.
-5. The pumpkin pattern works to that length and asks for an even row at the end.
-6. If your back-loop swatch says 4.25 inches arrives at a different even number than the example, follow the tape.
-7. The example is an illustration of the gauge, not a number that overrides the ruler.
+1. La citrouille est l’exception pour laquelle on fait deux échantillons.
+2. La maille serrée en boucle arrière a souvent un échantillon en rangées différent de la maille serrée simple, parce que le crochet passe sous une seule boucle et que le tissu se tasse autrement.
+3. Faites un second petit échantillon en boucle arrière uniquement.
+4. Servez-vous-en pour voir combien de rangées il faut pour atteindre 4,25 pouces mesurés.
+5. Le modèle citrouille se travaille jusqu’à cette longueur et demande de finir sur une rangée paire.
+6. Si votre échantillon en boucle arrière atteint 4,25 pouces sur un autre nombre pair que l’exemple, suivez le mètre ruban.
+7. L’exemple illustre l’échantillon ; ce n’est pas un nombre qui l’emporte sur la règle.
 
 <div class="warning">
 
-Follow the tape to 4.25 inches and stop on an even row. A row count copied from the plain swatch will make the pumpkin the wrong width.
+Suivez le mètre ruban jusqu’à 4,25 pouces et arrêtez sur une rangée paire. Un nombre de rangées tiré de l’échantillon simple donnera une citrouille de mauvaise largeur.
 
 </div>
 
-#### Yarn estimate from the pattern's own multiple
+#### Estimer le fil avec le multiple du modèle
 
-1. Weigh the plain swatch if you want a yarn estimate.
-2. Each pattern gives its fabric area as a multiple of a 4 inch square.
-3. Weigh a known square, multiply by that pattern's multiple, and add a little for sewing yarn and scraps.
-4. This page does not add a second set of multiples.
-5. Use the multiple printed on the pattern you chose.
-6. A guess in grams, copied from a different wallet, is how you run out of black on the last row of the flap.
+1. Pesez l’échantillon simple si vous voulez une estimation du fil.
+2. Chaque modèle donne la surface de son tissu comme multiple d’un carré de 4 pouces.
+3. Pesez un carré connu, multipliez par le multiple de ce modèle, et ajoutez un peu pour le fil de couture et les chutes.
+4. Cette page n’ajoute pas une seconde série de multiples.
+5. Utilisez le multiple imprimé sur le modèle choisi.
+6. Une estimation en grammes reprise d’un autre porte-cartes, c’est comme ça qu’on manque de noir à la dernière rangée du rabat.
 
-#### Blot a scrap before you trust the dye
+#### Tamponnez une chute avant de vous fier à la teinture
 
-1. Wash a scrap if the colors might bleed.
-2. Black on cream is the ghost's risk.
-3. Orange and black on purple is the witch hat's risk.
-4. Green on orange is the pumpkin's risk.
-5. Blot a wet scrap on a white paper towel before you wash a finished wallet.
-6. The hub cannot tell you whether your brand of yarn is colorfast. The towel can.
+1. Lavez une chute si les couleurs risquent de déteindre.
+2. Le noir sur crème est le risque du fantôme.
+3. L’orange et le noir sur violet, celui du chapeau de sorcière.
+4. Le vert sur orange, celui de la citrouille.
+5. Tamponnez une chute mouillée sur un essuie-tout blanc avant de laver un porte-cartes fini.
+6. Cette page ne peut pas vous dire si votre marque de fil est grand teint. L’essuie-tout, si.
 
-#### Firm fabric, smaller hook
+#### Tissu ferme, crochet plus petit
 
-1. Firm fabric matters more here than it does in a hat or a blanket.
-2. The hook is smaller than most worsted labels suggest because a card wallet should not sag open.
-3. If the swatch is soft and you can see large holes between stitches, go down a hook even if the stitch count is close.
-4. Holes are where a card corner catches.
-5. Cotton shows stitch detail and holds a buttonhole better than a fluffy acrylic.
-6. Acrylic can still be used if it hits the gauge and the fabric feels firm. The pattern pages say that directly.
-7. Fuzzy yarn hides the ribs, the web, and the decreases, and it sheds into the pocket.
+1. Un tissu ferme compte plus ici que pour un bonnet ou une couverture.
+2. Le crochet est plus petit que ce que suggèrent la plupart des étiquettes worsted, parce qu’un porte-cartes ne doit pas bâiller.
+3. Si l’échantillon est mou et laisse voir de grands trous entre les mailles, descendez d’un crochet même si le nombre de mailles est proche.
+4. C’est dans les trous qu’un coin de carte accroche.
+5. Le coton montre le détail des mailles et tient une boutonnière mieux qu’un acrylique duveteux.
+6. L’acrylique reste possible s’il atteint l’échantillon et que le tissu est ferme au toucher. Les pages des modèles le disent clairement.
+7. Un fil duveteux cache les côtes, la toile et les diminutions, et il peluche dans la poche.
 
-## Where the card goes in, wallet by wallet
+## Où entre la carte, porte-cartes par porte-cartes
 
-#### The card and the paper plan
+#### La carte et le plan sur papier
 
-1. A standard US bank card is 3.370 by 2.125 inches, the ISO/IEC 7810 ID-1 size.
-2. The outside sizes in the table above are worked from 16 single crochet and 20 rows to 4 inches.
-3. The insides are smaller than the outsides because folds, seams, and edging take some of the width.
-4. The glance size on this page, pockets about 3.8 to 3.9 inches inside, is that paper plan across the set.
-5. It is not a measurement from a finished stack of wallets.
-6. A plan that looks 0.2 inch too narrow will not stretch enough to become honest.
-7. If your card binds, fix the gauge or the seam.
-8. Do not pull the card through and call it a fit.
+1. Une carte bancaire US standard mesure 3,370 sur 2,125 pouces, taille ISO/IEC 7810 ID-1.
+2. Les tailles extérieures du tableau ci-dessus sont calculées à partir de 16 mailles serrées et 20 rangées pour 4 pouces.
+3. Les intérieurs sont plus petits que les extérieurs, car plis, coutures et bordure prennent une partie de la largeur.
+4. La taille donnée en résumé sur cette page, des poches d’environ 3,8 à 3,9 pouces à l’intérieur, correspond à ce plan sur papier pour l’ensemble de la série.
+5. Ce n’est pas une mesure prise sur une pile de porte-cartes finis.
+6. Un plan qui semble trop étroit de 0,2 pouce ne s’étirera pas assez pour devenir juste.
+7. Si votre carte bloque, corrigez l’échantillon ou la couture.
+8. Ne forcez pas la carte pour la faire passer en disant que ça rentre.
 
 <figure class="diagram">
-<img src="/diagrams/wallets-hub-guide-card-test.svg" alt="Card test timing for five wallets: cat at round 10, ghost before joining, pumpkin before the fold, witch hat in both pockets, spiderweb before the seams and again when the loop is marked." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. Each pattern names its own moment for a real card. These insides are plans from the example gauge.</figcaption>
+<img src="/diagrams/wallets-hub-guide-card-test.svg" alt="Moment du test carte pour les cinq porte-cartes : chat au tour 10, fantôme avant l’assemblage, citrouille avant le pli, chapeau de sorcière dans les deux poches, toile d’araignée avant les coutures puis au marquage de la boucle." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Schéma. Chaque modèle indique son propre moment pour une vraie carte. Ces intérieurs sont des plans calculés à partir de l’échantillon exemple.</figcaption>
 </figure>
 
-#### Cat
+#### Chat
 
-1. The pattern's test is at round 10, with the tube flattened and the join at one side fold, before you finish the remaining rounds and start the flap.
-2. On that page's plan the outside is about 4.0 by 2.4 inches and the inside is about 3.8 by 2.3 inches.
-3. Slide one card in. It should lie flat with a little room at each side.
-4. Too tight means a larger hook, or the wider chain that page describes, not a tug of war.
-5. Too loose means a smaller hook.
-6. Test again with the number of cards you mean to carry before you place the snap.
-7. No card-stack capacity has been measured for these patterns.
-8. A thick stack changes the flap's reach, and the snap mark has to be made with that stack inside.
+1. Le test du modèle se fait au tour 10, tube aplati et raccord sur un pli latéral, avant de finir les tours restants et de commencer le rabat.
+2. D’après le plan de cette page, l’extérieur mesure environ 4,0 sur 2,4 pouces et l’intérieur environ 3,8 sur 2,3 pouces.
+3. Glissez une carte. Elle doit rester à plat avec un peu de marge de chaque côté.
+4. Trop serré : prenez un crochet plus gros, ou la chaîne plus large décrite sur cette page, plutôt que de tirer.
+5. Trop lâche : prenez un crochet plus petit.
+6. Refaites le test avec le nombre de cartes que vous comptez transporter avant de placer la pression.
+7. Aucune capacité en nombre de cartes n’a été mesurée pour ces modèles.
+8. Une pile épaisse change la portée du rabat, et le repère de la pression doit être fait avec cette pile à l’intérieur.
 
-#### Ghost
+#### Fantôme
 
-1. Lay the card on the front panel before any joining stitch.
-2. On that page's plan the pocket is about 3.9 by 2.7 inches inside, and the outside with edging is about 4.6 by 4.9 inches.
-3. The card should be narrower and shorter than the front panel, with room above it for the hidden snap.
-4. Put the card in again while the panels are clipped.
-5. The top edge of the front must stay open.
-6. If you only test after the edging round, a closed opening is already sewn and the card test is a diagnosis instead of a prevention.
-7. The face sits above that opening.
-8. If the card reaches the eyes, the front panel is too short for your row gauge or the card is above the snap line.
-9. Move both snap halves by the same number of rows if the pattern's note says the snap sits on the cards.
-10. Keep them on the same stitch so they still meet.
+1. Posez la carte sur le panneau avant avant toute maille d’assemblage.
+2. D’après le plan de cette page, la poche mesure environ 3,9 sur 2,7 pouces à l’intérieur, et l’extérieur avec bordure environ 4,6 sur 4,9 pouces.
+3. La carte doit être plus étroite et plus courte que le panneau avant, avec de la place au-dessus pour la pression cachée.
+4. Glissez de nouveau la carte pendant que les panneaux sont maintenus par des pinces.
+5. Le bord supérieur du devant doit rester ouvert.
+6. Si vous ne testez qu’après le tour de bordure, une ouverture fermée est déjà cousue et le test carte devient un diagnostic au lieu d’une prévention.
+7. Le visage se trouve au-dessus de cette ouverture.
+8. Si la carte atteint les yeux, le panneau avant est trop court pour votre échantillon en rangées, ou la carte dépasse la ligne de la pression.
+9. Déplacez les deux moitiés de la pression du même nombre de rangées si la note du modèle indique que la pression tombe sur les cartes.
+10. Gardez-les sur la même maille pour qu’elles se rejoignent toujours.
 
-#### Pumpkin
+#### Citrouille
 
-1. Slip the card onto the flat ribbed piece before you fold.
-2. On that page's plan the outside is about 4.25 by 2.5 inches and the inside is about 3.9 by 2.4 inches.
-3. The 20-stitch height is what folds to the 2.5 inch outside.
-4. The width is whatever row count reached 4.25 inches in back loop.
-5. If the card is wider than the flat piece, you are not at 4.25 inches, or your stitch gauge is off.
-6. Folding will not add width.
-7. After the side seams, slide the card in again.
-8. A card that stuck only after seaming is a tight whipstitch, not a gauge problem.
-9. Loosen the seam. Do not rip the ribs.
+1. Glissez la carte sur la pièce à côtes, à plat, avant de plier.
+2. D’après le plan de cette page, l’extérieur mesure environ 4,25 sur 2,5 pouces et l’intérieur environ 3,9 sur 2,4 pouces.
+3. C’est la hauteur de 20 mailles qui, pliée, donne les 2,5 pouces extérieurs.
+4. La largeur correspond au nombre de rangées, quel qu’il soit, qui a atteint 4,25 pouces en boucle arrière.
+5. Si la carte est plus large que la pièce à plat, vous n’êtes pas à 4,25 pouces, ou votre échantillon en mailles est décalé.
+6. Le pli n’ajoutera pas de largeur.
+7. Après les coutures latérales, glissez de nouveau la carte.
+8. Une carte qui n’accroche qu’après la couture révèle un point de surjet trop serré, pas un problème d’échantillon.
+9. Desserrez la couture. Ne défaites pas les côtes.
 
-#### Witch hat
+#### Chapeau de sorcière
 
-1. The rectangle's plan is about 4.25 by 2.4 inches outside, with two pockets about 3.9 by 2.3 inches inside.
-2. Test the button through the hole after the buttonhole's return row, before you seam anything.
-3. The hole should pass a 5/8 inch flat button with a small push.
-4. A shank button pushes into the cards.
-5. Then, after the divider is sewn along its whole lower edge and the sides are seamed, put one card in each pocket.
-6. Neither card should pass under the divider.
-7. If one does, the bottom seam has a gap. Open that side and close the gap before you mark the button.
-8. Mark the button with the cards in, through the hole, and sew through the front wall only.
+1. Le plan du rectangle donne environ 4,25 sur 2,4 pouces à l’extérieur, avec deux poches d’environ 3,9 sur 2,3 pouces à l’intérieur.
+2. Testez le bouton dans le trou après la rangée retour de la boutonnière, avant de coudre quoi que ce soit.
+3. Le trou doit laisser passer un bouton plat de 5/8 po avec une petite poussée.
+4. Un bouton à queue appuie sur les cartes.
+5. Ensuite, une fois la cloison cousue sur tout son bord inférieur et les côtés assemblés, mettez une carte dans chaque poche.
+6. Aucune carte ne doit passer sous la cloison.
+7. Si l’une passe, la couture du bas a un jour. Ouvrez ce côté et fermez le jour avant de marquer le bouton.
+8. Marquez le bouton cartes à l’intérieur, à travers le trou, et cousez à travers la paroi avant seulement.
 
-#### Spiderweb
+#### Toile d’araignée
 
-1. The plan is about 4.25 by 2.6 inches closed, pocket about 3.9 by 2.5 inches inside.
-2. Slip a card in before you join the sides.
-3. Then seam, put in the cards you mean to carry, and lower the pointed flap without stretching it.
-4. Mark where the loop lands.
-5. Take the cards out.
-6. Sew the button at that mark through the front wall only.
-7. If you mark on an empty pocket, the flap reaches farther than it will with cards inside, and the loop will strain or miss.
-8. The web is embroidered after you know the closed orientation, and the needle stays out of the pocket.
+1. Le plan donne environ 4,25 sur 2,6 pouces fermé, poche d’environ 3,9 sur 2,5 pouces à l’intérieur.
+2. Glissez une carte avant d’assembler les côtés.
+3. Puis cousez, mettez les cartes que vous comptez transporter et abaissez le rabat pointu sans l’étirer.
+4. Marquez l’endroit où tombe la boucle.
+5. Retirez les cartes.
+6. Cousez le bouton sur ce repère à travers la paroi avant seulement.
+7. Si vous marquez sur une poche vide, le rabat descend plus loin qu’avec des cartes, et la boucle tirera ou manquera le bouton.
+8. La toile se brode une fois l’orientation fermée connue, et l’aiguille reste hors de la poche.
 
-| Wallet | When the card goes in | Outside plan | Inside plan |
+| Porte-cartes | Quand glisser la carte | Extérieur prévu | Intérieur prévu |
 | --- | --- | --- | --- |
-| Cat | Round 10, before the flap | about 4.0 by 2.4 in | about 3.8 by 2.3 in |
-| Ghost | On the front panel, before the join | about 4.6 by 4.9 in | about 3.9 by 2.7 in |
-| Pumpkin | On the flat piece, before the fold, and again after the seams | about 4.25 by 2.5 in | about 3.9 by 2.4 in |
-| Witch hat | Button through the hole first, then one card in each pocket | about 4.25 by 2.4 in | about 3.9 by 2.3 in each pocket |
-| Spiderweb | Before the side seams, then again when the loop is marked | about 4.25 by 2.6 in closed | about 3.9 by 2.5 in |
+| Chat | Tour 10, avant le rabat | environ 4,0 × 2,4 po | environ 3,8 × 2,3 po |
+| Fantôme | Sur le panneau avant, avant l’assemblage | environ 4,6 × 4,9 po | environ 3,9 × 2,7 po |
+| Citrouille | Sur la pièce à plat, avant le pli, puis après les coutures | environ 4,25 × 2,5 po | environ 3,9 × 2,4 po |
+| Chapeau de sorcière | D’abord le bouton dans le trou, puis une carte dans chaque poche | environ 4,25 × 2,4 po | environ 3,9 × 2,3 po par poche |
+| Toile d’araignée | Avant les coutures latérales, puis au marquage de la boucle | environ 4,25 × 2,6 po fermé | environ 3,9 × 2,5 po |
 
 <div class="tip">
 
-The [Halloween card wallet](/halloween-crochet-card-wallet/) is the page to open when you need a pocket for a specific stack and you are willing to size it yourself. These five are fixed plans with a test, not a sizing lesson. Use that other page for a custom stack. Use this page to pick a Halloween build.
+Le [porte-cartes Halloween](/halloween-crochet-card-wallet/) est la page à ouvrir s’il vous faut une poche pour une pile précise et que vous acceptez de la dimensionner vous-même. Ces cinq-là sont des plans fixes avec un test, pas une leçon de dimensionnement. Utilisez l’autre page pour une pile sur mesure. Utilisez celle-ci pour choisir une construction Halloween.
 
 </div>
 
-## Choose the closure before you sew it
+## Choisir la fermeture avant de la coudre
 
-#### Buy notions for one wallet first
+#### Achetez d’abord la mercerie pour un seul porte-cartes
 
-1. The set uses three 3/8 inch sew-on snaps and two 5/8 inch flat buttons if you make all five.
-2. The cat, the ghost, and the pumpkin take the snaps.
-3. The witch hat and the spiderweb take the buttons.
-4. Make one wallet before you cut all the notions for a batch.
-5. A snap sewn in the wrong layer is harder to undo than a button, and a batch of five wrong closures is an evening you will not enjoy.
+1. La série utilise trois pressions à coudre de 3/8 po et deux boutons plats de 5/8 po si vous faites les cinq.
+2. Le chat, le fantôme et la citrouille prennent les pressions.
+3. Le chapeau de sorcière et la toile d’araignée prennent les boutons.
+4. Faites un porte-cartes avant de préparer toute la mercerie d’une série.
+5. Une pression cousue dans la mauvaise épaisseur se défait plus difficilement qu’un bouton, et cinq fermetures ratées d’un coup, c’est une soirée dont vous vous passeriez.
 
 <figure class="diagram">
-<img src="/diagrams/wallets-hub-guide-closures.svg" alt="Five closures: a cat snap on the flap and front, a ghost snap hidden between panels, a pumpkin leaf tab, a witch hat buttonhole, and a spiderweb loop at the point. All are sewn through one layer." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagram. The closure shapes differ. The sewing rule does not: one layer, or the pocket is stitched shut.</figcaption>
+<img src="/diagrams/wallets-hub-guide-closures.svg" alt="Cinq fermetures : une pression chat sur le rabat et le devant, une pression fantôme cachée entre les panneaux, un onglet feuille citrouille, une boutonnière chapeau de sorcière et une boucle toile d’araignée à la pointe. Toutes sont cousues à travers une seule épaisseur." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Schéma. Les formes de fermeture diffèrent. La règle de couture, non : une seule épaisseur, sinon la poche est cousue fermée.</figcaption>
 </figure>
 
-#### A snap on a flap
+#### Une pression sur un rabat
 
-1. This is the cat and, in a different shape, the pumpkin's leaf tab.
-2. Mark with a card or a stack inside, flap or tab lying closed without stretch.
-3. The ball half goes on the underside of the flap or tab.
-4. The socket goes on the front.
-5. Sew the socket through the front wall only.
-6. Look inside the pocket. If you can see the thread through the back wall, you caught both layers. Take it out.
-7. A small felt circle behind a socket is described on the cat page as reinforcement when the fabric is soft.
-8. It still sits on the front wall's inside, not through to the back.
+1. C’est le chat et, sous une autre forme, l’onglet feuille de la citrouille.
+2. Marquez avec une carte ou une pile à l’intérieur, rabat ou onglet posé fermé sans tension.
+3. La moitié mâle va sous le rabat ou l’onglet.
+4. La moitié femelle va sur le devant.
+5. Cousez la moitié femelle à travers la paroi avant seulement.
+6. Regardez dans la poche. Si vous voyez le fil à travers la paroi arrière, vous avez pris les deux épaisseurs. Défaites-le.
+7. La page du chat décrit un petit rond de feutrine derrière la moitié femelle comme renfort quand le tissu est mou.
+8. Il reste lui aussi à l’intérieur de la paroi avant, sans traverser jusqu’au dos.
 
-#### A hidden snap
+#### Une pression cachée
 
-1. This is the ghost. There is no flap, so nothing on the outside should show a closure.
-2. Sew both halves while the panels are separate, catching the back of the stitches so the thread does not print on the ghost's face or on the outside back.
-3. Press the snap shut with your fingers before you join, and put your real cards on the front panel.
-4. If the snap lands on the cards, move both halves.
-5. Joining first and then trying to sew a hidden snap means sewing blind between two layers, which is how the opening gets caught.
+1. C’est le fantôme. Il n’a pas de rabat, donc aucune fermeture ne doit se voir de l’extérieur.
+2. Cousez les deux moitiés pendant que les panneaux sont séparés, en prenant l’arrière des mailles pour que le fil ne marque ni le visage du fantôme ni l’extérieur du dos.
+3. Fermez la pression avec les doigts avant d’assembler, et posez vos vraies cartes sur le panneau avant.
+4. Si la pression tombe sur les cartes, déplacez les deux moitiés.
+5. Assembler d’abord puis essayer de coudre une pression cachée, c’est coudre à l’aveugle entre deux épaisseurs : c’est ainsi que l’ouverture se fait prendre.
 
-#### A worked buttonhole
+#### Une boutonnière travaillée
 
-1. This is the witch hat.
-2. The hole is stitches and chains in a row, not a slit cut with scissors.
-3. Test the button before the later rows lock the hole in place, at the moment that pattern names.
-4. If the button falls through, that page gives a smaller hole to redo.
-5. If the button will not pass, it gives a larger hole.
-6. Follow those rewrites there.
-7. Do not copy them onto the spiderweb, which has no buttonhole, or onto the cat, which has a snap.
-8. When you sew the button, mark through the hole with cards in the pockets.
-9. A button sewn on an empty wallet sits high, and the hole has to stretch down onto it.
+1. C’est le chapeau de sorcière.
+2. Le trou est fait de mailles et de mailles en l’air dans une rangée, pas d’une fente coupée aux ciseaux.
+3. Testez le bouton avant que les rangées suivantes figent le trou, au moment indiqué par ce modèle.
+4. Si le bouton passe tout seul, cette page donne un trou plus petit à refaire.
+5. Si le bouton ne passe pas, elle donne un trou plus grand.
+6. Suivez ces variantes sur cette page-là.
+7. Ne les recopiez pas sur la toile d’araignée, qui n’a pas de boutonnière, ni sur le chat, qui a une pression.
+8. Au moment de coudre le bouton, marquez à travers le trou avec les cartes dans les poches.
+9. Un bouton cousu sur un porte-cartes vide se retrouve trop haut, et le trou doit s’étirer vers le bas pour l’atteindre.
 
-#### A chain loop at a point
+#### Une boucle de mailles en l’air à une pointe
 
-1. This is the spiderweb.
-2. The loop returns to the point stitch.
-3. Hold your button against the loop before you sew anything. It should pass with a little push, not fall through.
-4. Then mark the landing place on the closed, loaded wallet.
-5. A loop marked on an empty wallet, or marked while you pull the point down to a spot you like, will gap or strain.
-6. The point is narrow. Sew the button through several stitches of the front, not through one thread.
+1. C’est la toile d’araignée.
+2. La boucle revient à la maille de la pointe.
+3. Présentez le bouton contre la boucle avant de coudre quoi que ce soit. Il doit passer avec une petite poussée, sans glisser tout seul.
+4. Marquez ensuite l’endroit où elle tombe, porte-cartes fermé et garni.
+5. Une boucle marquée sur un porte-cartes vide, ou en tirant la pointe vers un endroit qui vous plaît, bâillera ou tirera.
+6. La pointe est étroite. Cousez le bouton à travers plusieurs mailles du devant, pas à travers un seul fil.
 
 <div class="warning">
 
-None of the five is a coin purse. The corners are not a sealed box, and a snap pops under the weight of coins. If you need coins, this set is the wrong project. The closures keep cards from sliding out of a sleeve. They do not make a pouch.
+Aucun des cinq n’est un porte-monnaie. Les coins ne forment pas une boîte fermée, et une pression saute sous le poids des pièces. S’il vous faut un porte-monnaie, cette série n’est pas le bon projet. Les fermetures empêchent les cartes de glisser hors d’un étui. Elles n’en font pas une bourse.
 
 </div>
 
-#### Thread, then a record
+#### Le fil, puis une fiche
 
-1. Sewing thread should match the notion, not fight it.
-2. Black thread on the cat.
-3. Cream or a clear snap on the ghost.
-4. Thread that matches the tab on the pumpkin.
-5. Thread that can hold a 5/8 inch button on the witch hat and the spiderweb.
-6. Yarn can sew a button if it fits the holes. It makes a bulky knot on a 3/8 inch snap. Use sewing thread for the snaps.
-7. Record what you did if you might make a second one.
-8. Write the hook, the measured gauge, the actual pocket size you got with a card, where the closure landed, and how many cards sat flat.
-9. The illustration on this page does not establish those measurements. Your card test does.
-10. A later wallet made from memory of the picture will not match the one in your hand.
+1. Le fil à coudre doit s’accorder à la mercerie, pas jurer avec elle.
+2. Fil noir sur le chat.
+3. Crème, ou une pression transparente, sur le fantôme.
+4. Un fil assorti à l’onglet sur la citrouille.
+5. Un fil capable de tenir un bouton de 5/8 po sur le chapeau de sorcière et la toile d’araignée.
+6. Le fil du projet peut coudre un bouton s’il passe dans les trous. Il fait un nœud épais sur une pression de 3/8 po. Utilisez du fil à coudre pour les pressions.
+7. Notez ce que vous avez fait si vous risquez d’en faire un second.
+8. Notez le crochet, l’échantillon mesuré, la taille réelle de poche obtenue avec une carte, l’endroit où tombe la fermeture et le nombre de cartes restées à plat.
+9. L’illustration de cette page ne fixe pas ces mesures. Votre test carte, si.
+10. Un porte-cartes fait plus tard de mémoire d’après l’image ne correspondra pas à celui que vous avez en main.
 
-| Closure | Wallets | Hardware | Layer |
+| Fermeture | Porte-cartes | Mercerie | Épaisseur |
 | --- | --- | --- | --- |
-| Snap on a flap or tab | Cat, pumpkin | 3/8 inch sew-on snap | Front wall only |
-| Hidden snap | Ghost | 3/8 inch sew-on snap | Back of the stitches, panels still separate |
-| Worked buttonhole | Witch hat | 5/8 inch flat button | Front wall, marked through the hole with cards in |
-| Chain loop at the point | Spiderweb | 5/8 inch flat button | Front wall, marked on a loaded wallet |
+| Pression sur un rabat ou un onglet | Chat, citrouille | Pression à coudre de 3/8 po | Paroi avant seulement |
+| Pression cachée | Fantôme | Pression à coudre de 3/8 po | Arrière des mailles, panneaux encore séparés |
+| Boutonnière travaillée | Chapeau de sorcière | Bouton plat de 5/8 po | Paroi avant, marqué à travers le trou cartes à l’intérieur |
+| Boucle de mailles en l’air à la pointe | Toile d’araignée | Bouton plat de 5/8 po | Paroi avant, marqué sur un porte-cartes garni |
 
-## How to choose one, then stop
+## Choisir, puis s’arrêter là
 
-#### Pick from the constraint you actually have
+#### Partez de la contrainte que vous avez vraiment
 
-1. Pick from the constraint you actually have, not from the picture you like most.
-2. If you have never done more than a swatch, the pumpkin is straight rows, one fold, and two seams.
-3. The new habit is the back loop, which you can see: the loop nearer you stays on the surface and becomes the rib.
-4. If you are comfortable working in rounds and you hate sewing sides, the cat has no side seams on the pocket.
-5. If you need two compartments, the witch hat is the only one of the five with a divider.
-6. If you like a needle more than a hook, the spiderweb's crochet is the plain part.
-7. If you want the piece that takes the most care and looks the least like a rectangle, the ghost is the joining round and the hidden snap.
+1. Choisissez d’après la contrainte que vous avez vraiment, pas d’après l’image qui vous plaît le plus.
+2. Si vous n’avez jamais fait plus qu’un échantillon, la citrouille, ce sont des rangées droites, un pli et deux coutures.
+3. La nouvelle habitude est la boucle arrière, qui se voit : la boucle la plus proche de vous reste en surface et devient la côte.
+4. Si vous êtes à l’aise en tours et détestez coudre les côtés, la poche du chat n’a aucune couture latérale.
+5. S’il vous faut deux compartiments, le chapeau de sorcière est le seul des cinq à avoir une cloison.
+6. Si vous préférez l’aiguille au crochet, le crochet de la toile d’araignée est la partie simple.
+7. Si vous voulez la pièce qui demande le plus de soin et ressemble le moins à un rectangle, le fantôme, c’est le tour d’assemblage et la pression cachée.
 
-#### One finished wallet before a batch
+#### Un porte-cartes fini avant une série
 
-1. Make one complete wallet before you wind yarn for all five.
-2. The notions list for the whole set is real, and it is also a trap.
-3. Three snaps and two buttons are enough for five wallets and too many for a first evening.
-4. One finished cat, or one finished pumpkin, teaches the card test in your own hands.
-5. The second wallet can use a different build.
-6. The counts still come from that second page, not from the wallet you just finished.
+1. Faites un porte-cartes complet avant de mettre en pelote le fil des cinq.
+2. La liste de mercerie de toute la série est réelle, et c’est aussi un piège.
+3. Trois pressions et deux boutons suffisent pour cinq porte-cartes, et c’est trop pour une première soirée.
+4. Un chat fini, ou une citrouille finie, vous apprend le test carte de vos propres mains.
+5. Le deuxième porte-cartes peut suivre une autre construction.
+6. Les comptes viennent alors de cette deuxième page, pas du porte-cartes que vous venez de finir.
 
-#### Color does not decide the build
+#### La couleur ne décide pas de la construction
 
-1. Black, cream, orange, and purple are the set's palette, with scraps of gold, pink, green, and white.
-2. You can swap colors and keep the build.
-3. A cream cat is still a tube.
-4. An orange ghost is still two panels.
-5. Do not swap builds and keep the counts.
-6. A purple tube is the cat pattern in purple. It is not the witch hat.
+1. Noir, crème, orange et violet forment la palette de la série, avec des chutes d’or, de rose, de vert et de blanc.
+2. Vous pouvez changer les couleurs et garder la construction.
+3. Un chat crème reste un tube.
+4. Un fantôme orange reste deux panneaux.
+5. Ne changez pas de construction en gardant les comptes.
+6. Un tube violet, c’est le modèle chat en violet. Ce n’est pas le chapeau de sorcière.
 
-#### Decoration time is part of the choice
+#### Le moment de la décoration fait partie du choix
 
-1. Embroidery orientation decides when you may decorate.
-2. Cat and witch hat flaps are decorated closed.
-3. The ghost face goes on the back panel before the panels are joined.
-4. The pumpkin face goes on before the fold, avoiding the tab's rectangle and avoiding the fold line.
-5. The spiderweb is embroidered after you know which way the point hangs when the flap is shut.
-6. If you only have time to decorate and not to redo, choose the wallet whose decoration happens while the fabric is still flat and separate.
-7. That is the ghost's face, or the pumpkin's face, not the joining round and not the three-layer seam.
+1. L’orientation de la broderie décide du moment où vous pouvez décorer.
+2. Les rabats du chat et du chapeau de sorcière se décorent fermés.
+3. Le visage du fantôme se pose sur le panneau arrière avant l’assemblage des panneaux.
+4. Le visage de la citrouille se pose avant le pli, en évitant le rectangle de l’onglet et la ligne de pli.
+5. La toile d’araignée se brode une fois connu le sens dans lequel pend la pointe rabat fermé.
+6. Si vous n’avez le temps que de décorer et pas de refaire, choisissez le porte-cartes dont la décoration se fait tissu encore à plat et séparé.
+7. C’est le visage du fantôme, ou celui de la citrouille, pas le tour d’assemblage ni la couture à trois épaisseurs.
 
-#### If the shape you want is not one of the five
+#### Si la forme voulue ne fait pas partie des cinq
 
-1. Stop and open the [Halloween card wallet](/halloween-crochet-card-wallet/) for a sized pocket, or the [ghost mini wallet](/ghost-crochet-mini-wallet/) for the small flap ghost.
-2. Coming back to this page after those will still make sense: the five builds remain the five builds.
-3. Basics, if you need them before any of this, are [basic crochet stitches](/basic-crochet-stitches/) and the [abbreviations chart](/crochet-abbreviations-chart/).
-4. Every pattern here uses US terms. US single crochet is the short stitch.
-5. A UK pattern's double crochet is that same stitch.
-6. Do not follow a UK decrease in the middle of a US row count.
+1. Arrêtez-vous et ouvrez le [porte-cartes Halloween](/halloween-crochet-card-wallet/) pour une poche dimensionnée, ou le [mini porte-cartes fantôme](/ghost-crochet-mini-wallet/) pour le petit fantôme à rabat.
+2. Revenir ensuite sur cette page gardera tout son sens : les cinq constructions restent les cinq constructions.
+3. Pour les bases, si vous en avez besoin avant tout cela, voyez les [mailles de base au crochet](/basic-crochet-stitches/) et le [tableau des abréviations](/crochet-abbreviations-chart/).
+4. Tous les modèles ici sont en termes US. La maille serrée US (sc) est la maille courte.
+5. Dans un modèle UK, cette même maille s’appelle double crochet.
+6. Ne suivez pas une diminution UK au milieu d’un compte de rangée US.
 
 <div class="tip">
 
-US single crochet is the short stitch. A UK pattern's double crochet is that same motion with a different name.
+La maille serrée US (sc) est la maille courte. Dans un modèle UK, la double crochet désigne ce même geste sous un autre nom.
 
 </div>
 
-## Mistakes, seen on the right wallet
+## Les erreurs, vues sur le bon porte-cartes
 
-#### The card test was skipped
+#### Le test carte a été sauté
 
-1. Each pattern names a point.
-2. A pocket that is 0.2 inch too narrow on the plan will not stretch into a fit.
-3. Test at that point, with a real card, before the closure is sewn.
-4. Testing after the snap is sewn tells you the wallet is wrong when the repair now includes ripping a snap.
+1. Chaque modèle indique un point de test.
+2. Une poche trop étroite de 0,2 pouce sur le plan ne s’étirera pas jusqu’à la bonne taille.
+3. Testez à ce point, avec une vraie carte, avant de coudre la fermeture.
+4. Tester après avoir cousu la pression vous apprend que le porte-cartes est faux au moment où la réparation implique de découdre une pression.
 
-#### The face was embroidered in the working direction
+#### Le visage a été brodé dans le sens du travail
 
-1. Cat and witch hat flaps were still standing up, so the face is upside down when they close.
-2. The ghost face was put on the front panel instead of the back, so it stretches over the cards.
-3. Pick it out.
-4. Re-stitch in the orientation that wallet uses.
+1. Les rabats du chat et du chapeau de sorcière étaient encore dressés : le visage est à l’envers à la fermeture.
+2. Le visage du fantôme a été posé sur le panneau avant au lieu du panneau arrière : il s’étire sur les cartes.
+3. Défaites-le.
+4. Rebrodez-le dans l’orientation qu’utilise ce porte-cartes.
 
-#### The closure went through both layers
+#### La fermeture a traversé les deux épaisseurs
 
-1. The pocket is sewn shut.
-2. You can tell because a card will not enter, or because it enters and will not come out.
-3. Open the stitches that catch the back wall.
-4. Sew again through one layer.
-5. This mistake looks the same on all five and the repair is the same: one layer.
+1. La poche est cousue fermée.
+2. On le voit parce qu’une carte n’entre pas, ou qu’elle entre et ne ressort plus.
+3. Défaites les points qui prennent la paroi arrière.
+4. Recousez à travers une seule épaisseur.
+5. Cette erreur se présente de la même façon sur les cinq, et la réparation est la même : une seule épaisseur.
 
-#### The fabric is soft
+#### Le tissu est mou
 
-1. The hook was the one on the yarn label, which is often larger than a G/6 for worsted.
-2. The wallet gapes, the button pulls, the ribs look like loose stripes.
-3. Swatch again on a smaller hook.
-4. Firm single crochet is the point of the hook size on this page.
+1. Le crochet était celui de l’étiquette du fil, souvent plus gros qu’un G/6 pour du worsted.
+2. Le porte-cartes bâille, le bouton tire, les côtes ressemblent à des rayures lâches.
+3. Refaites un échantillon avec un crochet plus petit.
+4. Une maille serrée ferme est la raison de la taille de crochet indiquée sur cette page.
 
-#### Counts were copied across wallets
+#### Des comptes ont été recopiés d’un porte-cartes à l’autre
 
-1. The cat's 16-stitch face and the witch hat's 17-stitch rectangle are not interchangeable.
-2. The ghost's scallop repeat uses its hem stitch count exactly.
-3. The spiderweb's loop belongs at a point, not in a straight flap.
-4. The pumpkin's length is a measurement.
-5. If you are holding two patterns open, close one.
+1. La face à 16 mailles du chat et le rectangle à 17 mailles du chapeau de sorcière ne sont pas interchangeables.
+2. La répétition de festons du fantôme utilise exactement le nombre de mailles de son ourlet.
+3. La boucle de la toile d’araignée a sa place à une pointe, pas sur un rabat droit.
+4. La longueur de la citrouille est une mesure.
+5. Si vous avez deux modèles ouverts, fermez-en un.
 
-| Mistake | Which wallet | Repair |
+| Erreur | Quel porte-cartes | Réparation |
 | --- | --- | --- |
-| 16-stitch cat face copied onto the witch hat | Witch hat | The witch hat rectangle is 17 stitches on its page. Close the cat page |
-| Scallops finishing in the wrong place | Ghost only | Count the hem before the repeat. Do not skip stitches to force the picture |
-| Ribs that appear, then disappear | Pumpkin only | A later row went under both loops. Rip back to back loop only |
-| A buttonhole cut into the point | Spiderweb | The closure is a loop. A buttonhole belongs on the witch hat's straight flap |
-| Divider gapes at the bottom | Witch hat only | The lower edge has to be continuous. A few tacks are not a seam |
+| Face chat à 16 mailles recopiée sur le chapeau de sorcière | Chapeau de sorcière | Le rectangle du chapeau de sorcière fait 17 mailles sur sa page. Fermez la page du chat |
+| Festons qui finissent au mauvais endroit | Fantôme seulement | Comptez l’ourlet avant la répétition. Ne sautez pas de mailles pour forcer le dessin |
+| Côtes qui apparaissent puis disparaissent | Citrouille seulement | Une rangée ultérieure a été travaillée dans les deux boucles. Défaites et reprenez en boucle arrière uniquement |
+| Une boutonnière taillée dans la pointe | Toile d’araignée | La fermeture est une boucle. Une boutonnière a sa place sur le rabat droit du chapeau de sorcière |
+| Cloison qui bâille en bas | Chapeau de sorcière seulement | Le bord inférieur doit être continu. Quelques points d’arrêt ne font pas une couture |
 
-#### The divider gapes at the bottom
+#### La cloison bâille en bas
 
-1. That is the witch hat only.
-2. A few tacks are not a seam.
-3. The divider's lower edge has to be continuous or a card changes pockets.
-4. Cards do not settle. They follow a gap.
+1. Cela ne concerne que le chapeau de sorcière.
+2. Quelques points d’arrêt ne font pas une couture.
+3. Le bord inférieur de la cloison doit être continu, sinon une carte change de poche.
+4. Les cartes ne se tassent pas. Elles suivent un jour.
 
-#### The scallops do not land
+#### Les festons ne tombent pas juste
 
-1. That is the ghost only.
-2. Count the hem before the repeat.
-3. If the hem does not have the stitch count that repeat needs, the fans will finish in the wrong place.
-4. Do not skip extra stitches to force the picture.
-5. Remake the hem path the pattern wrote, or use that page's plain-hem option if you chose it on purpose.
+1. Cela ne concerne que le fantôme.
+2. Comptez l’ourlet avant la répétition.
+3. Si l’ourlet n’a pas le nombre de mailles qu’exige la répétition, les éventails finiront au mauvais endroit.
+4. Ne sautez pas de mailles en plus pour forcer le dessin.
+5. Refaites le parcours d’ourlet écrit par le modèle, ou prenez l’option ourlet simple de cette page si vous l’avez choisie exprès.
 
-#### The ribs appear, then disappear
+#### Les côtes apparaissent, puis disparaissent
 
-1. That is the pumpkin only.
-2. Some later row was worked under both loops.
-3. The front loop was supposed to stay free.
-4. From the row where the texture changes, rip back and keep the back loop only.
+1. Cela ne concerne que la citrouille.
+2. Une rangée ultérieure a été travaillée dans les deux boucles.
+3. La boucle avant devait rester libre.
+4. À partir de la rangée où la texture change, défaites et gardez la boucle arrière uniquement.
 
-#### The point has a buttonhole cut into it
+#### Une boutonnière a été taillée dans la pointe
 
-1. That is a spiderweb misunderstanding.
-2. The closure is a loop.
-3. Cutting the point removes the stitch the loop needs.
-4. If you want a buttonhole, you want the witch hat's straight flap, not this point.
+1. C’est un malentendu sur la toile d’araignée.
+2. La fermeture est une boucle.
+3. Tailler la pointe supprime la maille dont la boucle a besoin.
+4. Si vous voulez une boutonnière, c’est le rabat droit du chapeau de sorcière qu’il vous faut, pas cette pointe.
 
-## What to write down before you start the pattern you picked
+## Ce qu’il faut noter avant de commencer le modèle choisi
 
-Write five lines on a card and keep it with the yarn.
+Écrivez cinq lignes sur une fiche et gardez-la avec le fil.
 
-#### Line 1: the build
+#### Ligne 1 : la construction
 
-1. Write the build in one word: tube, panels, ribs, divider, or point.
-2. If you cannot say which of those you are making, you are about to mix pages.
+1. Notez la construction en un mot : tube, panneaux, côtes, cloison ou pointe.
+2. Si vous ne savez pas dire laquelle vous faites, vous êtes sur le point de mélanger les pages.
 
-#### Line 2: the hook and the swatch
+#### Ligne 2 : le crochet et l’échantillon
 
-1. Write the hook that hit the swatch.
-2. Write the count you measured in the middle 4 inches.
-3. For the pumpkin, add the back-loop row gauge and the even row where 4.25 inches landed.
+1. Notez le crochet qui a donné l’échantillon.
+2. Notez le compte mesuré sur les 4 pouces du milieu.
+3. Pour la citrouille, ajoutez l’échantillon en rangées en boucle arrière et la rangée paire où sont tombés les 4,25 pouces.
 
-#### Line 3: the card stop
+#### Ligne 3 : l’arrêt pour la carte
 
-1. Copy the moment you will stop for a card from the pattern.
-2. Round 10, before the join, before the fold, both pockets, or before the side seams.
-3. A moment you mean to remember is a moment you will pass.
+1. Recopiez depuis le modèle le moment où vous vous arrêterez pour une carte.
+2. Tour 10, avant l’assemblage, avant le pli, les deux poches, ou avant les coutures latérales.
+3. Un moment que vous comptez retenir de tête est un moment que vous dépasserez.
 
-#### Line 4: the closure and the layer
+#### Ligne 4 : la fermeture et l’épaisseur
 
-1. Snap on flap and front.
-2. Hidden snap on separate panels.
-3. Leaf tab.
-4. Button through the front after a worked hole.
-5. Loop marked on a loaded wallet, button on the front.
+1. Pression sur le rabat et le devant.
+2. Pression cachée sur panneaux séparés.
+3. Onglet feuille.
+4. Bouton sur le devant après une boutonnière travaillée.
+5. Boucle marquée sur un porte-cartes garni, bouton sur le devant.
 
-#### Line 5: the decoration
+#### Ligne 5 : la décoration
 
-1. Flap closed.
-2. Panels still separate.
-3. Before the fold.
-4. After the point hangs the right way.
-
-<div class="tip">
-
-Those five lines are the difference between this hub and a pile of Halloween pictures. The pictures are illustrations. The lines are the work.
-
-</div>
-
-## Read the size table as a plan, not as a promise
-
-#### Scale before you fall in love with a picture
-
-1. The comparison table is there so you can see scale before you fall in love with a picture.
-2. The cat's outside plan is about 4.0 by 2.4 inches, plus ears.
-3. The ghost's outside plan is about 4.6 by 4.9 inches because the head and the scalloped hem are part of the object, not extra pockets.
-4. The pumpkin is about 4.25 by 2.5 inches.
-5. The witch hat is about 4.25 by 2.4 inches.
-6. The spiderweb is about 4.25 by 2.6 inches closed.
-7. Those numbers come from 16 single crochet and 20 rows to 4 inches, except the pumpkin's row gauge, which may differ because it is back loop only.
-8. If your swatch is not that gauge, the table's inches will not be your inches.
-9. The card test is the correction. The table is the map.
-
-#### Look at height, not only width
-
-1. Four of the wallets are a bit over 2 inches tall outside, which is a card sleeve.
-2. The ghost is nearly 5 inches tall because it is a character with a pocket in the lower half.
-3. If you need something that disappears in a small bag, the ghost is the bulky one of the set even though its pocket is still a card pocket.
-4. If you need the pocket to be the whole object, choose among the cat, the pumpkin, the witch hat, and the spiderweb, and then choose by seams and closure.
-
-#### Ears and stems change the packed size
-
-1. Ears, a stem, a hat appliqué, and a pointed flap change the packed size without changing the pocket.
-2. The cat's ears stick up past the 2.4 inch body.
-3. The pumpkin's stem sits on the tab.
-4. The witch hat's appliqué sits on the flap and must leave the buttonhole clear.
-5. The spiderweb's point hangs on the front when it is closed.
-6. Put the finished piece in the bag you mean to carry before you decide the pocket is small.
-7. The pocket plan can be 3.8 inches inside while the ears make the object taller than a card.
-
-#### Inside plans from the pattern pages
-
-1. Cat about 3.8 by 2.3 inches.
-2. Ghost about 3.9 by 2.7.
-3. Pumpkin about 3.9 by 2.4.
-4. Witch hat about 3.9 by 2.3 in each pocket.
-5. Spiderweb about 3.9 by 2.5.
-6. An ID-1 card is 3.370 by 2.125 inches.
-7. The leftover is ease for the card to enter and for a finger to pull it out.
-8. It is not a promise that six cards will fit.
-9. No stack has been measured.
-10. Test the stack you carry, at the moment that pattern names, before the closure is sewn.
-
-## A first hour that matches the build
-
-Spend the first hour on the swatch and the card, not on the face.
-
-#### If you chose the cat
-
-1. Swatch plain single crochet.
-2. Start the tube and stop at the round the pattern names for the card.
-3. Do not chain the ears yet.
-4. Ears on a tube that is too narrow are ears you will rip off.
-
-#### If you chose the ghost
-
-1. Swatch, then make both panels and stop while they are separate.
-2. Lay the card on the front.
-3. Embroider only after the panels match.
-4. Do not start the edging round in the same hour unless the card already lies inside the front's outline with room for the snap.
-
-#### If you chose the pumpkin
-
-1. Swatch in the back loop.
-2. Work to 4.25 inches and stop.
-3. Lay the card on the flat piece.
-4. Embroider the face only when the card fits on that flat piece.
-5. Keep the needle out of the fold and out of the tab's rectangle.
-
-#### If you chose the witch hat
-
-1. Swatch.
-2. Work through the buttonhole's return row.
-3. Push the button through the hole before you make the divider.
-4. A hole that fails is a small rip now and a large rip after the hat is sewn on.
-
-#### If you chose the spiderweb
-
-1. Swatch, work the rectangle, and stop before the decreases if you are unsure of the width.
-2. Slide a card against the fabric.
-3. Then decrease toward the point and make the loop.
-4. Do not embroider until the flap has been closed on the cards and you know which face is out.
+1. Rabat fermé.
+2. Panneaux encore séparés.
+3. Avant le pli.
+4. Une fois que la pointe pend dans le bon sens.
 
 <div class="tip">
 
-End the hour by writing the five lines from the section above. The second session can be seams, the snap or button, and the decoration. A wallet is finished when the card goes in and out, the closure holds with that card inside, the decoration is in the worn orientation, and the ends are woven. A wallet with a face and no card test is a picture.
+Ces cinq lignes font la différence entre cette page et une pile d’images d’Halloween. Les images sont des illustrations. Les lignes, c’est le travail.
 
 </div>
 
-## The second session, after the card already fits
+## Lire le tableau des tailles comme un plan, pas comme une promesse
 
-#### Order, with the ghost as the exception
+#### L’échelle avant le coup de cœur pour une image
 
-1. The first hour proved the fabric and the card.
-2. The second session is seams, the closure, and the face, in that order only when the pattern's order agrees.
-3. The ghost is the exception you already planned for: face and snap while the panels are separate, then the joining round.
-4. Do not save the snap for last on the ghost. Last is too late.
-5. The other four can take the closure after the pocket exists, and the decoration in the worn orientation.
+1. Le tableau comparatif sert à voir l’échelle avant d’avoir un coup de cœur pour une image.
+2. L’extérieur prévu du chat mesure environ 4,0 sur 2,4 pouces, plus les oreilles.
+3. L’extérieur prévu du fantôme mesure environ 4,6 sur 4,9 pouces, parce que la tête et l’ourlet festonné font partie de l’objet, pas de poches en plus.
+4. La citrouille mesure environ 4,25 sur 2,5 pouces.
+5. Le chapeau de sorcière mesure environ 4,25 sur 2,4 pouces.
+6. La toile d’araignée mesure environ 4,25 sur 2,6 pouces fermée.
+7. Ces nombres viennent de 16 mailles serrées et 20 rangées pour 4 pouces, sauf l’échantillon en rangées de la citrouille, qui peut différer parce qu’elle est en boucle arrière uniquement.
+8. Si votre échantillon n’est pas celui-là, les pouces du tableau ne seront pas vos pouces.
+9. Le test carte est la correction. Le tableau donne le cap.
 
-#### Put the card in again
+#### Regardez la hauteur, pas seulement la largeur
 
-1. Start the second session by putting the card in again.
-2. Yarn can relax overnight.
-3. A pocket that fit at midnight can be a tighter pocket in the morning if you pinned it under something heavy, or a looser one if the stitches relaxed.
-4. If the card now binds, stop and fix the gauge or the seam before you embroider.
-5. Gold eyes on a cat flap will not widen a tube.
+1. Quatre des porte-cartes font un peu plus de 2 pouces de haut à l’extérieur : c’est un étui à cartes.
+2. Le fantôme fait près de 5 pouces de haut parce que c’est un personnage avec une poche dans la moitié inférieure.
+3. S’il vous faut un objet qui disparaît dans un petit sac, le fantôme est le plus encombrant de la série, même si sa poche reste une poche à cartes.
+4. Si la poche doit être l’objet entier, choisissez parmi le chat, la citrouille, le chapeau de sorcière et la toile d’araignée, puis choisissez selon les coutures et la fermeture.
 
-#### Three tests, then weave
+#### Oreilles et tiges changent l’encombrement
 
-1. Sew the closure with the loaded pocket as the form, then remove the cards to needle the front wall only.
-2. Test three times: empty, one card, and the stack you wrote down.
-3. The empty test shows whether the flap or tab reaches at all.
-4. The one-card test is the plan.
-5. The stack test is the life the wallet will have.
-6. If the stack test fails, the closure mark was made on an empty pocket. Mark it again.
-7. Do not add a second snap to help unless that pattern's own page describes a second snap.
-8. The ghost page mentions a second snap as a possible help for a gaping top, and it also says cards get harder to reach.
-9. That is a choice on the ghost page, not a default for the cat.
+1. Les oreilles, une tige, un appliqué chapeau et un rabat pointu changent l’encombrement sans changer la poche.
+2. Les oreilles du chat dépassent du corps de 2,4 pouces.
+3. La tige de la citrouille se trouve sur l’onglet.
+4. L’appliqué du chapeau de sorcière se trouve sur le rabat et doit laisser la boutonnière dégagée.
+5. La pointe de la toile d’araignée pend sur le devant quand elle est fermée.
+6. Mettez la pièce finie dans le sac que vous comptez emporter avant de décider que la poche est petite.
+7. La poche prévue peut faire 3,8 pouces à l’intérieur alors que les oreilles rendent l’objet plus haut qu’une carte.
+
+#### Intérieurs prévus d’après les pages des modèles
+
+1. Chat environ 3,8 sur 2,3 pouces.
+2. Fantôme environ 3,9 sur 2,7.
+3. Citrouille environ 3,9 sur 2,4.
+4. Chapeau de sorcière environ 3,9 sur 2,3 par poche.
+5. Toile d’araignée environ 3,9 sur 2,5.
+6. Une carte ID-1 mesure 3,370 sur 2,125 pouces.
+7. Le reste est de l’aisance, pour que la carte entre et qu’un doigt puisse la ressortir.
+8. Ce n’est pas une promesse que six cartes tiendront.
+9. Aucune pile n’a été mesurée.
+10. Testez la pile que vous transportez, au moment indiqué par ce modèle, avant de coudre la fermeture.
+
+## Une première heure adaptée à la construction
+
+Consacrez la première heure à l’échantillon et à la carte, pas au visage.
+
+#### Si vous avez choisi le chat
+
+1. Faites un échantillon en maille serrée simple.
+2. Commencez le tube et arrêtez-vous au tour que le modèle indique pour la carte.
+3. Ne faites pas encore les chaînes des oreilles.
+4. Des oreilles sur un tube trop étroit sont des oreilles que vous découdrez.
+
+#### Si vous avez choisi le fantôme
+
+1. Faites l’échantillon, puis les deux panneaux, et arrêtez-vous tant qu’ils sont séparés.
+2. Posez la carte sur le devant.
+3. Ne brodez qu’une fois les panneaux accordés.
+4. Ne commencez pas le tour de bordure dans la même heure, sauf si la carte tient déjà dans le contour du devant avec de la place pour la pression.
+
+#### Si vous avez choisi la citrouille
+
+1. Faites l’échantillon en boucle arrière.
+2. Travaillez jusqu’à 4,25 pouces et arrêtez.
+3. Posez la carte sur la pièce à plat.
+4. Ne brodez le visage que lorsque la carte tient sur cette pièce à plat.
+5. Gardez l’aiguille hors du pli et hors du rectangle de l’onglet.
+
+#### Si vous avez choisi le chapeau de sorcière
+
+1. Faites l’échantillon.
+2. Travaillez jusqu’à la rangée retour de la boutonnière incluse.
+3. Passez le bouton dans le trou avant de faire la cloison.
+4. Un trou raté, c’est peu à défaire maintenant, et beaucoup une fois le chapeau cousu.
+
+#### Si vous avez choisi la toile d’araignée
+
+1. Faites l’échantillon, travaillez le rectangle, et arrêtez-vous avant les diminutions si vous doutez de la largeur.
+2. Glissez une carte contre le tissu.
+3. Diminuez ensuite vers la pointe et faites la boucle.
+4. Ne brodez pas avant d’avoir fermé le rabat sur les cartes et de savoir quelle face est dehors.
+
+<div class="tip">
+
+Terminez l’heure en écrivant les cinq lignes de la section ci-dessus. La deuxième séance peut être consacrée aux coutures, à la pression ou au bouton, et à la décoration. Un porte-cartes est fini quand la carte entre et sort, que la fermeture tient avec cette carte dedans, que la décoration est dans le sens où on le porte et que les fils sont rentrés. Un porte-cartes avec un visage et sans test carte n’est qu’une image.
+
+</div>
+
+## La deuxième séance, une fois que la carte entre
+
+#### L’ordre, avec le fantôme comme exception
+
+1. La première heure a validé le tissu et la carte.
+2. La deuxième séance, ce sont les coutures, la fermeture et le visage, dans cet ordre seulement si l’ordre du modèle le confirme.
+3. Le fantôme est l’exception déjà prévue : visage et pression pendant que les panneaux sont séparés, puis le tour d’assemblage.
+4. Ne gardez pas la pression pour la fin sur le fantôme. À la fin, il est trop tard.
+5. Les quatre autres peuvent recevoir la fermeture une fois la poche formée, et la décoration dans le sens où on les porte.
+
+#### Glissez de nouveau la carte
+
+1. Commencez la deuxième séance en glissant de nouveau la carte.
+2. Le fil peut se détendre pendant la nuit.
+3. Une poche qui allait à minuit peut être plus serrée le matin si vous l’avez laissée sous un objet lourd, ou plus lâche si les mailles se sont détendues.
+4. Si la carte bloque maintenant, arrêtez-vous et corrigez l’échantillon ou la couture avant de broder.
+5. Des yeux dorés sur un rabat de chat n’élargiront pas un tube.
+
+#### Trois tests, puis rentrer les fils
+
+1. Cousez la fermeture en prenant la poche garnie comme forme, puis retirez les cartes pour piquer la paroi avant seulement.
+2. Testez trois fois : vide, avec une carte, et avec la pile que vous avez notée.
+3. Le test à vide montre si le rabat ou l’onglet arrive seulement jusqu’à la fermeture.
+4. Le test à une carte correspond au plan.
+5. Le test avec la pile correspond à la vie que mènera le porte-cartes.
+6. Si le test avec la pile échoue, le repère de fermeture a été fait sur une poche vide. Refaites-le.
+7. N’ajoutez pas de seconde pression en renfort, sauf si la page de ce modèle en décrit une.
+8. La page du fantôme mentionne une seconde pression comme aide possible pour un haut qui bâille, et précise aussi que les cartes deviennent plus difficiles à atteindre.
+9. C’est un choix propre à la page du fantôme, pas un réglage par défaut pour le chat.
 
 <div class="warning">
 
-Weave ends before you call the second session done. An end left under a snap will work out through the snap holes. An end left in the ghost's joining round will show at a scallop. Trim only after the tail has been woven back on itself. A knot on the inside of a card pocket wears a white line into the card.
+Rentrez les fils avant de considérer la deuxième séance terminée. Un fil laissé sous une pression finira par ressortir par les trous de la pression. Un fil laissé dans le tour d’assemblage du fantôme se verra sur un feston. Ne coupez qu’après avoir repassé le fil sur lui-même. Un nœud à l’intérieur d’une poche à cartes use une ligne blanche sur la carte.
 
 </div>
 
-#### A second gift is a second first hour
+#### Un second cadeau, c’est une seconde première heure
 
-1. If you are making more than one wallet as gifts, repeat the whole first hour for the second build.
-2. Notes from the cat do not set the witch hat's hook, even if both used the same black yarn.
-3. The yarn can match and the fabric path still differ.
-4. One finished wallet is a gift.
-5. Five unfinished faces are not a set.
+1. Si vous faites plus d’un porte-cartes à offrir, refaites toute la première heure pour la deuxième construction.
+2. Les notes du chat ne fixent pas le crochet du chapeau de sorcière, même si les deux utilisent le même fil noir.
+3. Le fil peut être le même et le parcours du tissu différer.
+4. Un porte-cartes fini est un cadeau.
+5. Cinq visages inachevés ne font pas une série.
 
-## Frequently asked
+## Questions fréquentes
 
-**Are these patterns tested?**
+**Ces modèles sont-ils testés ?**
 
-The counts and sizes are worked out from the example gauge rather than from a finished wallet, so each pattern gives you a point to test the fit with a real card as you work.
+Les comptes et les tailles sont calculés à partir de l’échantillon exemple plutôt que d’un porte-cartes fini : chaque modèle vous donne donc un point où tester l’ajustement avec une vraie carte en cours de travail.
 
-**Do they hold coins?**
+**Peuvent-ils contenir des pièces ?**
 
-None of them is designed for loose coins. They are card sleeves with closures.
+Aucun n’est conçu pour de la monnaie en vrac. Ce sont des étuis à cartes avec fermeture.
 
-**Can I use acrylic yarn?**
+**Puis-je utiliser du fil acrylique ?**
 
-Yes. Cotton holds the shape better and shows stitch detail, but any worsted yarn that gets the gauge works.
+Oui. Le coton tient mieux la forme et montre le détail des mailles, mais tout fil worsted qui atteint l’échantillon convient.
 
-**Can I sell what I make?**
+**Puis-je vendre ce que je fabrique ?**
 
-Yes, the finished wallets. Please link to the pattern rather than reposting it.
+Oui, les porte-cartes finis. Merci de mettre un lien vers le modèle plutôt que de le republier.
 
-**Where do I learn the basics first?**
+**Où apprendre d’abord les bases ?**
 
-Start with [basic crochet stitches](/basic-crochet-stitches/) and the [abbreviations chart](/crochet-abbreviations-chart/). Every pattern here uses US terms.
+Commencez par les [mailles de base au crochet](/basic-crochet-stitches/) et le [tableau des abréviations](/crochet-abbreviations-chart/). Tous les modèles ici sont en termes US.
 
-**Which wallet if I have only made a swatch?**
+**Quel porte-cartes si je n’ai fait qu’un échantillon ?**
 
-The pumpkin. Straight rows, one fold, two seams. Swatch it in the back loop, and work to 4.25 inches rather than to a row count borrowed from the plain swatch.
+La citrouille. Rangées droites, un pli, deux coutures. Faites son échantillon en boucle arrière, et travaillez jusqu’à 4,25 pouces plutôt que jusqu’à un nombre de rangées emprunté à l’échantillon simple.
 
-**Why does the pumpkin need a second swatch?**
+**Pourquoi la citrouille demande-t-elle un second échantillon ?**
 
-Back-loop rows can pack differently from plain single crochet. The cat, ghost, witch hat, and spiderweb share the plain gauge of 16 stitches and 20 rows to 4 inches. The pumpkin does not.
+Les rangées en boucle arrière peuvent se tasser autrement que la maille serrée simple. Le chat, le fantôme, le chapeau de sorcière et la toile d’araignée partagent l’échantillon simple de 16 mailles et 20 rangées pour 4 pouces. Pas la citrouille.
 
-**When do I put the card in?**
+**Quand glisser la carte ?**
 
-1. Cat: at the round that pattern names, before the flap.
-2. Ghost: on the front panel before the joining round.
-3. Pumpkin: on the flat piece before the fold, and again after the seams.
-4. Witch hat: one card in each pocket before the button is sewn, and the button through the hole before the hat goes on.
-5. Spiderweb: before the side seams, then again when you mark the loop.
+1. Chat : au tour indiqué par ce modèle, avant le rabat.
+2. Fantôme : sur le panneau avant, avant le tour d’assemblage.
+3. Citrouille : sur la pièce à plat avant le pli, puis de nouveau après les coutures.
+4. Chapeau de sorcière : une carte dans chaque poche avant de coudre le bouton, et le bouton dans le trou avant de poser le chapeau.
+5. Toile d’araignée : avant les coutures latérales, puis de nouveau au marquage de la boucle.
 
-**Can I use the cat's stitch count on the witch hat?**
+**Puis-je utiliser le nombre de mailles du chat pour le chapeau de sorcière ?**
 
-No. One is a tube worked on both sides of a chain. The other is a rectangle with a divider and a buttonhole. The counts do not transfer.
+Non. L’un est un tube travaillé sur les deux côtés d’une chaîne. L’autre est un rectangle avec une cloison et une boutonnière. Les comptes ne se transposent pas.
 
-**How do I choose between a snap and a button?**
+**Comment choisir entre une pression et un bouton ?**
 
-The build already chose. Cat, ghost, and pumpkin use 3/8 inch snaps. Witch hat and spiderweb use 5/8 inch buttons, one in a worked hole and one on a loop. Do not put the spiderweb's loop on the ghost, which has no point to hang it from.
+La construction a déjà choisi. Le chat, le fantôme et la citrouille utilisent des pressions de 3/8 po. Le chapeau de sorcière et la toile d’araignée utilisent des boutons de 5/8 po, l’un dans une boutonnière travaillée, l’autre sur une boucle. Ne mettez pas la boucle de la toile d’araignée sur le fantôme, qui n’a pas de pointe où l’accrocher.
 
-**Will a pocket that is a little narrow stretch?**
+**Une poche un peu étroite va-t-elle se détendre ?**
 
-A plan that is about 0.2 inch too narrow will not stretch into a fit. Change the hook or follow that pattern's wider option. Do not tug the card through and call it done.
+Un plan trop étroit d’environ 0,2 pouce ne s’étirera pas jusqu’à la bonne taille. Changez de crochet ou suivez l’option plus large de ce modèle. Ne forcez pas la carte pour la faire passer en considérant que c’est fini.
 
-**How many cards will it hold?**
+**Combien de cartes peut-il contenir ?**
 
-No stack has been measured. Test the cards you mean to carry before you sew the closure. A thicker stack needs the flap or tab to reach, and it needs the mark made with those cards inside.
+Aucune pile n’a été mesurée. Testez les cartes que vous comptez transporter avant de coudre la fermeture. Avec une pile plus épaisse, le rabat ou l’onglet doit encore atteindre la fermeture, et le repère doit être fait avec ces cartes à l’intérieur.
 
-**How is this ghost different from the mini wallet?**
+**En quoi ce fantôme diffère-t-il du mini porte-cartes ?**
 
-This ghost is two shaped panels, a hidden snap, and a scalloped hem. The [ghost mini wallet](/ghost-crochet-mini-wallet/) is a smaller flap-style piece. Their counts are not the same pattern.
+Ce fantôme se compose de deux panneaux modelés, d’une pression cachée et d’un ourlet festonné. Le [mini porte-cartes fantôme](/ghost-crochet-mini-wallet/) est une pièce plus petite à rabat. Leurs comptes ne relèvent pas du même modèle.
 
-**Can one plain swatch cover all five?**
+**Un seul échantillon simple peut-il servir pour les cinq ?**
 
-It can cover the cat, the ghost, the witch hat, and the spiderweb if it measures 16 single crochet and 20 rows to 4 inches. The pumpkin still needs a back-loop swatch.
+Il peut servir pour le chat, le fantôme, le chapeau de sorcière et la toile d’araignée s’il mesure 16 mailles serrées et 20 rangées pour 4 pouces. La citrouille demande quand même un échantillon en boucle arrière.
 
-**What if I sew the snap and the card will not come out?**
+**Et si, une fois la pression cousue, la carte ne ressort plus ?**
 
-The needle caught the back wall. Take those stitches out and sew through one layer only.
+L’aiguille a pris la paroi arrière. Défaites ces points et recousez à travers une seule épaisseur.
 
-Pick the pattern that matches your skills, swatch the fabric that pattern actually uses, and test a real card where it tells you to. The rest is single crochet.
+Choisissez le modèle qui correspond à votre niveau, faites l’échantillon du tissu que ce modèle utilise vraiment, et testez une vraie carte là où il vous le demande. Le reste, c’est de la maille serrée.

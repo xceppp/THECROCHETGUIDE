@@ -8,13 +8,13 @@ level: beginner
 howTo: true
 printable: true
 draft: false
-tags: ["airpods case", "halloween", "black cat", "beginner", "how to"]
+tags: ["funda airpods", "halloween", "gato negro", "principiante", "paso a paso"]
 glance:
-  time: "An oval base, a short tube, two ears, a flap (an evening, as a planning estimate)"
-  size: "Sized from the charging case you measure; worked example planned for the AirPods Pro 2 USB‑C charging case"
-  yarn: "Smooth worsted cotton, black"
-  hook: "US G/6 (4.0 mm) to start"
-  yardage: "Not weighed. A scrap project, likely well under 30 yards. Planning estimate only."
+  time: "Una base ovalada, un tubo corto, dos orejas, una solapa (una tarde, como estimación de planificación)"
+  size: "A medida del estuche de carga que midas; ejemplo trabajado planificado para el estuche de carga USB‑C de los AirPods Pro 2"
+  yarn: "Algodón worsted liso, negro"
+  hook: "G/6 (4.0 mm) de EE. UU. para empezar"
+  yardage: "Sin pesar. Un proyecto de restos, probablemente muy por debajo de 30 yardas. Solo una estimación de planificación."
 translationOf: "halloween-crochet-airpods-case"
 ---
 
@@ -22,7 +22,7 @@ Un estuche de AirPods se suelta en una bolsa, recoge pelusa en la bisagra y lueg
 
 Este es un gato negro para Halloween: una manga de color negro intenso con dos orejas, una cara bordada y una pequeña calabaza junto al dobladillo. Es una funda. No amortigua una gota y no evita un derrame.
 
-Términos de crochet de EE. UU. en todas partes. El punto bajo de EE. UU. es el punto alto del Reino Unido; ver el [abbreviations chart](/crochet-abbreviations-chart/). Las dimensiones de la caja aquí son cifras publicadas por Apple, vinculadas a continuación. Este es un accesorio independiente. Apple no lo fabrica, vende ni respalda, y "AirPods" se usa solo para indicar en qué caso encaja.
+Términos de crochet de EE. UU. en todas partes. El punto bajo de EE. UU. es el punto alto del Reino Unido; ver la [tabla de abreviaturas](/crochet-abbreviations-chart/). Las dimensiones de la caja aquí son cifras publicadas por Apple, vinculadas a continuación. Este es un accesorio independiente. Apple no lo fabrica, vende ni respalda, y "AirPods" se usa solo para indicar en qué caso encaja.
 
 ## lo que estás haciendo
 
@@ -46,11 +46,11 @@ Para cargar, deslice el estuche hacia afuera. Este tutorial requiere quitar la f
 
 Mide tu propio estuche con la tapa cerrada. Esa medición es la única guía confiable. La tabla compara sus cifras con las de Apple para los tres casos a los que se dirige este patrón. Los conteos iniciales se trabajan desde cada huella en el calibre de ejemplo de 4 puntos bajos por pulgada.
 
-| Charging case | Height × Width × Depth (Apple) | Footprint perimeter | Start count |
+| Estuche de carga | Alto × Ancho × Fondo (Apple) | Perímetro de la base | Conteo inicial |
 | --- | --- | --- | --- |
-| AirPods Pro 2 — MagSafe Charging Case (USB‑C) | 45.2 × 60.6 × 21.7 mm (1.78 × 2.39 × 0.85 in) | 6.48 in | 26 sts — the worked example |
-| AirPods 4 | 46.2 × 50.1 × 21.2 mm (1.82 × 1.97 × 0.83 in) | 5.60 in | 22 sts |
-| AirPods 3 | 46.40 × 54.40 × 21.38 mm (1.83 × 2.14 × 0.84 in) | 5.96 in | 24 sts |
+| AirPods Pro 2 — Estuche de carga MagSafe (USB‑C) | 45.2 × 60.6 × 21.7 mm (1.78 × 2.39 × 0.85 pulg.) | 6.48 pulg. | 26 puntos — el ejemplo trabajado |
+| AirPods 4 | 46.2 × 50.1 × 21.2 mm (1.82 × 1.97 × 0.83 pulg.) | 5.60 pulg. | 22 puntos |
+| AirPods 3 | 46.40 × 54.40 × 21.38 mm (1.83 × 2.14 × 0.84 pulg.) | 5.96 pulg. | 24 puntos |
 
 Apple publica estas cifras para el [estuche de carga USB‑C de los AirPods Pro 2](https://support.apple.com/en-us/111834), los [AirPods 4](https://support.apple.com/en-us/121203) y los [AirPods 3](https://support.apple.com/en-us/111863).
 
@@ -84,9 +84,9 @@ El número que importa es la distancia alrededor de la caja, su perímetro, no s
 
 ## lo que necesitas
 
-- **Algodón peinado suave (medio/peso 4) en negro.** El algodón mantiene un borde nítido y no se desprende en la malla del altavoz ni en el puerto como lo hace un acrílico difuso. [Yarn weights](/yarn-weight-chart/).
+- **Algodón peinado suave (medio/peso 4) en negro.** El algodón mantiene un borde nítido y no se desprende en la malla del altavoz ni en el puerto como lo hace un acrílico difuso. [Grosores de hilo](/yarn-weight-chart/).
 - **Un trozo de naranja** para la nariz y la calabaza, y un trozo corto de color dorado o blanco para los ojos y los bigotes.
-- Gancho **US G/6 (4.0 mm)**, o el tamaño que sea que te proporcione una tela firme que mantenga su forma. [Hook sizes](/crochet-hook-size-conversion-chart/).
+- Gancho **US G/6 (4.0 mm)**, o el tamaño que sea que te proporcione una tela firme que mantenga su forma. [Tamaños de ganchillo](/crochet-hook-size-conversion-chart/).
 - **Un botón pequeño**, de aproximadamente 3/8 de pulgada (10 mm) de ancho.
 - Marcador de puntos, aguja lanera, tijeras.
 
@@ -96,7 +96,6 @@ El número que importa es la distancia alrededor de la caja, su perímetro, no s
 2. Si los puntos están sueltos y con espacios, pase a un gancho de 3,75 mm o 3,5 mm.
 3. Deje los recuentos escritos en paz en ese primer cambio. El gancho es la reparación.
 
-⟦PAG14⟧
 
 ## Antes de empezar: calibre y ajuste
 
@@ -108,12 +107,12 @@ El número que importa es la distancia alrededor de la caja, su perímetro, no s
 
 El ejemplo trabajado usa 4 sc por pulgada y 5 vueltas por pulgada.
 
-| Part | Arithmetic | Result |
+| Parte | Cálculo | Resultado |
 | --- | --- | --- |
-| Footprint perimeter (Pro 2) | 2 × (2.39 + 0.85) | 6.48 in |
-| Starting stitches | 6.48 × 4, rounded to even | 26 |
-| Foundation chain | straight side = (26 − 12) ÷ 2 = 7, so ch 7 + 3 | ch 10 |
-| Wall height to the lid seam | about 1.2 in on the example case | about 6 rounds |
+| Perímetro de la base (Pro 2) | 2 × (2.39 + 0.85) | 6.48 pulg. |
+| Puntos iniciales | 6.48 × 4, redondeado a par | 26 |
+| Cadena base | lado recto = (26 − 12) ÷ 2 = 7, así que 7 cad + 3 | 10 cad |
+| Altura de la pared hasta la junta de la tapa | unas 1.2 pulg. en el estuche de ejemplo | unas 6 vueltas |
 
 #### Elige el conteo que agarra
 
@@ -159,14 +158,14 @@ Estas figuras terminadas son un ejemplo de planificación, elaboradas en papel a
 2. Pase los dos lados rectos a lo largo del ancho de la caja.
 3. Curva los extremos redondeados alrededor de su espesor. La base está formada por ambas medidas. El perímetro establece cuántos puntos se necesitan para cerrarlos.
 4. Detener los aumentos una vez que la base tenga el tamaño adecuado.
-5. Deje que las paredes vayan hacia arriba. Ese es el mismo cambio descrito en [crochet in the round](/crochet-in-the-round/).
+5. Deje que las paredes vayan hacia arriba. Ese es el mismo cambio descrito en [tejer en redondo](/crochet-in-the-round/).
 6. Haz las orejas como pequeños triángulos planos.
 7. Teje la solapa unas cuantas hileras en los puntos de la espalda.
 8. Bordar la cara al final.
 
 <div class="tip">
 
-Para una manga sencilla sin cara de Halloween, el método de bolsa redonda en el [device case guide](/how-to-crochet-a-device-case/) es la misma construcción con una base redonda. A [drawstring bag](/how-to-crochet-a-drawstring-bag/) cierra el mismo tubo con un cordón.
+Para una manga sencilla sin cara de Halloween, el método de bolsa redonda de la [guía de fundas para dispositivos](/how-to-crochet-a-device-case/) es la misma construcción con una base redonda. Una [bolsa con cordón](/how-to-crochet-a-drawstring-bag/) cierra el mismo tubo con un cordón.
 
 </div>
 
@@ -184,7 +183,7 @@ Tejer en espiral sin unir, y dejar un marcador en el primer punto de cada vuelta
 
 ### Etapa 1: la base ovalada
 
-![The base is a flat oval. The walls come after this.](../../../assets/articles/airpods-stage-1.jpg "Ilustración. The base is a flat oval. The walls come after this.")
+![La base es un óvalo plano. Las paredes vienen después.](../../../assets/articles/airpods-stage-1.jpg "Ilustración. La base es un óvalo plano. Las paredes vienen después.")
 
 <figure class="diagram">
 <img src="/diagrams/airpods-oval-corrected.svg" alt="Diez cadenas y la cadena uno se saltó. Tres puntos bajos en cada extremo encadenan dos y diez; siete a cada lado. Veinte en la primera ronda y veintiséis en la segunda ronda." width="480" height="620" loading="lazy" decoding="async" />
@@ -195,13 +194,13 @@ Trabaja ambos lados largos de la cadena base y coloca tres puntos en cada extrem
 
 **Base de maquillaje:** ch 10. Etiquete las cadenas del 1 al 10 desde el gancho hacia el nudo corredizo; Se omite la cadena 1.
 
-**Round 1:** 3 sc en la cadena 2 (primer extremo redondeado; marque el primer pb), pb en las cadenas 3–9 (7 sc), 3 sc en la cadena 10 (segundo extremo). Girar sin voltear la tela. Trabaja un pb en cada bucle inferior no utilizado de las cadenas 9-3 (7 sc). Deténgase antes de la cadena 2; ya contiene su grupo final completo de tres puntadas. (20 = 3 + 7 + 3 + 7)
+**Vuelta 1:** 3 sc en la cadena 2 (primer extremo redondeado; marque el primer pb), pb en las cadenas 3–9 (7 sc), 3 sc en la cadena 10 (segundo extremo). Girar sin voltear la tela. Trabaja un pb en cada bucle inferior no utilizado de las cadenas 9-3 (7 sc). Deténgase antes de la cadena 2; ya contiene su grupo final completo de tres puntadas. (20 = 3 + 7 + 3 + 7)
 
-**Round 2:** Desde el marcador, aum en cada uno de los primeros 3 sc, pb en los siguientes 7, aum en cada uno de los siguientes 3, pb en los últimos 7. Mueva el marcador al primer pb nuevo. (26 = 6 + 7 + 6 + 7)
+**Vuelta 2:** Desde el marcador, aum en cada uno de los primeros 3 sc, pb en los siguientes 7, aum en cada uno de los siguientes 3, pb en los últimos 7. Mueva el marcador al primer pb nuevo. (26 = 6 + 7 + 6 + 7)
 
 #### Punto de control ante el muro
 
-1. ponerla base plana.
+1. Pon la base plana.
 2. Permitir una taza suave. Se convierte en el muro.
 3. Trate un borde ondulado y con volantes como demasiados aumentos o una discrepancia en el calibre. Los puntos extra pertenecen sólo a los dos extremos.
 4. Coloque el óvalo contra la parte inferior de la caja.
@@ -209,16 +208,16 @@ Trabaja ambos lados largos de la cadena base y coloca tres puntos en cada extrem
 6. Sienta los extremos alrededor de su espesor.
 7. Si el óvalo es claramente más largo o más ancho que el fondo de la caja, cambie el número de lados rectos o reduzca un tamaño de gancho antes de construir la pared.
 
-| What you see | Count it should be | What went wrong |
+| Qué ves | Conteo que debería tener | Qué salió mal |
 | --- | --- | --- |
-| Round 1 finished | 20 = 3 + 7 + 3 + 7 | 21 or 22 usually means a second stitch landed in chain 2 on the way back |
-| Round 2 finished | 26 = 6 + 7 + 6 + 7 | An increase on a straight side, or a skipped increase at an end |
-| Gentle cup | Still 26 | Allowed. The next rounds climb |
-| Wavy rim | More than the end groups | Increases left the two ends |
+| Vuelta 1 terminada | 20 = 3 + 7 + 3 + 7 | 21 o 22 suele significar que un segundo punto cayó en la cadena 2 en el camino de regreso |
+| Vuelta 2 terminada | 26 = 6 + 7 + 6 + 7 | Un aumento en un lado recto, o un aumento olvidado en un extremo |
+| Copa suave | Sigue en 26 | Permitido. Las vueltas siguientes suben |
+| Borde ondulado | Más que los grupos de los extremos | Los aumentos salieron de los dos extremos |
 
 ### Etapa 2: el cuerpo
 
-![With no increases, the oval turns up into straight walls.](../../../assets/articles/airpods-stage-2.jpg "Ilustración. With no increases, the oval turns up into straight walls.")
+![Sin aumentos, el óvalo se levanta en paredes rectas.](../../../assets/articles/airpods-stage-2.jpg "Ilustración. Sin aumentos, el óvalo se levanta en paredes rectas.")
 
 **Rondas 3 a 8:** pb en cada punto. (26 cada ronda)
 
@@ -237,15 +236,15 @@ Trabaja ambos lados largos de la cadena base y coloca tres puntos en cada extrem
 
 ### Etapa 3: la solapa y el ojal
 
-![The flap is worked on seven stitches at the back of the rim.](../../../assets/articles/airpods-stage-3.jpg "Ilustración. The flap is worked on seven stitches at the back of the rim.")
+![La solapa se teje sobre siete puntos en la parte trasera del borde.](../../../assets/articles/airpods-stage-3.jpg "Ilustración. La solapa se teje sobre siete puntos en la parte trasera del borde.")
 
 La solapa se teje de ida y vuelta en 7 puntos en la parte posterior del borde, los puntos que quedarán detrás de la bisagra. El ch 1 al final de cada fila no cuenta como punto.
 
-**Row 1:** une el hilo en la parte posterior, pb en los siguientes 7 puntos. Ch 1, girar. (7)
+**Fila 1:** une el hilo en la parte posterior, pb en los siguientes 7 puntos. Ch 1, girar. (7)
 
-**Rows 2–5:** pb en cada punto. Ch 1, girar. (7)
+**Filas 2–5:** pb en cada punto. Ch 1, girar. (7)
 
-**Row 6 (buttonhole):** 2 pb, ch 2, saltar 2, 3 pb. (5 sc se trabajó sobre el intervalo de 7 puntos, con un ojal de 2 cad)
+**Fila 6 (ojal):** 2 pb, ch 2, saltar 2, 3 pb. (5 sc se trabajó sobre el intervalo de 7 puntos, con un ojal de 2 cad)
 
 #### Después de la fila de ojales
 
@@ -263,17 +262,17 @@ La solapa se teje de ida y vuelta en 7 puntos en la parte posterior del borde, l
 
 ### Etapa 4: las orejas
 
-![Each ear is a small flat triangle, made before it is sewn on.](../../../assets/articles/airpods-stage-4.jpg "Ilustración. Each ear is a small flat triangle, made before it is sewn on.")
+![Cada oreja es un pequeño triángulo plano que se hace antes de coserlo.](../../../assets/articles/airpods-stage-4.jpg "Ilustración. Cada oreja es un pequeño triángulo plano que se hace antes de coserlo.")
 
 Haz dos. Cada oreja es un pequeño triángulo trabajado de forma plana, perdiendo un punto en cada borde hasta que apunte.
 
-**Row 1:** ch 7, comenzando en la 2ª cad desde el gancho, 6 pb. Ch 1, girar. (6)
+**Fila 1:** ch 7, comenzando en la 2ª cad desde el gancho, 6 pb. Ch 1, girar. (6)
 
-**Row 2:** sc2tog, 2 pb, sc2tog. Ch 1, girar. (4)
+**Fila 2:** sc2tog, 2 pb, sc2tog. Ch 1, girar. (4)
 
-**Row 3:** sc2tog, sc2tog. Ch 1, girar. (2)
+**Fila 3:** sc2tog, sc2tog. Ch 1, girar. (2)
 
-**Row 4:** sc2tog. (1)
+**Fila 4:** sc2tog. (1)
 
 Rematar, dejando una hebra larga para coser.
 
@@ -298,7 +297,7 @@ Rematar, dejando una hebra larga para coser.
 <figcaption>Diagrama. Etapa 5. Orejas en las esquinas, cara bordada, solapa sobre la espalda, lazo detrás. El frente queda libre para el gato.</figcaption>
 </figure>
 
-![A black crochet AirPods case cozy with the plain charging case lifting out of the open top, showing the carrying loop and the covered port](../../../assets/articles/halloween-crochet-airpods-case-1.jpg "Ilustración. The open top lets the case lift straight out; the base covers the port, so the case comes out to charge.")
+![Una funda negra de ganchillo para AirPods con el estuche de carga saliendo por la parte superior abierta, que muestra el lazo de transporte y el puerto cubierto](../../../assets/articles/halloween-crochet-airpods-case-1.jpg "Ilustración. La parte superior abierta deja que el estuche salga en vertical; la base cubre el puerto, así que el estuche se saca para cargarlo.")
 
 ## comprobar el ajuste
 
@@ -321,12 +320,12 @@ Rematar, dejando una hebra larga para coser.
 2. Abre la tapa sin pelear con la tela.
 3. Cuando la base, el cuerpo y el borde están correctos, la solapa abotonada sostiene el estuche para una bolsa y se libera en un segundo para abrir.
 
-##Hazlo tuyo
+## Hazlo tuyo
 
 #### Otros casos
 
 1. Utilice la tabla de arriba.
-2. Mide, encuentra el perímetro y establece el recuento base.con la vuelta 2 = 2 × recta + 12.
+2. Mide, encuentra el perímetro y establece el recuento base con la vuelta 2 = 2 × recta + 12.
 3. Comience el estuche de los AirPods 4 con 22 puntos (ch 8).
 4. Inicie el estuche de los AirPods 3 con 24 puntos (ch 9).
 
@@ -340,7 +339,7 @@ Rematar, dejando una hebra larga para coser.
 
 1. Omita las orejas y la cara y opte por una manga lisa.
 2. O cambia el estilo del frente como una calabaza o un fantasma usando los restos.
-3. El color del trabajo cambia de la forma habitual. Consulte [changing yarn color](/changing-yarn-color-crochet/).
+3. El color del trabajo cambia de la forma habitual. Consulte [cambiar de color de hilo](/changing-yarn-color-crochet/).
 
 #### Un bucle más resistente
 
@@ -383,12 +382,12 @@ Rematar, dejando una hebra larga para coser.
 2. Desabrocha y dobla la solapa hacia atrás.
 3. Si el borde aún cubre la costura, la pared es una o dos vueltas demasiado alta para este caso.
 
-| What you see | Wrong figure | Right figure |
+| Qué ves | Cifra equivocada | Cifra correcta |
 | --- | --- | --- |
-| Case will not enter a 20-stitch base | Round 1 left as the wall | Round 2 at 26 for the worked example |
-| Case rattles | 28 stitches at the example gauge (7.0 in) when the strip is near 6.48 in | 26 stitches (6.5 in), or two stitches fewer |
-| Wavy base | Increases on the straight sides | Increases only in the three-stitch ends |
-| Lid jammed | Rim over the seam, or flap buttoned | Rim just below the seam, flap folded back |
+| El estuche no entra en una base de 20 puntos | La vuelta 1 se dejó como pared | La vuelta 2 en 26 para el ejemplo trabajado |
+| El estuche baila | 28 puntos con la tensión de ejemplo (7.0 pulg.) cuando la tira mide cerca de 6.48 pulg. | 26 puntos (6.5 pulg.), o dos puntos menos |
+| Base ondulada | Aumentos en los lados rectos | Aumentos solo en los extremos de tres puntos |
+| Tapa atascada | Borde sobre la junta, o solapa abotonada | Borde justo debajo de la junta, solapa doblada hacia atrás |
 
 ## Acabado y cuidado
 
@@ -437,7 +436,7 @@ Deje la carga en el estuche desnudo. La base cubre el puerto y la compatibilidad
 1. Mire una cadena antes de colocar el gancho en la cadena 2.
 2. Nombra las partes: una protuberancia superior, una protuberancia trasera y dos hebras laterales.
 3. Utilice la parte superior de las cadenas 2 a 10 en la primera pasada.
-4. Utilice los bucles inferiores no utilizados de las cadenas 9 a3 en el camino de regreso.
+4. Utilice los bucles inferiores no utilizados de las cadenas 9 a 3 en el camino de regreso.
 5. Aún deberías ver bucles vacíos en la parte inferior cuando termines la primera pasada.
 6. Si esos bucles ya están llenos, trabajaste alrededor de la cadena en lugar de a lo largo de una cara, y el pase de regreso no tiene nada honesto donde asentarse.
 
@@ -469,11 +468,11 @@ Deje la carga en el estuche desnudo. La base cubre el puerto y la compatibilidad
 3. Un segundo punto en la cadena 2 en el camino de regreso es la razón habitual por la que la ronda 1 sale en 21 o 22 en lugar de 20.
 4. El total escrito es 3 + 7 + 3 + 7.
 
-| Round 1 count | What it usually means |
+| Conteo de la vuelta 1 | Qué suele significar |
 | --- | --- |
-| 20 | 3 + 7 + 3 + 7, the written round |
-| 21 or 22 | An extra stitch in chain 2 on the return |
-| 19 | A chain on the straight side was skipped |
+| 20 | 3 + 7 + 3 + 7, la vuelta escrita |
+| 21 o 22 | Un punto de más en la cadena 2 al regresar |
+| 19 | Se saltó una cadeneta del lado recto |
 
 #### La ronda 1 aún no es el muro
 
@@ -496,11 +495,11 @@ Una pared de 20 puntos está a cuatro puntos menos que el ejemplo trabajado de 2
 4. Sigue la regla: el total de la vuelta 2 es igual a 2 veces el lado recto, más 12, y la cadena de base es el lado recto más 3.
 5. No mezcle una cadena Pro 2 de 10 con un plan de 22 puntos. La cadena y el lado recto son un par.
 
-| Case in the table | Round 2 | Straight side | Foundation |
+| Estuche de la tabla | Vuelta 2 | Lado recto | Cadena base |
 | --- | --- | --- | --- |
-| AirPods Pro 2 worked example | 26 | 7 | ch 10 |
-| AirPods 3 | 24 | 6 | ch 9 |
-| AirPods 4 | 22 | 5 | ch 8 |
+| AirPods Pro 2, ejemplo trabajado | 26 | 7 | 10 cad |
+| AirPods 3 | 24 | 6 | 9 cad |
+| AirPods 4 | 22 | 5 | 8 cad |
 
 <figure class="diagram">
 <img src="/diagrams/airpods-guide-see-oval.svg" alt="Tres bases: una copa suave etiquetada con 6, 7, 6 y 7 para 26 puntos, un borde ondulado con volantes y un óvalo retorcido de los bucles de cadena del revés." width="640" height="420" loading="lazy" decoding="async" />
@@ -535,11 +534,11 @@ Una pared de 20 puntos está a cuatro puntos menos que el ejemplo trabajado de 2
 4. Haga esto en ambos extremos y en ambos lados antes de cortar el hilo o comenzar la pared.
 5. Los cuatro pellizcos toman menos tiempo que hacer seis rondas.
 
-| What you pinch | Right feel | Wrong feel |
+| Qué pellizcas | Sensación correcta | Sensación incorrecta |
 | --- | --- | --- |
-| One end | Six stitches over three parents | A thin end, an increase skipped |
-| Middle of a long side | Seven, one each | Crowded, an increase on the side |
-| Whole round | 6 + 7 + 6 + 7 = 26 | Waves along the side |
+| Un extremo | Seis puntos sobre tres de base | Un extremo delgado, un aumento olvidado |
+| Centro de un lado largo | Siete, uno sobre cada uno | Apretado, un aumento en el lado |
+| Vuelta completa | 6 + 7 + 6 + 7 = 26 | Ondas a lo largo del lado |
 
 #### Una taza puede quedarse, una ola no
 
@@ -586,11 +585,11 @@ Un giro no se puede bloquear de forma plana. Tire hacia atrás hasta la cadena.
 6. El [guía de tensión](/crochet-gauge/) es la versión más larga para medir una muestra plana si lo deseas antes de comenzar con el óvalo.
 7. La base en sí es la muestra que importa, porque es la tela que realmente usarás.
 
-| Stitches around | Inches at 4 sc per inch | How it sits on a 6.48 in Pro 2 plan |
+| Puntos alrededor | Pulgadas a 4 pb por pulgada | Cómo queda en un plan Pro 2 de 6.48 pulg. |
 | --- | --- | --- |
-| 24 | 6.0 | Snug |
-| 26 | 6.5 | Worked example, closest |
-| 28 | 7.0 | Roomy, more likely to slide |
+| 24 | 6.0 | Ajustada |
+| 26 | 6.5 | Ejemplo trabajado, el más cercano |
+| 28 | 7.0 | Holgada, más propensa a deslizarse |
 
 ## Cómo ver la espiral mientras el muro sube
 
@@ -605,7 +604,7 @@ Un giro no se puede bloquear de forma plana. Tire hacia atrás hasta la cadena.
 
 #### Cuenta 26 en cada marcador.
 
-1. Trabaja cada una de las rondas 3 a 8 como 26 puntos bajos, uno en cadapuntada, sin nada agregado ni nada eliminado.
+1. Trabaja cada una de las rondas 3 a 8 como 26 puntos bajos, uno en cada puntada, sin nada agregado ni nada eliminado.
 2. Lea un aumento accidental como un borde que se ensancha.
 3. Lea una disminución accidental como un borde que se retrae. La caja que encaja en la ronda 3 comienza a trabarse.
 4. Cuente 26 en el marcador en cada ronda.
@@ -639,7 +638,7 @@ Un giro no se puede bloquear de forma plana. Tire hacia atrás hasta la cadena.
 
 #### Incluso las rondas son las que forman la pared.
 
-1. Siga la misma regla de vueltas pares, el giro descrito en [crochet in the round](/crochet-in-the-round/).
+1. Siga la misma regla de vueltas pares, el giro descrito en [tejer en redondo](/crochet-in-the-round/).
 2. Deje que los aumentos hagan crecer un círculo u óvalo plano.
 3. Deje que las rondas pares hagan que el borde suba.
 4. Si sigues aumentando para que la base se mantenga plana, la base se convierte en un tapete y nunca se convierte en una pared.
@@ -660,11 +659,11 @@ El calibre de hileras y el calibre de puntadas realizan trabajos diferentes y pu
 3. Cambiar la circunferencia con dos puntos, o con un tamaño de aguja.
 4. No acortes la pared para arreglar un sonajero. Un tubo suelto más corto todavía está suelto.
 
-| What you see | Change this | Leave this |
+| Qué ves | Cambia esto | Deja esto |
 | --- | --- | --- |
-| Rim covers the lid seam | Height: remove a round of 26 | The 26-stitch circumference |
-| Case rattles at the right height | Circumference: drop two stitches, or a smaller hook | The wall height |
-| Wall started at 20 | Go back and work round 2 to 26 | Do not add increases up the wall to "catch up" |
+| El borde tapa la junta de la tapa | Altura: quita una vuelta de 26 | La circunferencia de 26 puntos |
+| El estuche baila a la altura correcta | Circunferencia: quita dos puntos, o usa un ganchillo más pequeño | La altura de la pared |
+| La pared empezó en 20 | Vuelve atrás y teje la vuelta 2 hasta 26 | No añadas aumentos en la pared para "recuperar" |
 
 ## Cómo ver la solapa y el ojal
 
@@ -683,14 +682,14 @@ El calibre de hileras y el calibre de puntadas realizan trabajos diferentes y pu
 3. Si lo cuentas, la siguiente fila parece ocho y la solapa crece como un escalón en un lado.
 4. Trabaja las filas 2 a 5 como puntos bajos en cada uno de los siete, haz 1 cadena y gira.
 5. La solapa debe ser un rectángulo.
-6.Si un borde pierde una puntada, te saltaste la primera o la última puntada después del giro, que es el error habitual de giro de un punto bajo.
+6. Si un borde pierde una puntada, te saltaste la primera o la última puntada después del giro, que es el error habitual de giro de un punto bajo.
 7. Cuente siete al final de cada fila simple.
 
-| Plain-row count | Usual cause |
+| Conteo de la fila lisa | Causa habitual |
 | --- | --- |
-| 7 | The written row |
-| 8 | The turning chain was counted, or an increase crept in |
-| 6 | The first or last stitch after the turn was skipped |
+| 7 | La fila escrita |
+| 8 | Se contó la cadeneta de vuelta, o se coló un aumento |
+| 6 | Se saltó el primer o el último punto después del giro |
 
 #### Lea el ojal como cinco puntos bajos y un espacio de 2 cadenas.
 
@@ -707,11 +706,11 @@ El calibre de hileras y el calibre de puntadas realizan trabajos diferentes y pu
 <figcaption>Diagrama. Las hileras lisas quedan siete puntos bajos. La hilera de ojales es dos, un espacio de 2 cadenas y luego tres.</figcaption>
 </figure>
 
-| Buttonhole row | What you worked | Where the hole sits |
+| Fila del ojal | Qué tejiste | Dónde queda el agujero |
 | --- | --- | --- |
-| sc 2, ch 2, skip 2, sc 3 | The written row, 5 sc over 7 | Middle |
-| Chain after only 1 sc | Hole shifted | Left of center when the flap is closed |
-| Skip 3 | Span no longer 7 | Last side cannot be 3 sc |
+| 2 pb, 2 cad, saltar 2, 3 pb | La fila escrita, 5 pb sobre 7 | En el centro |
+| Cadeneta después de solo 1 pb | Agujero desplazado | A la izquierda del centro con la solapa cerrada |
+| Saltar 3 | El tramo ya no es de 7 | El último lado no puede tener 3 pb |
 
 #### Ajusta la longitud antes de hacer el agujero.
 
@@ -761,7 +760,7 @@ El botón tiene aproximadamente 3/8 de pulgada de ancho. Marque dónde aterriza 
 4. El plato se estira más. La tira de punto bajo se estira menos.
 5. Ninguno de los dos tiene clasificación de carga.
 6. No cuelgues una bolsa de él.
-7. Es un lazo para un clip o un dedo, cosido a través de la pared trasera solo para que noNo sujete la solapa.
+7. Es un lazo para un clip o un dedo, cosido a través de la pared trasera solo para que no sujete la solapa.
 
 ## Como ver las orejas
 
@@ -775,12 +774,12 @@ El botón tiene aproximadamente 3/8 de pulgada de ancho. Marque dónde aterriza 
 6. La fila 4 es una disminución, que es el punto.
 7. La cadena 1 al final de las filas de giro no cuenta.
 
-| Row | Stitches | What you did |
+| Fila | Puntos | Qué hiciste |
 | --- | --- | --- |
-| 1 | 6 | sc across after ch 7, starting in the 2nd ch |
-| 2 | 4 | sc2tog, sc 2, sc2tog |
+| 1 | 6 | pb a lo ancho después de 7 cad, empezando en la 2.ª cad |
+| 2 | 4 | sc2tog, 2 pb, sc2tog |
 | 3 | 2 | sc2tog, sc2tog |
-| 4 | 1 | sc2tog, the point |
+| 4 | 1 | sc2tog, la punta |
 
 #### Compara los dos bordes
 
@@ -851,17 +850,17 @@ La nariz es un pequeño triángulo cerca del centro, no una protuberancia rellen
 
 1. La calabaza en el dobladillo es opcional: unos puntos naranjas recogidos formando un bulto, con una parte superior verde.
 2. Manténgalo en el dobladillo, en el exterior, lo suficientemente pequeño como para que no engrose la pared donde la caja es más ancha.
-3. Una calabaza pesada al costado cambia la forma en queLa manga se encuentra en un bolsillo.
-4. Si cambias los colores de la calabaza o de una manga lisa rediseñada como otra cosa, [changing yarn color](/changing-yarn-color-crochet/) es el método.
+3. Una calabaza pesada al costado cambia la forma en que la manga se asienta en un bolsillo.
+4. Si cambias los colores de la calabaza o de una manga lisa rediseñada como otra cosa, [cambiar de color de hilo](/changing-yarn-color-crochet/) es el método.
 5. Los recuentos de la manga no cambian cuando cambia el color.
 
 #### Otras formas, otras páginas
 
 1. Una manga lisa, sin orejas ni cara, es el mismo tubo.
-2. El método de bolsa redonda en el [device case guide](/how-to-crochet-a-device-case/) es la misma idea sobre una base redonda.
-3. A [drawstring bag](/how-to-crochet-a-drawstring-bag/) cierra un tubo con un cordón en lugar de una solapa.
-4. Una funda plana que sigue la regla de rodear y no cruzar es la [phone case](/how-to-crochet-a-phone-case/).
-5. La opción gótica con alas es la [gothic bat earbuds pouch](/gothic-bat-earbuds-pouch/).
+2. El método de bolsa redonda de la [guía de fundas para dispositivos](/how-to-crochet-a-device-case/) es la misma idea sobre una base redonda.
+3. Una [bolsa con cordón](/how-to-crochet-a-drawstring-bag/) cierra un tubo con un cordón en lugar de una solapa.
+4. Una funda plana que sigue la regla de rodear y no cruzar es la [funda de teléfono](/how-to-crochet-a-phone-case/).
+5. La opción gótica con alas es la [funda gótica de murciélago para auriculares](/gothic-bat-earbuds-pouch/).
 6. Ninguno de ellos reemplaza los recuentos de esta página. Son otras formas si no quieres un gato.
 
 ## Cómo arreglar lo que ves
@@ -954,9 +953,9 @@ Lávelo solo después de que le quede bien. Saque el estuche, lávelo a mano con
 #### Términos, gancho e hilo mientras reparas
 
 1. Manténgase en términos estadounidenses. El punto bajo estadounidense es el punto corto.
-2. Si un patrón del Reino Unido llama a esa puntada punto alto, es el mismo movimiento con un nombre diferente. El [abbreviations chart](/crochet-abbreviations-chart/) es la lista.
-3. El gancho para el ejemplo es un US G/6 (4.0 mm), o el tamaño que dé una tela firme. El [hook size chart](/crochet-hook-size-conversion-chart/) convierte eso si su anzuelo está marcado solo en milímetros.
-4. El hilo es algodón peinado suave, [weight 4](/yarn-weight-chart/).
+2. Si un patrón del Reino Unido llama a esa puntada punto alto, es el mismo movimiento con un nombre diferente. La [tabla de abreviaturas](/crochet-abbreviations-chart/) es la lista.
+3. El gancho para el ejemplo es un US G/6 (4.0 mm), o el tamaño que dé una tela firme. La [tabla de tamaños de ganchillo](/crochet-hook-size-conversion-chart/) convierte eso si su anzuelo está marcado solo en milímetros.
+4. El hilo es algodón peinado suave, [grosor 4](/yarn-weight-chart/).
 5. Un hilo borroso se caerá dentro de la bisagra y la malla del altavoz.
 6. Si la tela se ve entrecortada, utilice un gancho de 3,75 mm o 3,5 mm en lugar de cambiar los recuentos escritos en la primera repetición.
 
@@ -990,7 +989,7 @@ No. Es un accesorio hecho a mano e independiente. "AirPods" solo describe qué e
 
 1. Haz la base y mide alrededor de su borde antes de comprometerte con la pared.
 2. Esa es tu verificación de calibre y se necesitan dos rondas.
-3. Si desea una explicación más detallada, consulte [crochet gauge](/crochet-gauge/).
+3. Si desea una explicación más detallada, consulte [la tensión en ganchillo](/crochet-gauge/).
 
 **¿Cómo distingo una taza de un volante?**
 
@@ -1044,6 +1043,6 @@ Tela. Flotadores largos entre los ojos bordados, un botón cosido a través de a
 
 ## Tutoriales relacionados
 
-1. Para la versión simple de este tubo, consulte el método de bolsa redonda en [how to crochet a case for any device](/how-to-crochet-a-device-case/).
-2. Para un estuche de auriculares con alas más espeluznante, prueba el [gothic bat earbuds pouch](/gothic-bat-earbuds-pouch/).
-3. Para una manga plana que sigue la misma regla de alrededor y no de cruce, existe [how to crochet a phone case](/how-to-crochet-a-phone-case/).
+1. Para la versión simple de este tubo, consulte el método de bolsa redonda en [cómo tejer a ganchillo una funda para cualquier dispositivo](/how-to-crochet-a-device-case/).
+2. Para un estuche de auriculares con alas más espeluznante, prueba la [funda gótica de murciélago para auriculares](/gothic-bat-earbuds-pouch/).
+3. Para una manga plana que sigue la misma regla de alrededor y no de cruce, existe [cómo tejer a ganchillo una funda de teléfono](/how-to-crochet-a-phone-case/).

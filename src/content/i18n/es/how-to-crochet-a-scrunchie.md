@@ -114,7 +114,7 @@ Une los dos extremos cortos con unas puntadas firmes para cerrar el anillo. Esco
 
 ## Paso 4: reparte los fruncidos
 
-![Manos deslizando y repartiendo fruncidos en un scrunchie de crochet terminado](../../../assets/articles/how-to-crochet-a-scrunchie-4.jpg "Illustración. Desliza la tela hasta que los fruncidos queden uniformes.")
+![Manos deslizando y repartiendo fruncidos en un scrunchie de crochet terminado](../../../assets/articles/how-to-crochet-a-scrunchie-4.jpg "Ilustración. Desliza la tela hasta que los fruncidos queden uniformes.")
 
 Desliza la tela alrededor de la goma hasta que los fruncidos queden parejos. Gíralo dos veces, como un scrunchie de tienda. Si se resiste, la tira era demasiado corta o la costura demasiado apretada.
 

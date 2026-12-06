@@ -36,8 +36,6 @@ E' nero e arancione per il cappello.
 2. Il rettangolo e divisore insieme sono circa 39 pollici quadrati, che è 2.4 quadrati.
 3. Pesare il tuo orologio, scalarlo e tenere un quinto in più per le cuciture.
 
-#
-
 ## Abbreviazioni e punti
 Termini americani. Vedere il   CEPROT0026  .
 
@@ -60,8 +58,6 @@ Traduzione:
 1. Lavorare l'ultimo punto del vecchio colore fino a quando due cappi rimangono sul gancio.
 2. Tirare il nuovo colore attraverso quei due cappi.
 3.   CEPROT0027   lo mostra passo dopo passo.
-
-#
 
 ## Dimensioni e manometro
 16 mb e 20 righe = 4 in. Misurare prima un orologio, come nel   CEPROT0028 .
@@ -140,8 +136,6 @@ Traduzione:
 3. Le righe da 25 a 30 sono ancora diciassette. Sono lembo, non tasca.
 4. L'istruzione della cucitura laterale, 11 punti a tre strati più un punto a due strati, assume anteriore e posteriore sono entrambe 12 file.
 
-#
-
 #### Dopo la piega, il bordo della catena è il bordo anteriore
 1. Dopo la piega, il bordo della catena del rettangolo principale è il bordo anteriore.
 2. La riga 1 è all'apertura.
@@ -149,11 +143,7 @@ Traduzione:
 4. Il bordo della catena del divisore va anche in quella piega inferiore, all'interno.
 5. Tutti i 17 punti della sua catena sono montati lì in una linea continua.
 
-#
-
 ## Che cosa la riga del buco del pulsante dovrebbe contare
-#
-
 #### Dì 7 prima della catena
 1. fila 31 è la prima fila che non è 17 uncinetto singolo.
 2. Catena 1, giro, uncinetto singolo nei primi 7 punti, catena 3, saltare i prossimi 3 punti, uncinetto singolo nell'ultimo 7.
@@ -197,8 +187,6 @@ Traduzione:
 
 4. Sul foro più grande, la riga 31 ha 6 sul lato principale e 7 sul lato opposto, e la riga 32 ha 7 e poi 6.
 5. Quell'inversione mette i punti extra sul lato che aveva meno, quindi il foro non cammina verso un bordo.
-
-#
 
 #### La riga 33 restringe gli angoli
 1. Diminuire i primi 2 punti.
@@ -247,8 +235,6 @@ Traduzione:
 ## Il modello
 
 ### Passo 1: righe semplici fino al pulsante
-#
-
  CEPROT0000 
 
 Usa il viola.
@@ -266,8 +252,6 @@ Usa il viola.
 4. Non saltare un punto fino alla riga 31.
 
 ### Passo 2: il buco del pulsante, quindi contare indietro a 17
-#
-
  CEPROT0040 
 
 1. Catena 1 e girare.
@@ -275,8 +259,6 @@ Usa il viola.
 3. Catena 3. Salta i prossimi 3 punti. Non mettere il gancio in loro.
 4. Uncinetto singolo in ciascuno degli ultimi 7 punti.
 5. Si dovrebbe avere 14 uncinetto singolo e uno spazio catena-3. Il buco siede sui punti 8, 9, e 10.
-
-#
 
 1. Catena 1 e girare.
 2. Uncinetto singolo nei primi 7 punti.
@@ -292,12 +274,8 @@ Usa il viola.
 
  CEPROT0042  Catena 1, gira. Diminuire sopra i primi 2 punti, uncinetto singolo nel prossimo 13, diminuire sopra gli ultimi 2. Conte 15. Allontanatevi e infilate la coda. La diminuzione permette agli angoli del pattino di sdraiarsi.
 
-#
-
 ### Passo 3: il divisore, una riga più corta del fronte
  CEPROT0002  
-
-#
 
 1. Con viola, catena 18. Uncinetto singolo nella seconda catena dal gancio e dall'altra. Conte 17.
 2. righe da 2 a 11: catena 1, giro, uncinetto singolo in ogni punto, conteggio 17.
@@ -309,10 +287,6 @@ Usa il viola.
 3. Se i bordi corrispondono al cerchio, hai 12 righe. Tirare l'ultimo fuori prima che sia dentro il portafoglio, dove è più difficile da vedere.
 
 ### Passo 4: il cono del cappello, poi la striscia di brim
-#
-
-#
-
 ♪ Cone ♪
 
 1. Con arancione, catena 6. Uncinetto singolo nella seconda catena dal gancio e nelle prossime 3 catene. Sono 4 punti finora.
@@ -348,8 +322,6 @@ Al manometro di esempio il cappello è largo circa 1.25 pollici alla banda e alt
 
 ### Passo 5: piegare, cucire il divisore sul fondo, quindi cucire i lati
  CEPROT0004  
-
-#
 
 1. Piegare le righe da 1 a 12 contro le righe da 13 a 24, lato destro. Il bordo della catena è il bordo anteriore.
 2. Scorrere il divisore tra la parte anteriore e la parte posteriore. Il suo bordo della catena va nella piega inferiore.
@@ -589,8 +561,6 @@ Traduzione:
 5. Posizione 11 si unisce prima fila 2 a posteriore riga 23, ancora attraverso il divisore.
 6. Posizione 12 si unisce prima fila 1 a fila posteriore 24, e il divisore non è in quel punto.
 7. La riga 1 è il bordo della catena, il bordo anteriore.
-
-#
 
 #### Il test a due carte
 1. Una carta nella tasca anteriore dovrebbe scivolare dentro fino a quando non si ferma al whipstitch inferiore, e lo stesso per una carta nella tasca posteriore.

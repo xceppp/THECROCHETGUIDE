@@ -1,6 +1,7 @@
 ---
-title: "Cómo tejer un bolso de cordón (cualquier tamaño)"
-description: "Un mismo método de base redonda para todo bolso de cordón: monedero, bolsa de caramelos, calabaza con vientre. Ojales, cordones y tallas. Términos EE.UU."
+title: "Come fare un sacchetto con coulisse all’uncinetto (qualsiasi misura)"
+description: "Un solo metodo a base tonda per ogni sacchetto con coulisse: portamonete, sacchetto per caramelle, zucca sagomata. Occhielli, cordoncini e misure. Termini USA."
+quickAnswer: "Ogni misura usa una base tonda piatta, un tubo dritto, un giro di fori e un cordoncino. Portamonete, sacchetto per caramelle e sacchetto a zucca seguono lo stesso metodo."
 pubDate: 2026-10-09
 updatedDate: 2026-10-14
 category: patterns
@@ -8,857 +9,857 @@ level: beginner
 howTo: true
 printable: true
 draft: false
-tags: ["bolso de cordón", "monedero", "ojal", "principiante", "cómo hacer"]
+tags: ["sacchetto con coulisse", "portamonete", "occhiello", "principiante", "come fare"]
 translationOf: how-to-crochet-a-drawstring-bag
 glance:
-  time: "Base plana, tubo, vuelta de ojales, cordón"
-  size: "Cualquier tamaño, según el ancho de base que quieras"
-  yarn: "Algodón worsted liso"
-  hook: "El ganchillo que te dé tejido firme a tu tensión"
-  yardage: "Pesa la base y multiplica; proyectos pequeños"
+  time: "Una base piatta, un tubo, un giro di occhielli, un cordoncino"
+  size: "Qualsiasi misura, decisa dalla larghezza che vuoi per la base"
+  yarn: "Cotone worsted liscio"
+  hook: "L’uncinetto che ti dà un tessuto compatto alla tua tensione"
+  yardage: "Pesa la base e moltiplica; progetti piccoli"
 ---
 
-Un bolso de cordón son siempre las mismas cuatro piezas, sea lo que sea lo que metas dentro: una base redonda plana, un tubo recto, una fila de agujeros y un cordón. Aprende el método en tamaño monedero y podrás hacerlo en tamaño caramelos, añadir un vientre de calabaza o cambiar un cordón fino por uno grueso, sin un patrón nuevo.
+Un sacchetto con coulisse è sempre fatto degli stessi quattro pezzi, qualunque cosa tu ci metta dentro: una base tonda piatta, un tubo dritto, un giro di fori e un cordoncino. Impara il metodo una volta in formato portamonete e potrai lavorarlo in formato sacchetto per caramelle, aggiungere una pancia da zucca o sostituire un cordoncino sottile con uno spesso, senza un nuovo schema.
 
-Esta página enseña el método y luego muestra tres tallas trabajadas para que veas las decisiones.
+Questa pagina insegna il metodo e poi mostra tre misure svolte, così vedi le scelte.
 
-Términos estadounidenses. El punto bajo EE.UU. es el punto bajo británico. Consulta la [tabla de abreviaturas](/crochet-abbreviations-chart/) si un término es nuevo. Las cifras en pulgadas salen de una tensión de ejemplo, no de un bolso terminado; haz muestra primero y mete el contenido real antes de fijar la longitud del cordón.
+Termini USA in tutta la pagina. La single crochet americana è la double crochet inglese. Consulta la [tabella delle abbreviazioni](/crochet-abbreviations-chart/) se un termine è nuovo. Le misure in pollici sono calcolate da una tensione di esempio, non da un sacchetto finito, quindi fai prima il campione e metti dentro il contenuto vero prima di fissare la lunghezza del cordoncino.
 
-![Un bolso de cordón de ganchillo color salvia con cuentas de madera en los cordones](../../../assets/articles/how-to-crochet-a-drawstring-bag-thumb.png)
+![Un sacchetto con coulisse all’uncinetto color salvia con perline di legno sui cordoncini](../../../assets/articles/how-to-crochet-a-drawstring-bag-thumb.png)
 
-Si la abertura se cierra al apretar, esta es tu página. Si en cambio quieres un monedero plano que se pliega y cierra con cordón en un borde recto, es el [monedero de maquillaje](/how-to-crochet-a-makeup-pouch/). Si quieres cremallera en lugar de cordón, es el [monedero calabaza con cremallera](/how-to-crochet-a-pumpkin-zipper-pouch/).
+Se la tua apertura si chiude arricciandosi, questa è la pagina giusta. Se invece vuoi una pochette piatta che si piega e si cuce, con una coulisse lungo un bordo superiore dritto, ti serve la [pochette per il trucco](/how-to-crochet-a-makeup-pouch/). Se vuoi una cerniera al posto del cordoncino, ti serve la [pochette zucca con cerniera](/how-to-crochet-a-pumpkin-zipper-pouch/).
 
-## El método, de principio a fin
+## Il metodo, dall’inizio alla fine
 
-1. **Un círculo plano** crece desde un anillo mágico, seis puntos más por vuelta, hasta que tenga el ancho que quieras de fondo.
-2. **Un tubo recto** aparece solo en el momento en que dejas de aumentar y trabajas vueltas parejas.
-3. **Una vuelta de ojales** cerca del borde superior abre los agujeros encadenando sobre puntos saltados.
-4. **Un cordón** entra y sale por los agujeros; tirar de los dos extremos cierra la parte superior.
+1. **Un cerchio piatto** cresce da un anello magico, con sei punti in più a ogni giro, finché è largo quanto vuoi il fondo.
+2. **Un tubo dritto** si forma da solo nel momento in cui smetti di aumentare e lavori giri senza aumenti.
+3. **Un giro di occhielli** vicino al bordo superiore crea i fori con catenelle sopra punti saltati.
+4. **Un cordoncino** entra ed esce dai fori; tirando le due estremità la parte superiore si chiude arricciandosi.
 
-Todo lo demás — una cara, un tallo, un vientre, un cordón más grueso — es variación sobre esas cuatro piezas.
+Tutto il resto, un viso, un picciolo, una pancia, un cordoncino più spesso, è una variazione su quei quattro pezzi.
 
-## Preparación común: tensión e hilo
+## Preparazione comune: tensione e filato
 
-#### Usa las cinco primeras vueltas como muestra
+#### Usa i primi cinque giri come campione
 
-1. Los conteos de abajo son con una tensión de ejemplo de **4 puntos bajos y 5 vueltas por pulgada** en algodón worsted liso con ganchillo EE.UU. G/6 (4,0 mm).
-2. Tus cinco primeras vueltas de la base son la muestra. Mide a través del círculo plano y compara.
-3. [Tensión de ganchillo](/crochet-gauge/) explica cómo medir.
-4. El algodón liso mantiene la forma redonda y no agarra envoltorios como un acrílico peludo.
-5. Elige un ganchillo una o dos tallas por debajo de la etiqueta para que el tejido sea lo bastante firme como para mantenerse.
-6. [Grosores de hilo](/yarn-weight-chart/) y la [tabla de ganchos](/crochet-hook-size-conversion-chart/) tienen los rangos.
+1. I conteggi qui sotto sono a una tensione di esempio di **4 maglie basse e 5 giri per pollice** in cotone worsted liscio con uncinetto US G/6 (4,0 mm).
+2. I primi cinque giri della base sono il tuo campione. Misura il cerchio piatto da un lato all’altro e confronta.
+3. [La tensione all’uncinetto](/crochet-gauge/) spiega come misurare.
+4. Il cotone liscio mantiene la forma tonda e non si aggrappa agli incarti come fa un acrilico peloso.
+5. Scegli un uncinetto di una o due misure più piccolo di quello indicato in etichetta, così il tessuto è abbastanza compatto da stare in piedi.
+6. Gli [spessori del filato](/yarn-weight-chart/) e la [tabella degli uncinetti](/crochet-hook-size-conversion-chart/) riportano gli intervalli.
 
 <div class="tip">
 
-Las cinco primeras vueltas son la muestra. Si ese círculo queda blando, cambia de ganchillo antes de levantar un tubo encima.
+I primi cinque giri sono il campione. Se quel cerchio è molle, cambia uncinetto prima di costruirci sopra un tubo.
 
 </div>
 
-## Cómo medir el fondo antes de la vuelta 1
+## Come misurare il fondo prima del giro 1
 
-#### Decide el diámetro según lo que tiene que caber encima
+#### Decidi il diametro in base all’oggetto che ci deve appoggiare
 
-1. La base es un círculo, y el ancho del círculo es el fondo del bolso.
-2. Decide ese ancho según lo que tiene que sentarse encima, no según el deseo de hacer un bolso mediano.
-3. Una moneda pide un círculo pequeño. Un puñado de caramelos envueltos pide uno más ancho.
-4. Un bolso con forma de calabaza también empieza en un fondo plano que pueda mantenerse.
-5. Pon el objeto sobre un papel y traza la huella, o pasa una cinta por la parte más ancha del fondo.
-6. En esta página «a través» significa el diámetro, la línea recta por el centro, no la distancia alrededor.
+1. La base è un cerchio, e la larghezza del cerchio è il fondo del sacchetto.
+2. Decidi quella larghezza in base all’oggetto che ci deve appoggiare, non dal desiderio di fare un sacchetto medio.
+3. Una moneta vuole un cerchio piccolo. Una manciata di caramelle incartate ne vuole uno più largo.
+4. Anche un sacchetto a forma di zucca parte da un fondo piatto che stia in piedi.
+5. Appoggia l’oggetto su un foglio di carta e traccia l’impronta, oppure stendi un metro sulla parte più larga del fondo.
+6. In questa pagina “larghezza” significa il diametro, la linea retta che passa per il centro, non la misura del giro.
 
-#### Los dos círculos de ejemplo pertenecen a la tensión de ejemplo
+#### I due cerchi di esempio appartengono alla tensione di esempio
 
-1. El ejemplo del monedero termina en la vuelta 5, 30 puntos, unos 2,4 pulgadas de ancho.
-2. El ejemplo de caramelos llega a la vuelta 9, 54 puntos, unos 4,3 pulgadas de ancho.
-3. A 4 puntos bajos por pulgada, 30 puntos son 7,5 pulgadas de contorno, y 7,5 ÷ 3,14 ≈ 2,4 pulgadas de ancho.
-4. Cincuenta y cuatro puntos son 13,5 pulgadas de contorno, unos 4,3 pulgadas de ancho.
-5. Esos dos pares pertenecen a la tensión de ejemplo.
-6. Si tu muestra no da 4 puntos por pulgada, un círculo de 30 puntos no medirá 2,4 pulgadas, y no debes parar en la vuelta 5 solo porque lo hace el monedero.
+1. L’esempio del portamonete termina al giro 5, 30 punti, circa 2,4 pollici di larghezza.
+2. L’esempio delle caramelle arriva al giro 9, 54 punti, circa 4,3 pollici di larghezza.
+3. A 4 maglie basse per pollice, 30 punti sono 7,5 pollici di circonferenza, e 7,5 diviso 3,14 dà circa 2,4 pollici di larghezza.
+4. Cinquantaquattro punti sono 13,5 pollici di circonferenza, circa 4,3 pollici di larghezza.
+5. Queste due coppie appartengono alla tensione di esempio.
+6. Se il tuo campione non dà 4 punti per pollice, un cerchio di 30 punti non misurerà 2,4 pollici, e non devi fermarti al giro 5 solo perché lo fa il portamonete.
 
-| Parar | Puntos | Contorno a 4 pb/pulg | Ancho |
+| Fermati a | Punti | Circonferenza a 4 mb per pollice | Larghezza |
 | --- | --- | --- | --- |
-| Vuelta 5 | 30 | 7,5 pulg | unos 2,4 pulg |
-| Vuelta 9 | 54 | 13,5 pulg | unos 4,3 pulg |
+| Giro 5 | 30 | 7,5 pollici | circa 2,4 pollici |
+| Giro 9 | 54 | 13,5 pollici | circa 4,3 pollici |
 
 <figure class="diagram">
-<img src="/diagrams/drawstring-bag-guide-measure.svg" alt="Tres bases. Un círculo plano que coincide con el fondo está listo para vueltas parejas. Un volante significa demasiados aumentos: deshaz una vuelta. Un cuenco significa anillo o primeras vueltas tensas: afloja las vueltas 1 a 5. Etiquetas: 30 puntos unos 2,4 pulg de ancho, y 54 puntos unos 4,3 pulg de ancho a 4 puntos bajos por pulgada." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Coloca el círculo sobre el fondo real. Plano y lo bastante ancho está listo. Volante o cuenco, no.</figcaption>
+<img src="/diagrams/drawstring-bag-guide-measure.svg" alt="Tre basi. Un cerchio piatto che corrisponde al fondo è pronto per i giri senza aumenti. Un volant significa troppi aumenti, quindi disfa un giro. Una ciotola significa che l’anello o i primi punti sono stretti, quindi allenta i giri da 1 a 5. Etichette: 30 punti circa 2,4 pollici di larghezza, e 54 punti circa 4,3 pollici di larghezza a 4 maglie basse per pollice." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Schema. Appoggia il cerchio sul fondo vero. Piatto e largo abbastanza vuol dire pronto. Un volant o una ciotola no.</figcaption>
 </figure>
 
-#### Mide el círculo de cinco vueltas en plano
+#### Misura in piano il cerchio di cinque giri
 
-1. Mide tu muestra de las cinco primeras vueltas, como ya indica la sección de tensión.
-2. Coloca ese círculo en plano.
-3. No lo midas en la mano, donde los dedos lo curvan y el número se encoge.
-4. [Tensión de ganchillo](/crochet-gauge/) es la versión larga de esa medición.
-5. Anota puntos por pulgada en una tarjeta, junto al diámetro que quieres.
+1. Misura il campione dei primi cinque giri, come ti dice già la sezione sulla tensione.
+2. Stendi quel cerchio in piano.
+3. Non misurarlo in mano, dove le dita lo incurvano e il numero si riduce.
+4. [La tensione all’uncinetto](/crochet-gauge/) è la versione estesa di questa misurazione.
+5. Scrivi i punti per pollice su un cartoncino, accanto al diametro che vuoi.
 
 <div class="warning">
 
-Un círculo medido en la mano sale pequeño. Los dedos lo curvan. Déjalo en la mesa antes de decidir que la base es lo bastante ancha.
+Un cerchio misurato in mano risulta più piccolo. Le dita lo incurvano. Appoggialo sul tavolo prima di decidere che la base è abbastanza larga.
 
 </div>
 
-#### Elige un conteo que la vuelta de ojales pueda dividir
+#### Scegli un conteggio che il giro di occhielli possa dividere
 
-1. Ojales pequeños, punto bajo, cadeneta 1, saltar 1, necesitan un número par.
-2. Ojales grandes, 4 puntos bajos, cadeneta 2, saltar 2, necesitan múltiplo de 6.
-3. Treinta, 48 y 54 son los conteos que usa esta página porque dejan abiertas esas opciones.
-4. Si el diámetro que quieres cae entre ellos, elige el conteo que divide, no el que solo se acerca.
-5. Un círculo un octavo de pulgada fuera pero que divide bien cerrará.
-6. Un círculo exacto que no divide amontonará el cordón en un agujero.
+1. Gli occhielli piccoli, maglia bassa, catenella 1, salta 1, richiedono un numero pari.
+2. Gli occhielli grandi, 4 maglie basse, catenella 2, salta 2, richiedono un multiplo di 6.
+3. Trenta, 48 e 54 sono i conteggi usati in questa pagina perché lasciano aperte queste opzioni.
+4. Se il diametro che vuoi cade tra l’uno e l’altro, scegli il conteggio che si divide, non quello che si avvicina soltanto.
+5. Un cerchio sbagliato di un ottavo di pollice che si divide in modo regolare si chiuderà.
+6. Un cerchio esatto che non si divide farà ammucchiare il cordoncino in un foro.
 
-| Conteo | Agujeros pequeños (2 puntos c/u) | Agujeros grandes (6 puntos c/u) |
+| Conteggio punti | Fori piccoli (2 punti ciascuno) | Fori grandi (6 punti ciascuno) |
 | --- | --- | --- |
-| 30 | 15 agujeros | No divide |
-| 48 | 24 agujeros | Divide |
-| 54 | 27 agujeros | 9 agujeros |
+| 30 | 15 fori | Non si divide |
+| 48 | 24 fori | Si divide |
+| 54 | 27 fori | 9 fori |
 
-#### Una caja cuadrada es la huella equivocada para este círculo
+#### Una scatola quadrata è l’impronta sbagliata per questo cerchio
 
-1. Si cubres una caja cuadrada y no una lata redonda, un círculo deja las esquinas sin apoyo.
-2. Coloca la caja sobre el círculo antes de empezar el tubo.
-3. Esquinas colgando del borde significan que esta base redonda es el plan equivocado.
-4. Un rectángulo plegado, el método de la [guía de funda](/how-to-crochet-a-device-case/), cubrirá un objeto rígido plano.
-5. Forzar un cuadrado en un círculo pequeño estira el tubo en cuatro puntos y el bolso se inclina.
+1. Se stai rivestendo una scatola quadrata e non una latta tonda, un cerchio lascia gli angoli senza appoggio.
+2. Appoggia la scatola sul cerchio prima di iniziare il tubo.
+3. Angoli che sporgono dal bordo significano che questa base tonda è il piano sbagliato.
+4. Un rettangolo piegato, il metodo della [guida alla custodia per dispositivi](/how-to-crochet-a-device-case/), riveste un oggetto piatto e rigido.
+5. Forzare un quadrato in un cerchio piccolo fa tirare il tubo in quattro punti e il sacchetto si ribalta.
 
-#### Anota el número de agujeros antes de encadenar un cordón
+#### Scrivi il numero di fori prima di fare la catenella del cordoncino
 
-1. Escribe en la tarjeta: diámetro objetivo, conteo donde pararás, si los ojales son la repetición pequeña o la grande, y cuántos agujeros hará esa repetición.
-2. Treinta puntos y ojales pequeños hacen 15 agujeros.
-3. Cincuenta y cuatro y ojales grandes hacen 9 agujeros.
-4. Cuarenta y ocho y ojales pequeños hacen 24 agujeros.
-5. Esos son los conteos ya usados en las tallas trabajadas.
-6. Saber el número de agujeros antes de encadenar el cordón te dice si falta un agujero por error o por plan.
+1. Scrivi sul cartoncino: diametro desiderato, conteggio a cui ti fermerai, se gli occhielli seguono la ripetizione piccola o quella grande, e quanti fori farà quella ripetizione.
+2. Trenta punti e occhielli piccoli fanno 15 fori.
+3. Cinquantaquattro e occhielli grandi fanno 9 fori.
+4. Quarantotto e occhielli piccoli fanno 24 fori.
+5. Sono gli stessi conteggi già usati nelle misure svolte.
+6. Sapere il numero di fori prima di fare la catenella del cordoncino ti dice se un foro mancante è un errore o è previsto.
 
-#### Cambia de ganchillo si la muestra queda blanda antes de la vuelta 1
+#### Cambia l’uncinetto molle prima del giro 1
 
-1. Hilo y ganchillo como en la preparación común: algodón worsted liso, ganchillo que dé tejido firme, a menudo una o dos tallas por debajo de la etiqueta.
-2. Los rangos están en la [tabla de grosores](/yarn-weight-chart/) y la [tabla de ganchos](/crochet-hook-size-conversion-chart/).
-3. Un círculo flojo no se mantiene.
-4. Un bolso que no se mantiene es la línea de resolución de problemas sobre base ahuecada, salvo que el ahueco también venga de un tejido flojo que se derrumba y no de puntos tensos.
-5. Si la muestra queda blanda, cambia de ganchillo antes de la vuelta 1.
-6. Deshacer un tubo blando después de los ojales es un trabajo largo.
+1. Filato e uncinetto restano quelli della preparazione comune: cotone worsted liscio, un uncinetto che dia un tessuto compatto, spesso di una o due misure sotto l’etichetta.
+2. Gli intervalli sono nella [tabella degli spessori del filato](/yarn-weight-chart/) e nella [tabella degli uncinetti](/crochet-hook-size-conversion-chart/).
+3. Un cerchio lento non sta in piedi.
+4. Un sacchetto che non sta in piedi corrisponde alla voce di risoluzione dei problemi sulla base a coppa, con la differenza che la coppa può venire anche da un tessuto lento che si affloscia, non da punti stretti.
+5. Se il campione è molle, cambia uncinetto prima del giro 1.
+6. Disfare un tubo molle dopo aver fatto gli occhielli è un lavoro lungo.
 
-## Etapa 1: la base, según el fondo que quieras
+## Fase 1: la base, misurata sul fondo che vuoi
 
-![Un bolso redondo de ganchillo con ojales y cordón](../../../assets/articles/drawstring-bag-illustration.jpg "Ilustración. El cordón pasa por la vuelta de ojales.")
+![Un sacchetto tondo all’uncinetto con occhielli e un cordoncino](../../../assets/articles/drawstring-bag-illustration.jpg "Illustrazione. Il cordoncino passa nel giro di occhielli.")
 
-Trabaja en espiral sin cerrar vueltas, y sube un marcador al primer punto de cada vuelta. [Trabajar en espiral](/crochet-in-the-round/) cubre las espirales.
+Lavora a spirale senza chiudere i giri, e sposta un segnapunti nel primo punto di ogni giro. [Lavorare in tondo](/crochet-in-the-round/) spiega la spirale.
 
-**Vuelta 1:** 6 pb en anillo mágico. (6)
-
-<figure class="diagram">
-<img src="/diagrams/magic-ring.svg" alt="Cuatro pasos. 1: enrolla el hilo alrededor de dos dedos para que la cola cruce el hilo activo. 2: inserta el ganchillo bajo el anillo, coge el hilo activo y sube una lazada, luego cad 1; la cad 1 no es un punto. 3: trabaja el número indicado de pb en el anillo, sobre ambas hebras del anillo y la cola. 4: tira de la cola para cerrar el centro y cuenta los puntos." width="480" height="1011" loading="lazy" decoding="async" />
-<figcaption>Diagrama. El anillo mágico cierra el centro para que nada se caiga por el fondo.</figcaption>
-</figure>
-
-Cada vuelta suma seis, con un punto liso más entre aumentos cada vez:
-
-**Vuelta 2:** 2 pb en cada punto. (12)
-**Vuelta 3:** (pb, 2 pb en el siguiente) 6 veces. (18)
-**Vuelta 4:** (2 pb, 2 pb en el siguiente) 6 veces. (24)
-**Vuelta 5:** (3 pb, 2 pb en el siguiente) 6 veces. (30)
-**Vuelta 6:** (4 pb, 2 pb en el siguiente) 6 veces. (36)
-**Vuelta 7:** (5 pb, 2 pb en el siguiente) 6 veces. (42)
-**Vuelta 8:** (6 pb, 2 pb en el siguiente) 6 veces. (48)
-**Vuelta 9:** (7 pb, 2 pb en el siguiente) 6 veces. (54)
+**Giro 1:** 6 mb in un anello magico. (6)
 
 <figure class="diagram">
-<img src="/diagrams/candy-bag-step-1.svg" alt="Base: vueltas 1 a 9, dibujadas como anillos desde el centro. Vuelta 1: 6 pb en anillo mágico, 6 puntos. Vuelta 2: 2 pb en cada pto, 12 puntos. Vuelta 3: (pb, 2 pb en el siguiente) 6 veces, 18 puntos. Vuelta 4: (2 pb, 2 pb en el siguiente) 6 veces, 24 puntos. Vuelta 5: (3 pb, 2 pb en el siguiente) 6 veces, 30 puntos. Vuelta 6: (4 pb, 2 pb en el siguiente) 6 veces, 36 puntos. Vuelta 7: (5 pb, 2 pb en el siguiente) 6 veces, 42 puntos. Vuelta 8: (6 pb, 2 pb en el siguiente) 6 veces, 48 puntos. Vuelta 9: (7 pb, 2 pb en el siguiente) 6 veces, 54 puntos." width="480" height="509" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Para cuando el círculo tenga el ancho del fondo que quieras. El conteo donde pares es el que usarán el tubo y la vuelta de ojales.</figcaption>
+<img src="/diagrams/magic-ring.svg" alt="Quattro passaggi. 1: avvolgi il filo intorno a due dita in modo che la coda incroci sopra il filo di lavoro. 2: inserisci l’uncinetto sotto l’anello, prendi il filo di lavoro ed estrai un’asola, poi cat 1; la cat 1 non è un punto. 3: lavora nell’anello il numero indicato di mb, sopra entrambi i fili dell’anello e la coda. 4: tira la coda per chiudere il centro, poi conta i punti." width="480" height="1011" loading="lazy" decoding="async" />
+<figcaption>Schema. L’anello magico chiude il centro così niente cade dal fondo.</figcaption>
 </figure>
 
-#### Para donde tu bolso deba parar
+Ogni giro aggiunge sei punti, con un punto semplice in più tra un aumento e l’altro ogni volta:
 
-1. Un monedero pequeño termina la base en la vuelta 5 (30 puntos, unos 2,4 pulg de ancho).
-2. Una bolsa de caramelos llega a la vuelta 9 (54 puntos, unos 4,3 pulg de ancho).
-3. Coloca el círculo en plano cada vez que añadas una vuelta.
-4. Plano es correcto.
-5. Un volante significa demasiados aumentos.
-6. Un cuenco significa anillo o puntos demasiado tensos, lo que hace inclinar el bolso terminado.
+**Giro 2:** 2 mb in ogni punto. (12)
+**Giro 3:** (mb, 2 mb nel successivo) 6 volte. (18)
+**Giro 4:** (mb 2, 2 mb nel successivo) 6 volte. (24)
+**Giro 5:** (mb 3, 2 mb nel successivo) 6 volte. (30)
+**Giro 6:** (mb 4, 2 mb nel successivo) 6 volte. (36)
+**Giro 7:** (mb 5, 2 mb nel successivo) 6 volte. (42)
+**Giro 8:** (mb 6, 2 mb nel successivo) 6 volte. (48)
+**Giro 9:** (mb 7, 2 mb nel successivo) 6 volte. (54)
 
-| Qué hace el círculo en la mesa | Qué significa |
+<figure class="diagram">
+<img src="/diagrams/candy-bag-step-1.svg" alt="Base: giri da 1 a 9, disegnati ad anelli dal centro verso l’esterno. Giro 1: 6 mb in un anello magico, 6 punti. Giro 2: 2 mb in ogni punto, 12 punti. Giro 3: (mb, 2 mb nel successivo) 6 volte, 18 punti. Giro 4: (mb 2, 2 mb nel successivo) 6 volte, 24 punti. Giro 5: (mb 3, 2 mb nel successivo) 6 volte, 30 punti. Giro 6: (mb 4, 2 mb nel successivo) 6 volte, 36 punti. Giro 7: (mb 5, 2 mb nel successivo) 6 volte, 42 punti. Giro 8: (mb 6, 2 mb nel successivo) 6 volte, 48 punti. Giro 9: (mb 7, 2 mb nel successivo) 6 volte, 54 punti." width="480" height="509" loading="lazy" decoding="async" />
+<figcaption>Schema. Fermati quando il cerchio è largo quanto il fondo che vuoi. Il conteggio a cui arrivi è quello su cui si lavorano tutto il tubo e il giro di occhielli.</figcaption>
+</figure>
+
+#### Fermati dove vuole fermarsi il tuo sacchetto
+
+1. Un portamonete piccolo chiude la base al giro 5 (30 punti, circa 2,4 pollici di larghezza).
+2. Un sacchetto per caramelle arriva al giro 9 (54 punti, circa 4,3 pollici di larghezza).
+3. Stendi il cerchio in piano ogni volta che aggiungi un giro.
+4. Piatto è giusto.
+5. Un volant significa troppi aumenti.
+6. Una ciotola significa che l’anello o i tuoi punti sono troppo stretti, e questo fa ribaltare il sacchetto finito.
+
+| Cosa fa il cerchio sul tavolo | Cosa significa |
 | --- | --- |
-| Queda plano y coincide con el fondo | Deja de aumentar. Este conteo es el tubo. |
-| Hace volante | Demasiados aumentos. Deshaz una vuelta. |
-| Se ahueca en cuenco | El anillo o las vueltas 1 a 5 están tensas. Afloja. |
+| Resta piatto e corrisponde al fondo | Smetti di aumentare. Questo conteggio è il tubo. |
+| Fa il volant | Troppi aumenti. Disfa un giro. |
+| Si incurva a ciotola | L’anello o i giri da 1 a 5 sono stretti. Allentali. |
 
 <div class="tip">
 
-Termina la base en un conteo que la vuelta de ojales pueda dividir. Ojales pequeños (dos puntos cada uno) necesitan número par. Ojales grandes (seis puntos cada uno) necesitan múltiplo de seis, como 48 o 54. Elegir 30, 48 o 54 deja abiertas ambas opciones.
+Chiudi la base su un conteggio che il giro di occhielli possa dividere. Gli occhielli piccoli (due punti ciascuno) richiedono un numero pari. Gli occhielli grandi (sei punti ciascuno) richiedono un multiplo di sei, come 48 o 54. Scegliere 30, 48 o 54 lascia aperte entrambe le opzioni.
 
 </div>
 
-## Cómo mantener el conteo en espiral
+## Come tenere il conteggio in una spirale
 
-#### El marcador es la costura
+#### Il segnapunti è la cucitura
 
-1. Una espiral no tiene costura que diga dónde empezó la vuelta. El marcador de puntos es esa costura.
-2. Ponlo en el primer punto de la vuelta 1.
-3. Súbelo al primer punto de cada vuelta nueva antes de trabajar el segundo punto.
-4. Si esperas al final de la vuelta, no sabrás si el aumento que acabas de hacer era el sexto o el séptimo.
+1. Una spirale non ha una cucitura che indichi dove è iniziato il giro. Il segnapunti fa da cucitura.
+2. Mettilo nel primo punto del giro 1.
+3. Spostalo nel primo punto di ogni nuovo giro prima di lavorare il secondo punto.
+4. Se aspetti la fine del giro, non saprai se l’aumento appena fatto era il sesto o il settimo.
 
-[Trabajar en espiral](/crochet-in-the-round/) cubre la espiral en sí. Los conteos de esta página son el círculo estándar de seis aumentos:
+[Lavorare in tondo](/crochet-in-the-round/) spiega la spirale vera e propria. I conteggi di questa pagina sono quelli del cerchio standard a sei aumenti:
 
-1. La vuelta 1 es 6. La vuelta 2 es 12. La vuelta 3 es 18. La vuelta 4 es 24. La vuelta 5 es 30.
-2. La vuelta 6 es 36. La vuelta 7 es 42. La vuelta 8 es 48. La vuelta 9 es 54.
-3. Cada vuelta suma seis, y el número de puntos lisos entre aumentos sube uno: ninguno, luego uno, luego dos, y así.
-4. Si la vuelta de tu marcador no es uno de esos números, se saltó o se duplicó un aumento.
+1. Il giro 1 è 6. Il giro 2 è 12. Il giro 3 è 18. Il giro 4 è 24. Il giro 5 è 30.
+2. Il giro 6 è 36. Il giro 7 è 42. Il giro 8 è 48. Il giro 9 è 54.
+3. Ogni giro aggiunge sei punti, e il numero di punti semplici tra gli aumenti cresce di uno: nessuno, poi uno, poi due, e così via.
+4. Se il giro del segnapunti non dà uno di questi numeri, un aumento è stato saltato o raddoppiato.
 
 <figure class="diagram">
-<img src="/diagrams/drawstring-bag-guide-count.svg" alt="Círculo en espiral con marcador arriba de la vuelta y más 6 en el centro. Vueltas de aumento 6, 12, 18, 24, 30, con un punto liso más entre aumentos cada vez. Las vueltas parejas mantienen el mismo conteo, y ese conteo es el tubo y la vuelta de ojales. Un aumento de más hace volante. Un aumento perdido deja un hueco plano y un conteo corto." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagrama. El marcador abre la vuelta. Cada vuelta de aumento suma seis. Las vueltas parejas mantienen el conteo que usarán los ojales.</figcaption>
+<img src="/diagrams/drawstring-bag-guide-count.svg" alt="Un cerchio a spirale con un segnapunti in cima al giro e un più 6 al centro. I giri di aumento vanno 6, 12, 18, 24, 30, con un punto semplice in più tra gli aumenti ogni volta. I giri senza aumenti mantengono lo stesso conteggio, e quel conteggio è il tubo e il giro di occhielli. Un aumento in più fa il volant. Un aumento mancato lascia un tratto piatto e un conteggio corto." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Schema. Il segnapunti apre il giro. Ogni giro di aumento aggiunge sei punti. I giri senza aumenti mantengono il conteggio che useranno gli occhielli.</figcaption>
 </figure>
 
-#### Cuenta seis aumentos antes de salir de la vuelta
+#### Conta sei aumenti prima di lasciare il giro
 
-1. Cuenta en el marcador, cada vuelta, mientras la base sigue creciendo.
-2. Seis aumentos se ven fácil si pones un segundo marcador temporal en cada aumento al hacerlo, y los quitas al final de la vuelta tras ver seis.
-3. En la vuelta 5 la repetición es 3 puntos bajos, luego 2 puntos bajos en el siguiente, seis veces.
-4. Si solo encuentras cinco aumentos, el conteo es 29, no 30, y la vuelta de ojales pequeños no dividirá.
-5. No añadas uno en algún sitio de la vuelta siguiente para arreglarlo.
-6. Ese punto de más hace un bulto, y la repetición de la vuelta siguiente no caerá bien.
-7. Deshaz hasta el marcador y trabaja la vuelta otra vez.
+1. Conta al segnapunti, a ogni giro, finché la base sta ancora crescendo.
+2. Sei aumenti si vedono facilmente se metti un secondo segnapunti provvisorio in ogni aumento mentre lo fai, e poi li togli a fine giro dopo averne visti sei.
+3. Al giro 5 la ripetizione è 3 maglie basse, poi 2 maglie basse nel punto successivo, sei volte.
+4. Se trovi solo cinque aumenti, il conteggio è 29, non 30, e il giro di occhielli piccoli non si dividerà.
+5. Non aggiungere un punto da qualche parte nel giro successivo per rimediare.
+6. Quel punto in più fa un bozzo, e la ripetizione del giro dopo non tornerà.
+7. Disfa fino al segnapunti e rilavora il giro.
 
-| Aumentos que encuentras | Conteo | Qué harán los ojales |
+| Aumenti che riesci a trovare | Conteggio | Cosa faranno gli occhielli |
 | --- | --- | --- |
-| 5 en una vuelta que debía sumar 6 | 29 en lugar de 30 | La repetición pequeña no dividirá |
-| 6 | El número de la lista de vueltas | La repetición de la vuelta siguiente puede caer |
-| 7 | Uno de más | El borde hace volante. Deshaz la vuelta. |
+| 5 in un giro che dovrebbe aggiungerne 6 | 29 invece di 30 | La ripetizione piccola non si divide |
+| 6 | Il numero nell’elenco dei giri | La ripetizione del giro successivo può tornare |
+| 7 | Uno in più | Il bordo fa il volant. Disfa il giro. |
 
 <div class="warning">
 
-Una vuelta de 29 puntos no admite la repetición de ojales pequeños. Añadir un punto «en algún sitio» en la vuelta siguiente deja un bulto y desordena la repetición posterior. Deshaz hasta el marcador.
+Un giro di 29 punti non accetta la ripetizione degli occhielli piccoli. Aggiungere un punto “da qualche parte” nel giro successivo lascia un bozzo e sballa la ripetizione seguente. Disfa fino al segnapunti.
 
 </div>
 
-### Cómo se ve un aumento perdido y uno de más
+### Come si presentano un aumento mancato e un aumento in più
 
-#### Un aumento perdido lija un lado plano
+#### Un aumento mancato appiattisce un lato
 
-1. Un aumento perdido deja un hueco plano en un borde por lo demás redondo.
-2. El círculo parece una moneda con un lado limado recto.
-3. Después el tubo sube con un panel estrecho ahí, y el ojal sobre ese panel queda más cerca del vecino.
-4. Pensarás que el cordón se amontona por los agujeros.
-5. Los agujeros solo reflejan el conteo corto de abajo.
+1. Un aumento mancato lascia un tratto piatto su un bordo per il resto tondo.
+2. Il cerchio sembra una moneta con un lato limato dritto.
+3. Più avanti il tubo sale con un pannello più stretto in quel punto, e l’occhiello sopra quel pannello finisce più vicino al vicino.
+4. Penserai che il cordoncino si ammucchi per colpa dei fori.
+5. I fori stanno solo segnalando il conteggio corto sottostante.
 
-#### Un aumento de más ondula el borde
+#### Un aumento in più fa ondulare il bordo
 
-1. Un aumento de más ondula el borde.
-2. El círculo hace volante, no queda bajo un libro, y el bolso terminado no se mantiene plano.
-3. Volante significa demasiados aumentos.
-4. Deshaz la última vuelta de aumentos.
-5. No saltes aumentos varias vueltas para gastar los puntos de más.
-6. Saltar hace un cuenco encima del volante. Obtienes un disco ondulado que además se ahueca.
+1. Un aumento in più fa ondulare il bordo.
+2. Il cerchio fa il volant, non resta piatto sotto un libro, e il sacchetto finito non starà dritto.
+3. Un volant significa troppi aumenti.
+4. Disfa l’ultimo giro di aumenti.
+5. Non saltare aumenti per diversi giri per smaltire i punti in più.
+6. Saltarli crea una ciotola sopra un volant. Ottieni un disco ondulato che in più si incurva.
 
-#### Un anillo tenso ahueca la base en cuenco
+#### Un anello stretto incurva la base a ciotola
 
-1. Un anillo mágico tenso, o puntos tensos en las vueltas 1 a 5, ahueca la base en cuenco antes de que quieras dar forma.
-2. El bolso se inclina.
-3. Afloja esas vueltas.
-4. El anillo debe cerrar el agujero al tirar de la cola, y el tejido alrededor debe seguir en plano.
-5. Tirar de la cola hasta arrugar el centro es demasiado.
-6. Afloja hasta que el agujero cierre y la primera vuelta quede plana.
-7. [Aumentos y disminuciones](/crochet-increase-decrease/) muestra cómo se ve un aumento en el punto si no estás seguro de haber hecho dos en uno.
+1. Un anello magico stretto, o punti stretti nei giri da 1 a 5, incurvano la base a ciotola prima che tu voglia sagomare qualcosa.
+2. Il sacchetto si ribalta.
+3. Allenta quei giri.
+4. L’anello deve chiudere il foro quando tiri la coda, e il tessuto intorno deve restare piatto.
+5. Tirare la coda finché il centro si arriccia è troppo.
+6. Allenta finché il foro è chiuso e il primo giro è piatto.
+7. [Aumenti e diminuzioni](/crochet-increase-decrease/) mostra come appare un aumento nel punto, se non sei sicuro di averne lavorati due in uno.
 
 <div class="tip">
 
-Cierra el agujero del centro. Deja de tirar cuando la primera vuelta siga en plano. Un centro arrugado es lo que inclina el bolso terminado.
+Chiudi il foro centrale. Smetti di tirare quando il primo giro resta ancora piatto. Un centro arricciato è ciò che fa ribaltare il sacchetto finito.
 
 </div>
 
-### Cuando se cae el marcador
+### Quando il segnapunti cade
 
-#### Cuenta antes de inventar un nuevo inicio
+#### Conta prima di inventare un nuovo inizio
 
-1. Se caerá. Antes de inventar un nuevo inicio, cuenta los puntos que tienes y divide por la vuelta en la que crees estar.
-2. Si cuentas 30 y querías estar en la vuelta 5, estás al final de la vuelta 5 o al inicio del trabajo parejo, y puedes poner el marcador en el siguiente punto que habrías llamado primero.
-3. Si cuentas 33, estás en mitad de una vuelta mala. No sigas.
-4. Cuenta hacia atrás por las repeticiones hasta encontrar una vuelta completa de 30, o 24, o el número que siga siendo un total limpio de seis aumentos, y deshaz hasta ahí.
+1. Cadrà. Prima di inventare un nuovo inizio, conta i punti che hai e dividi per il giro in cui pensi di essere.
+2. Se conti 30 e pensavi di essere al giro 5, sei alla fine del giro 5 o all’inizio dei giri senza aumenti, e puoi mettere il segnapunti nel punto successivo che avresti chiamato primo.
+3. Se conti 33, sei a metà di un giro sbagliato. Non andare avanti.
+4. Conta all’indietro lungo le ripetizioni finché trovi un giro completo di 30, o di 24, o di qualunque numero sia ancora un totale pulito a sei aumenti, e disfa fino a lì.
 
-| Conteo en la mano | Dónde estás |
+| Conteggio in mano | Dove sei |
 | --- | --- |
-| 30, y querías terminar la vuelta 5 | Final de vuelta 5, o inicio de trabajo parejo. Marca el siguiente primer punto. |
-| 24, 36, 42, 48 o 54 | Total limpio de seis aumentos. Puedes marcar un nuevo inicio. |
-| 33, o cualquier número que no esté en la lista | Mitad de vuelta mala. Deshaz al último total limpio. |
+| 30, e volevi finire il giro 5 | Fine del giro 5, o inizio dei giri senza aumenti. Segna il primo punto successivo. |
+| 24, 36, 42, 48 o 54 | Un totale pulito a sei aumenti. Puoi segnare un nuovo inizio. |
+| 33, o qualunque numero che non sia nell’elenco | A metà di un giro sbagliato. Disfa fino all’ultimo totale pulito. |
 
-#### Anota el número de vuelta en la tarjeta
+#### Scrivi il numero del giro sul cartoncino
 
-1. Anota el número de vuelta en la tarjeta cuando pares por el día.
-2. «Base hecha en 48» es más útil que un marcador que golpearás al meter el bolso en la bolsa de proyecto.
-3. Las vueltas parejas que siguen no cambian el conteo.
-4. Di el conteo en voz alta al final de la primera vuelta pareja, y otra vez cada pocas vueltas.
-5. El monedero mantiene 30 durante diez vueltas parejas.
-6. La bolsa de caramelos mantiene 54 unas 23 vueltas parejas.
-7. Es mucho tiempo para suponer que no saltaste un punto.
-8. Un punto saltado en el tubo es un agujero por donde puede caer algo pequeño, con su propia línea de resolución.
-9. El punto bajo es el punto que mantiene la pared apretada.
-10. Un punto más alto abre huecos.
-11. Si cambias a punto alto porque el tubo va lento, has abandonado este patrón.
-12. El punto alto EE.UU. es el punto alto, no el nombre británico del punto bajo.
-13. Consulta la [tabla de abreviaturas](/crochet-abbreviations-chart/) antes de cambiar de puntos.
+1. Scrivi il numero del giro sul cartoncino quando smetti per la giornata.
+2. “Base finita a 48” è più utile di un segnapunti che farai cadere quando metti il sacchetto in una borsa da lavoro.
+3. I giri senza aumenti che seguono non cambiano il conteggio.
+4. Di’ il conteggio ad alta voce alla fine del primo giro senza aumenti, e di nuovo ogni pochi giri.
+5. Il portamonete resta a 30 per dieci giri senza aumenti.
+6. Il sacchetto per caramelle resta a 54 per circa 23 giri senza aumenti.
+7. È tanto tempo per dare per scontato di non aver saltato un punto.
+8. Un punto saltato nel tubo è un buco da cui può cadere un oggetto piccolo, e ha una sua voce nella risoluzione dei problemi.
+9. La maglia bassa è il punto che tiene compatta la parete.
+10. Un punto più alto apre dei vuoti.
+11. Se passi alla maglia alta perché il tubo ti sembra lento, hai abbandonato questo schema.
+12. La double crochet americana è il punto alto, la maglia alta, non il nome inglese della maglia bassa.
+13. Controlla la [tabella delle abbreviazioni](/crochet-abbreviations-chart/) prima di cambiare punto.
 
 <div class="warning">
 
-El punto alto EE.UU. es el punto alto. Abre huecos por donde puede caer algo pequeño. Este tubo es punto bajo. La [tabla de abreviaturas](/crochet-abbreviations-chart/) es la tabla EE.UU. y británica si los nombres se cruzaron.
+La double crochet americana è il punto alto, la maglia alta. Apre vuoti da cui può cadere un oggetto piccolo. Questo tubo è a maglia bassa. La [tabella delle abbreviazioni](/crochet-abbreviations-chart/) mette a confronto i termini USA e UK se i nomi ti si sono confusi.
 
 </div>
 
-### Vueltas parejas y la comprobación de altura
+### Giri senza aumenti e controllo dell’altezza
 
-#### Deja de aumentar solo cuando el círculo coincida y el conteo divida
+#### Smetti di aumentare solo quando il cerchio corrisponde e il conteggio si divide
 
-1. Deja de aumentar cuando el círculo coincida con el fondo y el conteo divida.
-2. El tubo es punto bajo en cada punto, mismo conteo, hasta que la pared tenga la altura suficiente.
-3. Mete el contenido real cada pocas vueltas.
-4. Debe quedar por debajo de los agujeros, con tejido encima para fruncir.
-5. Si el contenido ya toca la vuelta donde planeabas los ojales, trabaja más vueltas parejas antes de la vuelta de ojales.
-6. No pongas los agujeros a la altura del contenido esperando que el cordón cierre encima. No lo hará.
+1. Smetti di aumentare quando il cerchio corrisponde al fondo e il conteggio si divide.
+2. Il tubo è una maglia bassa in ogni punto, stesso conteggio, finché la parete è alta abbastanza.
+3. Metti dentro il contenuto vero ogni pochi giri.
+4. Deve stare sotto i fori, con del tessuto libero sopra da arricciare.
+5. Se il contenuto tocca già il giro in cui avevi previsto gli occhielli, lavora altri giri senza aumenti prima del giro di occhielli.
+6. Non mettere i fori all’altezza del contenuto sperando che il cordoncino si chiuda sopra. Non lo farà.
 
-#### Mide la pared, no solo el diámetro
+#### Misura la parete, non solo il diametro
 
-1. Unos 4,6 pulg de altura de la bolsa de caramelos coinciden con unas 23 vueltas parejas a 5 vueltas por pulgada.
-2. Esas 4,6 son la pared, no el diámetro.
-3. Si tu tensión de filas es 6 vueltas por pulgada, 23 vueltas son más bajas que 4,6 pulgadas.
-4. Mide la pared en plano, como la muestra, y compara con el contenido.
-5. El número de vueltas es un plan. El contenido es la prueba.
+1. I circa 4,6 pollici di altezza del sacchetto per caramelle corrispondono a circa 23 giri senza aumenti a 5 giri per pollice.
+2. Quei 4,6 sono la parete, non il diametro.
+3. Se la tua tensione in altezza è di 6 giri per pollice, 23 giri sono meno di 4,6 pollici.
+4. Misura la parete in piano, come misuri un campione, e confrontala con il contenuto.
+5. Il numero di giri è un piano. Il contenuto è la prova.
 
 <div class="tip">
 
-Unas 23 vueltas parejas son 4,6 pulg de pared solo a 5 vueltas por pulgada. A 6 vueltas por pulgada las mismas 23 vueltas son más bajas. Pon el contenido en el tubo y mira.
+Circa 23 giri senza aumenti fanno 4,6 pollici di parete solo a 5 giri per pollice. A 6 giri per pollice gli stessi 23 giri sono più bassi. Metti il contenuto nel tubo e guarda.
 
 </div>
 
-#### Un vientre sale y vuelve al conteo del cuello
+#### Una pancia si allarga e torna al conteggio del collo
 
-1. Un vientre, si lo quieres, son seis aumentos en una vuelta y seis disminuciones después, de vuelta al conteo del cuello.
-2. Para un cuello de 48 puntos la vuelta de aumento es 7 puntos bajos, 2 puntos bajos en el siguiente, seis veces, hasta 54.
-3. La vuelta de disminución es 7 puntos bajos, 2 puntos bajos juntos, seis veces, de vuelta a 48.
-4. Cuenta 54 en el medio y 48 tras la disminución antes de empezar los ojales.
-5. Un vientre que no vuelve a 48 estropea la aritmética de ojales del cuello.
-6. La talla calabaza trabajada usa tres vueltas parejas a 48, el aumento a 54, cuatro vueltas parejas a 54, la disminución a 48, luego tres vueltas parejas a 48 antes de los ojales.
-7. Si tus conteos en esos puntos de control son otros, para y arregla la vuelta en la que estés.
-8. No empieces la vuelta de ojales en 50 o 52 intentando saltar puntos hasta que cuadre.
+1. Una pancia, se la vuoi, è fatta di sei aumenti in un giro e sei diminuzioni più avanti, per tornare al conteggio del collo.
+2. Per un collo di 48 punti il giro di aumento è 7 maglie basse, 2 maglie basse nel successivo, sei volte, fino a 54.
+3. Il giro di diminuzione è 7 maglie basse, due maglie basse lavorate insieme, sei volte, per tornare a 48.
+4. Conta 54 a metà e 48 dopo la diminuzione prima di iniziare gli occhielli.
+5. Una pancia che non torna mai a 48 sbaglia i calcoli degli occhielli del collo.
+6. La misura svolta della zucca usa tre giri senza aumenti a 48, l’aumento a 54, quattro giri senza aumenti a 54, la diminuzione a 48, poi tre giri senza aumenti a 48 prima degli occhielli.
+7. Se ai punti di controllo i tuoi conteggi sono diversi, fermati e correggi il giro su cui sei.
+8. Non iniziare il giro di occhielli su 50 o 52 cercando di saltare punti finché i conti tornano.
 
-| Punto de control | Conteo |
+| Punto di controllo | Conteggio |
 | --- | --- |
-| Cuello antes del vientre | 48 |
-| Tras (7 pb, 2 pb en el siguiente) 6 veces | 54 |
-| Tras (7 pb, pb2j) 6 veces | 48 |
-| Vuelta de ojales empezada en 50 o 52 | Mal. No saltes puntos para forzar paridad. |
+| Collo prima della pancia | 48 |
+| Dopo (mb 7, 2 mb nel successivo) 6 volte | 54 |
+| Dopo (mb 7, mb2ins) 6 volte | 48 |
+| Giro di occhielli iniziato su 50 o 52 | Sbagliato. Non saltare punti per forzare un numero pari. |
 
-## Etapa 2: el tubo
+## Fase 2: il tubo
 
-![Tras la base, el mismo conteo cada vuelta forma el tubo.](../../../assets/articles/drawstring-stage-2.jpg "Ilustración. Tras la base, el mismo conteo cada vuelta forma el tubo.")
+![Dopo la base, lo stesso conteggio a ogni giro forma il tubo.](../../../assets/articles/drawstring-stage-2.jpg "Illustrazione. Dopo la base, lo stesso conteggio a ogni giro forma il tubo.")
 
-**Vueltas parejas:** Punto bajo en cada punto, el mismo conteo cada vuelta, hasta que la pared tenga la altura que necesitas. El tejido se levanta en tubo solo cuando paran los aumentos.
-
-<figure class="diagram">
-<img src="/diagrams/coin-pouch-step-2.svg" alt="El monedero entero por conteo, barras según número de puntos. Vuelta 1: 6, Vuelta 2: 12, Vuelta 3: 18, Vuelta 4: 24, Vueltas 5 a 15: 30, Vuelta 16: 15+15, Vuelta 17: 30, Vuelta 18: 30. La vuelta 16 es la de ojales: (pb, cad 1, saltar 1) 15 veces. La vuelta 17 pone 1 pb en cada pb y cada espacio, de vuelta a 30." width="480" height="451" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Perfil del monedero: base corta, diez vueltas parejas de tubo, luego la vuelta de ojales y un volante corto encima.</figcaption>
-</figure>
-
-#### Deja tejido encima del contenido
-
-1. Mete el contenido real cada pocas vueltas.
-2. Para cuando quede bien por debajo de donde irán los agujeros.
-3. El cordón necesita tejido encima del contenido para fruncir, o el bolso no cerrará con carga llena.
-
-### Opcional: dar forma a un vientre sin empezar de nuevo
-
-#### Seis fuera, luego seis de vuelta
-
-1. Puedes ensanchar un tubo recto en el medio y volver a estrechar, así un cilindro naranja plano se convierte en calabaza.
-2. Trabaja una vuelta de seis aumentos repartidos donde quieras que empiece el vientre.
-3. Trabaja algunas vueltas parejas.
-4. Luego una vuelta de seis disminuciones repartidas para volver al conteo del cuello.
+**Giri senza aumenti:** una maglia bassa in ogni punto, lo stesso conteggio a ogni giro, finché la parete è alta quanto ti serve. Il tessuto si alza a tubo da solo appena smetti di aumentare.
 
 <figure class="diagram">
-<img src="/diagrams/pumpkin-bag-profile.svg" alt="Vista lateral del bolso calabaza. Base plana de 48 puntos, vueltas 9 a 12 rectas a 48, vuelta 13 aumenta a 54, vueltas 14 a 21 rectas a 54, vuelta 22 disminuye a 48, vueltas 23 a 28 rectas a 48, luego vuelta de ojales 29 y dos vueltas encima. El vientre es unos cuarto de pulgada más ancho a cada lado." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Seis puntos fuera, seis puntos de vuelta. Mantén el vientre suave para que el bolso siga en pie lleno.</figcaption>
+<img src="/diagrams/coin-pouch-step-2.svg" alt="Il portamonete intero per conteggio dei punti, come barre proporzionate al numero di punti. Giro 1: 6, Giro 2: 12, Giro 3: 18, Giro 4: 24, Giri da 5 a 15: 30, Giro 16: 15+15, Giro 17: 30, Giro 18: 30. Il giro 16 è il giro di occhielli: (mb, cat 1, salta 1) 15 volte. Il giro 17 mette 1 mb in ogni mb e in ogni spazio, tornando a 30." width="480" height="451" loading="lazy" decoding="async" />
+<figcaption>Schema. Il profilo del portamonete: una base corta, dieci giri di tubo senza aumenti, poi il giro di occhielli e un bordino corto sopra.</figcaption>
 </figure>
 
-#### El cuello de 48 puntos, escrito
+#### Lascia del tessuto sopra il contenuto
 
-1. Para un cuello de 48 puntos: en el vientre, **(7 pb, 2 pb en el siguiente) 6 veces** ensancha a 54.
-2. Trabaja las vueltas del vientre.
-3. Luego **(7 pb, pb2j) 6 veces** vuelve a 48.
-4. El mismo movimiento da forma a un jarrón, una funda de botella o un cuerpo de juguete.
-5. Mantén el vientre suave para que el bolso siga en pie lleno. En este perfil el vientre es unos cuarto de pulgada más ancho a cada lado.
+1. Metti dentro il contenuto vero ogni pochi giri.
+2. Fermati quando sta ben sotto il punto in cui andranno i fori.
+3. Il cordoncino ha bisogno di tessuto sopra il contenuto da arricciare, altrimenti il sacchetto non si chiuderà quando è pieno.
 
-## Etapa 3: la vuelta de ojales
+### Facoltativo: sagomare una pancia senza ricominciare
 
-![La vuelta de ojales deja agujeros parejos para el cordón.](../../../assets/articles/drawstring-stage-3.jpg "Ilustración. La vuelta de ojales deja agujeros parejos para el cordón.")
+#### Sei in fuori, poi sei indietro
 
-#### La cadeneta es lo que mantiene la vuelta del mismo largo
-
-1. La vuelta de ojales repite una idea: punto bajo en algunos puntos, luego cadeneta sobre un punto saltado o dos.
-2. La cadeneta salva el hueco para que la vuelta conserve su longitud, y la abertura bajo cada cadeneta es un agujero.
-3. La repetición debe dividir bien tu conteo de puntos, o el último agujero queda corto y el cordón se amontona ahí.
+1. Puoi allargare un tubo dritto a metà e poi restringerlo di nuovo, ed è così che un semplice cilindro arancione diventa una zucca.
+2. Lavora un giro con sei aumenti distribuiti in modo uniforme nel punto in cui vuoi che inizi la pancia.
+3. Lavora alcuni giri senza aumenti.
+4. Poi lavora un giro con sei diminuzioni distribuite in modo uniforme per tornare al conteggio del collo.
 
 <figure class="diagram">
-<img src="/diagrams/eyelet-spacing.svg" alt="Dos vueltas de ojales comparadas en 54 puntos. Punto bajo, cadeneta 1, saltar 1 hace 27 agujeros pequeños para cordón de cadeneta fino y muchos pliegues pequeños. 4 puntos bajos, cadeneta 2, saltar 2, nueve veces, hace 9 agujeros grandes separados 1,5 pulgadas para cordón grueso y menos pliegues más profundos. La vuelta siguiente pone 2 puntos bajos en cada espacio de cadeneta 2 para volver a 54." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Agujeros pequeños y juntos fruncen apretado y piden cordón fino. Agujeros grandes y separados piden cordón grueso y cierran con menos pliegues más profundos.</figcaption>
+<img src="/diagrams/pumpkin-bag-profile.svg" alt="Vista laterale del sacchetto a zucca. Una base piatta di 48 punti, giri da 9 a 12 dritti a 48, il giro 13 aumenta a 54, giri da 14 a 21 dritti a 54, il giro 22 diminuisce a 48, giri da 23 a 28 dritti a 48, poi il giro di occhielli 29 e due giri sopra. La pancia è circa un quarto di pollice più larga per lato." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Schema. Sei punti in fuori, sei punti indietro. Tieni la pancia morbida così il sacchetto sta ancora in piedi quando è pieno.</figcaption>
 </figure>
 
-#### Elige el tamaño de agujero que divide
+#### Il collo da 48 punti, per esteso
 
-1. **Agujeros pequeños:** (pb, cad 1, saltar 1) todo alrededor. Cada repetición son dos puntos, así que el conteo debe ser par. Treinta puntos hacen quince agujeros.
-2. **Agujeros grandes:** (4 pb, cad 2, saltar 2) alrededor. Cada repetición son seis puntos, así que el conteo debe ser múltiplo de 6. Cincuenta y cuatro puntos hacen nueve agujeros.
-3. En 54 puntos, la repetición pequeña hace 27 agujeros pequeños para cordón de cadeneta fino y muchos pliegues pequeños.
-4. La repetición grande, nueve veces, hace 9 agujeros grandes separados 1,5 pulgadas para cordón grueso y menos pliegues profundos.
+1. Per un collo di 48 punti: alla pancia, **(mb 7, 2 mb nel successivo) 6 volte** allarga a 54.
+2. Lavora i giri della pancia.
+3. Poi **(mb 7, mb2ins) 6 volte** riporta a 48.
+4. Lo stesso passaggio sagoma un vaso, un copribottiglia o il corpo di un pupazzo.
+5. Tieni la pancia morbida così il sacchetto sta ancora in piedi quando è pieno. In questo profilo la pancia è circa un quarto di pollice più larga per lato.
 
-#### Restaura cada punto saltado, luego el volante
+## Fase 3: il giro di occhielli
 
-1. Tras la vuelta de ojales, trabaja una vuelta poniendo 1 pb en cada punto bajo y 1 pb en cada espacio de cad-1, o 2 pb en cada espacio de cad-2, para restaurar el conteo completo.
-2. Luego una o dos vueltas lisas.
-3. Ese volante corto encima de los agujeros evita que el cordón suba por el borde superior al tirar.
+![Il giro di occhielli lascia fori regolari per il cordoncino.](../../../assets/articles/drawstring-stage-3.jpg "Illustrazione. Il giro di occhielli lascia fori regolari per il cordoncino.")
 
-| Ojal | Restaurar | Vuelta a |
+#### La catenella è ciò che mantiene il giro della stessa lunghezza
+
+1. Il giro di occhielli ripete un’unica idea: maglia bassa in alcuni punti, poi catenella sopra uno o due punti saltati.
+2. La catenella fa da ponte sul vuoto così il giro mantiene la sua lunghezza, e l’apertura sotto ogni catenella è un foro.
+3. La ripetizione deve dividere in modo esatto il tuo conteggio di punti, altrimenti l’ultimo foro viene corto e il cordoncino si ammucchia lì.
+
+<figure class="diagram">
+<img src="/diagrams/eyelet-spacing.svg" alt="Due giri di occhielli a confronto su 54 punti. Maglia bassa, catenella 1, salta 1 fa 27 fori piccoli per un cordoncino sottile a catenella e tante piccole arricciature. 4 maglie basse, catenella 2, salta 2, nove volte, fa 9 fori più grandi a 1,5 pollici di distanza per un cordoncino più spesso e pieghe più profonde e meno numerose. Il giro successivo mette 2 maglie basse in ogni spazio di catenella 2 per tornare a 54." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Schema. Fori piccoli e ravvicinati arricciano stretto e vogliono un cordoncino sottile. Fori grandi e distanziati vogliono un cordoncino spesso e chiudono con pieghe più profonde e meno numerose.</figcaption>
+</figure>
+
+#### Scegli la misura del foro che si divide
+
+1. **Fori piccoli:** (mb, cat 1, salta 1) per tutto il giro. Ogni ripetizione occupa due punti, quindi il conteggio deve essere pari. Trenta punti fanno quindici fori.
+2. **Fori grandi:** (mb 4, cat 2, salta 2) per tutto il giro. Ogni ripetizione occupa sei punti, quindi il conteggio deve essere un multiplo di sei. Cinquantaquattro punti fanno nove fori.
+3. Su 54 punti, la ripetizione piccola fa 27 fori piccoli per un cordoncino sottile a catenella e tante piccole arricciature.
+4. La ripetizione grande, nove volte, fa 9 fori più grandi a 1,5 pollici di distanza per un cordoncino più spesso e pieghe più profonde e meno numerose.
+
+#### Ripristina ogni punto saltato, poi lavora il bordino
+
+1. Dopo il giro di occhielli, lavora un giro mettendo 1 mb in ogni maglia bassa e 1 mb in ogni spazio di cat 1, oppure 2 mb in ogni spazio di cat 2, per ripristinare il conteggio completo.
+2. Poi lavora uno o due giri semplici.
+3. Quel bordino corto sopra i fori impedisce al cordoncino di salire oltre il bordo superiore quando lo tiri.
+
+| Occhiello | Ripristino | Si torna a |
 | --- | --- | --- |
-| espacio cad-1 | 1 pb en el espacio | Conteo del tubo |
-| espacio cad-2 | 2 pb en el espacio | 54, en el ejemplo de agujeros grandes |
-| 1 pb en espacio cad-2 | Corto | 45 en 54 puntos, y el borde se estrecha |
+| spazio di cat 1 | 1 mb nello spazio | Il conteggio del tubo |
+| spazio di cat 2 | 2 mb nello spazio | 54, nell’esempio a fori grandi |
+| 1 mb in uno spazio di cat 2 | Corto | 45 su 54 punti, e il bordo si restringe |
 
-## Cómo se ve una vuelta de ojales fallida, y cómo arreglarla antes del cordón
+## Come si presenta un giro di occhielli sbagliato, e come correggerlo prima del cordoncino
 
-Cuenta los agujeros antes de cortar un cordón. Un cordón pasado por una vuelta mala hay que sacarlo otra vez, y compacta el hilo en los espacios de cadeneta así que la vuelta cuesta más deshacer.
+Conta i fori prima di tagliare un cordoncino. Un cordoncino infilato in un giro sbagliato va poi sfilato, e comprime il filato negli spazi di catenella, così il giro diventa più difficile da disfare.
 
 <figure class="diagram">
-<img src="/diagrams/drawstring-bag-guide-eyelet.svg" alt="Agujeros parejos cuando la repetición divide: 54 puntos hacen 9 agujeros grandes, 30 puntos hacen 15 agujeros pequeños, 48 puntos hacen 24 agujeros pequeños. Un hueco final corto significa que la repetición no dividió y el cordón se amontonará: deshaz esa vuelta. La vuelta de restauración en agujeros grandes es 4 puntos bajos más 2 puntos bajos en cada espacio cad-2, de vuelta a 54. Un punto bajo en el espacio hace 45 y el borde se estrecha." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Agujeros parejos significan que la repetición dividió. Un hueco final corto significa deshacer la vuelta de ojales. Restaura cada punto saltado en la vuelta siguiente.</figcaption>
+<img src="/diagrams/drawstring-bag-guide-eyelet.svg" alt="Fori regolari quando la ripetizione si divide: 54 punti fanno 9 fori grandi, 30 punti fanno 15 fori piccoli, 48 punti fanno 24 fori piccoli. Un ultimo spazio corto significa che la ripetizione non si è divisa e il cordoncino si ammucchierà, quindi disfa quel giro. Il giro di ripristino sui fori grandi è 4 maglie basse più 2 maglie basse in ogni spazio di catenella 2, tornando a 54. Una maglia bassa nello spazio dà 45 e il bordo si restringe." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Schema. Fori regolari significano che la ripetizione si è divisa. Un ultimo spazio corto significa che devi disfare il giro di occhielli. Ripristina ogni punto saltato nel giro successivo.</figcaption>
 </figure>
 
-#### El último hueco es una rendija, no un agujero como los demás
+#### L’ultimo spazio è una fessura, non un foro come gli altri
 
-1. Se te acabaron los puntos antes de terminar la repetición.
-2. El conteo no dividía entre dos para agujeros pequeños, o entre seis para grandes.
-3. El cordón correrá libre hasta esa rendija, luego se amontonará.
-4. Deshaz la vuelta de ojales hasta el marcador.
-5. No saltes un punto en la vuelta lisa siguiente para absorber el error. El error está en la vuelta de ojales.
-6. Pon el marcador, cuenta el tubo una vez más, y trabaja la repetición solo si el conteo divide.
-7. Si no divide, estás en el conteo equivocado para este cierre.
-8. O trabaja vueltas parejas que aumenten o disminuyan los pocos puntos que necesites para caer en 30, 48 o 54, repartidos, y cuenta otra vez, o elige el otro tamaño de ojal si el conteo lo permite.
-9. Treinta admite agujeros pequeños y no grandes.
-10. Cincuenta y cuatro admite ambos. Cuarenta y ocho admite ambos.
-11. Veintisiete, que aparece en el tubo de auriculares de la [funda](/how-to-crochet-a-device-case/), no admite repetición par de ojales hasta que sumes tres puntos hasta 30.
+1. Hai finito i punti prima che la ripetizione fosse completa.
+2. Il conteggio non era divisibile per due per i fori piccoli, o per sei per i fori grandi.
+3. Il cordoncino scorrerà libero fino a quella fessura, poi si ammucchierà.
+4. Disfa il giro di occhielli fino al segnapunti.
+5. Non saltare un punto nel giro semplice successivo per assorbire l’errore. L’errore è nel giro di occhielli.
+6. Rimetti il segnapunti, conta il tubo ancora una volta, e lavora la ripetizione solo se il conteggio si divide.
+7. Se non si divide, sei sul conteggio sbagliato per questa chiusura.
+8. Puoi lavorare giri che aumentano o diminuiscono dei pochi punti che ti servono per arrivare a 30, 48 o 54, distribuiti in modo uniforme, e contare di nuovo, oppure scegliere l’altra misura di occhiello se il conteggio lo permette.
+9. Trenta accetta i fori piccoli e non quelli grandi.
+10. Cinquantaquattro li accetta entrambi. Quarantotto li accetta entrambi.
+11. Ventisette, il conteggio che compare nel tubo per auricolari della [custodia per dispositivi](/how-to-crochet-a-device-case/), non accetta una ripetizione regolare di occhielli finché non aggiungi tre punti per arrivare a 30.
 
 <div class="warning">
 
-Un hueco final corto es donde se amontona el cordón. Deshaz esa vuelta de ojales. No saltes un punto en la vuelta lisa siguiente para ocultarlo.
+Un ultimo spazio corto è il punto in cui il cordoncino si ammucchia. Disfa quel giro di occhielli. Non saltare un punto nel giro semplice successivo per nasconderlo.
 
 </div>
 
-#### Un salto sin cadeneta encima
+#### Un punto saltato senza catenella sopra
 
-1. Tienes el número correcto de agujeros, pero un agujero es un punto bajo con un hueco al lado y sin cadeneta sobre el hueco.
-2. Ocurrió el salto y no la cadeneta.
-3. La vuelta queda corta por esa cadeneta, la siguiente se arrugará, y el cordón puede no pasar.
-4. Deshaz hasta ese agujero y encadena sobre el salto.
-5. La cadeneta es lo que mantiene la vuelta del mismo largo que el tubo.
+1. Hai il numero giusto di fori, ma uno dei fori è una maglia bassa con un vuoto accanto e nessuna catenella sopra il vuoto.
+2. Il punto è stato saltato e la catenella non è stata fatta.
+3. Al giro manca quella catenella, il giro successivo si arriccerà e il cordoncino potrebbe non passare.
+4. Disfa fino a quel foro e fai la catenella sopra il punto saltato.
+5. La catenella è ciò che mantiene il giro lungo quanto il tubo.
 
-#### Los agujeros están parejos, y la vuelta siguiente estrechó el borde
+#### I fori sono regolari, ma il giro successivo ha ristretto il bordo
 
-1. Este es el error de restauración.
-2. En 54 puntos la vuelta de agujeros grandes son nueve repeticiones de 4 puntos bajos, cadeneta 2, saltar 2.
-3. La vuelta siguiente quiere 4 puntos bajos en esos 4 puntos bajos, y 2 puntos bajos en cada espacio de cadeneta 2.
-4. Eso son 6 puntos por repetición, × 9, = 54.
-5. Un punto bajo en el espacio de cadeneta 2 son 5 por repetición, × 9, = 45.
-6. El borde se cierra, el bolso no abrirá al ancho del tubo, y contenido que cabía en el vientre no saldrá.
-7. Cuenta la vuelta de restauración antes del volante.
-8. Si tienes 45, deshaz y pon 2 puntos bajos en cada espacio de cadeneta 2.
+1. Questo è l’errore di ripristino.
+2. Su 54 punti il giro a fori grandi è fatto di nove ripetizioni di 4 maglie basse, catenella 2, salta 2.
+3. Il giro successivo richiede 4 maglie basse nelle 4 maglie basse, e 2 maglie basse in ogni spazio di catenella 2.
+4. Sono 6 punti per ripetizione, per 9, cioè 54.
+5. Una maglia bassa nello spazio di catenella 2 dà 5 punti per ripetizione, per 9, cioè 45.
+6. Il bordo si stringe, il sacchetto non si apre alla larghezza del tubo, e un contenuto che stava nella pancia non uscirà.
+7. Conta il giro di ripristino prima di lavorare il bordino.
+8. Se hai 45, disfalo e metti 2 maglie basse in ogni spazio di catenella 2.
 
-| Restaurar en 54 agujeros grandes | Puntos por repetición | Conteo de vuelta |
+| Ripristino su 54 a fori grandi | Punti per ripetizione | Conteggio del giro |
 | --- | --- | --- |
-| 4 pb en los 4 pb, más 2 pb en espacio cad-2 | 6 | 54 |
-| 4 pb en los 4 pb, más 1 pb en espacio cad-2 | 5 | 45, y el borde se estrecha |
+| 4 mb nelle 4 mb, più 2 mb nello spazio di cat 2 | 6 | 54 |
+| 4 mb nelle 4 mb, più 1 mb nello spazio di cat 2 | 5 | 45, e il bordo si restringe |
 
-#### La restauración de agujeros pequeños es un punto en el espacio
+#### Il ripristino a fori piccoli è un punto nello spazio
 
-1. En la vuelta de agujeros pequeños, 30 puntos se convierten en 15 puntos bajos y 15 espacios de cadeneta 1.
-2. La vuelta siguiente es 1 punto bajo en cada punto bajo y 1 punto bajo en cada espacio de cadeneta 1, de vuelta a 30.
-3. Saltar el espacio te deja en 15 y cierra el bolso por accidente.
-4. La misma regla a 48 puntos son 24 agujeros y vuelta a 48.
-5. A 54 con agujeros pequeños, el espaciado son 27 agujeros y vuelta a 54.
-6. Sea el par que hayas usado, la vuelta de restauración coincide con el conteo del tubo que anotaste en la tarjeta.
-7. Si no coincide, no estás listo para el volante ni el cordón.
+1. Nel giro a fori piccoli, 30 punti diventano 15 maglie basse e 15 spazi di catenella 1.
+2. Il giro successivo è 1 maglia bassa in ogni maglia bassa e 1 maglia bassa in ogni spazio di catenella 1, tornando a 30.
+3. Saltare lo spazio ti porta a 15 e chiude il sacchetto per errore.
+4. La stessa regola a 48 punti dà 24 fori e un ritorno a 48.
+5. A 54 con fori piccoli, la spaziatura dà 27 fori e un ritorno a 54.
+6. Qualunque coppia tu abbia usato, il giro di ripristino corrisponde al conteggio del tubo che hai scritto sul cartoncino.
+7. Se non corrisponde, non sei pronto per il bordino né per il cordoncino.
 
-#### Falta el volante y el cordón sube por el borde
+#### Manca il bordino e il cordoncino scavalca il bordo superiore
 
-1. La vuelta de ojales fue la última vuelta.
-2. Al tirar, el cordón sale de los agujeros.
-3. Trabaja la vuelta de restauración y una o dos vueltas lisas encima antes de pasar nada.
-4. Si ya pasaste el cordón, sácalo, trabaja esas vueltas, y pasa otra vez.
-5. Un cordón dejado dentro mientras intentas tejer el volante quedará atrapado bajo puntos.
+1. Il giro di occhielli era l’ultimo giro.
+2. Quando tiri, il cordoncino esce dai fori.
+3. Lavora il giro di ripristino e uno o due giri semplici sopra prima di infilare qualsiasi cosa.
+4. Se l’hai già infilato, sfila il cordoncino, lavora quei giri e infilalo di nuovo.
+5. Un cordoncino lasciato dentro mentre provi a lavorare il bordino resterà intrappolato sotto i punti.
 
-#### Un número impar de agujeros es una repetición perdida
+#### Un numero dispari di fori è una ripetizione mancata
 
-1. A veces un segundo paso por el agujero inicial es lo que lleva ambos extremos hacia fuera.
-2. Ese segundo paso no sustituye una vuelta que no dividió.
-3. Si cuentas 14 agujeros en un bolso de 30 puntos, perdiste una repetición. Encuéntrala.
-4. No lo ocultes con un paso extra de cordón.
+1. A volte un secondo passaggio nel foro di partenza è ciò che porta entrambe le estremità all’esterno.
+2. Quel secondo passaggio non sostituisce un giro che non si è diviso.
+3. Se conti 14 fori su un sacchetto di 30 punti, hai mancato una ripetizione. Trovala.
+4. Non nasconderla con un passaggio in più del cordoncino.
 
-#### Une una madeja lejos de los agujeros
+#### Attacca un nuovo gomitolo lontano dai fori
 
-1. Une una madeja nueva antes de la vuelta de ojales o después del volante, no en mitad de un espacio de cadeneta.
-2. Un nudo dentro de un agujero bloquea el cordón.
-3. [Rematar extremos](/weaving-in-ends-and-blocking/) es adónde van las colas: por el revés, encima o debajo de los agujeros, no cruzándolos.
+1. Attacca un nuovo gomitolo prima del giro di occhielli o dopo il bordino, non a metà di uno spazio di catenella.
+2. Un nodo dentro un foro blocca il cordoncino.
+3. [Nascondere le code](/weaving-in-ends-and-blocking/) spiega dove vanno le code: lungo il rovescio, sopra o sotto i fori, non attraverso.
 
-## Etapa 4: el cordón
+## Fase 4: il cordoncino
 
-![El cordón pasa por los ojales y cierra la parte superior.](../../../assets/articles/drawstring-stage-4.jpg "Ilustración. El cordón pasa por los ojales y cierra la parte superior.")
-
-<figure class="diagram">
-<img src="/diagrams/drawstring-cord.svg" alt="El cordón pasa por la vuelta de ojales." width="480" height="300" loading="lazy" decoding="async" />
-<figcaption>Diagrama. El cordón entra por los ojales.</figcaption>
-</figure>
-
-#### Mide la abertura, luego suma ambas colas
-
-1. El cordón da una vuelta a la abertura y deja dos colas para atar.
-2. Mide el contorno de la abertura y suma unos 4 pulgadas por cola.
-3. Una abertura de 7,5 pulg quiere unos 7,5 + 4 + 4 = 15,5 pulgadas.
-
-#### Haz un cordón que no se estire al abrir
-
-1. **Un cordón de cadeneta** es lo más rápido. Encadena hasta la longitud, luego punto deslizado de vuelta a lo largo de la cadeneta para que no se estire cada vez que tiras.
-2. **Un cordón retorcido** es más redondo, más firme y más fácil para manos pequeñas. Corta dos hebras unas tres veces la longitud terminada, anuda los extremos, retuerce un extremo hasta que las hebras se tuercen, dobla por la mitad y deja que se trenzen. Anuda y recorta.
-3. Pasa el cordón dentro y fuera de los agujeros con aguja de lana, empezando y terminando al frente para que el lazo quede donde quieras, y anuda cada extremo para que no vuelva a entrar.
-
-## Cómo se ve un cordón fallido, y cómo corregirlo antes de recortar
-
-#### No cortes todo cordón a 15,5 pulgadas
-
-1. Mide la abertura, luego el cordón.
-2. El ejemplo es abertura de 7,5 pulg más unos 4 pulg por cola: 7,5 + 4 + 4 = 15,5 pulgadas.
-3. Esa abertura de 7,5 pulg es la distancia alrededor, lo que dan 30 puntos a 4 puntos bajos por pulgada.
-4. Una abertura de 54 puntos es más larga alrededor. Mide la tuya.
-5. No cortes todo cordón a 15,5 pulgadas porque ese número está junto al monedero pequeño.
+![Il cordoncino passa negli occhielli e chiude la parte superiore.](../../../assets/articles/drawstring-stage-4.jpg "Illustrazione. Il cordoncino passa negli occhielli e chiude la parte superiore.")
 
 <figure class="diagram">
-<img src="/diagrams/drawstring-bag-guide-cord.svg" alt="El cordón entra y sale por los ojales y ambas colas terminan al frente, cada extremo anudado. Un cordón más grueso que el agujero se atasca; usa ojales más grandes o cordón más fino. Una cadeneta sola se estira y la parte superior se reabre; punto deslizado de vuelta o cordón retorcido. Una abertura de 7,5 pulg quiere unos 15,5 pulg de cordón, y el bolso lleno aún necesita tejido encima del contenido." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Ambas colas salen al frente. Un cordón demasiado grueso, o una cadeneta sola, no mantendrá el fruncido.</figcaption>
+<img src="/diagrams/drawstring-cord.svg" alt="Il cordoncino passa nel giro di occhielli." width="480" height="300" loading="lazy" decoding="async" />
+<figcaption>Schema. Il cordoncino passa negli occhielli.</figcaption>
 </figure>
 
-#### El cordón se para a mitad de vuelta
+#### Misura l’apertura, poi aggiungi le due code
 
-1. Es más grueso que el agujero.
-2. Forzarlo con alicates deshilacha el hilo y puede partir una cadeneta. Sácalo antes de que se atasque.
-3. O trabaja el ojal grande, cadeneta 2 sobre dos puntos saltados, o haz un cordón más fino.
-4. No agrandes un agujero con los dedos. Ese agujero luego se abre y el fruncido queda desigual.
-5. La bolsa de caramelos usa agujeros grandes y cordón retorcido grueso a propósito, para que una mano pequeña pueda tirar.
-6. El monedero usa agujeros pequeños y cadeneta fina. Empareja el par.
-7. Un cordón grueso en los 15 agujeros pequeños del monedero es este fallo.
+1. Il cordoncino fa un giro dell’apertura e lascia due code da annodare.
+2. Misura la circonferenza dell’apertura e aggiungi circa 4 pollici per coda.
+3. Un’apertura di 7,5 pollici vuole più o meno 7,5 + 4 + 4 = 15,5 pollici.
+
+#### Fai un cordoncino che non si allunghi
+
+1. **Un cordoncino a catenella** è il più veloce. Fai la catenella della lunghezza giusta, poi lavora maglia bassissima di ritorno lungo la catenella, così non si allunga ogni volta che la tiri.
+2. **Un cordoncino ritorto** è più tondo, più consistente e più facile da usare per mani piccole. Taglia due fili lunghi circa tre volte la lunghezza finita, annoda le estremità, torci un capo finché i fili si attorcigliano su sé stessi, poi piega a metà e lasciali avvolgersi l’uno sull’altro. Annoda e rifila.
+3. Infila il cordoncino dentro e fuori dai fori con un ago da lana, iniziando e finendo sul davanti così il fiocco sta dove vuoi, e annoda ogni estremità perché non possa sfilarsi.
+
+## Come si presenta un cordoncino sbagliato, e come correggerlo prima di rifilare
+
+#### Non tagliare ogni cordoncino a 15,5 pollici
+
+1. Misura l’apertura, poi il cordoncino.
+2. L’esempio è un’apertura di 7,5 pollici più circa 4 pollici per ogni coda: 7,5 + 4 + 4 = 15,5 pollici.
+3. Quell’apertura di 7,5 pollici è la circonferenza, cioè quello che danno 30 punti a 4 maglie basse per pollice.
+4. Un’apertura di 54 punti ha una circonferenza maggiore. Misura quella che hai.
+5. Non tagliare ogni cordoncino a 15,5 pollici solo perché è il numero scritto accanto al portamonete piccolo.
+
+<figure class="diagram">
+<img src="/diagrams/drawstring-bag-guide-cord.svg" alt="Il cordoncino entra ed esce dagli occhielli ed entrambe le code finiscono sul davanti, ciascuna estremità annodata. Un cordoncino più spesso del foro si blocca; usa occhielli più grandi o un cordoncino più sottile. Una catenella semplice si allunga e la parte superiore si riapre; lavora maglia bassissima di ritorno lungo la catenella o usa un cordoncino ritorto. Un’apertura di 7,5 pollici vuole circa 15,5 pollici di cordoncino, e il sacchetto pieno ha comunque bisogno di tessuto sopra il contenuto." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Schema. Entrambe le code escono sul davanti. Un cordoncino troppo spesso, o una catenella semplice, non tiene l’arricciatura.</figcaption>
+</figure>
+
+#### Il cordoncino si ferma a metà giro
+
+1. È più spesso del foro.
+2. Forzarlo con le pinze sfilaccia il filato e può spezzare una catenella. Sfilalo prima che si incastri.
+3. Lavora l’occhiello grande, catenella 2 sopra due punti saltati, oppure fai un cordoncino più sottile.
+4. Non allargare un foro con le dita. Quel foro poi resta aperto e l’arricciatura viene irregolare.
+5. Il sacchetto per caramelle usa di proposito i fori grandi e un cordoncino ritorto spesso, così la mano di un bambino riesce a tirarlo.
+6. Il portamonete usa fori piccoli e una catenella sottile. Abbina la coppia.
+7. Un cordoncino spesso nei 15 fori piccoli del portamonete è proprio questo errore.
 
 <div class="warning">
 
-No estires un agujero con los dedos. Ese agujero se abre, el fruncido se desequilibra y el hilo puede partirse. Cambia el cordón o el tamaño de ojal.
+Non allargare un foro con le dita. Quel foro resta aperto, l’arricciatura diventa irregolare e il filato può spezzarsi. Cambia invece il cordoncino o la misura degli occhielli.
 
 </div>
 
-#### La parte superior cierra y luego se abre sola
+#### La parte superiore si chiude, poi si riapre da sola
 
-1. El cordón es una cadeneta sola.
-2. Cada tirón alarga la cadeneta, las colas se acortan, y el fruncido se afloja.
-3. Punto deslizado de vuelta a lo largo de la cadeneta para que no se estire, o sustitúyela por cordón retorcido.
-4. Un cordón retorcido usa dos hebras unas tres veces la longitud terminada, anudadas, retorcidas hasta que se tuercen, luego dobladas para trenzarse.
-5. Si cortas esas hebras a la longitud terminada en lugar de tres veces, el trenzado se acaba antes de que el cordón sea lo bastante largo. Corta otra vez.
-6. Anuda los extremos terminados para que no vuelvan a entrar por un agujero.
-7. Recorta solo después de haber fruncido el bolso una vez con el contenido dentro y ver que las colas siguen lo bastante largas para atar.
+1. Il cordoncino è una catenella semplice.
+2. Ogni tirata allunga la catenella, le code si accorciano e l’arricciatura si allenta.
+3. Lavora maglia bassissima di ritorno lungo la catenella così non si allunga, oppure sostituiscila con un cordoncino ritorto.
+4. Un cordoncino ritorto usa due fili lunghi circa tre volte la lunghezza finita, annodati, torti finché si attorcigliano, poi piegati in modo che si avvolgano tra loro.
+5. Se tagli quei fili alla lunghezza finita invece che a tre volte quella lunghezza, la torsione finisce prima che il cordoncino sia lungo abbastanza. Tagliali di nuovo.
+6. Annoda le estremità finite così non possono sfilarsi da un foro.
+7. Rifila solo dopo aver arricciato il sacchetto una volta con il contenuto dentro e aver visto che le code sono ancora abbastanza lunghe da annodare.
 
-#### Ambas colas salen por detrás, o una cola queda dentro
+#### Entrambe le code escono dietro, o una coda resta dentro
 
-1. Empezaste en el agujero equivocado, o no volviste a salir.
-2. El lazo debe quedar al frente.
-3. Saca el cordón y pasa otra vez, dentro y fuera, empezando y terminando al frente.
-4. Un número impar de agujeros puede necesitar un segundo paso por el primer agujero para que ambos extremos queden fuera.
-5. Ese segundo paso es elección al pasar el cordón. No es motivo para saltar un agujero en el medio.
+1. Hai iniziato dal foro sbagliato, o non sei tornato all’esterno.
+2. Il fiocco deve stare sul davanti.
+3. Sfila il cordoncino e infilalo di nuovo, dentro e fuori, iniziando e finendo sul davanti.
+4. Un numero dispari di fori può richiedere un secondo passaggio nel primo foro perché entrambe le estremità siano fuori.
+5. Quel secondo passaggio è una scelta di infilatura. Non è un motivo per saltare un foro nel mezzo.
 
-#### El bolso no cierra con carga llena
+#### Il sacchetto non si chiude quando è pieno
 
-1. El contenido ya llena el tubo hasta los agujeros.
-2. El cordón fruncir tejido, y no queda tejido encima de la carga.
-3. Trabaja más vueltas parejas antes de la vuelta de ojales en el siguiente bolso.
-4. En este, si no has cortado el hilo, añade vueltas debajo de los ojales deshaciendo hasta la última vuelta pareja y continuando.
-5. Si el volante y el cordón ya están, no puedes meter vueltas extra bajo los agujeros sin deshacer la vuelta de ojales.
-6. Vacía el bolso y úsalo para menos, o deshaz hasta el tubo y reconstruye la parte superior.
-7. Apretar más no creará la pared que falta.
+1. Il contenuto riempie già il tubo fino ai fori.
+2. Il cordoncino arriccia il tessuto, e sopra il carico non è rimasto tessuto.
+3. Nel prossimo sacchetto lavora più giri senza aumenti prima del giro di occhielli.
+4. In questo, se non hai tagliato il filo, aggiungi i giri sotto gli occhielli disfacendo fino all’ultimo giro senza aumenti e proseguendo.
+5. Se il bordino e il cordoncino sono già fatti, non puoi infilare giri in più sotto i fori senza disfare il giro di occhielli.
+6. Svuota il sacchetto e usalo per meno cose, oppure disfa fino al tubo e rifai la parte superiore.
+7. Premere di più non crea la parete che manca.
 
-#### El fruncido está apretado a un lado y flojo al otro
+#### L’arricciatura è stretta da un lato e lenta dall’altro
 
-1. Cuenta los agujeros.
-2. Un agujero perdido, o un agujero que es solo un salto sin cadeneta, frena el cordón en ese lado.
-3. Arregla la vuelta.
-4. No aprietes el lazo para compensar.
-5. El lado apretado se arrugará y el flojo derramará.
+1. Conta i fori.
+2. Un foro mancante, o un foro che è solo un punto saltato senza catenella, frena il cordoncino da quel lato.
+3. Correggi il giro.
+4. Non stringere di più il fiocco per compensare.
+5. Il lato stretto si arriccerà e quello lento lascerà uscire il contenuto.
 
-#### Recortaste las colas y ahora se escapan
+#### Hai rifilato le code, e ora si sfilano
 
-1. Los nudos eran demasiado pequeños, o recortaste antes del primer fruncido real.
-2. Pasa un cordón nuevo.
-3. Una gota de pegamento en el hilo no es arreglo que use esta página, y empeora el agujero para el siguiente cordón.
-4. Anuda, fruncir con el contenido dentro, luego recorta dejando un nudo pequeño.
+1. I nodi erano troppo piccoli, o hai rifilato prima della prima vera arricciatura.
+2. Infila un cordoncino nuovo.
+3. Una goccia di colla sul filato non è una soluzione che questa pagina usa, e impasta il foro per il cordoncino successivo.
+4. Annoda, arriccia con il contenuto dentro, poi rifila lasciando un piccolo nodo.
 
-#### Un cordón no es un collar
+#### Un cordoncino non è una collana
 
-1. No lo pongas alrededor del cuello de un niño.
-2. El cordón grueso por ojales grandes es el de un bolso infantil porque es más fácil de agarrar. Sigue siendo un cordón.
-3. El bolso tampoco es envase apto para alimentos ni impermeable.
-4. Caramelos envueltos es lo que planifica el tamaño caramelos.
-5. Migas y humedad pasan por el punto bajo.
+1. Non metterlo intorno al collo di un bambino.
+2. Il cordoncino spesso negli occhielli grandi è quello adatto a un sacchetto per bambini perché è più facile da afferrare. Resta comunque un cordoncino.
+3. Il sacchetto inoltre non è un contenitore per alimenti e non è impermeabile.
+4. Le caramelle incartate sono ciò per cui è pensata la misura per caramelle.
+5. Briciole e umidità passano attraverso la maglia bassa.
 
-## Tres tallas trabajadas
+## Tre misure svolte
 
-#### Monedero
+#### Portamonete
 
-1. Base hasta vuelta 5 (30 puntos).
-2. Diez vueltas parejas.
-3. Ojales pequeños (15 agujeros).
-4. Cordón fino de cadeneta, y una carita bordada pequeña.
-5. Unos 2,4 pulg de ancho.
-6. El recorrido completo con primer plano de ojales está en las secciones anteriores. Esta es la versión útil más pequeña.
+1. Base fino al giro 5 (30 punti).
+2. Dieci giri senza aumenti.
+3. Occhielli piccoli (15 fori).
+4. Un cordoncino sottile a catenella e un piccolo viso ricamato.
+5. Circa 2,4 pollici di larghezza.
+6. La spiegazione completa con il dettaglio degli occhielli è nelle sezioni precedenti. Questa è la versione utile più piccola.
 
-#### Bolsa de caramelos
+#### Sacchetto per caramelle
 
-1. Base hasta vuelta 9 (54 puntos).
-2. Unas 23 vueltas parejas.
-3. Ojales grandes (9 agujeros).
-4. Cordón retorcido grueso, y dos ojos bordados.
-5. Unos 4,3 pulg de ancho y 4,6 pulg de alto.
-6. Los agujeros más grandes y el cordón grueso son más fáciles de tirar para un niño.
-
-<figure class="diagram">
-<img src="/diagrams/candy-bag-step-2.svg" alt="Vuelta 33: nueve ojales grandes, dibujados como anillos desde el centro. Vuelta 32: 54 puntos. Vuelta 33: (4 pb, cad 2, saltar 2) 9 veces: 36 pb, 36 puntos. Cada círculo abierto es un espacio cad-2 sobre 2 puntos saltados." width="480" height="563" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Los nueve ojales grandes de la bolsa de caramelos, separados seis puntos alrededor de un tubo de 54 puntos.</figcaption>
-</figure>
-
-#### Bolsa calabaza para dulces
-
-1. Base hasta vuelta 8 (48 puntos).
-2. Un vientre ensanchado a 54 y vuelto a 48.
-3. Ojales pequeños (24 agujeros), cordón de cadeneta, y un tallo verde corto cosido junto al borde.
-4. Para la versión de 48 puntos, trabaja tres vueltas parejas a 48, la vuelta de aumento a 54, cuatro vueltas parejas a 54, la vuelta de disminución a 48, luego tres vueltas parejas a 48 antes de los ojales.
-5. El vientre es el modelado opcional de la Etapa 2.
+1. Base fino al giro 9 (54 punti).
+2. Circa 23 giri senza aumenti.
+3. Occhielli grandi (9 fori).
+4. Un cordoncino ritorto spesso e due occhi ricamati.
+5. Circa 4,3 pollici di larghezza e 4,6 pollici di altezza.
+6. I fori più grandi e il cordoncino spesso sono più facili da tirare per un bambino.
 
 <figure class="diagram">
-<img src="/diagrams/treat-bag-step-1.svg" alt="Vuelta 13: ensanchar a 54, dibujado como anillos desde el centro. Vuelta 12: 48 puntos. Vuelta 13: (7 pb, 2 pb en el siguiente) 6 veces, 54 puntos." width="480" height="509" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Vientre de la calabaza: seis aumentos repartidos hasta 54, vueltas parejas, luego seis disminuciones repartidas de vuelta a 48.</figcaption>
+<img src="/diagrams/candy-bag-step-2.svg" alt="Giro 33: nove occhielli grandi, disegnati ad anelli dal centro verso l’esterno. Giro 32: 54 punti. Giro 33: (mb 4, cat 2, salta 2) 9 volte: 36 mb, 36 punti. Ogni cerchio vuoto è uno spazio di cat 2 sopra 2 punti saltati." width="480" height="563" loading="lazy" decoding="async" />
+<figcaption>Schema. I nove occhielli grandi del sacchetto per caramelle, distanziati di sei punti intorno a un tubo di 54 punti.</figcaption>
 </figure>
 
-#### Borda después de encontrar el frente
+#### Sacchetto zucca per dolcetti
 
-1. Borda la cara después de haber fruncido la parte superior una vez para encontrar el frente.
-2. Mantén puntadas superficiales para que el contenido no enganche bultos por dentro.
-3. Un tallo son 5 pb en anillo mágico trabajados como tubo corto y cosidos entre dos ojales, no atravesando uno.
+1. Base fino al giro 8 (48 punti).
+2. Una pancia allargata a 54 e riportata a 48.
+3. Occhielli piccoli (24 fori), un cordoncino a catenella e un picciolo verde corto cucito accanto al bordo.
+4. Per la versione da 48 punti, lavora tre giri senza aumenti a 48, il giro di aumento a 54, quattro giri senza aumenti a 54, il giro di diminuzione a 48, poi tre giri senza aumenti a 48 prima degli occhielli.
+5. La pancia è la sagomatura facoltativa della Fase 2.
+
+<figure class="diagram">
+<img src="/diagrams/treat-bag-step-1.svg" alt="Giro 13: allargare a 54, disegnato ad anelli dal centro verso l’esterno. Giro 12: 48 punti. Giro 13: (mb 7, 2 mb nel successivo) 6 volte, 54 punti." width="480" height="509" loading="lazy" decoding="async" />
+<figcaption>Schema. La pancia della zucca: sei aumenti distribuiti fino a 54, giri senza aumenti, poi sei diminuzioni distribuite per tornare a 48.</figcaption>
+</figure>
+
+#### Ricama dopo aver trovato il davanti
+
+1. Ricama il viso dopo aver arricciato la parte superiore una volta per trovare il davanti.
+2. Tieni i punti di ricamo poco profondi così il contenuto non si impiglia in bozzi all’interno.
+3. Un picciolo è fatto di 5 mb in un anello magico lavorate come un tubo corto e cucito tra due occhielli, non attraverso uno.
 
 <div class="warning">
 
-Cosir un tallo atravesando un ojal cierra ese agujero. Cóselo entre dos ojales. El cordón aún tiene que pasar.
+Cucire un picciolo attraverso un occhiello chiude quel foro. Cucilo tra due occhielli. Il cordoncino deve ancora passare.
 
 </div>
 
-## Restaura cada punto saltado tras los ojales
+## Ripristina ogni punto saltato dopo gli occhielli
 
-#### Cuenta la restauración antes de pasar el cordón
+#### Conta il ripristino prima di infilare
 
-1. A cincuenta y cuatro puntos, la vuelta de agujeros grandes tiene nueve repeticiones: 4 pb, cad 2, saltar 2.
-2. La vuelta siguiente debe hacer cuatro pb en los cuatro pb y dos pb en el espacio cad-2 por repetición, volviendo a cincuenta y cuatro.
-3. Un pb en ese espacio reduciría la vuelta a cuarenta y cinco y estrecharía el borde.
-4. En la versión de agujeros pequeños, treinta posiciones se convierten en quince pb y quince espacios cad-1, luego treinta pb otra vez.
-5. Antes de pasar un cordón, cuenta los agujeros y comprueba que el bolso lleno tiene tejido encima del contenido para fruncir.
-6. Un número impar de agujeros puede necesitar un segundo paso por el ojal inicial para que ambos extremos del cordón queden fuera.
+1. A cinquantaquattro punti, il giro a fori grandi ha nove ripetizioni: mb 4, cat 2, salta 2.
+2. Il giro successivo deve fare quattro mb nelle quattro mb e due mb nello spazio di cat 2 per ogni ripetizione, tornando a cinquantaquattro.
+3. Una sola mb in quello spazio ridurrebbe il giro a quarantacinque e restringerebbe il bordo.
+4. Nella versione a fori piccoli, trenta posizioni diventano quindici mb e quindici spazi di cat 1, poi di nuovo trenta mb.
+5. Prima di infilare un cordoncino, conta i fori e verifica che il sacchetto pieno abbia tessuto sopra il contenuto da arricciare.
+6. Un numero dispari di fori può richiedere un secondo passaggio nell’occhiello di partenza per riportare entrambe le estremità del cordoncino all’esterno.
 
-#### Haz la comprobación vacía, luego la llena
+#### Fai il controllo a vuoto, poi quello a pieno
 
-1. Antes de rematar los últimos extremos, pasa la lista una vez con el bolso vacío y otra con el contenido dentro.
-2. La comprobación vacía son los conteos: puntos de base, puntos del tubo, número de agujeros, vuelta de restauración de vuelta a ese mismo número, dos colas fuera al frente.
-3. La comprobación llena es si queda tejido encima de la carga para que el cordón fruncir.
-4. Si falla alguna comprobación, arregla esa vuelta antes de rematar extremos a través de ella.
-5. Una cola rematada a través de una mala vuelta de ojales hay que sacarla antes de deshacer, y es fácil cortar un punto al hacerlo.
+1. Prima di nascondere le ultime code, ripassa l’elenco una volta con il sacchetto vuoto e una volta con il contenuto dentro.
+2. Il controllo a vuoto riguarda i conteggi: punti della base, punti del tubo, numero di fori, giro di ripristino tornato allo stesso numero, due code fuori sul davanti.
+3. Il controllo a pieno verifica che sopra il carico resti tessuto perché il cordoncino possa arricciare.
+4. Se uno dei due controlli fallisce, correggi quel giro prima di nasconderci dentro le code.
+5. Una coda nascosta in un giro di occhielli sbagliato va sfilata prima di poter disfare, ed è facile tagliare un punto mentre lo fai.
 
-## Resolución de problemas
+## Risoluzione dei problemi
 
-**Un punto no fruncir.** Falta un agujero: el conteo no dividía la repetición, o se saltó una repetición. Cuenta los agujeros antes de pasar el cordón.
+**Un punto non si arriccia.** Manca un foro: il conteggio non era divisibile per la ripetizione, o una ripetizione è stata saltata. Conta i fori prima di infilare il cordoncino.
 
-**El cordón no pasa.** El cordón es más grueso que los agujeros. Usa ojales más grandes (cad-2), o un cordón más fino.
+**Il cordoncino non passa.** Il cordoncino è più spesso dei fori. Usa occhielli più grandi (cat 2) o un cordoncino più sottile.
 
-**El cordón se estira y la parte superior se reabre.** Cordón de cadeneta sola. Punto deslizado de vuelta, o cordón retorcido.
+**Il cordoncino si allunga e la parte superiore si riapre.** Una catenella semplice come cordoncino. Lavora maglia bassissima di ritorno lungo la catenella, oppure usa un cordoncino ritorto.
 
-**El bolso se inclina.** La base se ahuecó en lugar de quedar plana. Rehace las vueltas 1 a 5 más sueltas.
+**Il sacchetto si ribalta.** La base si è incurvata invece di restare piatta. Rilavora i giri da 1 a 5 più morbidi.
 
-**Algo pequeño se cae por el lateral.** Se saltó un punto en el tubo, o el tejido es un punto más alto que el punto bajo, que deja huecos.
+**Un oggetto piccolo cade dal fianco.** È stato saltato un punto nel tubo, oppure il tessuto è lavorato con un punto più alto della maglia bassa, che lascia dei vuoti.
 
-## Cuidado
+## Cura
 
-#### Lava vacío, seca en plano, no cuelgues del cordón
+#### Lava a vuoto, asciuga in piano, non appenderlo per il cordoncino
 
-1. Vacíalo y sacude envoltorios o migas.
-2. Lavado a mano en frío y secado en plano, devolviendo la forma a un bolso modelado.
-3. Mantén el algodón fuera de la secadora. Puede encoger lo bastante para endurecer el cordón.
-4. Si un lavado aprieta los agujeros alrededor del cordón, no cortes un punto para ensancharlos. Un bucle cortado se deshilacha.
-5. Saca el cordón, trabaja un cordón más fino, y pásalo otra vez.
-6. Si la base ya no queda plana tras secar, la colgaste para secar, o el calor de la secadora llegó igualmente.
-7. Acomoda el círculo en plano con las manos mientras aún esté húmedo, luego déjalo en la mesa hasta secar.
-8. No cuelgues el bolso del cordón para secar. El cordón es la pieza que se estira, y un cordón húmedo se estira más.
+1. Svuotalo e scuoti via incarti o briciole.
+2. Lava a mano in acqua fresca e asciuga in piano, rimettendo in forma un sacchetto sagomato.
+3. Tieni il cotone lontano dall’asciugatrice. Può restringersi abbastanza da irrigidire la coulisse.
+4. Se un lavaggio stringe i fori intorno al cordoncino, non tagliare un punto per allargarli. Un’asola tagliata si disfa.
+5. Sfila il cordoncino, lavorane uno più sottile e infilalo di nuovo.
+6. Se dopo l’asciugatura la base non sta più piatta, l’hai fatto asciugare appeso, oppure il calore dell’asciugatrice l’ha raggiunto comunque.
+7. Stendi il cerchio in piano con le mani finché è ancora umido, poi lascialo sul tavolo finché è asciutto.
+8. Non appendere il sacchetto per il cordoncino ad asciugare. Il cordoncino è il pezzo che si allunga, e un cordoncino bagnato si allunga di più.
 
 <div class="warning">
 
-Un punto cortado en un ojal se deshilacha. Si el cordón queda apretado tras un lavado, sustitúyelo. No cortes el agujero más grande.
+Un punto tagliato in un occhiello si disfa. Se il cordoncino è stretto dopo un lavaggio, sostituisci il cordoncino. Non tagliare il foro per allargarlo.
 
 </div>
 
-#### El trabajo zurdo usa los mismos conteos
+#### Chi lavora con la sinistra usa gli stessi conteggi
 
-1. Una espiral zurda usa los mismos conteos.
-2. El ganchillo va en la otra dirección, y el frente donde salen las colas del cordón es el lado que decidas que es frente tras fruncir una vez.
-3. Los aumentos siguen siendo seis, la repetición de ojales sigue teniendo que dividir, y la vuelta de restauración sigue devolviendo el mismo número.
-4. [Ganchillo zurdo](/left-handed-crochet/) cubre cómo sujetar el ganchillo.
-5. No cambia la vuelta 5 de 30, la vuelta 8 de 48, ni la vuelta 9 de 54.
+1. Una spirale lavorata con la sinistra usa gli stessi conteggi.
+2. L’uncinetto procede nell’altra direzione, e il davanti da cui escono le code del cordoncino è il lato che decidi tu dopo aver arricciato il sacchetto una volta.
+3. Gli aumenti restano sei, la ripetizione degli occhielli deve ancora dividersi, e il giro di ripristino torna comunque allo stesso numero.
+4. [L’uncinetto per mancini](/left-handed-crochet/) spiega come tenere l’uncinetto.
+5. Non cambia il giro 5 da 30, il giro 8 da 48 o il giro 9 da 54.
 
-## Preguntas frecuentes
+## Domande frequenti
 
-### ¿Cómo lo hago más grande o más pequeño?
+### Come lo faccio più grande o più piccolo?
 
-1. Cambia dónde paras la base.
-2. Una base más ancha necesita más vueltas de aumento. Una más estrecha, menos.
-3. Todo lo que sigue trabaja desde el conteo donde pares.
-4. Para en un conteo que la vuelta de ojales pueda dividir: par para agujeros pequeños, múltiplo de seis para grandes.
-5. Treinta, 48 y 54 son los conteos que esta página sigue usando porque lo permiten.
-6. Un círculo del diámetro correcto que no divide es el lugar equivocado para parar.
-7. Trabaja una vuelta de aumento más, o para una vuelta antes, y mide el círculo plano contra el fondo real.
+1. Cambia il punto in cui chiudi la base.
+2. Una base più larga richiede più giri di aumento. Una più stretta ne richiede meno.
+3. Tutto quello che segue si lavora sul conteggio a cui arrivi.
+4. Fermati su un conteggio che il giro di occhielli possa dividere: un numero pari per i fori piccoli, un multiplo di sei per i fori grandi.
+5. Trenta, 48 e 54 sono i conteggi che questa pagina continua a usare proprio perché si dividono.
+6. Un cerchio del diametro giusto che non si divide è il punto sbagliato in cui fermarsi.
+7. Lavora un giro di aumento in più, o fermati un giro prima, e misura il cerchio in piano sul fondo vero.
 
-### ¿Qué cordón para un bolso infantil?
+### Quale cordoncino per il sacchetto di un bambino?
 
-1. Cordón retorcido grueso por ojales grandes. Agarra mejor y no corta dedos pequeños.
-2. Anuda los extremos, y nunca pongas un cordón alrededor del cuello de un niño.
-3. El tamaño caramelos es el de nueve agujeros grandes en 54 puntos.
-4. Los quince agujeros pequeños y la cadeneta fina del monedero encajan mal con manos pequeñas.
-5. Un cordón sigue siendo un cordón. No lo alargues en una correa que pase por el hombro y el cuello.
-6. Una correa de hombro es el [bolso con correa](/how-to-crochet-a-strap-bag/), y esa página tiene su propia advertencia sobre asas y niños.
+1. Il cordoncino ritorto spesso negli occhielli grandi. Si afferra meglio e non segna le dita piccole.
+2. Annoda le estremità, e non mettere mai un cordoncino intorno al collo di un bambino.
+3. La misura per caramelle è quella con nove fori grandi su 54 punti.
+4. I quindici fori piccoli e la catenella sottile del portamonete si adattano male a mani piccole.
+5. Un cordoncino resta un cordoncino. Non allungarlo fino a farne una tracolla che passa sulla spalla e intorno al collo.
+6. Per una tracolla c’è la [borsa con tracolla](/how-to-crochet-a-strap-bag/), e quella pagina ha una sua avvertenza su anelli e bambini.
 
-### ¿Puedo vender lo que hago?
+### Posso vendere quello che realizzo?
 
-Bolsos terminados, sí. No republiques estas instrucciones como patrón propio.
+I sacchetti finiti sì. Non ripubblicare queste istruzioni come se fossero un tuo schema.
 
-### ¿Y si mi tensión no es 4 puntos y 5 vueltas por pulgada?
+### E se la mia tensione non è 4 punti e 5 giri per pollice?
 
-1. Las etiquetas en pulgadas se mueven.
-2. Treinta puntos son unos 2,4 pulg de ancho solo a 4 puntos bajos por pulgada, porque 30 puntos son 7,5 pulg de contorno y ese contorno es unos 2,4 pulg de ancho.
-3. A tensión más floja los mismos 30 puntos hacen un monedero más ancho.
-4. A tensión más apretada, uno más pequeño.
-5. Mide el círculo plano y compáralo con el fondo que quieres.
-6. No pares en la vuelta 5 porque lo hace el monedero si tu círculo sigue siendo más pequeño que las monedas.
-7. [Tensión de ganchillo](/crochet-gauge/) es cómo medir la muestra.
-8. Las repeticiones de puntos siguen iguales. Lo que cambia son las pulgadas.
+1. Le misure in pollici cambiano.
+2. Trenta punti fanno circa 2,4 pollici di larghezza solo a 4 maglie basse per pollice, perché 30 punti sono 7,5 pollici di circonferenza e quella circonferenza corrisponde a circa 2,4 pollici di larghezza.
+3. Con una tensione più lenta gli stessi 30 punti fanno un portamonete più largo.
+4. Con una tensione più stretta ne fanno uno più piccolo.
+5. Misura il cerchio in piano e confrontalo con il fondo che vuoi.
+6. Non fermarti al giro 5 solo perché lo fa il portamonete, se il tuo cerchio è ancora più piccolo delle monete.
+7. [La tensione all’uncinetto](/crochet-gauge/) spiega come misurare il campione.
+8. Le ripetizioni dei punti restano le stesse. Sono i pollici a cambiare.
 
-### ¿Por qué el último agujero parece más corto que los demás?
+### Perché l’ultimo foro sembra più corto degli altri?
 
-1. La repetición no dividía el conteo de puntos, o saltaste una cadeneta.
-2. Agujeros pequeños necesitan conteo par. Grandes, múltiplo de seis.
-3. Deshaz la vuelta de ojales, cuenta el tubo en el marcador, y trabaja la repetición solo cuando divida.
-4. Un hueco final corto es donde se amontona el cordón.
-5. Añadir una cadeneta al azar al final de la vuelta para terminar el agujero cambia la longitud de la vuelta y el conteo de restauración.
-6. Arregla primero el conteo del tubo.
+1. La ripetizione non divideva il conteggio dei punti, oppure hai saltato una catenella.
+2. I fori piccoli richiedono un conteggio pari. I fori grandi richiedono un multiplo di sei.
+3. Disfa il giro di occhielli, conta il tubo al segnapunti e lavora la ripetizione solo quando si divide.
+4. Un ultimo spazio corto è il punto in cui il cordoncino si ammucchia.
+5. Aggiungere una catenella a caso alla fine del giro per completare il foro cambia la lunghezza del giro e il conteggio del ripristino.
+6. Correggi prima il conteggio del tubo.
 
-### Puse un punto bajo en cada espacio de cadeneta 2 y el borde se hizo pequeño. ¿Es correcto?
+### Ho messo una maglia bassa in ogni spazio di catenella 2 e il bordo è diventato piccolo. È giusto?
 
-1. No. En 54 puntos, cada repetición de agujero grande es 4 puntos bajos y cadeneta 2.
-2. La vuelta siguiente necesita 4 puntos bajos en los 4 puntos bajos y 2 puntos bajos en el espacio de cadeneta 2, nueve veces, de vuelta a 54.
-3. Un punto bajo en el espacio hace 45.
-4. El borde se estrecha y un bolso lleno no vaciará.
-5. Deshaz esa vuelta antes de pasar el cordón.
-6. La versión de agujeros pequeños pone 1 punto bajo en el espacio de cadeneta 1, no 2, y eso devuelve 30, 48 o 54 a sí mismo.
-7. Las dos restauraciones no son intercambiables.
+1. No. Su 54 punti, ogni ripetizione a fori grandi è 4 maglie basse e una catenella 2.
+2. Il giro successivo richiede 4 maglie basse nelle 4 maglie basse e 2 maglie basse nello spazio di catenella 2, nove volte, per tornare a 54.
+3. Una maglia bassa nello spazio dà 45.
+4. Il bordo si restringe e un sacchetto pieno non si svuota.
+5. Disfa quel giro prima di infilare il cordoncino.
+6. La versione a fori piccoli mette 1 maglia bassa nello spazio di catenella 1, non 2, ed è questo che riporta 30, 48 o 54 allo stesso numero.
+7. I due ripristini non sono intercambiabili.
 
-| Espacio | Puntos que restauran el conteo |
+| Spazio | Punti che ripristinano il conteggio |
 | --- | --- |
-| cad-2, en agujeros grandes de 54 puntos | 2 pb en el espacio, con los 4 pb al lado, nueve veces, de vuelta a 54 |
-| 1 pb en ese espacio cad-2 | 45, y el borde se estrecha |
-| cad-1, en agujeros pequeños | 1 pb en el espacio, que devuelve 30, 48 o 54 a sí mismo |
+| cat 2, sui fori grandi a 54 punti | 2 mb nello spazio, con le 4 mb accanto, nove volte, per tornare a 54 |
+| 1 mb in quello spazio di cat 2 | 45, e il bordo si restringe |
+| cat 1, sui fori piccoli | 1 mb nello spazio, che riporta 30, 48 o 54 allo stesso numero |
 
-### ¿Puedo empezar la vuelta de ojales en 27 puntos?
+### Posso iniziare il giro di occhielli su 27 punti?
 
-1. No con las repeticiones de esta página.
-2. Veintisiete es impar, así que la repetición pequeña no dividirá, y no es múltiplo de seis, así que la grande tampoco.
-3. El monedero de la funda que cae en 27 suma tres puntos, (8 puntos bajos, aumento) tres veces, hasta 30, luego usa quince ojales pequeños.
-4. Haz eso antes de la vuelta de ojales, cuenta 30, y luego trabaja los agujeros.
-5. No saltes puntos dentro de la vuelta de ojales para forzar la repetición.
+1. Non con le ripetizioni di questa pagina.
+2. Ventisette è dispari, quindi la ripetizione piccola non si divide, e non è un multiplo di sei, quindi non si divide nemmeno quella grande.
+3. La pochette della custodia per dispositivi che arriva a 27 aggiunge tre punti, (maglia bassa 8, aumento) tre volte, per arrivare a 30, poi usa quindici occhielli piccoli.
+4. Fallo prima del giro di occhielli, conta 30, e solo dopo lavora i fori.
+5. Non saltare punti dentro il giro di occhielli per forzare la ripetizione.
 
-### ¿Cómo sé si la base está lo bastante plana para parar?
+### Come capisco se la base è abbastanza piatta per fermarmi?
 
-1. Déjala en la mesa.
-2. Un círculo plano que coincide con el fondo que mediste está listo para vueltas parejas.
-3. Un borde ondulado son demasiados aumentos. Deshaz la última vuelta de aumento.
-4. Un cuenco es anillo tenso o primeras vueltas tensas. Rehace las vueltas 1 a 5 más sueltas.
-5. Tira de la cola del anillo mágico hasta que cierre el agujero central y la primera vuelta siga en plano.
-6. Un centro arrugado es lo que inclina el bolso terminado.
-7. El ejemplo monedero son unos 2,4 pulg de ancho en la vuelta 5.
-8. El ejemplo caramelos unos 4,3 pulg de ancho en la vuelta 9.
-9. Tu muestra decide si esas vueltas son esas pulgadas.
+1. Appoggiala sul tavolo.
+2. Un cerchio piatto che corrisponde al fondo che hai misurato è pronto per i giri senza aumenti.
+3. Un bordo ondulato significa troppi aumenti. Disfa l’ultimo giro di aumento.
+4. Una ciotola significa un anello stretto o primi punti stretti. Rilavora i giri da 1 a 5 più morbidi.
+5. Tira la coda dell’anello magico finché il foro centrale si chiude e il primo giro resta ancora piatto.
+6. Un centro arricciato è ciò che fa ribaltare il sacchetto finito.
+7. L’esempio del portamonete misura circa 2,4 pollici di larghezza al giro 5.
+8. L’esempio delle caramelle misura circa 4,3 pollici di larghezza al giro 9.
+9. È il tuo campione a decidere se quei giri corrispondono a quei pollici.
 
-### Se me cayó el marcador en mitad del tubo. ¿Dónde está el inicio?
+### Il segnapunti è caduto a metà del tubo. Dov’è l’inizio?
 
-1. Cuenta los puntos.
-2. Si tienes exactamente 30, o 48, o 54, estás en una vuelta pareja de un tamaño conocido, y el siguiente punto puede llevar el marcador.
-3. Si el conteo se desvía uno o dos, no sigas la espiral.
-4. Mira hacia atrás la última vuelta completa que coincida con un total de seis aumentos, o el conteo parejo que anotaste, y deshaz hasta ahí.
-5. Un punto saltado en la pared es un hueco por donde puede caer algo pequeño.
-6. El punto bajo es lo que mantiene esa pared apretada.
-7. El punto alto EE.UU. es un punto más alto y deja huecos para los que este bolso no está planeado.
-8. La [tabla de abreviaturas](/crochet-abbreviations-chart/) es la tabla EE.UU. y británica si los nombres se cruzaron.
+1. Conta i punti.
+2. Se ne hai esattamente 30, o 48, o 54, sei su un giro senza aumenti di una misura nota, e il punto successivo può ospitare il segnapunti.
+3. Se il conteggio è sbagliato di uno o due, non proseguire la spirale.
+4. Cerca all’indietro l’ultimo giro completo che corrisponde a un totale a sei aumenti, o al conteggio senza aumenti che hai scritto, e disfa fino a lì.
+5. Un punto saltato nella parete è un vuoto da cui può cadere un oggetto piccolo.
+6. La maglia bassa è ciò che tiene compatta quella parete.
+7. La double crochet americana, la maglia alta, è un punto più alto e lascia vuoti per cui questo sacchetto non è pensato.
+8. La [tabella delle abbreviazioni](/crochet-abbreviations-chart/) mette a confronto i termini USA e UK se i nomi ti si sono confusi.
 
-### ¿Qué longitud tiene el cordón en un bolso que no tiene abertura de 7,5 pulg?
+### Quanto è lungo il cordoncino su un sacchetto che non ha l’apertura di 7,5 pollici?
 
-1. Mide alrededor de la abertura que realmente tienes, luego suma unos 4 pulg por cola.
-2. La cifra de 15,5 pulg es 7,5 + 4 + 4, y 7,5 pulg es el contorno de 30 puntos a 4 puntos por pulgada.
-3. Un tubo de 54 puntos es más largo alrededor.
-4. Corta según la medición, fruncir una vez con el contenido dentro, y solo entonces recorta los nudos.
-5. Una cadeneta sola necesita punto deslizado de vuelta o se estirará y la parte superior se reabrirá.
-6. Un cordón retorcido empieza con hebras unas tres veces la longitud terminada.
+1. Misura la circonferenza dell’apertura che hai davvero, poi aggiungi circa 4 pollici per ogni coda.
+2. La cifra di 15,5 pollici è 7,5 + 4 + 4, e 7,5 pollici è la circonferenza di 30 punti a 4 punti per pollice.
+3. Un tubo di 54 punti ha una circonferenza maggiore.
+4. Taglia secondo la misura, arriccia una volta con il contenuto dentro, e solo allora rifila i nodi.
+5. Una catenella semplice ha bisogno di maglia bassissima di ritorno, altrimenti si allunga e la parte superiore si riapre.
+6. Un cordoncino ritorto parte da fili lunghi circa tre volte la lunghezza finita.
 
-### ¿Puedo bordar la cara antes de pasar el cordón?
+### Posso ricamare il viso prima di infilare il cordoncino?
 
-1. Espera hasta haber fruncido la parte superior una vez y encontrado el frente, donde salen las colas.
-2. Una cara cosida en la espalda, o atravesando un ojal, está mal colocada, y puntadas a través de un agujero bloquean el cordón.
-3. Mantén el bordado superficial para que el interior quede liso.
-4. Un tallo, en el tamaño calabaza, son 5 puntos bajos en anillo mágico trabajados como tubo corto, cosidos entre dos ojales, no atravesando uno.
-5. Coserlo a través de un agujero cierra ese agujero.
+1. Aspetta di aver arricciato la parte superiore una volta e di aver trovato il davanti, cioè il lato da cui escono le code.
+2. Un viso cucito sul retro, o attraverso un occhiello, è nel posto sbagliato, e i punti che passano in un foro bloccano il cordoncino.
+3. Tieni il ricamo poco profondo così l’interno resta liscio.
+4. Un picciolo, nella misura a zucca, è fatto di 5 maglie basse in un anello magico lavorate come un tubo corto, cucito tra due occhielli, non attraverso uno.
+5. Cucirlo attraverso un foro chiude quel foro.
 
-### ¿Y si quiero cremallera o un pliegue plano?
+### E se volessi una cerniera o una pochette piatta piegata?
 
-1. Una cremallera es el [monedero calabaza con cremallera](/how-to-crochet-a-pumpkin-zipper-pouch/).
-2. Un monedero plano que se pliega y cierra, con cordón en un borde recto, es el [monedero de maquillaje](/how-to-crochet-a-makeup-pouch/).
-3. Esta página es la base redonda, el tubo recto, una vuelta de ojales y un cordón.
-4. Mezclar cremallera en la vuelta de ojales significa que agujeros y cremallera compiten por el mismo borde.
-5. Elige un cierre antes de trabajar la parte superior.
+1. Per una cerniera c’è la [pochette zucca con cerniera](/how-to-crochet-a-pumpkin-zipper-pouch/).
+2. Una pochette piatta che si piega e si cuce, con una coulisse lungo un bordo superiore dritto, è la [pochette per il trucco](/how-to-crochet-a-makeup-pouch/).
+3. Questa pagina è la base tonda, il tubo dritto, un giro di occhielli e un cordoncino.
+4. Inserire una cerniera nel giro di occhielli significa che fori e cerniera si contendono lo stesso bordo.
+5. Scegli una sola chiusura prima di lavorare la parte superiore.
 
-### ¿El vientre cambia el conteo de ojales?
+### La pancia cambia il numero di occhielli?
 
-1. Solo si olvidas disminuir.
-2. El cuello calabaza es 48. El vientre va a 54 y vuelve a 48 antes de los agujeros.
-3. Ojales pequeños en 48 hacen 24 agujeros.
-4. Si dejas el bolso en 54, estás en el conteo de bolsa de caramelos, y la repetición grande hace 9 agujeros en lugar de 24.
-5. Cuenta 48 tras la vuelta de disminución, (7 puntos bajos, 2 puntos bajos juntos) seis veces, antes de empezar los ojales.
-6. La secuencia calabaza trabajada es tres vueltas parejas a 48, el aumento, cuatro vueltas parejas a 54, la disminución, tres vueltas parejas a 48, luego los agujeros.
-7. Esos puntos de control son donde detectas un aumento perdido.
+1. Solo se ti dimentichi di diminuire.
+2. Il collo della zucca è 48. La pancia arriva a 54 e torna a 48 prima dei fori.
+3. Gli occhielli piccoli su 48 fanno 24 fori.
+4. Se lasci il sacchetto a 54, sei sul conteggio del sacchetto per caramelle, e la ripetizione a fori grandi fa invece 9 fori.
+5. Conta 48 dopo il giro di diminuzione, (maglia bassa 7, due maglie basse lavorate insieme) sei volte, prima di iniziare gli occhielli.
+6. La sequenza svolta della zucca è tre giri senza aumenti a 48, l’aumento, quattro giri senza aumenti a 54, la diminuzione, tre giri senza aumenti a 48, poi i fori.
+7. Quei punti di controllo sono dove ti accorgi di un aumento mancato.
 
-### ¿Puedo lavarlo, y el cordón se encogerá al cerrar?
+### Posso lavarlo, e il cordoncino si restringerà fino a bloccarsi?
 
-1. Vacíalo primero.
-2. Lavado a mano en frío y secado en plano, devolviendo la forma redonda.
-3. Mantén el algodón fuera de la secadora.
-4. El calor puede encoger el tejido lo bastante para endurecer el cordón y hacer que un cordón que antes deslizaba quede apretado en los agujeros.
-5. Si un cordón ya queda apretado tras un lavado, sustitúyelo por uno ligeramente más fino.
-6. No cortes los agujeros más grandes. Un punto cortado se deshilacha.
+1. Prima svuotalo.
+2. Lava a mano in acqua fresca e asciuga in piano, rimettendo un sacchetto sagomato nella sua forma tonda.
+3. Tieni il cotone lontano dall’asciugatrice.
+4. Il calore può restringere il tessuto abbastanza da irrigidire la coulisse e da far restare stretto nei fori un cordoncino che prima scorreva.
+5. Se un cordoncino è già stretto dopo un lavaggio, sostituiscilo con uno leggermente più sottile.
+6. Non tagliare i fori per allargarli. Un punto tagliato si disfa.
 
-### ¿Dónde uno una madeja nueva?
+### Dove attacco un nuovo gomitolo?
 
-1. En el lateral de una vuelta pareja, no en un espacio de cadeneta ni en mitad del frente donde bordarás.
-2. Un nudo dentro de un agujero para el cordón.
-3. Deja una cola lo bastante larga para rematar por el revés, encima o debajo de la vuelta de ojales, no cruzando los agujeros.
-4. [Rematar extremos](/weaving-in-ends-and-blocking/) es el método.
-5. Remata después de contar los agujeros y restaurar el conteo de puntos, para no rematar una cola a través de una vuelta que aún podrías deshacer.
+1. Sul fianco di un giro senza aumenti, non in uno spazio di catenella e non al centro del davanti dove ricamerai.
+2. Un nodo dentro un foro blocca il cordoncino.
+3. Lascia una coda abbastanza lunga da nasconderla lungo il rovescio, sopra o sotto il giro di occhielli, non attraverso i fori.
+4. [Nascondere le code](/weaving-in-ends-and-blocking/) spiega il metodo.
+5. Nascondi le code dopo aver contato i fori e ripristinato il conteggio dei punti, così non nascondi una coda in un giro che potresti ancora disfare.
 
-## Siguiente
+## Prossimo passo
 
-Para un monedero plano que se pliega y cierra en lugar de trabajar en espiral, mira el [monedero de maquillaje](/how-to-crochet-a-makeup-pouch/). Para una funda rígida en lugar de bolso blando, la [guía de funda](/how-to-crochet-a-device-case/) cubre mangas plegadas y monederos redondos con solapa. Si las espirales aún se sienten nuevas, empieza con [ganchillo en espiral](/crochet-in-the-round/).
+Per una pochette piatta che si piega e si cuce invece di essere lavorata in tondo, vedi la [pochette per il trucco](/how-to-crochet-a-makeup-pouch/). Per una custodia rigida invece di un sacchetto morbido, la [guida alla custodia per dispositivi](/how-to-crochet-a-device-case/) spiega le custodie piegate e le pochette tonde con patta. Se la spirale ti è ancora nuova, inizia da [lavorare in tondo](/crochet-in-the-round/).

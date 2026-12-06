@@ -7,20 +7,20 @@ category: patterns
 level: intermediate
 howTo: true
 printable: true
-tags: ["halloween", "wallet", "ghost", "card holder", "free pattern", "edging"]
+tags: ["halloween", "monedero", "fantasma", "tarjetero", "patrón gratis", "ribete"]
 quickAnswer: "Haga un panel trasero de 17 puntos de 22 filas de alto con una parte superior redondeada y un panel frontal de 14 filas. Borda la cara y cose el broche mientras los paneles están planos, luego únelos con un borde circular que festonea el dobladillo y deja la parte superior del frente abierta como bolsillo."
 glance:
-  time: "Two panels, embroidery, one joining round"
-  size: "About 4.6 x 4.9 in with edging. Pocket about 3.9 x 2.7 in on paper."
-  yarn: "Worsted (CYC 4) in cream or white, scraps of black and pink"
-  hook: "US G/6 (4.0 mm), or the size that gives the gauge"
-  yardage: "About 33 sq in of fabric, 2 times a 4 in swatch. Weigh to estimate."
+  time: "Dos paneles, bordado, una vuelta de unión"
+  size: "Unos 4.6 x 4.9 pulg. con el ribete. Bolsillo de unos 3.9 x 2.7 pulg. en papel."
+  yarn: "Worsted (CYC 4) en crema o blanco, retazos de negro y rosa"
+  hook: "G/6 (4.0 mm) de EE. UU., o el tamaño que dé la tensión"
+  yardage: "Unas 33 pulg. cuadradas de tela, 2 veces una muestra de 4 pulg. Pesa la muestra para estimar."
 translationOf: "ghost-crochet-wallet"
 ---
 
 Una billetera fantasma solo funciona si todavía parece un fantasma con tarjetas dentro. Éste mantiene la cara sobre el bolsillo, por lo que las cartas se ubican detrás del centro del fantasma y la cara nunca se estira. Dos paneles planos, un borde redondo que los une y festonea el dobladillo, y un broche que no se ve desde afuera.
 
-Es uno de los cinco patrones del [Halloween crochet wallet collection](/halloween-crochet-wallets/). Si desea un fantasma más pequeño y simple con una solapa plegable, el [ghost mini wallet](/ghost-crochet-mini-wallet/) es un diseño diferente que vale la pena ver. Éste enseña a dar forma con disminuciones y a unir dos capas con una ribete. La cadena 1 que comienza cada fila es el punto sin punto descrito en [turning chains](/crochet-turning-chain/). Las disminuciones son el mismo movimiento que en [increases and decreases](/crochet-increase-decrease/), que se usa aquí solo en ambos extremos de cuatro filas.
+Es uno de los cinco patrones de la [colección de carteras de Halloween a ganchillo](/halloween-crochet-wallets/). Si desea un fantasma más pequeño y simple con una solapa plegable, la [minicartera de fantasma](/ghost-crochet-mini-wallet/) es un diseño diferente que vale la pena ver. Éste enseña a dar forma con disminuciones y a unir dos capas con un ribete. La cadena 1 que comienza cada fila es el punto sin punto descrito en [cadenetas de vuelta](/crochet-turning-chain/). Las disminuciones son el mismo movimiento que en [aumentos y disminuciones](/crochet-increase-decrease/), que se usa aquí solo en ambos extremos de cuatro filas.
 
 El tamaño final y el ajuste de la tarjeta aquí se calculan a partir del indicador de ejemplo en lugar de medirse a partir de una billetera terminada, así que primero tome una muestra y coloque una tarjeta bancaria real en el panel frontal antes de unirse. Una tarjeta bancaria estándar de EE. UU. mide 3,370 por 2,125 pulgadas, el tamaño ISO/IEC 7810 ID-1.
 
@@ -61,14 +61,14 @@ Una puntada que cruza la parte superior del frente cierra el bolsillo de ese lad
 
 Estas pulgadas son el calibre aplicado al número de puntadas. Coloque la tarjeta en el panel frontal antes de unirse. La tarjeta mide 3,370 pulgadas de ancho y 2,125 pulgadas de alto.
 
-| What you are measuring | Count at the example gauge | Figured size |
+| Qué estás midiendo | Conteo con la tensión de ejemplo | Tamaño calculado |
 | --- | --- | --- |
-| One panel, outside width | 17 stitches | 4.25 in |
-| Inside width, after the side edging takes a little | same 17 | about 3.9 in |
-| Front height | 14 rows | 2.8 in |
-| Pocket depth after the hem is joined | same 14 rows | about 2.7 in |
-| Back height before the edging | 22 rows | 4.4 in |
-| Overall, after the scallops and the round on top | back plus that edging | about 4.6 by 4.9 in |
+| Un panel, ancho exterior | 17 puntos | 4.25 pulg. |
+| Ancho interior, después de lo que ocupa el ribete lateral | los mismos 17 | unas 3.9 pulg. |
+| Altura del delantero | 14 filas | 2.8 pulg. |
+| Profundidad del bolsillo una vez unido el dobladillo | las mismas 14 filas | unas 2.7 pulg. |
+| Altura del trasero antes del ribete | 22 filas | 4.4 pulg. |
+| Total, después de los festones y la vuelta superior | el trasero más ese ribete | unas 4.6 por 4.9 pulg. |
 
 <div class="tip">
 
@@ -86,11 +86,11 @@ En papel, la tarjeta es más estrecha que 3,9 pulgadas y más corta que 2,7 pulg
 4. El último punto bajo va al último punto, incluso si ese punto está inclinado en el borde.
 5. Deténgase y tire de una fila que no sea 17 en la sección recta. La siguiente fila no lo reparará, porque este patrón no tiene una fila de aumento que devuelva un punto.
 
-| Count across a straight row | What happened |
+| Conteo en una fila recta | Qué pasó |
 | --- | --- |
-| 18 | The turning chain was worked. |
-| 17 | The first and last stitches were both used, and the chain 1 was left out of the count. |
-| 16 | The first or last stitch was skipped. |
+| 18 | Se tejió la cadeneta de vuelta. |
+| 17 | Se usaron el primer y el último punto, y la cadeneta 1 quedó fuera del conteo. |
+| 16 | Se saltó el primer o el último punto. |
 
 <div class="warning">
 
@@ -113,7 +113,7 @@ Una fila de 16 o 18 en el rectángulo se convierte en el ancho de cada fila enci
 3. El número de puntos lisos es diferente en cada fila con forma porque la fila de abajo es dos puntos más corta cada vez.
 4. Esos números simples son los puntos entre las disminuciones, no la cuenta final.
 
-| Row | Plain stitches between the decreases | Finished count |
+| Fila | Puntos lisos entre las disminuciones | Conteo final |
 | --- | --- | --- |
 | 19 | 13 | 15 |
 | 20 | 11 | 13 |
@@ -147,17 +147,17 @@ Nombres terminológicos del Reino Unido que se cosen de manera diferente. Si sig
 3. Extienda las capas sobre la mesa de modo que ambos bordes sean visibles.
 4. El final de la fila es el pequeño agujero al costado de una fila terminada, no la V en la parte superior de la puntada ni el bucle de cadena giratoria.
 
-| What the hook entered | What the side count does |
+| Dónde entró el ganchillo | Qué pasa con el conteo del lado |
 | --- | --- |
-| Front row-end and the matching back row-end | One stitch joins both layers. The first side can still be 14 + 4 + 5 = 23. |
-| Two stitches on the same panel | That panel is seamed to itself. The other panel is left out. |
-| The turning-chain loop as an extra hole | The side count does not include that loop. An extra one makes 24, and the return side will not match it. |
+| Extremo de fila del delantero y el extremo de fila correspondiente del trasero | Un punto une ambas capas. El primer lado aún puede dar 14 + 4 + 5 = 23. |
+| Dos puntos del mismo panel | Ese panel queda cosido a sí mismo. El otro panel queda fuera. |
+| El bucle de la cadeneta de vuelta como agujero extra | El conteo del lado no incluye ese bucle. Uno de más da 24 y el lado de regreso no coincidirá. |
 
 ##Materiales
 
-- **Hilo de peso peinado (CYC 4)** en crema, marfil o blanco. El color crema oculta la suciedad mejor que el blanco brillante. [Yarn weight chart](/yarn-weight-chart/).
+- **Hilo de peso peinado (CYC 4)** en crema, marfil o blanco. El color crema oculta la suciedad mejor que el blanco brillante. [Tabla de grosores de hilo](/yarn-weight-chart/).
 - **Retales** de negro para los ojos y la boca y de rosa suave para las mejillas.
-- Gancho **US G/6 (4.0 mm)**, o el tamaño que da el calibre. La tela firme importa más que el número. [Hook size chart](/crochet-hook-size-conversion-chart/).
+- Gancho **US G/6 (4.0 mm)**, o el tamaño que da el calibre. La tela firme importa más que el número. [Tabla de tamaños de ganchillo](/crochet-hook-size-conversion-chart/).
 - **Un broche para coser**, de 3/8 pulg. (10 mm), con hilo color crema o blanco. Un broche de plástico transparente desaparece mejor.
 - Aguja de tapiz, dos marcapuntos, tijeras, una cartulina.
 
@@ -169,18 +169,18 @@ Nombres terminológicos del Reino Unido que se cosen de manera diferente. Si sig
 
 ## Abreviaturas y puntos
 
-Términos estadounidenses. El medio punto alto de EE. UU. es el medio punto alto del Reino Unido. Consulte el [abbreviations chart](/crochet-abbreviations-chart/).
+Términos estadounidenses. El medio punto alto de EE. UU. es el medio punto alto del Reino Unido. Consulte la [tabla de abreviaturas](/crochet-abbreviations-chart/).
 
-| Abbreviation | Meaning |
+| Abreviatura | Significado |
 | --- | --- |
-| ch | chain |
-| sc | single crochet |
-| hdc | half double crochet |
-| sl st | slip stitch |
-| sk | skip |
-| sc2tog | single crochet two together: pull up a loop in each of 2 stitches, yarn over, pull through all 3 loops. One stitch fewer. |
-| st(s) | stitch(es) |
-| RS / WS | right side / wrong side |
+| ch | cadeneta |
+| sc | punto bajo |
+| hdc | media vareta |
+| sl st | punto raso |
+| sk | saltar |
+| sc2tog | dos puntos bajos juntos: saca una lazada en cada uno de 2 puntos, echa hebra y pasa por las 3 lazadas. Un punto menos. |
+| st(s) | punto(s) |
+| RS / WS | lado derecho / lado revés |
 
 #### Regla de la cadena giratoria
 
@@ -247,7 +247,7 @@ Los festones siguen los 17 puntos del dobladillo. Un calibre de fila más alto c
 <figcaption>Diagrama. El dobladillo es el fondo ancho. Las filas 19 a 22 se estrechan en la parte superior.</figcaption>
 </figure>
 
-![The two cream panels before joining: a taller back with a stepped top, and a shorter front](../../../assets/articles/ghost-crochet-wallet-panels.jpg "Ilustración.")
+![Los dos paneles color crema antes de unirlos: un trasero más alto con la parte superior escalonada y un delantero más corto](../../../assets/articles/ghost-crochet-wallet-panels.jpg "Ilustración.")
 
 Usa crema. La cadena que haces ahora es el dobladillo, la parte inferior ancha del fantasma.
 
@@ -280,10 +280,10 @@ El punto bajo de base reemplaza la cadena que necesitan las vieiras. El dobladil
 5. Si luego cuentas 18 bucles a lo largo del dobladillo, estás contando esa cadena saltada o el nudo corredizo.
 6. No le pongas un punto festón.
 
-| Loops you can see along the hem | What to do |
+| Bucles que ves a lo largo del dobladillo | Qué hacer |
 | --- | --- |
-| 17 single crochet | Scallop these. This is the hem the repeat uses. |
-| 18, counting the skipped chain or the slip knot | Leave that extra loop out. A scallop stitch in it shifts every fan. |
+| 17 puntos bajos | Festonea estos. Este es el dobladillo que usa la repetición. |
+| 18, contando la cadeneta saltada o el nudo corredizo | Deja fuera ese bucle de más. Un punto de festón en él desplaza todos los abanicos. |
 
 #### Deja ambas colas hasta que el panel esté listo, luego tejelas.
 
@@ -303,7 +303,7 @@ El punto bajo de base reemplaza la cadena que necesitan las vieiras. El dobladil
 
 ### Paso 2: filas rectas 2 a 18
 
-![Rows 2 through 18 stay a straight rectangle of 17 single crochet.](../../../assets/articles/ghost-step-2.jpg "Ilustración. Rows 2 through 18 stay a straight rectangle of 17 single crochet.")
+![Las filas 2 a 18 siguen siendo un rectángulo recto de 17 puntos bajos.](../../../assets/articles/ghost-step-2.jpg "Ilustración. Las filas 2 a 18 siguen siendo un rectángulo recto de 17 puntos bajos.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-straight-rows.svg" alt="Cada fila recta es 1 cadena, vuelta, 17 puntos bajos. La cadena 1 no es un punto. Detente en la fila 18, todavía un rectángulo." width="480" height="322" loading="lazy" decoding="async" />
@@ -366,15 +366,15 @@ Una fila extra recta después de la fila 18 mueve la cara, el broche y la abertu
 2. Un panel que tiene 16 puntos de ancho no puede usar la repetición de festón y no puede coincidir con un frente de 17 puntos.
 3. Un dobladillo de 16 o 18 puntos no puede lograr la repetición. El mismo hecho vuelve a aparecer cuando se cuentan las vieiras.
 
-| Hem stitches | What the scallop repeat can do |
+| Puntos del dobladillo | Qué puede hacer la repetición de festones |
 | --- | --- |
-| 16 | The repeat cannot land. Pull back to the row that dropped a stitch. |
-| 17 | The repeat uses the hem exactly. |
-| 18 | The repeat cannot land. A chain was added, or the turning chain was counted as a stitch. |
+| 16 | La repetición no puede cuadrar. Deshaz hasta la fila que perdió un punto. |
+| 17 | La repetición usa el dobladillo exactamente. |
+| 18 | La repetición no puede cuadrar. Se añadió una cadeneta, o se contó la cadeneta de vuelta como punto. |
 
 ### Paso 3: estrecha la parte superior, una fila a la vez
 
-![Only the top rows step inward. The hem stays wide.](../../../assets/articles/ghost-step-3.jpg "Ilustración. Only the top rows step inward. The hem stays wide.")
+![Solo las filas superiores se escalonan hacia dentro. El dobladillo sigue ancho.](../../../assets/articles/ghost-step-3.jpg "Ilustración. Solo las filas superiores se escalonan hacia dentro. El dobladillo sigue ancho.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-decreases.svg" alt="Las filas 1 a 18 tienen 17 puntos de ancho. Solo las filas 19 a 22 avanzan hacia adentro en la parte superior y terminan en 9 puntos. El dobladillo es el fondo ancho." width="480" height="560" loading="lazy" decoding="async" />
@@ -383,13 +383,13 @@ Una fila extra recta después de la fila 18 mueve la cara, el broche y la abertu
 
 Cada una de estas filas comienza y termina con una disminución. Una disminución son dos puntos que se convierten en uno: inserte el ganchillo en el primer punto y levante un bucle, insértelo en el siguiente punto y levante un bucle, haga una lazada y pase los tres bucles.
 
-**Row 19.** Cadena 1, girar. Disminuye sobre los puntos 1 y 2. Haz un punto bajo en los siguientes 13 puntos, contándolos a medida que avanzas. Disminuir sobre los últimos 2 puntos. Cuente la fila: 15.
+**Fila 19.** Cadena 1, girar. Disminuye sobre los puntos 1 y 2. Haz un punto bajo en los siguientes 13 puntos, contándolos a medida que avanzas. Disminuir sobre los últimos 2 puntos. Cuente la fila: 15.
 
-**Row 20.** Cadena 1, girar. Disminución, punto bajo en los siguientes 11,disminuir. Cuenta: 13.
+**Fila 20.** Cadena 1, girar. Disminución, punto bajo en los siguientes 11, disminuir. Cuenta: 13.
 
-**Row 21.** Cadena 1, girar. Disminuir, punto bajo en los siguientes 9, disminuir. Cuenta: 11.
+**Fila 21.** Cadena 1, girar. Disminuir, punto bajo en los siguientes 9, disminuir. Cuenta: 11.
 
-**Row 22.** Cadena 1, girar. Disminuir, punto bajo en los siguientes 7, disminuir. Cuenta: 9.
+**Fila 22.** Cadena 1, girar. Disminuir, punto bajo en los siguientes 7, disminuir. Cuenta: 9.
 
 Corta el hilo, pasa la cola a través del bucle del ganchillo y teje esa cola ahora. Una vez unidos los paneles, esta cola queda atrapada.
 
@@ -404,10 +404,10 @@ Corta el hilo, pasa la cola a través del bucle del ganchillo y teje esa cola ah
 7. Eso sucede cuando se olvida la primera disminución y al final se tejen dos disminuciones para agotar los puntos.
 8. Tira de la fila. Lo primero en la fila es la disminución, luego los puntos lisos, luego la disminución.
 
-| What the two ends look like | What happened |
+| Cómo se ven los dos extremos | Qué pasó |
 | --- | --- |
-| A step at each end, top counts 15, then 13, then 11, then 9 | One decrease at the start and one at the end. |
-| One end flush with the rectangle, the other stepped in twice as far | Both decreases landed on the same end. Pull the row. |
+| Un escalón en cada extremo, la parte superior cuenta 15, luego 13, luego 11, luego 9 | Una disminución al principio y otra al final. |
+| Un extremo al ras del rectángulo y el otro escalonado el doble | Las dos disminuciones cayeron en el mismo extremo. Deshaz la fila. |
 
 #### No intercambie el conteo simple con el conteo terminado
 
@@ -418,7 +418,7 @@ Corta el hilo, pasa la cola a través del bucle del ganchillo y teje esa cola ah
 5. Cuente los puntos lisos entre las disminuciones con un dedo sobre la tela y luego cuente la fila terminada como un acto separado.
 6. Terminado significa los bucles que se encuentran en la parte superior de la fila que acabas de hacer: 15, luego 13, luego 11, luego 9.
 
-| Row you are making | Stitches you single crochet between the decreases | Loops on top when the row is done |
+| Fila que estás tejiendo | Puntos bajos que tejes entre las disminuciones | Bucles arriba al terminar la fila |
 | --- | --- | --- |
 | 19 | 13 | 15 |
 | 20 | 11 | 13 |
@@ -456,7 +456,7 @@ Tres puntos bajos en la pendiente, trabajados más tarde, llevan la cabeza a una
 
 ### Paso 4: el panel frontal
 
-![The front is the same width as the back and stops at row 14.](../../../assets/articles/ghost-step-4.jpg "Ilustración. The front is the same width as the back and stops at row 14.")
+![El delantero tiene el mismo ancho que el trasero y termina en la fila 14.](../../../assets/articles/ghost-step-4.jpg "Ilustración. El delantero tiene el mismo ancho que el trasero y termina en la fila 14.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-front.svg" alt="El frente tiene 17 puntos por 14 filas. Su borde superior es la abertura del bolsillo y queda sin trabajar." width="480" height="322" loading="lazy" decoding="async" />
@@ -495,11 +495,11 @@ Una disminución en la parte delantera redondea la abertura. La fila 14 permanec
 4. La fila trasera 14 es la última fila que tiene un panel frontal al lado.
 5. La fila 14 del frente tiene que ser esa misma fila.
 
-| Ridges on the front | What the pocket does |
+| Crestas en el delantero | Qué hace el bolsillo |
 | --- | --- |
-| 13 | One row short. The snap at row 13 has less fabric above it than the pattern allows. |
-| 14 | The opening lines up with the back's row 14. |
-| 15 | One extra row through both layers. The opening sits higher and can cover part of the face rows. |
+| 13 | Falta una fila. El broche de la fila 13 tiene menos tela encima de la que permite el patrón. |
+| 14 | La abertura queda alineada con la fila 14 del trasero. |
+| 15 | Una fila de más a través de ambas capas. La abertura queda más alta y puede tapar parte de las filas de la cara. |
 
 #### Los dos dobladillos tienen que ser iguales 17
 
@@ -510,7 +510,7 @@ Una disminución en la parte delantera redondea la abertura. La fila 14 permanec
 
 ### Paso 5: revisa los dos paneles antes de decorar
 
-![Match the hems before any embroidery or snap.](../../../assets/articles/ghost-step-5.jpg "Ilustración. Match the hems before any embroidery or snap.")
+![Haz coincidir los dobladillos antes de cualquier bordado o broche.](../../../assets/articles/ghost-step-5.jpg "Ilustración. Haz coincidir los dobladillos antes de cualquier bordado o broche.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-match.svg" alt="Dobladillos juntos, 17 puntos en ambos, ocho filas traseras que se ven por encima del frente. Vuelva a hacer un panel que tenga un ancho diferente." width="480" height="322" loading="lazy" decoding="async" />
@@ -561,7 +561,7 @@ Los ojos en el bolsillo significan que la banda sobre el frente era corta. El pu
 <figcaption>Diagrama. Coser k puntada espejo 18 menos k, para que la cara quede centrada.</figcaption>
 </figure>
 
-![Black oval eyes, a small mouth, and pink cheeks on cream crochet, above the pocket opening](../../../assets/articles/ghost-crochet-wallet-face.jpg "Ilustración.")
+![Ojos ovalados negros, una boca pequeña y mejillas rosas sobre ganchillo color crema, encima de la abertura del bolsillo](../../../assets/articles/ghost-crochet-wallet-face.jpg "Ilustración.")
 
 1. Mire ambas caras del panel trasero. Elige el que más te guste. Ese lado es el lado derecho. La cara continúa.
 2. Coloque ese lado hacia arriba, el dobladillo de cadena en la parte inferior y las filas estrechas en la parte superior.
@@ -593,12 +593,12 @@ Cada puntada pasa únicamente por el panel trasero. En el lado equivocado, no ha
 6. Tres puntos del 9 hacia el borde izquierdo son el punto 12.
 7. Si colocas un ojo en el punto 9 tienes un cíclope, y la boca no tiene dónde sentarse que no sea dentro del ojo.
 
-| Feature | Row | Stitch, counted from the right |
+| Rasgo | Fila | Punto, contado desde la derecha |
 | --- | --- | --- |
-| Mouth | 16 | 9 |
-| Cheeks | 16 | 5 and 13 |
-| Eyes | 17 and 18 | 6 and 12 |
-| Snap, later | 13 | 9 |
+| Boca | 16 | 9 |
+| Mejillas | 16 | 5 y 13 |
+| Ojos | 17 y 18 | 6 y 12 |
+| Broche, más tarde | 13 | 9 |
 
 #### Contar filas desde el dobladillo.
 
@@ -654,11 +654,11 @@ Cada puntada de la cara pasa únicamente por el panel posterior. Los nudos y las
 
 ### Paso 7: coser el broche mientras los paneles aún están planos
 
-![Sew the snap while both panels are still flat.](../../../assets/articles/ghost-step-7.jpg "Ilustración. Sew the snap while both panels are still flat.")
+![Cose el broche mientras ambos paneles siguen planos.](../../../assets/articles/ghost-step-7.jpg "Ilustración. Cose el broche mientras ambos paneles siguen planos.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-pocket-orientation.svg" alt="El amplio dobladillo básico se encuentra en la parte inferior. Las filas 19 a 22 se estrechan en la parte superior. El frente cubre las filas 1 a 14. La cara se asienta sobre la abertura de la fila 14 sin trabajar." width="480" height="860" loading="lazy" decoding="async" />
-<figcaption>The two pocket-facing surfaces and the edge that must remain open.</figcaption>
+<figcaption>Diagrama. Las dos superficies que dan al bolsillo y el borde que debe quedar abierto.</figcaption>
 </figure>
 
 
@@ -685,11 +685,11 @@ El broche vive dentro del bolsillo. No debería aparecer nada en el rostro del f
 3. La pelota está en el lado revés del frente, en la fila 13 del frente, punto 9.
 4. Cuando el frente se coloca sobre la cara, el lado revés del frente contra el bordado, esos dos puntos se tocan.
 
-| Where the halves went | Whether they meet |
+| Dónde quedaron las mitades | Si se encuentran |
 | --- | --- |
-| Socket on the right side of the back, ball on the wrong side of the front, both at row 13, stitch 9 | They face into the pocket and meet. |
-| Ball on the right side of the front | The ball faces the world, the socket faces the embroidery, and they never meet. |
-| Both halves on the back | The front has nothing to catch. |
+| Hembra en el lado derecho del trasero, macho en el lado revés del delantero, ambos en la fila 13, punto 9 | Miran hacia el bolsillo y se encuentran. |
+| Macho en el lado derecho del delantero | El macho mira hacia fuera, la hembra mira al bordado y nunca se encuentran. |
+| Ambas mitades en el trasero | El delantero no tiene nada que enganchar. |
 
 #### Atrapa solo la barra trasera
 
@@ -733,7 +733,7 @@ El hilo de coser negro dibuja un anillo sobre la crema. Usa hilo color crema, bl
 <figcaption>Diagrama. Una vuelta une los paneles, festonea el dobladillo y deja abierto el borde superior del frente.</figcaption>
 </figure>
 
-![The hem edging, four scallops across the bottom](../../../assets/articles/ghost-crochet-wallet-hem.jpg "Ilustración. The pattern's repeat makes four scallops.")
+![El ribete del dobladillo, cuatro festones a lo largo de la parte inferior](../../../assets/articles/ghost-crochet-wallet-hem.jpg "Ilustración. La repetición del patrón forma cuatro festones.")
 
 1. Coloque el frente en el lado derecho de la espalda. La cara mira hacia el lado equivocado del frente. Los dos dobladillos se tocan.
 2. Recorte ambos bordes laterales.
@@ -752,11 +752,11 @@ El hilo de coser negro dibuja un anillo sobre la crema. Usa hilo color crema, bl
 7. Si tu marcador para la fila 14 está solo en el panel frontal, lo perderás cuando el gancho esté en la parte posterior.
 8. Póngalo por el extremo de la fila de atrás, al lado de la delantera.
 
-| Marker | What it names |
+| Marcador | Qué indica |
 | --- | --- |
-| Row 1 | Hem end of the side. Scallops finish here and the side stitches begin. |
-| Row 14 | Last row with front fabric beside it. The hook leaves the front after this row-end. |
-| Row 18 | Last full-width row. The slope starts on the next row. |
+| Fila 1 | Extremo del lado junto al dobladillo. Aquí terminan los festones y empiezan los puntos laterales. |
+| Fila 14 | Última fila con tela del delantero al lado. El ganchillo deja el delantero después de este extremo de fila. |
+| Fila 18 | Última fila de ancho completo. La pendiente empieza en la fila siguiente. |
 
 #### Los clips permanecen a los lados
 
@@ -784,7 +784,7 @@ La prueba de la tarjeta después de los clips es la misma prueba que repites des
 
 ### Paso 9: cuatro vieiras en el dobladillo
 
-![Four fans along the bottom of a cream rectangle](../../../assets/articles/ghost-scallop-illustration.jpg "Ilustración. Four fans across the hem.")
+![Cuatro abanicos a lo largo de la parte inferior de un rectángulo color crema](../../../assets/articles/ghost-scallop-illustration.jpg "Ilustración. Cuatro abanicos a lo largo del dobladillo.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-scallops.svg" alt="Punto deslizado en el punto 1, luego cuatro repeticiones de saltar 1, 5 medias varetas, saltar 1, punto deslizado. Eso usa los 17 puntos del dobladillo." width="480" height="322" loading="lazy" decoding="async" />
@@ -810,18 +810,18 @@ Une la crema en una esquina inferior, en el punto de dobladillo 1, con el gancho
 1. El punto 1 es el punto raso inicial, a través de ambas capas.
 2. Los puntos 2, 3, 4 y 5 son el primer festón: salte 2, cinco medias varetas en 3, salte 4, punto raso en 5.
 3. Los puntos 6 al 9 son el segundo abanico, en el punto 7.
-4. Puntadas del 10 al13 son el tercer abanico, en el punto 11.
+4. Los puntos del 10 al 13 son el tercer abanico, en el punto 11.
 5. Los puntos 14 al 17 son el cuarto abanico, en el punto 15, y el punto raso que lo termina es el punto 17.
 6. Después de ese punto raso estarás en la otra esquina inferior.
 7. Lo siguiente es una cadena 1 y al costado, no otro ventilador.
 
-| Hem stitches | What they are |
+| Puntos del dobladillo | Qué son |
 | --- | --- |
-| 1 | Starting slip stitch, through both layers |
-| 2, 3, 4, 5 | First scallop. Skip 2, five half double crochet in 3, skip 4, slip stitch in 5. |
-| 6 through 9 | Second fan, on stitch 7 |
-| 10 through 13 | Third fan, on stitch 11 |
-| 14 through 17 | Fourth fan, on stitch 15. The ending slip stitch is stitch 17. |
+| 1 | Punto raso inicial, a través de ambas capas |
+| 2, 3, 4, 5 | Primer festón. Salta el 2, cinco medias varetas en el 3, salta el 4, punto raso en el 5. |
+| 6 a 9 | Segundo abanico, en el punto 7 |
+| 10 a 13 | Tercer abanico, en el punto 11 |
+| 14 a 17 | Cuarto abanico, en el punto 15. El punto raso final es el punto 17. |
 
 #### Cinco medias varetas comparten un agujero
 
@@ -832,11 +832,11 @@ Une la crema en una esquina inferior, en el punto de dobladillo 1, con el gancho
 5. Tres abanicos con puntadas sobrantes significan que se omitió un salto y se cambió un abanico posterior.
 6. Cinco abanicos significa que el punto raso inicial se contó como parte de un abanico y los grupos se hicieron más pequeños.
 
-| Fans you can count | What the repeat did |
+| Abanicos que puedes contar | Qué hizo la repetición |
 | --- | --- |
-| 3, with stitches left | A skip was missed and a later fan shifted. |
-| 4, on stitches 3, 7, 11, and 15 | The repeat used all 17 hem stitches. |
-| 5 | The starting slip stitch was counted as part of a fan and the groups got smaller. |
+| 3, con puntos sobrantes | Se olvidó un salto y un abanico posterior se desplazó. |
+| 4, en los puntos 3, 7, 11 y 15 | La repetición usó los 17 puntos del dobladillo. |
+| 5 | El punto raso inicial se contó como parte de un abanico y los grupos quedaron más pequeños. |
 
 <div class="warning">
 
@@ -859,11 +859,11 @@ Extender los cinco medios puntos altos en cinco puntos consume los saltos y el p
 4. La puntada 1 es la esquina a la que te unes.
 5. La secuencia no cambia. Todavía saltas, abanicas, saltas, deslizas el punto, cuatro veces.
 6. No invierta los ventiladores para que coincidan con el dibujo de izquierda a derecha del diagrama.
-7. [Left-handed crochet](/left-handed-crochet/) es la misma idea: las cuentas permanecen, la dirección de viaje cambia.
+7. [Ganchillo para zurdos](/left-handed-crochet/) es la misma idea: las cuentas permanecen, la dirección de viaje cambia.
 
 ### Paso 10: primer lado, luego deténgase en la abertura
 
-![Seam up the first side and stop at the pocket opening.](../../../assets/articles/ghost-step-10.jpg "Ilustración. Seam up the first side and stop at the pocket opening.")
+![Une el primer lado y detente en la abertura del bolsillo.](../../../assets/articles/ghost-step-10.jpg "Ilustración. Une el primer lado y detente en la abertura del bolsillo.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-first-side.svg" alt="Haz 14 puntos bajos en ambas capas, luego 4 solo en la parte posterior y luego 5 a lo largo de la pendiente. No cruces la parte superior del frente." width="480" height="322" loading="lazy" decoding="async" />
@@ -902,12 +902,12 @@ Una puntada en la parte superior del frente cose el bolsillo para cerrarlo en es
 6. Esos 9 vienen a continuación, en las V superiores.
 7. Si usas la esquina como la primera de las 9, la parte superior será corta y la otra esquina tendrá un bucle vacío.
 
-| Place on the slope | Single crochet |
+| Lugar en la pendiente | Puntos bajos |
 | --- | --- |
-| Edge of row 19 | 1 |
-| Edge of row 20 | 1 |
-| Edge of row 21 | 2, spread along the step |
-| Side of row 22 | 1, the corner, not one of the 9 top stitches |
+| Borde de la fila 19 | 1 |
+| Borde de la fila 20 | 1 |
+| Borde de la fila 21 | 2, repartidos a lo largo del escalón |
+| Lado de la fila 22 | 1, la esquina, no uno de los 9 puntos superiores |
 
 #### Cuenta 23 antes de cruzar la cima.
 
@@ -920,15 +920,15 @@ Una puntada en la parte superior del frente cose el bolsillo para cerrarlo en es
 7. Si tienes 24, la cadena giratoria de alguna hilera se usó como agujero extra.
 8. Regrese al marcador en el que confía, que es la fila 14, y cuente 14 debajo y 4 más 5 arriba.
 
-| Side count before the top | What to do |
+| Conteo del lado antes de la parte superior | Qué hacer |
 | --- | --- |
-| 22 | A row end was skipped, usually row 1. The hem slip stitch does not replace that single crochet. |
-| 23 | 14 through both layers, 4 through the back, 5 on the slope. Cross the top. |
-| 24 | A turning chain was used as an extra hole. Pull back to the row-14 marker and count 14 below it and 4 plus 5 above it. |
+| 22 | Se saltó un extremo de fila, normalmente la fila 1. El punto raso del dobladillo no sustituye ese punto bajo. |
+| 23 | 14 a través de ambas capas, 4 solo por el trasero, 5 en la pendiente. Cruza la parte superior. |
+| 24 | Se usó una cadeneta de vuelta como agujero extra. Deshaz hasta el marcador de la fila 14 y cuenta 14 por debajo y 4 más 5 por encima. |
 
 ### Paso 11: la parte superior de la cabeza
 
-![Nine single crochet across the top of row 22.](../../../assets/articles/ghost-step-11.jpg "Ilustración. Nine single crochet across the top of row 22.")
+![Nueve puntos bajos a lo largo de la parte superior de la fila 22.](../../../assets/articles/ghost-step-11.jpg "Ilustración. Nueve puntos bajos a lo largo de la parte superior de la fila 22.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-top.svg" alt="Nueve puntos bajos en la fila 22. No reutilice el punto de la esquina de la pendiente ya utilizada." width="480" height="244" loading="lazy" decoding="async" />
@@ -951,7 +951,7 @@ La esquina de la fila 22 pertenece a la pendiente. Los nueve en la parte superio
 
 ### Paso 12: el camino de regreso
 
-![Mirror the first side, then test the opening with a card.](../../../assets/articles/ghost-step-12.jpg "Ilustración. Mirror the first side, then test the opening with a card.")
+![Repite el primer lado en espejo y luego prueba la abertura con una tarjeta.](../../../assets/articles/ghost-step-12.jpg "Ilustración. Repite el primer lado en espejo y luego prueba la abertura con una tarjeta.")
 
 <figure class="diagram">
 <img src="/diagrams/ghost-step-return.svg" alt="Refleje el primer lado: 5 hacia abajo por la pendiente, 4 solo por la parte trasera, 14 por ambas capas. Luego desliza un punto hasta el dobladillo." width="480" height="322" loading="lazy" decoding="async" />
@@ -981,12 +981,12 @@ La esquina de la fila 22 pertenece a la pendiente. Los nueve en la parte superio
 6. El punto raso en el primer punto raso del dobladillo cierra la ronda.
 7. No es un punto del vigésimo cuarto lado.
 
-| Part of the return | Stitches | Where the hook is |
+| Parte del regreso | Puntos | Dónde está el ganchillo |
 | --- | --- | --- |
-| Slope | 5 | Side of row 22, two along row 21, one in row 20, one in row 19 |
-| Back only | 4 | Rows 18, 17, 16, and 15 |
-| Both layers | 14 | Rows 14 down to 1 |
-| Close | slip stitch | Into the first hem slip stitch. Not a 24th side stitch. |
+| Pendiente | 5 | Lado de la fila 22, dos a lo largo de la fila 21, uno en la fila 20, uno en la fila 19 |
+| Solo el trasero | 4 | Filas 18, 17, 16 y 15 |
+| Ambas capas | 14 | Filas 14 a 1, hacia abajo |
+| Cierre | punto raso | En el primer punto raso del dobladillo. No es un punto lateral número 24. |
 
 #### Si las copas u ondas de retorno
 
@@ -1080,10 +1080,10 @@ La verificación de la tarjeta después del primer lado y el dobladillo es la qu
 2. Cuente los puntos del dobladillo antes de comenzar.
 3. Si el dobladillo tiene 16 o 18, la repetición no puede quedar bien.
 
-| Hem count before you start | What happens to the four fans |
+| Conteo del dobladillo antes de empezar | Qué pasa con los cuatro abanicos |
 | --- | --- |
-| 16 or 18 | The repeat cannot land. |
-| 17 | The first slip stitch plus 16 more stitches is the whole hem. |
+| 16 o 18 | La repetición no puede cuadrar. |
+| 17 | El primer punto raso más otros 16 puntos es todo el dobladillo. |
 
 #### El borde superior del frente se cerró con crochet.
 
@@ -1096,10 +1096,10 @@ La verificación de la tarjeta después del primer lado y el dobladillo es la qu
 2. Cinco pb a lo largo de cuatro filas de disminución lo redondean.
 3. Tres lo sacan a punta.
 
-| Slope stitches along rows 19 to 22 | What the head does |
+| Puntos de la pendiente en las filas 19 a 22 | Qué hace la cabeza |
 | --- | --- |
-| 5 | Rounds the four decrease rows. |
-| 3 | Pulls the head into a point. |
+| 5 | Redondea las cuatro filas de disminución. |
+| 3 | Tira de la cabeza hasta formar una punta. |
 
 #### La cara se inclina hacia un lado.
 
@@ -1224,11 +1224,11 @@ Sí. Por favor enlace aquí en lugar de volver a publicar el patrón.
 
 ## Más carteras de Halloween
 
-- [Black cat crochet wallet](/black-cat-crochet-wallet/): un tubo sin costuras con orejas
-- [Pumpkin crochet wallet](/pumpkin-crochet-wallet/): costillas laterales con bucle posterior
-- [Witch hat crochet wallet](/witch-hat-crochet-wallet/): dos bolsillos y ojal
-- [Spiderweb crochet wallet](/spiderweb-crochet-wallet/): bordado en solapa puntiaguda
+- [Cartera de gato negro a ganchillo](/black-cat-crochet-wallet/): un tubo sin costuras con orejas
+- [Cartera de calabaza a ganchillo](/pumpkin-crochet-wallet/): costillas laterales con bucle posterior
+- [Cartera de sombrero de bruja a ganchillo](/witch-hat-crochet-wallet/): dos bolsillos y ojal
+- [Cartera de telaraña a ganchillo](/spiderweb-crochet-wallet/): bordado en solapa puntiaguda
 
-Para disminuciones, consulte [increases and decreases](/crochet-increase-decrease/). Para ocultar colas en una tela color crema, consulte [weaving in ends](/weaving-in-ends-and-blocking/).
+Para disminuciones, consulte [aumentos y disminuciones](/crochet-increase-decrease/). Para ocultar colas en una tela color crema, consulte [esconder las colas](/weaving-in-ends-and-blocking/).
 
 El fantasma se reduce a hacer las cosas en el orden correcto: enfrentar y romper mientras los paneles están planos, luego contar uno con cuidado. Cuente el dobladillo antes de comenzar y deje el borde superior del frente en paz.

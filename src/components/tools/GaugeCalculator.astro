@@ -1,0 +1,141 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { DEFAULT_LOCALE, localizePath, type Locale } from "../../i18n";
+import { gaugeErrorMessages, TOOL_DECIMAL, toolT, type ToolKey } from "../../i18n/toolsUi";
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = DEFAULT_LOCALE } = Astro.props;
+const s = (key: ToolKey) => toolT(locale, key);
+---
+
+<BaseLayout title={s("gauge.title")} description={s("gauge.description")} locale={locale}>
+  <article class="mx-auto max-w-3xl px-6 py-12 sm:px-8 sm:py-16">
+    <p class="text-xs font-semibold tracking-wider text-terracotta-deep uppercase">{s("eyebrow")}</p>
+    <h1 class="mt-3 font-serif text-3xl tracking-tight sm:text-4xl">{s("gauge.heading")}</h1>
+    <p class="mt-4 text-lg leading-relaxed text-ink-soft">
+      {s("gauge.intro")}
+    </p>
+
+    <form
+      id="gauge-form"
+      class="mt-8 space-y-5 rounded-lg border border-rule bg-paper-deep p-5"
+      novalidate
+      data-match={s("gauge.match")}
+      data-narrower={s("gauge.narrower")}
+      data-wider={s("gauge.wider")}
+      data-widths={s("gauge.widths")}
+      data-stitches={s("gauge.stitches")}
+      data-row-note={s("gauge.rowNote")}
+      data-errors={JSON.stringify(gaugeErrorMessages(locale))}
+      data-decimal={TOOL_DECIMAL[locale]}
+    >
+      <div>
+        <label class="block text-sm font-medium" for="pattern-stitches">{s("gauge.patternStitches")}</label>
+        <input id="pattern-stitches" name="patternStitches" inputmode="decimal" class="mt-1 w-full rounded border border-rule bg-paper px-3 py-2" required />
+      </div>
+      <div>
+        <label class="block text-sm font-medium" for="actual-stitches">{s("gauge.actualStitches")}</label>
+        <input id="actual-stitches" name="actualStitches" inputmode="decimal" class="mt-1 w-full rounded border border-rule bg-paper px-3 py-2" required />
+      </div>
+      <div>
+        <label class="block text-sm font-medium" for="window-inches">{s("gauge.window")}</label>
+        <input id="window-inches" name="windowInches" inputmode="decimal" value={s("gauge.windowDefault")} class="mt-1 w-full rounded border border-rule bg-paper px-3 py-2" required />
+      </div>
+      <div>
+        <label class="block text-sm font-medium" for="stitch-count">{s("gauge.stitchCount")}</label>
+        <input id="stitch-count" name="stitchCount" inputmode="decimal" class="mt-1 w-full rounded border border-rule bg-paper px-3 py-2" />
+      </div>
+      <div>
+        <label class="block text-sm font-medium" for="desired-width">{s("gauge.desiredWidth")}</label>
+        <input id="desired-width" name="desiredWidth" inputmode="decimal" class="mt-1 w-full rounded border border-rule bg-paper px-3 py-2" />
+      </div>
+      <button type="submit" class="min-h-11 rounded bg-terracotta px-4 py-2 text-paper">{s("gauge.calculate")}</button>
+    </form>
+
+    <div id="gauge-result" class="mt-6 text-base leading-relaxed" aria-live="polite"></div>
+
+    <p class="mt-8 text-sm leading-relaxed text-ink-soft">
+      {s("gauge.exampleBefore")} <a href={localizePath("/crochet-gauge/", locale)} class="text-terracotta-deep underline">{s("gauge.exampleLink")}</a>{s("gauge.exampleAfter")}
+    </p>
+  </article>
+</BaseLayout>
+
+<script>
+  import { gaugeAdvice, roundTenths } from "../../lib/gaugeMath";
+
+  const form = document.querySelector<HTMLFormElement>("#gauge-form");
+  const result = document.querySelector<HTMLElement>("#gauge-result");
+  const labels = form?.dataset ?? {};
+  const decimal = labels.decimal || ".";
+  let errors: Record<string, string> = {};
+  try {
+    errors = JSON.parse(labels.errors || "{}");
+  } catch {
+    errors = {};
+  }
+
+  function fill(template: string | undefined, values: Record<string, string>): string {
+    return (template ?? "").replace(/\{(\w+)\}/g, (match, name: string) => values[name] ?? match);
+  }
+
+  function show(value: number): string {
+    const text = roundTenths(value);
+    return decimal === "." ? text : text.replace(".", decimal);
+  }
+
+  function readValue(id: string): string {
+    const raw = (document.querySelector<HTMLInputElement>(`#${id}`)?.value ?? "").trim();
+    return decimal === "." ? raw : raw.replace(decimal, ".");
+  }
+
+  function readOptional(id: string): number | null {
+    const raw = readValue(id);
+    if (raw === "") return null;
+    return Number(raw);
+  }
+
+  form?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    if (!result) return;
+    const advice = gaugeAdvice({
+      patternStitches: Number(readValue("pattern-stitches")),
+      actualStitches: Number(readValue("actual-stitches")),
+      windowInches: Number(readValue("window-inches")),
+      stitchCount: readOptional("stitch-count"),
+      desiredWidth: readOptional("desired-width"),
+    });
+    if (!advice.ok) {
+      result.textContent = errors[advice.error] ?? advice.error;
+      return;
+    }
+    const lines: string[] = [];
+    if (advice.direction === "match") {
+      lines.push(labels.match ?? "");
+    } else if (advice.direction === "narrower") {
+      lines.push(fill(labels.narrower, { pct: show(Math.abs(advice.percentVsPattern)) }));
+    } else {
+      lines.push(fill(labels.wider, { pct: show(advice.percentVsPattern) }));
+    }
+    if (advice.predictedWidth !== null && advice.patternWidth !== null) {
+      lines.push(
+        fill(labels.widths, {
+          predicted: show(advice.predictedWidth),
+          pattern: show(advice.patternWidth),
+        }),
+      );
+    }
+    if (advice.stitchesForWidth !== null && advice.patternStitchesForWidth !== null) {
+      lines.push(
+        fill(labels.stitches, {
+          stitches: show(advice.stitchesForWidth),
+          patternStitches: show(advice.patternStitchesForWidth),
+        }),
+      );
+    }
+    lines.push(labels.rowNote ?? "");
+    result.textContent = lines.join(" ");
+  });
+</script>

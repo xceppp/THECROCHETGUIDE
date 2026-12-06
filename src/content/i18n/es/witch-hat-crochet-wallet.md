@@ -7,28 +7,28 @@ category: patterns
 level: intermediate
 howTo: true
 printable: true
-tags: ["halloween", "wallet", "witch hat", "card holder", "buttonhole", "free pattern"]
+tags: ["halloween", "monedero", "sombrero de bruja", "tarjetero", "ojal", "patrón gratis"]
 quickAnswer: "Teje un rectángulo de 17 puntos de 33 filas: 12 filas del frente, 12 de la espalda y una solapa de 9 filas con un ojal de 3 puntos en la fila 31. Haz un divisor de 11 filas, un cono pequeño y un ala para el sombrero, cose el sombrero a la solapa, dobla y cose los lados a través de todas las capas. Cose un botón de 5/8 de pulgada al frente."
 glance:
-  time: "One 33-row rectangle, an 11-row divider, a small hat, two seams"
-  size: "About 4.25 x 2.4 in closed. Two pockets about 3.9 x 2.3 in on paper."
-  yarn: "Worsted (CYC 4) in purple, scraps of black and orange"
-  hook: "US G/6 (4.0 mm), or the size that gives the gauge"
-  yardage: "About 39 sq in of fabric, 2.4 times a 4 in swatch. Weigh to estimate."
+  time: "Un rectángulo de 33 filas, un divisor de 11 filas, un sombrero pequeño, dos costuras"
+  size: "Unos 4.25 x 2.4 pulg. cerrada. Dos bolsillos de unos 3.9 x 2.3 pulg. en papel."
+  yarn: "Worsted (CYC 4) en morado, retazos de negro y naranja"
+  hook: "G/6 (4.0 mm) de EE. UU., o el tamaño que dé la tensión"
+  yardage: "Unas 39 pulg. cuadradas de tela, 2.4 veces una muestra de 4 pulg. Pesa la muestra para estimar."
 translationOf: "witch-hat-crochet-wallet"
 ---
 
 Una billetera con un bolsillo se llena rápidamente y la tarjeta que deseas siempre está en la parte posterior. Esta billetera con sombrero de bruja tiene un divisor interior, por lo que hay dos bolsillos del mismo tamaño: tarjetas en uno, dinero en efectivo doblado o un pase de tránsito en el otro. La solapa se cierra con un ojal que se teje en fila y el gorro queda justo encima.
 
-Es uno de los cinco patrones del [Halloween crochet wallet collection](/halloween-crochet-wallets/). Las nuevas habilidades aquí son un ojal trabajado y costuras a través de tres capas.
+Es uno de los cinco patrones de la [colección de carteras de Halloween a ganchillo](/halloween-crochet-wallets/). Las nuevas habilidades aquí son un ojal trabajado y costuras a través de tres capas.
 
 Los tamaños de bolsillo y el ajuste del botón de 5/8 de pulgada aquí se calculan a partir del calibre de ejemplo en lugar de medirse a partir de una billetera terminada, así que primero tome una muestra y pruebe con una tarjeta bancaria real y su botón antes de coser. Una tarjeta bancaria estándar de EE. UU. mide 3,370 por 2,125 pulgadas, el tamaño ISO/IEC 7810 ID-1.
 
 ##Materiales
 
-- **Hilo de estambre (CYC 4)** en morado. Un algodón o una mezcla de algodón evita que el ojal se estire. [Yarn weight chart](/yarn-weight-chart/).
+- **Hilo de estambre (CYC 4)** en morado. Un algodón o una mezcla de algodón evita que el ojal se estire. [Tabla de grosores de hilo](/yarn-weight-chart/).
 - **Retales** de negro y naranja para el sombrero.
-- Gancho **US G/6 (4.0 mm)**, o el tamaño que da el calibre. [Hook size chart](/crochet-hook-size-conversion-chart/).
+- Gancho **US G/6 (4.0 mm)**, o el tamaño que da el calibre. [Tabla de tamaños de ganchillo](/crochet-hook-size-conversion-chart/).
 - **Un botón**, 5/8 pulg. (15 mm), plano, con agujeros en lugar de un vástago alto. Un botón de vástago presiona las tarjetas.
 - Hilo o estambre morado para el botón, una aguja lanera, marcapuntos, una cartulina.
 
@@ -46,17 +46,17 @@ El negro y el naranja son retales: un cono de 5 puntos en 5 filas y un ala de 8 
 
 ## Abreviaturas y puntos
 
-Términos estadounidenses. Vea el [abbreviations chart](/crochet-abbreviations-chart/).
+Términos estadounidenses. Vea la [tabla de abreviaturas](/crochet-abbreviations-chart/).
 
-| Abbreviation | Meaning |
+| Abreviatura | Significado |
 | --- | --- |
-| ch | chain |
-| sc | single crochet |
-| sk | skip |
-| sp | space |
-| sc2tog | single crochet two together: pull up a loop in each of 2 stitches, yarn over, pull through all 3 loops |
-| sc3tog | single crochet three together: the same with 3 stitches |
-| st(s) | stitch(es) |
+| ch | cadeneta |
+| sc | punto bajo |
+| sk | saltar |
+| sp | espacio |
+| sc2tog | dos puntos bajos juntos: saca una lazada en cada uno de 2 puntos, echa hebra y pasa por las 3 lazadas |
+| sc3tog | tres puntos bajos juntos: lo mismo con 3 puntos |
+| st(s) | punto(s) |
 
 #### Torneo
 
@@ -68,11 +68,11 @@ Términos estadounidenses. Vea el [abbreviations chart](/crochet-abbreviations-c
 
 1. Teje el último punto del color anterior hasta que queden dos bucles en el ganchillo.
 2. Pasa el nuevo color a través de esos dos bucles.
-3. [Changing yarn color](/changing-yarn-color-crochet/) lo muestra paso a paso.
+3. [Cambiar de color de hilo](/changing-yarn-color-crochet/) lo muestra paso a paso.
 
 <div class="tip">
 
-[abbreviations chart](/crochet-abbreviations-chart/) es la lista para verificar cuando ch, sk y sc comienzan a parecerse a la misma instrucción. Saltar es una acción de ojal. No pertenece a las filas 1 a 30.
+La [tabla de abreviaturas](/crochet-abbreviations-chart/) es la lista para verificar cuando ch, sk y sc comienzan a parecerse a la misma instrucción. Saltar es una acción de ojal. No pertenece a las filas 1 a 30.
 
 </div>
 
@@ -88,15 +88,15 @@ Términos estadounidenses. Vea el [abbreviations chart](/crochet-abbreviations-c
 4. La solapa tiene 9 filas, aproximadamente 1,8 pulgadas.
 5. El ojal tiene 3 puntos, aproximadamente 0,75 pulgadas, que es el punto de partida habitual para un botón de 5/8 de pulgada, ya que los agujeros de crochet se estiran.
 
-| Piece | Count at the example gauge | Figured size |
+| Pieza | Conteo con la tensión de ejemplo | Tamaño calculado |
 | --- | --- | --- |
-| Outside width | 17 stitches at 16 sc to 4 inches | 4.25 in |
-| Inside width, after the side seams | same 17 | about 3.9 in |
-| Front and back height | 12 rows at 20 rows to 4 inches | 2.4 in |
-| Inside depth | same 12 rows | about 2.3 in |
-| Flap | 9 rows | about 1.8 in |
-| Buttonhole | 3 stitches | about 0.75 in |
-| Divider | 11 rows | about 2.2 in |
+| Ancho exterior | 17 puntos a 16 pb en 4 pulgadas | 4.25 pulg. |
+| Ancho interior, después de las costuras laterales | los mismos 17 | unas 3.9 pulg. |
+| Altura del delantero y del trasero | 12 filas a 20 filas en 4 pulgadas | 2.4 pulg. |
+| Profundidad interior | las mismas 12 filas | unas 2.3 pulg. |
+| Solapa | 9 filas | unas 1.8 pulg. |
+| Ojal | 3 puntos | unas 0.75 pulg. |
+| Divisor | 11 filas | unas 2.2 pulg. |
 
 ## Cómo leer el rectángulo y el divisor.
 
@@ -119,7 +119,8 @@ La billetera del sombrero de bruja es un rectángulo morado, un rectángulo mora
 3. Después de las costuras laterales, cada bolsillo tiene aproximadamente 3,9 pulgadas de ancho por dentro.
 4. La diferencia de 0,35 pulgadas es el margen de papel para las dos costuras laterales.
 5. En esta billetera las costuras pasan a través de tres capas en la mayor parte de su altura, por lo que pueden ocupar al menos tanto como una costura de dos capas.
-6. Una tarjeta bancaria estadounidense mide 3,370 pulgadas de ancho. Frente a 3,9 pulgadas, el espacio libre para el papel es de poco más de media pulgada.7. Esa separación es aritmética del indicador de ejemplo, no una medida de una billetera terminada.
+6. Una tarjeta bancaria estadounidense mide 3,370 pulgadas de ancho. Frente a 3,9 pulgadas, el espacio libre para el papel es de poco más de media pulgada.
+7. Esa separación es aritmética del indicador de ejemplo, no una medida de una billetera terminada.
 8. Pruebe con una tarjeta real en cada bolsillo antes de terminar las costuras.
 
 #### Profundidad y por qué el divisor termina en 11
@@ -155,11 +156,11 @@ Si trabajas 12 filas en el divisor porque el frente es 12, la fila adicional se 
 3. Cuente 17 en la fila 1 de cada pieza antes de girar.
 4. Cada fila simple posterior es 1 cadena, que no cuenta, luego 17 puntos bajos.
 
-| Count on row 1 | What happened |
+| Conteo en la fila 1 | Qué pasó |
 | --- | --- |
-| 18 | The chain next to the hook was used |
-| 17 | Second chain through the last chain. This is the row. |
-| 16 | A chain was skipped |
+| 18 | Se usó la cadeneta junto al ganchillo |
+| 17 | De la segunda cadeneta a la última. Esta es la fila. |
+| 16 | Se saltó una cadeneta |
 
 #### Los dos marcadores se dividen en el frente, la espalda y la solapa.
 
@@ -204,11 +205,11 @@ Unas cuantas tachuelas dejan un hueco. Una tarjeta se desliza a través del espa
 5. El hoyo se encuentra sobre esos tres.
 6. Debes tener 14 puntos bajos y un espacio de 3 cadenas.
 
-| Single crochet on row 31 | What the skip did |
+| Puntos bajos en la fila 31 | Qué hizo el salto |
 | --- | --- |
-| 14, plus one chain-3 space | Skipped 3. The hole covers stitches 8, 9, and 10. |
-| 15 | You skipped only 2 and the chain-3 is extra yarn across a smaller gap. Pull the row out. |
-| 13 | You skipped 4. Pull the row out. |
+| 14, más un espacio de 3 cadenetas | Se saltaron 3. El agujero cubre los puntos 8, 9 y 10. |
+| 15 | Solo saltaste 2 y las 3 cadenetas son hilo de más sobre un hueco más pequeño. Deshaz la fila. |
+| 13 | Saltaste 4. Deshaz la fila. |
 
 <div class="warning">
 
@@ -223,13 +224,13 @@ No lo niveles en la fila 32. Saca la fila 31.
 3. Luego, haz un punto bajo en los últimos 7.
 4. Cuente 17.
 5. Los 3 en el espacio reemplazan los 3 que omitiste, uno por uno, para que la tela a ambos lados del agujero no se mueva.
-6. El agujero queda en el medio, sobre lo que estaban pegados.Tiene 8, 9 y 10.
+6. El agujero queda en el medio, sobre lo que eran los puntos 8, 9 y 10.
 
-| Count after row 32 | What the space received |
+| Conteo después de la fila 32 | Qué recibió el espacio |
 | --- | --- |
-| 16 | The space got 2 stitches |
-| 17 | The space got 3. This is the return row. |
-| 18 | The space got 4 |
+| 16 | El espacio recibió 2 puntos |
+| 17 | El espacio recibió 3. Esta es la fila de regreso. |
+| 18 | El espacio recibió 4 |
 
 #### Pruebe el botón de 5/8 de pulgada antes de la fila 33
 
@@ -237,11 +238,11 @@ No lo niveles en la fila 32. Saca la fila 31.
 2. Debe pasar con un pequeño empujón.
 3. Tres puntadas de un cuarto de pulgada cada una miden aproximadamente 0,75 pulgadas, que es el orificio inicial habitual para un botón de 5/8 de pulgada porque la cadena se estira.
 
-| What the button does | Row 31 | Row 32 |
+| Qué hace el botón | Fila 31 | Fila 32 |
 | --- | --- | --- |
-| Passes with a small push | 7 sc, chain 3, skip 3, 7 sc | 7 sc, 3 sc in the space, 7 sc |
-| Falls through | 7 sc, chain 2, skip 2, 8 sc | 7 sc, 2 sc in the space, 8 sc |
-| Will not pass | 6 sc, chain 4, skip 4, 7 sc | 7 sc, 4 sc in the space, 6 sc |
+| Pasa con un pequeño empujón | 7 pb, 3 cadenetas, saltar 3, 7 pb | 7 pb, 3 pb en el espacio, 7 pb |
+| Se cae | 7 pb, 2 cadenetas, saltar 2, 8 pb | 7 pb, 2 pb en el espacio, 8 pb |
+| No pasa | 6 pb, 4 cadenetas, saltar 4, 7 pb | 7 pb, 4 pb en el espacio, 6 pb |
 
 4. En el agujero más grande, la fila 31 tiene 6 en el lado delantero y 7 en el lado opuesto, y la fila 32 tiene 7 y luego 6.
 5. Esa inversión coloca los puntos adicionales nuevamente en el lado que tenía menos, para que el agujero no camine hacia un borde.
@@ -272,12 +273,12 @@ Inventar su propio par, como 6 y 7 en ambas filas, desplaza el agujero y el somb
 6. La punta negra debe llegar a la fila 25, en el pliegue superior.
 7. La fila 25 es la primera fila de solapa.
 
-| Where the hat sits | What it does |
+| Dónde queda el sombrero | Qué hace |
 | --- | --- |
-| Brim on row 30, tip at row 25 | The hole on row 31 stays clear, and the tip meets the top fold |
-| Brim on row 31 | It covers the chain space and the button cannot pass. Unpick and move it up. |
-| Tip stops at row 28 | Sitting too low, crowded against the brim, and it will be pushed onto the hole when you sew |
-| Tip passes row 25 onto row 24 | On the back of the wallet, past the fold, and it will be caught in the pocket when you close the flap |
+| Ala en la fila 30, punta en la fila 25 | El agujero de la fila 31 queda despejado y la punta llega al pliegue superior |
+| Ala en la fila 31 | Tapa el espacio de cadenetas y el botón no puede pasar. Descose y súbela. |
+| La punta se queda en la fila 28 | Queda demasiado baja, apretada contra el ala, y al coser se empujará sobre el agujero |
+| La punta pasa de la fila 25 a la fila 24 | Queda en la parte trasera de la cartera, más allá del pliegue, y se enganchará en el bolsillo al cerrar la solapa |
 
 #### El cono tiene cinco filas y un cambio de color.
 
@@ -309,7 +310,7 @@ Inventar su propio par, como 6 y 7 en ambas filas, desplaza el agujero y el somb
 <figcaption>Diagrama. Tres zonas en una sola pieza. El borde de la cadena se convierte en el borde delantero.</figcaption>
 </figure>
 
-![The purple rectangle before it is folded, with the buttonhole worked into the row](../../../assets/articles/witch-hat-crochet-wallet-rectangle.jpg "Ilustración. In the pattern the hole is centered.")
+![El rectángulo morado antes de doblarlo, con el ojal tejido en la fila](../../../assets/articles/witch-hat-crochet-wallet-rectangle.jpg "Ilustración. En el patrón, el agujero está centrado.")
 
 Usa morado.
 
@@ -328,17 +329,17 @@ Usa morado.
 
 ### Paso 2: el ojal, luego cuenta atrás hasta 17
 
-![The buttonhole is a chain-3 space in the middle of the row.](../../../assets/articles/witch-step-2.jpg "Ilustración. The buttonhole is a chain-3 space in the middle of the row.")
+![El ojal es un espacio de 3 cadenetas en el centro de la fila.](../../../assets/articles/witch-step-2.jpg "Ilustración. El ojal es un espacio de 3 cadenetas en el centro de la fila.")
 
-**Row 31**
+**Fila 31**
 
 1. Encadenar 1 y girar.
-2. Punto bajo en el primer punto. Luego el siguiente, hasta que hayasHe formado 7. Di los números en voz alta.
+2. Punto bajo en el primer punto. Luego el siguiente, hasta que hayas tejido 7. Di los números en voz alta.
 3. Cadena 3. Salta los siguientes 3 puntos. No les metas el anzuelo.
 4. Punto bajo en cada uno de los últimos 7 puntos.
 5. Debes tener 14 puntos bajos y un espacio de 3 cadenas. El agujero se encuentra sobre los puntos 8, 9 y 10.
 
-**Row 32**
+**Fila 32**
 
 1. Encadenar 1 y girar.
 2. Punto bajo en los primeros 7 puntos.
@@ -353,7 +354,7 @@ Usa morado.
 3. Si el botón no pasa, rehaga la fila 31 con 6 puntos bajos, 4 cadenas, salte 4, 7 puntos bajos y la fila 32 con 7 puntos bajos, 4 puntos bajos en el espacio, 6 puntos bajos.
 4. En ese hoyo más grande, la fila de retorno invierte los conteos laterales para que el hoyo permanezca cerca del medio.
 
-**Row 33.** Cadena 1, girar. Disminuir sobre los primeros 2 puntos, punto bajo en los siguientes 13, disminuir sobre los últimos 2. Cuente 15. Rematar y tejer la cola hacia adentro. La disminución deja que las esquinas de la solapa queden hacia abajo.
+**Fila 33.** Cadena 1, girar. Disminuir sobre los primeros 2 puntos, punto bajo en los siguientes 13, disminuir sobre los últimos 2. Cuente 15. Rematar y tejer la cola hacia adentro. La disminución deja que las esquinas de la solapa queden hacia abajo.
 
 <figure class="diagram">
 <img src="/diagrams/witch-wallet-buttonhole.svg" alt="La fila 31 tiene 7 puntos bajos, 3 cadenas, salta 3, 7 puntos bajos. La fila 32 trabaja 3 puntos bajos en la cadena y regresa a 17. Marca el botón a través del agujero y cóselo solo a través de la pared frontal." width="480" height="716" loading="lazy" decoding="async" />
@@ -362,7 +363,7 @@ Usa morado.
 
 ### Paso 3: el divisor, una fila más corta que el frente
 
-![The divider is a shorter purple rectangle so it hides under the rim.](../../../assets/articles/witch-step-3.jpg "Ilustración. The divider is a shorter purple rectangle so it hides under the rim.")
+![El divisor es un rectángulo morado más corto para que quede oculto bajo el borde.](../../../assets/articles/witch-step-3.jpg "Ilustración. El divisor es un rectángulo morado más corto para que quede oculto bajo el borde.")
 
 <figure class="diagram">
 <img src="/diagrams/witch-step-divider.svg" alt="El divisor tiene 17 puntos y 11 filas, una fila más corta que el frente de 12 filas, por lo que se esconde debajo del borde." width="480" height="244" loading="lazy" decoding="async" />
@@ -386,7 +387,7 @@ Usa morado.
 <figcaption>Diagrama. Banda del sombrero en naranja, el resto en negro. Mantenga la fila 31 despejada.</figcaption>
 </figure>
 
-![The small black hat with an orange band, beside a ball of purple yarn](../../../assets/articles/witch-hat-crochet-wallet-hat.jpg "Ilustración.")
+![El pequeño sombrero negro con una banda naranja, junto a un ovillo de hilo morado](../../../assets/articles/witch-hat-crochet-wallet-hat.jpg "Ilustración.")
 
 **Cono**
 
@@ -412,7 +413,7 @@ Usa morado.
 2. Punto bajo en la segunda cadena desde el gancho y en cada cadena a lo ancho. Cuenta 8.
 3. Rematar con una cola de unas 10 pulgadas de largo.
 
-en el examenPor ejemplo, el sombrero mide aproximadamente 1,25 pulgadas de ancho en la banda y aproximadamente 1,2 pulgadas de alto con el ala.
+En el calibre de ejemplo, el sombrero mide aproximadamente 1,25 pulgadas de ancho en la banda y aproximadamente 1,2 pulgadas de alto con el ala.
 
 **Cose el sombrero antes de cualquier costura lateral**, mientras que la solapa es una capa.
 
@@ -424,7 +425,7 @@ en el examenPor ejemplo, el sombrero mide aproximadamente 1,25 pulgadas de ancho
 
 ### Paso 5: doblar, coser el divisor hasta la parte inferior y luego coser los lados
 
-![Three purple layers with a needle through the side](../../../assets/articles/witch-layers-illustration.jpg "Ilustración. The seam goes through the front, the divider, and the back.")
+![Tres capas moradas con una aguja atravesando el lateral](../../../assets/articles/witch-layers-illustration.jpg "Ilustración. La costura pasa por el delantero, el divisor y el trasero.")
 
 <figure class="diagram">
 <img src="/diagrams/witch-wallet-divider.svg" alt="Cuente la costura lateral hacia arriba desde el pliegue inferior. Las posiciones 1 a 11 pasan por el frente, el divisor y la espalda. La posición 12 está en la abertura del bolsillo superior y pasa solo por delante y por detrás. La trampilla permanece libre." width="480" height="1320" loading="lazy" decoding="async" />
@@ -442,7 +443,7 @@ en el examenPor ejemplo, el sombrero mide aproximadamente 1,25 pulgadas de ancho
 9. Pon una tarjeta en cada bolsillo. Ninguna tarjeta debe pasar por debajo del divisor. Si lo hace, la costura inferior tiene un espacio. Abre ese lado y cierra el espacio antes de continuar.
 10. Cerrar la trampilla. Marca el frente a través del ojal. En el ejemplo de calibre, esa marca está cerca de la fila 7, puntada 9, aproximadamente 1,3 pulgadas por debajo del pliegue. Utilice la marca que realmente hace el ojal.
 11. Cose el botón allí, a través de la capa frontal únicamente.
-12. Teje las colas a lo largo de las costuras, como en [weaving in ends](/weaving-in-ends-and-blocking/).
+12. Teje las colas a lo largo de las costuras, como en [esconder las colas](/weaving-in-ends-and-blocking/).
 
 #### La posición 12 es la apertura.
 
@@ -505,11 +506,11 @@ El gorro, el divisor y las costuras laterales se superponen en el espacio. El so
 13. La posición 12 es la apertura.
 14. Doce es toda la costura. Once de ellos incluyen el divisor. Uno no.
 
-| Position | Layers | If you change it |
+| Posición | Capas | Si la cambias |
 | --- | --- | --- |
-| 1 through 11 | Front, divider, and back | Skipping the divider here leaves a side gap |
-| 12 | Front and back only | Sending it through the divider sews the divider to the rim, and the one-row-shorter planning is undone |
-| Stop at 11 | The corner is open | A card catches at the top of the pocket |
+| 1 a 11 | Delantero, divisor y trasero | Saltarte el divisor aquí deja un hueco lateral |
+| 12 | Solo delantero y trasero | Pasarla por el divisor cose el divisor al borde y se pierde la ventaja de que sea una fila más corto |
+| Parar en 11 | La esquina queda abierta | Una tarjeta se engancha en la parte superior del bolsillo |
 
 #### Una tarjeta en cada bolsillo
 
@@ -600,7 +601,7 @@ Una billetera con hermosas costuras laterales y tres tachuelas en la parte infer
 2. Doce protuberancias en el frente, doce en la espalda, once en el divisor.
 3. Si cuentas catorce protuberancias en el frente, el marcador no estaba en la fila 12 y la solapa se ha incluido parcialmente.
 4. Deténgase y busque el marcador de la fila 24. Todo lo que está encima es solapa y queda fuera de la costura.
-5. Los propios bordes de la solapa pueden tomar una vuelta de punto raso.Pica después, como un contorno más firme, y esa ronda no es la costura lateral.
+5. Los propios bordes de la solapa pueden llevar una vuelta de punto raso después, como un contorno más firme, y esa ronda no es la costura lateral.
 6. No pasa por el divisor.
 
 #### El hilo del sombrero es un cuarto camino.
@@ -659,16 +660,16 @@ Verifique la costura continua del fondo divisor antes de cerrar los lados. Las t
 1. El sombrero es un adorno plano, no un cono relleno ni un sombrero que puedas usar.
 2. Colocado sobre la solapa abierta, antes de coserlo, tiene un ala ancha negra de 8 puntos y un cono que comienza en 5 puntos, sostiene 3 y termina en 1.
 3. El naranja es una fila, la fila inicial, y solo los primeros cuatro puntos de esa fila son completamente naranjas.
-4. El quinto punto es el color cambiar, naranja hasta que queden dos bucles, luego negro.
+4. El quinto punto es el cambio de color, naranja hasta que queden dos bucles, luego negro.
 5. Si toda la primera fila es naranja, cambiaste de color en la fila 2 en lugar de dentro del último punto, y la banda es una fila más alta que el patrón.
 6. Si no se ve naranja, el cambio ocurrió en el punto 1 y la banda desapareció.
 7. Ambos son visibles antes de coser. Fija el cono mientras todavía es una pieza separada.
 
-| What you see on row 1 | What the band became |
+| Qué ves en la fila 1 | En qué se convirtió la banda |
 | --- | --- |
-| Four orange stitches, fifth stitch changes to black | The written band |
-| The whole first row orange | You changed color on row 2. The band is a row taller. |
-| No orange | The change happened on stitch 1. The band is gone. |
+| Cuatro puntos naranjas, el quinto cambia a negro | La banda escrita |
+| Toda la primera fila naranja | Cambiaste de color en la fila 2. La banda tiene una fila más de alto. |
+| Nada de naranja | El cambio ocurrió en el punto 1. La banda desapareció. |
 
 #### La silueta da un paso hacia afuera
 
@@ -730,8 +731,8 @@ Si su posición 12 es unir la fila 3 con la fila 22, comenzó a contar en el med
 
 #### Saltar no es un punto deslizado
 
-1. Mantenerel [guía de tensión](/crochet-gauge/) al lado de la muestra hasta que se asienten 17 puntos y el calibre de hilera.
-2. Mantenga el [abbreviations chart](/crochet-abbreviations-chart/) junto a la fila 31 para que el salto no se lea como punto raso.
+1. Mantener la [guía de tensión](/crochet-gauge/) al lado de la muestra hasta que se asienten 17 puntos y el calibre de hilera.
+2. Mantenga la [tabla de abreviaturas](/crochet-abbreviations-chart/) junto a la fila 31 para que el salto no se lea como punto raso.
 3. Un punto raso en esos tres puntos cerraría el agujero que querías dejar.
 4. El ganchillo deja los puntos 8, 9 y 10 sin tejer, la cadena 3 los une y la fila 32 coloca tres puntos bajos en el puente.
 5. Ese es todo el ojal.
@@ -806,7 +807,7 @@ Si su posición 12 es unir la fila 3 con la fila 22, comenzó a contar en el med
 ### ¿Puedo agregar más bolsillos?
 
 1. Un segundo divisor forma tres, pero cada bolsillo contiene solo una o dos tarjetas y las costuras laterales se vuelven muy gruesas.
-2. La costura de este patrón ya está lista.Tres capas para las posiciones 1 a 11.
+2. La costura de este patrón ya pasa por tres capas en las posiciones 1 a 11.
 3. Un segundo divisor necesitaría su propio recuento de filas y su propia decisión sobre qué posiciones alcanza, y esas decisiones no están en las instrucciones escritas.
 4. Quédese con un divisor de 11 filas y 17 cadenas.
 
@@ -845,7 +846,7 @@ Sí. Si comparte el diseño, enlace a esta página; no vuelva a publicar las fil
 
 ### ¿Dónde están escritos los nombres de disminución?
 
-1. Dos puntos bajos juntos y tres puntos bajos juntos se encuentran en las abreviaturas de esta página y en [abbreviations chart](/crochet-abbreviations-chart/).
+1. Dos puntos bajos juntos y tres puntos bajos juntos se encuentran en las abreviaturas de esta página y en la [tabla de abreviaturas](/crochet-abbreviations-chart/).
 2. La fila 33 de la solapa usa la disminución de dos juntos en cada extremo, con 13 puntos bajos entre ellos, y la fila termina en 15.
 3. La fila 5 del cono usa la disminución de tres juntos en los últimos 3 puntos y queda un punto.
 4. No son intercambiables.
@@ -853,11 +854,11 @@ Sí. Si comparte el diseño, enlace a esta página; no vuelva a publicar las fil
 
 ## Más carteras de Halloween
 
-- [Black cat crochet wallet](/black-cat-crochet-wallet/): un tubo sin costuras con orejas
-- [Ghost crochet wallet](/ghost-crochet-wallet/): paneles con forma y dobladillo festoneado
-- [Pumpkin crochet wallet](/pumpkin-crochet-wallet/): nervaduras con bucle posterior y lengüeta de hoja
-- [Spiderweb crochet wallet](/spiderweb-crochet-wallet/): red bordada y presilla para botón
+- [Cartera de gato negro a ganchillo](/black-cat-crochet-wallet/): un tubo sin costuras con orejas
+- [Cartera de fantasma a ganchillo](/ghost-crochet-wallet/): paneles con forma y dobladillo festoneado
+- [Cartera de calabaza a ganchillo](/pumpkin-crochet-wallet/): nervaduras con bucle posterior y lengüeta de hoja
+- [Cartera de telaraña a ganchillo](/spiderweb-crochet-wallet/): red bordada y presilla para botón
 
-Las disminuciones en la fila 33 y el cono del sombrero se explican en [increases and decreases](/crochet-increase-decrease/).
+Las disminuciones en la fila 33 y el cono del sombrero se explican en [aumentos y disminuciones](/crochet-increase-decrease/).
 
 La billetera con sombrero de bruja depende de dos pruebas: el botón a través del agujero después de la fila 32 y las tarjetas dentro antes de marcar el botón. Haz ambas cosas y el resto es punto bajo recto.

@@ -1,6 +1,6 @@
 ---
-title: "How to Crochet a Hanging Plastic Bag Holder for Your Kitchen"
-description: "Crochet a pale yellow square-mesh grocery bag dispenser with a front oval opening, two hanging straps, and three 3D lemon appliqués. Full stitch-by-stitch tutorial with diagrams."
+title: "Come lavorare a uncinetto un porta sacchetti di plastica da appendere in cucina"
+description: "Un porta sacchetti a rete giallo pallido con apertura ovale frontale, due cinghie per appenderlo e tre limoni 3D. Tutorial punto per punto con schemi."
 pubDate: 2026-10-20
 updatedDate: 2026-10-20
 category: patterns
@@ -10,494 +10,498 @@ howTo: false
 featured: true
 pinned: true
 draft: false
-tags: ["crochet plastic bag holder", "kitchen crochet", "grocery bag dispenser", "lemon crochet", "hanging crochet organizer"]
-quickAnswer: "Work a pale yellow 48-stitch mesh tube with solid bands, leave a reinforced front oval near the bottom, add two integrated straps that meet on one knob, then sew on three stuffed lemons with sage-olive leaves. Bags load at the top and pull through the oval. Sizes come from the stated gauge."
+tags: ["porta sacchetti uncinetto", "uncinetto per la cucina", "dispenser sacchetti della spesa", "limoni uncinetto", "organizer da appendere uncinetto"]
+quickAnswer: "Lavora un tubo a rete giallo pallido di 48 punti con fasce piene, lascia un ovale frontale rinforzato vicino al fondo, aggiungi due cinghie integrate che si incontrano su un solo pomello, poi cuci tre limoni imbottiti con foglie verde salvia-oliva. I sacchetti si caricano dall'alto ed escono dall'ovale. Le misure vengono dal campione indicato."
 glance:
-  time: "Several hours of crochet, then sewing lemons and straps"
-  size: "About 13–14 in tall and 5.9 in flat at the sample gauge"
-  yarn: "Worsted cotton in pale yellow, lemon yellow, and sage-olive"
-  hook: "5.0 mm, or the hook that matches the gauge"
-  yardage: "A shopping estimate of 160–220 g total, not a weighed sample"
+  time: "Diverse ore di uncinetto, poi la cucitura di limoni e cinghie"
+  size: "Circa 13–14 in di altezza e 5,9 in in piano al campione indicato"
+  yarn: "Cotone worsted giallo pallido, giallo limone e verde salvia-oliva"
+  hook: "5,0 mm, o l'uncinetto che dà il campione"
+  yardage: "Una stima d'acquisto di 160–220 g in tutto, non un campione pesato"
 premiumPdf:
   etsyUrl: "https://crochetexplainedart.etsy.com/listing/4600598994/crochet-plastic-bag-holder-pattern-pdf"
 translationOf: "how-to-crochet-a-plastic-bag-holder"
 ---
 
-Plastic grocery bags are useful to reuse, but they rarely stay tidy when pushed into a kitchen drawer. A hanging crochet dispenser gives them a dedicated place and keeps the retrieval point visible. This tutorial builds **one** product only: the pale buttercream yellow open-square mesh holder in the opening illustration — solid bands at top and bottom, a reinforced horizontal oval on the lower front, two integrated straps that meet on one cabinet knob, and three stuffed lemon appliqués with sage-olive leaves.
+I sacchetti di plastica della spesa sono utili da riusare, ma infilati in un cassetto della cucina raramente restano in ordine. Un porta sacchetti all'uncinetto da appendere dà loro un posto preciso e tiene in vista il punto da cui prenderli. Questo tutorial costruisce **un solo** prodotto: il porta sacchetti a rete a quadretti aperti color giallo burro pallido dell'illustrazione iniziale, con fasce piene in alto e in basso, un ovale orizzontale rinforzato nella parte bassa del davanti, due cinghie integrate che si incontrano su un solo pomello del mobile e tre applicazioni a limone imbottite con foglie verde salvia-oliva.
 
-Every photograph and diagram below describes that same construction. Alternate shapes (cream-and-sage stripes, a bottom-only pull hole, a single hanging loop) are out of scope. Stitch counts are arithmetic from a stated gauge. Construction diagrams and process images are illustrations. Nobody has crocheted and load-tested this exact sample on this site, so measure your own fabric and bags before you hang the holder.
+Ogni fotografia e ogni schema qui sotto descrivono la stessa costruzione. Le forme alternative (righe crema e salvia, un foro di uscita solo sul fondo, un unico anello per appendere) non rientrano in questa guida. I conteggi dei punti sono calcoli fatti da un campione indicato. Gli schemi di costruzione e le immagini dei passaggi sono illustrazioni. Nessuno su questo sito ha lavorato e provato sotto carico proprio questo esemplare, quindi misura il tuo tessuto e i tuoi sacchetti prima di appendere il porta sacchetti.
 
-![Pale buttercream yellow crochet mesh bag holder with dual straps on a wooden knob, front oval opening, and three 3D lemon appliqués with sage-olive leaves](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-result.jpg "Illustration. Finished dual-strap front-oval lemon mesh holder.")
+Termini USA. La single crochet americana è la maglia bassa, la half double crochet è la mezza maglia alta e la double crochet è la maglia alta. Le abbreviazioni sono spiegate più sotto.
+
+![Porta sacchetti a rete all'uncinetto giallo burro pallido con due cinghie su un pomello di legno, apertura ovale sul davanti e tre limoni 3D con foglie verde salvia-oliva](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-result.jpg "Illustrazione. Il porta sacchetti finito a rete con limoni, due cinghie e ovale frontale.")
 
 <div class="warning">
 
-Plastic bags are a suffocation and entanglement hazard. Keep them out of reach of children and pets. This holder is for clean, dry, lightweight grocery bags only. Hang it away from heat. The straps are for light storage; their working load has not been tested on this site.
+I sacchetti di plastica comportano un rischio di soffocamento e di aggrovigliamento. Tienili lontano dalla portata di bambini e animali. Questo porta sacchetti è solo per sacchetti della spesa puliti, asciutti e leggeri. Appendilo lontano da fonti di calore. Le cinghie servono per un contenuto leggero; il loro carico di lavoro non è stato provato su questo sito.
 
 </div>
 
-## Project at a glance
+## Il progetto in breve
 
-| Feature | Locked model |
+| Caratteristica | Modello di riferimento |
 |---|---|
-| Skill level | Confident beginner (joined rounds + simple mesh + small amigurumi) |
-| Crochet terms | U.S. notation; sc, hdc, dc, sl st, ch |
-| Body color | Pale buttercream yellow (`#E8D49A`) |
-| Mesh | Open square mesh (`dc, ch 1, skip 1`) |
-| Bands | Solid single crochet at top and bottom |
-| Hang | **Two** integrated straps meeting on one knob |
-| Exit | **One** reinforced horizontal oval near the lower front |
-| Decorations | **Three** stuffed lemons (`#D8BA59`), sage-olive leaves (`#78894B`) |
-| Circumference | 48 stitches ≈ 30–32 cm at sample gauge |
-| Flat width target | About 15 cm / 5.9 in when the mesh lies flat |
-| Body height target | About 32–36 cm / 13–14 in excluding straps |
-| Estimated crochet time | Several hours plus finishing; varies by experience |
-| Article reading target | About 35 minutes with diagrams, checkpoints, and careful practice |
+| Livello | Principiante sicuro (giri uniti + rete semplice + piccolo amigurumi) |
+| Termini | Notazione USA; sc, hdc, dc, sl st, ch |
+| Colore del corpo | Giallo burro pallido (`#E8D49A`) |
+| Rete | Rete a quadretti aperti (`dc, ch 1, skip 1`) |
+| Fasce | Maglia bassa piena in alto e in basso |
+| Aggancio | **Due** cinghie integrate che si incontrano su un pomello |
+| Uscita | **Un** ovale orizzontale rinforzato vicino alla parte bassa del davanti |
+| Decorazioni | **Tre** limoni imbottiti (`#D8BA59`), foglie verde salvia-oliva (`#78894B`) |
+| Circonferenza | 48 punti ≈ 30–32 cm al campione indicato |
+| Larghezza in piano prevista | Circa 15 cm / 5,9 in con la rete appoggiata piatta |
+| Altezza del corpo prevista | Circa 32–36 cm / 13–14 in, cinghie escluse |
+| Tempo di lavoro stimato | Diverse ore più la rifinitura; dipende dall'esperienza |
+| Tempo di lettura dell'articolo | Circa 35 minuti con schemi, controlli e pratica attenta |
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-full-construction.svg" alt="Locked product: dual straps, front oval, three lemons, pale yellow mesh." width="480" height="460" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-full-construction.svg" alt="Il modello di riferimento: due cinghie, ovale frontale, tre limoni, rete giallo pallido." width="480" height="460" loading="lazy" decoding="async" />
 </figure>
 
-## What makes this dispenser useful?
+## Perché questo porta sacchetti è utile
 
-The openings have separate jobs. The **top** stays wide enough to load a small stack of folded bags without taking the holder off the knob. The **front oval** is the only exit: you pull one bag forward through a reinforced window near the lower solid band. The bottom of the tube stays closed fabric below that oval, so bags do not fall straight through a hole in the base the way they do on a bottom-pull model.
+Le aperture hanno compiti diversi. L'apertura **in alto** resta abbastanza larga da caricare una piccola pila di sacchetti piegati senza staccare il porta sacchetti dal pomello. L'**ovale frontale** è l'unica uscita: tiri un sacchetto in avanti attraverso una finestra rinforzata vicino alla fascia piena inferiore. Il fondo del tubo resta di tessuto chiuso sotto l'ovale, così i sacchetti non cadono dritti da un foro nella base come succede nei modelli con uscita dal fondo.
 
-Between the solid bands, open square mesh keeps the cylinder light and lets you see how full the holder is. The three lemon appliqués mark the front face so the oval faces outward when you hang the straps. This holder is not intended for wet, oily, or heavily soiled plastic. It is also not a substitute for a child-resistant storage solution.
+Tra le fasce piene, la rete a quadretti aperti mantiene il cilindro leggero e lascia vedere quanto è pieno. I tre limoni segnano il davanti, così quando appendi le cinghie l'ovale guarda verso l'esterno. Questo porta sacchetti non è pensato per plastica bagnata, unta o molto sporca. Non sostituisce nemmeno una soluzione di conservazione a prova di bambino.
 
-### Skills this project practices
+### Le tecniche che questo progetto fa esercitare
 
-You do not need advanced lace or tapestry colorwork. You do need patience with counting. The solid bottom and rim train even joined rounds. The oval teaches you to hold a gap open for several rounds without losing the side stitch counts. The mesh is a short filet-style repeat that stacks into a visible grid. The straps are ordinary rows of single crochet worked from marked stitches on a rim. The lemons are small amigurumi ovals — useful practice if you have not stuffed a closed shape before.
+Non servono pizzo avanzato o lavori a intarsio. Serve pazienza nel contare. Il fondo pieno e il bordo superiore allenano a fare giri uniti regolari. L'ovale insegna a tenere aperto uno spazio per diversi giri senza perdere i conteggi dei lati. La rete è una ripetizione corta in stile filet che si impila in una griglia visibile. Le cinghie sono normali righe di maglia bassa lavorate da punti segnati sul bordo. I limoni sono piccoli ovali amigurumi, un buon esercizio se non hai mai imbottito una forma chiusa.
 
-If joined rounds still feel awkward, review [crochet in the round](/crochet-in-the-round/) before Round 1. If you are unsure whether a turning chain counts as a stitch, the short answer for this pattern is: on solid rounds the ch 1 does not count; on mesh rounds the ch 4 does count as the first dc plus its chain-1. Write that on a sticky note beside your markers.
+Se i giri uniti ti sembrano ancora scomodi, ripassa l'[uncinetto in tondo](/crochet-in-the-round/) prima del giro 1. Se non sai se la catenella di inizio conta come punto, la risposta breve per questo schema è: nei giri pieni la ch 1 non conta; nei giri a rete la ch 4 conta come prima maglia alta più la sua catenella 1. Scrivilo su un foglietto adesivo accanto ai marcapunti.
 
-### Why mesh instead of a solid half-double tube
+### Perché la rete e non un tubo pieno a mezza maglia alta
 
-A solid hdc cylinder can work as a bag holder, but it hides the contents and uses more yarn for the same height. Open square mesh shows how full the dispenser is, sheds less bulk when empty, and matches the locked pale-yellow design. The trade-off is stretch: mesh grows under load more than dense fabric. That is why the oval gets a solid reinforcement round and why the top and bottom stay solid sc bands. Those bands act as firm “rims” that keep the mesh from pulling into a baggy sock.
+Anche un cilindro pieno a mezza maglia alta può funzionare come porta sacchetti, ma nasconde il contenuto e usa più filato per la stessa altezza. La rete a quadretti aperti mostra quanto è pieno il porta sacchetti, ingombra meno quando è vuoto e corrisponde al modello giallo pallido di riferimento. Il prezzo da pagare è l'elasticità: sotto carico la rete si allunga più di un tessuto fitto. Per questo l'ovale riceve un giro di rinforzo pieno e le estremità in alto e in basso restano fasce piene a maglia bassa. Quelle fasce fanno da "bordi" rigidi che impediscono alla rete di allargarsi come un calzino sformato.
 
-Do not replace the mesh with a random open stitch you like better unless you are prepared to re-measure height, flat width, and oval behavior. Changing the fabric changes the product.
+Non sostituire la rete con un altro punto aperto che ti piace di più, a meno che tu non sia pronto a rimisurare l'altezza, la larghezza in piano e il comportamento dell'ovale. Se cambi il tessuto, cambi il prodotto.
 
-## How the openings work
+## Come funzionano le aperture
 
-- **Top:** load folded bags while the holder stays on the knob.
-- **Front oval:** the only exit. Pull one bag forward through the reinforced oval near the lower solid band.
-- **Closed bottom:** fabric below the oval stays solid. Bags do not drop through a bottom ring on this model.
+- **In alto:** carichi i sacchetti piegati mentre il porta sacchetti resta sul pomello.
+- **Ovale frontale:** l'unica uscita. Tiri un sacchetto in avanti attraverso l'ovale rinforzato vicino alla fascia piena inferiore.
+- **Fondo chiuso:** il tessuto sotto l'ovale resta pieno. In questo modello i sacchetti non cadono da un anello sul fondo.
 
-If you were looking for a cream-and-sage striped tube with a small bottom ring and one hanging tab, that is a different pattern. This page stays with the lemon mesh holder only.
+Se cercavi un tubo a righe crema e salvia con un piccolo anello sul fondo e una sola linguetta per appenderlo, quello è un altro schema. Questa pagina riguarda solo il porta sacchetti a rete con i limoni.
 
-## Materials and tools
+## Materiali e strumenti
 
-![Pale yellow, lemon yellow, and sage-olive yarn with hook and tools](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-1.jpg "Illustration. Yarn colors locked to the master palette.")
+![Filato giallo pallido, giallo limone e verde salvia-oliva con uncinetto e strumenti](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-1.jpg "Illustrazione. I colori del filato, gli stessi della palette del modello.")
 
-- About **160–220 g** of worsted-weight cotton yarn in total; this is a *shopping allowance*, not measured consumption. Allow extra if your gauge or height differs.
-- **Color A:** pale buttercream yellow `#E8D49A` — body, solid bands, and both straps.
-- **Color B:** lemon yellow `#D8BA59` — three stuffed appliqués.
-- **Color C:** sage-olive `#78894B` — five or six small leaves.
-- A small amount of polyester fiberfill for the lemons.
-- **5.0 mm / H-8 crochet hook** as a starting suggestion, adjusted after swatching.
-- Blunt tapestry needle, scissors, tape measure, two removable stitch markers.
-- A few clean, dry folded grocery bags for fit checks; a fixed kitchen cabinet knob or solid hook.
-- Optional short strip of cotton tape behind the strap join if you want extra reinforcement.
+- Circa **160–220 g** in tutto di filato di cotone worsted; è una *quantità da acquistare*, non un consumo misurato. Prendine di più se il tuo campione o la tua altezza sono diversi.
+- **Colore A:** giallo burro pallido `#E8D49A`: corpo, fasce piene ed entrambe le cinghie.
+- **Colore B:** giallo limone `#D8BA59`: le tre applicazioni imbottite.
+- **Colore C:** verde salvia-oliva `#78894B`: cinque o sei foglioline.
+- Un po' di imbottitura in poliestere per i limoni.
+- **Uncinetto da 5,0 mm / H-8** come punto di partenza, da regolare dopo il campione.
+- Ago da lana a punta smussata, forbici, metro da sarta, due marcapunti apribili.
+- Qualche sacchetto della spesa pulito, asciutto e piegato per le prove; un pomello fisso del mobile della cucina o un gancio solido.
+- Facoltativo: una striscia corta di fettuccia di cotone dietro la giunzione delle cinghie, se vuoi un rinforzo in più.
 
-Choose smooth yarn that makes the V-shaped top loops easy to see. Avoid deliberately fuzzy yarn if you want plastic edges to snag less often. A cotton blend is possible, but test how it stretches. If you substitute yarn thickness, recompute the stitch counts instead of assuming the same shape. Keep the [abbreviation chart](/crochet-abbreviations-chart/) and [gauge lesson](/crochet-gauge/) open if you need a refresher.
+Scegli un filato liscio che renda facili da vedere le asole superiori a forma di V. Evita i filati volutamente pelosi se vuoi che i bordi della plastica si impiglino meno spesso. Si può usare una mista di cotone, ma prova quanto si allunga. Se cambi lo spessore del filato, ricalcola i conteggi invece di dare per scontato che la forma resti la stessa. Tieni aperte la [tabella delle abbreviazioni](/crochet-abbreviations-chart/) e la [lezione sul campione](/crochet-gauge/) se ti serve un ripasso.
 
-## Gauge and sizing math
+## Campione e calcoli delle misure
 
-The sample *calculation* uses **14 sc and 16 sc rows = 10 × 10 cm** in solid Color A. Mesh stretches differently from solid fabric, so also work a short mesh strip and record how many `(dc, ch 1)` repeats sit in 10 cm of width. A planning estimate for this mesh is about **8 repeats = 10 cm**, but your fabric wins.
+Il *calcolo* di esempio usa **14 maglie basse e 16 righe di maglia bassa = 10 × 10 cm** nel colore A pieno. La rete si allunga in modo diverso dal tessuto pieno, quindi lavora anche una striscia corta di rete e annota quante ripetizioni `(dc, ch 1)` stanno in 10 cm di larghezza. Una stima di progetto per questa rete è di circa **8 ripetizioni = 10 cm**, ma vale il tuo tessuto.
 
-The key horizontal formulas for the solid gauge are:
+Le formule orizzontali principali per il campione pieno sono:
 
-- **Body circumference from solid gauge:** 48 stitches ÷ 14 stitches × 10 cm ≈ **34 cm**.
-- **Flat width from that circumference:** 34 ÷ 2 ≈ **17 cm** if the fabric were solid and rigid.
-- **Practical mesh flat width:** expect nearer **15 cm / 5.9 in** once the open mesh relaxes — measure the real tube, do not treat the solid formula as a guarantee.
+- **Circonferenza del corpo dal campione pieno:** 48 punti ÷ 14 punti × 10 cm ≈ **34 cm**.
+- **Larghezza in piano da quella circonferenza:** 34 ÷ 2 ≈ **17 cm** se il tessuto fosse pieno e rigido.
+- **Larghezza in piano reale della rete:** aspettati un valore più vicino a **15 cm / 5,9 in** quando la rete aperta si rilassa. Misura il tubo vero, non prendere la formula del tessuto pieno come una garanzia.
 
-If your solid swatch shows 16 stitches per 10 cm, 48 stitches would give about 30 cm circumference rather than 34 cm. To keep a similar capacity, either change hook size to approach the sample gauge or redesign the foundation with a recalculated even stitch count. Do not add random stitches into the oval gap or the mesh repeat without rewriting the round map.
+Se il tuo campione pieno mostra 16 punti ogni 10 cm, 48 punti danno circa 30 cm di circonferenza invece di 34 cm. Per mantenere una capienza simile, cambia la misura dell'uncinetto per avvicinarti al campione di esempio oppure riprogetta la base con un numero pari di punti ricalcolato. Non aggiungere punti a caso nello spazio dell'ovale o nella ripetizione della rete senza riscrivere la mappa dei giri.
 
 <div class="tip">
 
-You do not need a perfect laboratory swatch for a dishcloth. You do need an honest 10 cm measurement before you commit to a 48-stitch kitchen holder, because bags that will not pass the oval waste a full evening of work.
+Per una presina non serve un campione perfetto da laboratorio. Serve invece una misura onesta di 10 cm prima di impegnarti in un porta sacchetti da cucina di 48 punti, perché sacchetti che non passano dall'ovale ti fanno perdere un'intera serata di lavoro.
 
 </div>
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-01.svg" alt="Gauge: fourteen single crochet stitches and sixteen rows for about 10 by 10 centimeters." width="480" height="340" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-01.svg" alt="Campione: quattordici maglie basse e sedici righe per circa 10 per 10 centimetri." width="480" height="340" loading="lazy" decoding="async" />
 </figure>
 
-## Abbreviations (U.S.)
+## Abbreviazioni (USA)
 
-| Abbreviation | Meaning |
+| Abbreviazione | Significato |
 |---|---|
-| ch | chain |
-| sc | single crochet |
-| hdc | half double crochet |
-| dc | double crochet |
-| sl st | slip stitch |
-| st(s) | stitch(es) |
-| rnd | round |
-| MR | magic ring |
-| inc | 2 sc into one stitch |
-| dec | sc2tog (single crochet two together) |
-| [instructions] × n | repeat the brackets n times |
+| ch | catenella |
+| sc | maglia bassa |
+| hdc | mezza maglia alta |
+| dc | maglia alta |
+| sl st | maglia bassissima |
+| st(s) | punto (punti) |
+| rnd | giro |
+| MR | anello magico |
+| inc | 2 maglie basse nello stesso punto |
+| dec | sc2tog (2 maglie basse lavorate insieme) |
+| [istruzioni] × n | ripeti il contenuto delle parentesi n volte |
 
-**Round conventions:** On solid rounds, the starting **ch 1 never counts** as a stitch. Join each solid round by slip-stitching into the first actual stitch, never into the chain. On mesh rounds, **ch 4 counts as the first dc + ch 1**; join to the third chain of that start. Turn neither the solid nor the mesh rounds. Put a marker into the first stitch and move it up after each round.
+**Regole dei giri:** nei giri pieni la **ch 1** iniziale **non conta mai** come punto. Chiudi ogni giro pieno con una maglia bassissima nel primo punto vero, mai nella catenella. Nei giri a rete la **ch 4 conta come prima maglia alta + ch 1**; chiudi nella terza catenella di quell'inizio. Non girare il lavoro né nei giri pieni né in quelli a rete. Metti un marcapunti nel primo punto e spostalo in alto dopo ogni giro.
 
-## Construction plan and exact stitch counts
+## Piano di costruzione e conteggi esatti
 
-| Rounds / piece | Action | Stitches or spaces |
+| Giri / pezzo | Azione | Punti o spazi |
 |---|---|---|
-| 1–6 | Solid bottom band in Color A | 48 sc |
-| 7–14 | Front oval window (skip 12 / ch 12 each rnd) | 48 positions |
-| — | Oval edge reinforcement | about 40 sc |
-| 15–17 | Solid fabric above the oval | 48 sc |
-| 18–33 | Square mesh body (16 rounds) | 24 spaces |
-| 34–38 | Solid top rim | 48 sc |
-| Strap A and Strap B | Integrated from opposite 6-st spans | 6 sc × about 20 rows each |
-| Lemons | Three stuffed ovals in Color B | see lemon rounds |
-| Leaves | 5 or 6 in Color C | ch-8 leaf each |
+| 1–6 | Fascia piena del fondo nel colore A | 48 sc |
+| 7–14 | Finestra ovale frontale (salta 12 / ch 12 a ogni giro) | 48 posizioni |
+| — | Rinforzo del bordo dell'ovale | circa 40 sc |
+| 15–17 | Tessuto pieno sopra l'ovale | 48 sc |
+| 18–33 | Corpo a rete a quadretti (16 giri) | 24 spazi |
+| 34–38 | Bordo superiore pieno | 48 sc |
+| Cinghia A e cinghia B | Integrate da due tratti opposti di 6 punti | 6 sc × circa 20 righe ciascuna |
+| Limoni | Tre ovali imbottiti nel colore B | vedi i giri dei limoni |
+| Foglie | 5 o 6 nel colore C | una foglia su ch 8 ciascuna |
 
-**Checking the math:** the tube never leaves a 48-stitch position count on solid rounds. Mesh rounds convert that into 24 spaces. The oval skips 12 front stitches and replaces them with a chain bridge of 12 for eight rounds, then you crochet into those chains to close the top of the window. Strap tips are sewn together for about 2 cm so both hang over **one** knob.
-
-<figure class="diagram">
-<img src="/diagrams/bag-holder-step-13.svg" alt="Round map for the locked dual-strap front-oval lemon holder." width="480" height="348" loading="lazy" decoding="async" />
-</figure>
-
-## Mesh stitch
-
-**Repeat:** `dc in next stitch, ch 1, skip 1` around 48 stitches → **24 spaces**.
-
-On following mesh rounds, work a dc into each previous dc and a dc over (or into) each ch-1 space, with ch 1 between them, so the grid stacks in open squares rather than drifting into diamonds.
+**Verifica dei calcoli:** nei giri pieni il tubo resta sempre a 48 posizioni. I giri a rete le trasformano in 24 spazi. L'ovale salta 12 punti sul davanti e li sostituisce con un ponte di 12 catenelle per otto giri, poi lavori in quelle catenelle per chiudere la parte alta della finestra. Le punte delle cinghie si cuciono insieme per circa 2 cm, così entrambe si appendono a **un solo** pomello.
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-02.svg" alt="Square mesh: double crochet, chain one, skip one." width="480" height="348" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-13.svg" alt="Mappa dei giri del porta sacchetti di riferimento con due cinghie, ovale frontale e limoni." width="480" height="348" loading="lazy" decoding="async" />
 </figure>
 
-## Illustrated step-by-step pattern
+## Il punto rete
 
-Follow the rounds in order. Each stage pairs a written count with a diagram or illustration. **Illustrations are conceptual**; the numerical instructions are the source of truth. Read a whole step before you pick up the hook for that step, especially for the oval rounds — once the window is the wrong height, fixing it means frogging through solid fabric you would rather keep.
+**Ripetizione:** `dc in next stitch, ch 1, skip 1` su tutti i 48 punti → **24 spazi**.
 
-Work with good light. Pale yellow hides missed stitches less than cream, but it still hides them better than a high-contrast color. If you lose the join, look for the short “step” of the slip stitch and put the marker back in the first real stitch of the new round before you continue.
-
-### Step 1 — Swatch before you start the tube
-
-With Color A and a 5.0 mm hook, chain about 22 and work a solid sc rectangle at least 12 cm on each side. Relax the fabric, then measure an interior 10 cm square without stretching it. Write down stitches and rows. If you are far from 14 sc / 16 rows, change hook size before you chain the foundation for the holder. Optionally work a second strip in the mesh stitch so you know how open your grid will be.
-
-**Checkpoint:** You have written numbers for solid gauge, and you know whether 48 stitches will feel wide enough for the bags you store.
-
-### Step 2 — Solid bottom band
-
-With Color A, **chain 48**. Lay the chain on the table and check it is not twisted; join with a slip stitch into the first chain to form a ring.
-
-**Rounds 1–6:** Chain 1 (not a stitch), work one sc in each stitch around; join with a slip stitch in the first sc. **48 sc** each round.
-
-This solid cup is the closed base of the holder. It sits below the future oval. Do not leave a bottom hole here. Place a marker in the first real sc of each round and move it up.
-
-**Checkpoint:** Six solid rounds, 48 stitches every time, fabric standing as a short cylinder.
+Nei giri a rete successivi, lavora una maglia alta in ogni maglia alta del giro prima e una maglia alta sopra (o dentro) ogni spazio di catenella 1, con 1 catenella tra l'una e l'altra, così la griglia si impila in quadretti aperti invece di scivolare in rombi.
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-03.svg" alt="Solid single crochet band that will hold the front oval opening." width="480" height="290" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-02.svg" alt="Rete a quadretti: maglia alta, catenella uno, salta uno." width="480" height="348" loading="lazy" decoding="async" />
 </figure>
 
-The first six rounds are solid fabric only. The open square mesh holes come later, above the oval — they are not part of this bottom band.
+## Schema illustrato passo per passo
 
-![Lower solid band under the mesh on the locked pale yellow holder](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-2.jpg "Illustration. Same locked holder: solid lower band under the open mesh.")
+Segui i giri in ordine. Ogni fase unisce un conteggio scritto a uno schema o a un'illustrazione. **Le illustrazioni sono indicative**; fanno fede le istruzioni numeriche. Leggi tutto il passo prima di prendere in mano l'uncinetto, soprattutto per i giri dell'ovale: se la finestra viene dell'altezza sbagliata, sistemarla vuol dire disfare tessuto pieno che preferiresti tenere.
 
-### Step 3 — Mark and open the front oval
+Lavora con una buona luce. Il giallo pallido nasconde i punti saltati meno del crema, ma li nasconde comunque più di un colore molto contrastato. Se perdi la chiusura del giro, cerca il piccolo "scalino" della maglia bassissima e rimetti il marcapunti nel primo punto vero del nuovo giro prima di continuare.
 
-Lay the tube so the join sits at the back. On the front, mark a continuous span of **12 stitches**. Those marks are the oval window. Counting from the join, many makers find it easiest to skip a fixed number of stitches on either side so the window sits centered on the front half — for example, work roughly 18 sc, mark the next 12, then work the remaining 18 — then adjust by a stitch or two if your join is not perfectly centered. What matters is a continuous front span of 12, not a perfect compass measurement.
+### Passo 1 — Fai il campione prima di iniziare il tubo
 
-**Round 7:** Chain 1, sc in each stitch up to the marks, **chain 12**, skip the 12 marked stitches, sc in each remaining stitch; join. You still have 48 positions around the round (36 sc + a ch-12 bridge). Put a removable marker in the first chain of the bridge and another in the last chain so the next rounds land on the same gap.
+Con il colore A e un uncinetto da 5,0 mm, fai circa 22 catenelle e lavora un rettangolo pieno a maglia bassa di almeno 12 cm per lato. Lascia rilassare il tessuto, poi misura un quadrato interno di 10 cm senza tenderlo. Annota punti e righe. Se sei lontano da 14 maglie basse / 16 righe, cambia uncinetto prima di fare la catenella di base del porta sacchetti. Se vuoi, lavora una seconda striscia nel punto rete per sapere quanto sarà aperta la tua griglia.
 
-**Rounds 8–14:** Repeat the same gap. Sc along both solid sides of the oval, and **chain 12** across the open front each round. Do not fill the window with sc yet. Eight oval rounds (7 through 14) give the opening enough height to behave like the horizontal oval on the finished model. If you stop after only three or four gap rounds, the window reads as a short slit. If you run the gap for twelve or more rounds, the opening becomes a tall slot that can stretch under bag weight.
+**Controllo:** hai annotato i numeri del campione pieno e sai se 48 punti saranno abbastanza larghi per i sacchetti che conservi.
 
-Work the chain bridges at a firm but not strangling tension. Chains that are far looser than the sc fabric make a floppy oval; chains that are far tighter pinch a slit instead of a usable window. Match the chain length to the skipped span by eye: the bridge should sit across the gap without drawing the side posts inward.
+### Passo 2 — Fascia piena del fondo
 
-**Checkpoint:** Hold a loosely folded grocery bag against the window. It should look passable without forcing the fabric. Count again: still 48 positions each round.
+Con il colore A, **fai 48 catenelle**. Appoggia la catenella sul tavolo e controlla che non sia attorcigliata; chiudi con una maglia bassissima nella prima catenella per formare un anello.
+
+**Giri 1–6:** 1 catenella (non è un punto), una maglia bassa in ogni punto del giro; chiudi con una maglia bassissima nella prima maglia bassa. **48 maglie basse** a ogni giro.
+
+Questa coppa piena è la base chiusa del porta sacchetti. Sta sotto il futuro ovale. Non lasciare un foro sul fondo. Metti un marcapunti nella prima maglia bassa vera di ogni giro e spostalo in alto.
+
+**Controllo:** sei giri pieni, 48 punti ogni volta, e un tessuto che sta in piedi come un cilindro basso.
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-04.svg" alt="Lower front oval: skip twelve stitches and chain twelve for eight rounds." width="480" height="330" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-03.svg" alt="Fascia piena a maglia bassa che reggerà l'apertura ovale frontale." width="480" height="290" loading="lazy" decoding="async" />
 </figure>
 
-### Step 4 — Reinforce the oval edge
+I primi sei giri sono solo tessuto pieno. I fori della rete a quadretti aperti arrivano dopo, sopra l'ovale: non fanno parte di questa fascia del fondo.
 
-With Color A, work a round of single crochet evenly around the entire oval opening — along both side posts and into the chain bridges — about **40 sc** total. Adjust by one or two stitches if needed so the edge lies flat without cupping. Weave the reinforcement tails through several solid stitches beside the window.
+![Fascia piena inferiore sotto la rete del porta sacchetti giallo pallido di riferimento](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-2.jpg "Illustrazione. Lo stesso porta sacchetti: fascia piena inferiore sotto la rete aperta.")
 
-This border is what keeps the mesh-stage fabric from stretching the window into a torn look later. Skip it and the oval will grow every time you pull a bag.
+### Passo 3 — Segna e apri l'ovale frontale
+
+Appoggia il tubo con la chiusura del giro sul retro. Sul davanti, segna un tratto continuo di **12 punti**. Quei segni sono la finestra ovale. Contando dalla chiusura, molti trovano più semplice lasciare un numero fisso di punti su ogni lato, così la finestra resta centrata sulla metà davanti: per esempio, lavora circa 18 maglie basse, segna le 12 successive, poi lavora le 18 che restano. Poi correggi di uno o due punti se la chiusura non è perfettamente centrata. Conta un tratto continuo di 12 sul davanti, non una misura perfetta col compasso.
+
+**Giro 7:** 1 catenella, una maglia bassa in ogni punto fino ai segni, **12 catenelle**, salta i 12 punti segnati, una maglia bassa in ogni punto rimasto; chiudi. Hai sempre 48 posizioni nel giro (36 maglie basse + un ponte di 12 catenelle). Metti un marcapunti apribile nella prima catenella del ponte e un altro nell'ultima, così i giri successivi cadono sullo stesso spazio.
+
+**Giri 8–14:** ripeti lo stesso spazio. Lavora a maglia bassa lungo i due lati pieni dell'ovale e fai **12 catenelle** sul davanti aperto a ogni giro. Non riempire ancora la finestra con maglie basse. Otto giri di ovale (dal 7 al 14) danno all'apertura l'altezza che serve per comportarsi come l'ovale orizzontale del modello finito. Se ti fermi dopo solo tre o quattro giri con lo spazio, la finestra sembra una fessura corta. Se continui lo spazio per dodici giri o più, l'apertura diventa una feritoia alta che può allungarsi sotto il peso dei sacchetti.
+
+Lavora i ponti di catenelle con una tensione decisa ma non strozzata. Catenelle molto più lente del tessuto a maglia bassa fanno un ovale molle; catenelle molto più strette chiudono la finestra in una fessura invece di lasciarla utilizzabile. Confronta a occhio la lunghezza della catenella con il tratto saltato: il ponte deve attraversare lo spazio senza tirare verso l'interno i lati.
+
+**Controllo:** appoggia un sacchetto della spesa piegato morbido contro la finestra. Deve sembrare che passi senza forzare il tessuto. Riconta: sempre 48 posizioni a ogni giro.
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-05.svg" alt="Single crochet reinforcement around the front oval opening." width="480" height="290" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-04.svg" alt="Ovale frontale in basso: salta dodici punti e fai dodici catenelle per otto giri." width="480" height="330" loading="lazy" decoding="async" />
 </figure>
 
-![Reinforced horizontal front oval on pale yellow solid band, closed bottom](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-3.jpg "Illustration. Front oval reinforced; bottom stays closed.")
+### Passo 4 — Rinforza il bordo dell'ovale
 
-### Step 5 — Close above the oval and restore 48 solid stitches
+Con il colore A, lavora un giro di maglia bassa regolare intorno a tutta l'apertura ovale, lungo i due lati e dentro i ponti di catenelle: circa **40 maglie basse** in tutto. Aggiungi o togli uno o due punti se serve, così il bordo resta piatto senza incurvarsi. Nascondi i fili del rinforzo in diversi punti pieni accanto alla finestra.
 
-**Rounds 15–17:** On the first of these rounds, work sc across the top of the window by placing one sc in each of the 12 chains of the last bridge, then sc even on the rest of the round so you return to a continuous **48 sc**. Join. Work two more even sc rounds on 48.
-
-You now have solid fabric both below and above the oval, with a reinforced horizontal opening on the front face only.
-
-**Checkpoint:** Count 48 V-shaped tops. The oval is a window in the wall, not an open bottom.
-
-### Step 6 — Mesh body
-
-**Round 18:** Chain 4 (counts as dc + ch 1), skip the first stitch (or skip as needed to keep the grid even), then `*dc in next stitch, ch 1, skip 1; repeat from *` around. Join to the third chain of the beginning ch-4. You should have **24 mesh spaces**.
-
-**Rounds 19–33:** Mesh even: dc in each dc and over each ch-1 space, with ch 1 between them. That is **16 mesh rounds** total including Round 18.
-
-Keep the join at the back. Open mesh grows taller quickly; if you want a shorter holder, remove complete mesh rounds in pairs so the grid stays balanced. If you want a taller holder, add complete mesh rounds and re-measure before the top rim.
+È questo bordo a impedire che il tessuto della rete, più avanti, allarghi la finestra fino a farla sembrare strappata. Se lo salti, l'ovale cresce ogni volta che tiri un sacchetto.
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-06.svg" alt="Sixteen mesh rounds at twenty-four spaces." width="480" height="368" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-05.svg" alt="Rinforzo a maglia bassa intorno all'apertura ovale frontale." width="480" height="290" loading="lazy" decoding="async" />
 </figure>
 
-![Pale yellow open square mesh body above the front oval, same product](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-4.jpg "Illustration. Mesh body rising above the front oval.")
+![Ovale frontale orizzontale rinforzato sulla fascia piena giallo pallido, fondo chiuso](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-3.jpg "Illustrazione. Ovale frontale rinforzato; il fondo resta chiuso.")
 
-### Step 7 — Measure the tube before the rim
+### Passo 5 — Chiudi sopra l'ovale e torna a 48 punti pieni
 
-Lay the piece flat without stretching. Measure:
+**Giri 15–17:** nel primo di questi giri, lavora a maglia bassa sopra la finestra mettendo una maglia bassa in ciascuna delle 12 catenelle dell'ultimo ponte, poi maglia bassa senza aumenti nel resto del giro, così torni a **48 maglie basse** continue. Chiudi. Lavora altri due giri di maglia bassa su 48 senza aumenti.
 
-- Length from the bottom edge to the active top edge.
-- Flat width across the mesh.
-- Height and width of the oval window.
+Ora hai tessuto pieno sotto e sopra l'ovale, con un'apertura orizzontale rinforzata solo sul davanti.
 
-At the sample planning numbers you want roughly **32–36 cm** of body height excluding straps and about **15 cm** flat width. Crochet fabric is soft, so treat these as targets, not factory tolerances. Test-fit several loosely folded bags through the top without packing the cylinder hard.
+**Controllo:** conta 48 cime a V. L'ovale è una finestra nella parete, non un fondo aperto.
+
+### Passo 6 — Il corpo a rete
+
+**Giro 18:** 4 catenelle (contano come maglia alta + 1 catenella), salta il primo punto (o salta quanto serve per tenere la griglia regolare), poi `*dc in next stitch, ch 1, skip 1; repeat from *` per tutto il giro. Chiudi nella terza catenella delle 4 iniziali. Devi avere **24 spazi di rete**.
+
+**Giri 19–33:** rete senza aumenti: una maglia alta in ogni maglia alta e sopra ogni spazio di catenella 1, con 1 catenella tra l'una e l'altra. Sono **16 giri di rete** in tutto, giro 18 compreso.
+
+Tieni la chiusura sul retro. La rete aperta cresce in altezza in fretta; se vuoi un porta sacchetti più basso, togli giri di rete completi a coppie, così la griglia resta equilibrata. Se lo vuoi più alto, aggiungi giri di rete completi e rimisura prima del bordo superiore.
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-tension.svg" alt="Measure flat width near fifteen centimeters." width="480" height="270" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-06.svg" alt="Sedici giri di rete da ventiquattro spazi." width="480" height="368" loading="lazy" decoding="async" />
 </figure>
 
-**Checkpoint:** Room for loose bags, a clear front oval, and walls that are not bottle-necked at the join.
+![Corpo a rete a quadretti aperti giallo pallido sopra l'ovale frontale, stesso prodotto](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-4.jpg "Illustrazione. Il corpo a rete che sale sopra l'ovale frontale.")
 
-### Step 8 — Solid top rim
+### Passo 7 — Misura il tubo prima del bordo
 
-**Round 34:** Restore solid fabric by working one sc in each dc and one sc in each ch-1 space around — **48 sc**. Join.
+Appoggia il pezzo in piano senza tenderlo. Misura:
 
-**Rounds 35–38:** Chain 1, sc in each stitch; join. Four more solid rounds after the conversion round give a firm loading mouth. Fasten off, or keep the yarn attached if you will begin the first strap immediately from one marked span.
+- La lunghezza dal bordo del fondo al bordo superiore su cui stai lavorando.
+- La larghezza in piano della rete.
+- L'altezza e la larghezza della finestra ovale.
 
-Keep sc tension supportive but not so tight that the mouth collapses. If the rim cups inward, redo those rounds with slightly looser tension or a hook 0.5 mm larger for the rim only.
+Con i numeri di progetto dell'esempio cerchi circa **32–36 cm** di altezza del corpo, cinghie escluse, e circa **15 cm** di larghezza in piano. Il tessuto all'uncinetto è morbido, quindi considerali obiettivi, non tolleranze di fabbrica. Prova a infilare dall'alto diversi sacchetti piegati morbidi senza riempire troppo il cilindro.
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-07.svg" alt="Five single crochet rounds form the firm top rim." width="480" height="270" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-tension.svg" alt="Misura una larghezza in piano vicina a quindici centimetri." width="480" height="270" loading="lazy" decoding="async" />
 </figure>
 
-**Checkpoint:** Top rim is 48 sc for five rounds of solid fabric (conversion + four even rounds, or five even rounds if you count Round 34 as the first of five — keep your notes consistent).
+**Controllo:** spazio per sacchetti morbidi, un ovale frontale libero e pareti che non si strozzano alla chiusura del giro.
 
-### Step 9 — Two integrated straps
+### Passo 8 — Bordo superiore pieno
 
-Mark two **opposite** spans of **6 stitches** on the top rim. The oval should face forward between those strap roots so the lemons and window hang toward the room. “Opposite” means roughly half the circumference apart — about 24 stitches from the start of one 6-stitch span to the start of the other — not two neighboring clumps on the same side of the rim.
+**Giro 34:** torna al tessuto pieno lavorando una maglia bassa in ogni maglia alta e una maglia bassa in ogni spazio di catenella 1 del giro: **48 maglie basse**. Chiudi.
 
-**Each strap:** Join Color A (if needed) in the first of the six stitches. Work sc across those 6 stitches for **about 20 rows**, chaining 1 and turning at the end of each row (turning chain does not count). Keep the edges straight; if the strap narrows, you are skipping the first or last stitch after the turn. Fasten off with a long sewing tail on each strap.
+**Giri 35–38:** 1 catenella, una maglia bassa in ogni punto; chiudi. Quattro giri pieni in più dopo il giro di passaggio danno un'apertura di carico robusta. Taglia il filo, oppure lascialo attaccato se inizi subito la prima cinghia da uno dei tratti segnati.
 
-Before you sew the tips, hang the empty tube on your intended knob with scrap yarn to confirm the strap length. Twenty rows at the sample sc row gauge is a planning length, not a promise. Add or remove a few rows on **both** straps equally if the holder sits too high or too low for comfortable loading.
-
-Sew the two strap tips together for about **2 cm** so both hang over **one** knob. Pass the needle through both tip layers several times, then weave the sewing tails back through several strap rows. Optionally back the join with a short piece of cotton tape on the wrong side for extra security. Do not rely on a single knot at the tip. The safe working load of this join has not been tested on this site; treat the holder as light storage only.
+Tieni una tensione della maglia bassa che sostenga, ma non così stretta da far richiudere l'apertura. Se il bordo si incurva verso l'interno, rifai quei giri con una tensione un po' più lenta o con un uncinetto di 0,5 mm più grande solo per il bordo.
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-08.svg" alt="Two six-stitch straps, tips sewn together for one knob." width="480" height="310" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-07.svg" alt="Cinque giri di maglia bassa formano il bordo superiore robusto." width="480" height="270" loading="lazy" decoding="async" />
 </figure>
 
-![Dual pale yellow straps on the same mesh holder](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-5.jpg "Illustration. Two integrated straps on the locked model.")
+**Controllo:** il bordo superiore è di 48 maglie basse per cinque giri di tessuto pieno (giro di passaggio + quattro giri senza aumenti, oppure cinque giri senza aumenti se conti il giro 34 come primo dei cinque: tieni gli appunti coerenti).
 
-![Dual pale yellow straps on a wooden cabinet knob, same finished holder](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-14.jpg "Illustration. Two straps on one knob.")
+### Passo 9 — Due cinghie integrate
 
-**Checkpoint:** Empty holder hangs straight on a fixed knob. The oval faces out. Neither strap is twisted.
+Segna sul bordo superiore due tratti **opposti** di **6 punti**. L'ovale deve guardare in avanti tra le basi delle due cinghie, così limoni e finestra sono rivolti verso la stanza. "Opposti" vuol dire a circa metà circonferenza di distanza, cioè circa 24 punti dall'inizio di un tratto di 6 punti all'inizio dell'altro, non due gruppi vicini sullo stesso lato del bordo.
 
-### Step 10 — Three stuffed lemons
+**Ogni cinghia:** attacca il colore A (se serve) nel primo dei sei punti. Lavora a maglia bassa su quei 6 punti per **circa 20 righe**, con 1 catenella e voltando il lavoro alla fine di ogni riga (la catenella di volta non conta). Tieni i bordi dritti; se la cinghia si restringe, stai saltando il primo o l'ultimo punto dopo aver voltato. Taglia lasciando una coda lunga per cucire su ogni cinghia.
 
-Make **three** identical lemons in Color B. Work in continuous rounds or joined rounds — pick one method and stay consistent.
+Prima di cucire le punte, appendi il tubo vuoto al pomello che vuoi usare con un filo di scarto per controllare la lunghezza delle cinghie. Venti righe al campione di righe di maglia bassa dell'esempio sono una lunghezza di progetto, non una promessa. Aggiungi o togli qualche riga su **entrambe** le cinghie in modo uguale se il porta sacchetti sta troppo in alto o troppo in basso per caricarlo comodamente.
+
+Cuci insieme le punte delle due cinghie per circa **2 cm**, così entrambe si appendono a **un solo** pomello. Passa l'ago più volte attraverso entrambi gli strati delle punte, poi nascondi le code di cucitura in diverse righe della cinghia. Se vuoi più sicurezza, rinforza la giunzione sul rovescio con un pezzetto di fettuccia di cotone. Non affidarti a un solo nodo sulla punta. Il carico di lavoro sicuro di questa giunzione non è stato provato su questo sito; usa il porta sacchetti solo per contenuti leggeri.
+
+<figure class="diagram">
+<img src="/diagrams/bag-holder-step-08.svg" alt="Due cinghie da sei punti, punte cucite insieme per un solo pomello." width="480" height="310" loading="lazy" decoding="async" />
+</figure>
+
+![Due cinghie giallo pallido sullo stesso porta sacchetti a rete](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-5.jpg "Illustrazione. Due cinghie integrate sul modello di riferimento.")
+
+![Due cinghie giallo pallido su un pomello di legno del mobile, stesso porta sacchetti finito](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-14.jpg "Illustrazione. Due cinghie su un solo pomello.")
+
+**Controllo:** il porta sacchetti vuoto pende dritto da un pomello fisso. L'ovale guarda in fuori. Nessuna delle due cinghie è attorcigliata.
+
+### Passo 10 — Tre limoni imbottiti
+
+Fai **tre** limoni uguali nel colore B. Lavora a spirale o a giri uniti: scegli un metodo e mantienilo.
 
 1. MR, 6 sc.
-2. Inc in each st → 12.
-3. (sc, inc) around → 18.
-4–6. Sc even on 18 for three rounds.
-7. Stuff firmly but not hard enough to show fiberfill through the stitches.
-8. (sc, dec) around → 12.
-9. Dec around → 6. Close, weave end through remaining loops, bury the tail.
+2. Inc in ogni punto → 12.
+3. (sc, inc) per tutto il giro → 18.
+4–6. Sc senza aumenti su 18 per tre giri.
+7. Imbottisci bene, ma non così tanto che l'imbottitura si veda tra i punti.
+8. (sc, dec) per tutto il giro → 12.
+9. Dec per tutto il giro → 6. Chiudi, passa il filo nelle asole rimaste e nascondi la coda.
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-09.svg" alt="Amigurumi lemon rounds. Make three." width="480" height="398" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-09.svg" alt="Giri del limone amigurumi. Fanne tre." width="480" height="398" loading="lazy" decoding="async" />
 </figure>
 
-![Close-up of one stuffed crochet lemon with sage-olive leaf](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-6.jpg "Illustration. One 3D lemon appliqué with leaf.")
+![Primo piano di un limone imbottito all'uncinetto con foglia verde salvia-oliva](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-6.jpg "Illustrazione. Un'applicazione a limone 3D con foglia.")
 
-**Checkpoint:** Three small ovals of similar size, firmly stuffed, with no large gaps at the magic-ring start.
+**Controllo:** tre piccoli ovali di misura simile, ben imbottiti, senza buchi grandi all'inizio dell'anello magico.
 
-### Step 11 — Leaves
+### Passo 11 — Le foglie
 
-Make **5 or 6** leaves in Color C. For each leaf: **chain 8**. Working back along the chain, place `sl st, sc, hdc, dc, hdc, sc, sl st` (adjust by one stitch if your chain count needs it so the leaf points sit cleanly). Fasten off with a sewing tail.
+Fai **5 o 6** foglie nel colore C. Per ogni foglia: **8 catenelle**. Tornando indietro lungo la catenella, lavora `sl st, sc, hdc, dc, hdc, sc, sl st` (aggiungi o togli un punto se il tuo numero di catenelle lo richiede, così le punte della foglia vengono pulite). Taglia lasciando una coda per cucire.
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-10.svg" alt="Leaf on a chain of eight in sage-olive green." width="480" height="300" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-10.svg" alt="Foglia su una catenella di otto in verde salvia-oliva." width="480" height="300" loading="lazy" decoding="async" />
 </figure>
 
-### Step 12 — Place the lemons on the front
+### Passo 12 — Metti i limoni sul davanti
 
-Sew **one lemon** on the upper front mesh and a **pair** lower on the front, just above the oval. Add one or two leaves at each lemon top. Take the needle through several mesh posts so the weight of the appliqué does not hang from a single strand.
+Cuci **un limone** in alto sulla rete del davanti e una **coppia** più in basso sul davanti, appena sopra l'ovale. Aggiungi una o due foglie in cima a ogni limone. Passa l'ago attraverso diversi montanti della rete, così il peso dell'applicazione non pende da un solo filo.
 
-This placement matches the finished illustration: one lemon high, two clustered lower right above the window. If your oval sits slightly off center, shift the whole lemon group so it still reads as the front face.
+Questa disposizione corrisponde all'illustrazione del lavoro finito: un limone in alto, due vicini più in basso, proprio sopra la finestra. Se il tuo ovale è un po' fuori centro, sposta tutto il gruppo di limoni così si legge comunque come il davanti.
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-11.svg" alt="One lemon high, pair lower above the oval." width="480" height="380" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-11.svg" alt="Un limone in alto, una coppia più in basso sopra l'ovale." width="480" height="380" loading="lazy" decoding="async" />
 </figure>
 
-![Three lemons placed on the pale yellow mesh holder above the front oval](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-7.jpg "Illustration. Lemon placement matching the finished model.")
+![Tre limoni sistemati sul porta sacchetti a rete giallo pallido sopra l'ovale frontale](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-7.jpg "Illustrazione. Posizione dei limoni come nel modello finito.")
 
-![Front of the holder showing lemons and oval](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-22.jpg "Illustration. Lemons and front oval on the finished holder.")
+![Davanti del porta sacchetti con limoni e ovale](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-22.jpg "Illustrazione. Limoni e ovale frontale sul porta sacchetti finito.")
 
-**Checkpoint:** Three lemons, leaves attached, oval still fully usable and not sewn shut.
+**Controllo:** tre limoni, foglie attaccate, ovale ancora del tutto utilizzabile e non cucito chiuso.
 
-### Step 13 — Load bags from the top and pull from the oval
+### Passo 13 — Carica i sacchetti dall'alto e tirali fuori dall'ovale
 
-Collect clean, dry grocery bags and check that no sharp objects or liquids remain. Flatten each bag, bring the handles toward the body, then loosely roll or fold it so it enters the top opening without force. Place the first bag so a small graspable portion can be reached through the front oval; then add subsequent bags gently from the top.
+Raccogli sacchetti della spesa puliti e asciutti e controlla che dentro non siano rimasti oggetti appuntiti o liquidi. Appiattisci ogni sacchetto, porta i manici verso il corpo del sacchetto, poi arrotolalo o piegalo morbido, così entra dall'apertura in alto senza forzare. Sistema il primo sacchetto in modo che un piccolo lembo da afferrare si raggiunga dall'ovale frontale; poi aggiungi gli altri con delicatezza dall'alto.
 
-Hang both straps on a fixed knob. Pull one bag out through the oval with one hand while the other steadies the dispenser if needed. This is a storage dispenser, not a guaranteed automatic one-at-a-time mechanism: smoothness depends on bag texture, folding, load, and the size of your oval.
+Appendi entrambe le cinghie a un pomello fisso. Tira fuori un sacchetto dall'ovale con una mano, mentre l'altra tiene fermo il porta sacchetti se serve. È un contenitore, non un meccanismo che garantisce l'uscita automatica di un sacchetto alla volta: la scorrevolezza dipende dalla consistenza dei sacchetti, da come sono piegati, da quanti sono e dalla misura del tuo ovale.
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-12.svg" alt="Bags load at the top and leave through the front oval." width="480" height="380" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-12.svg" alt="I sacchetti entrano dall'alto ed escono dall'ovale frontale." width="480" height="380" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-install.svg" alt="Hang both straps on a fixed cabinet knob." width="480" height="410" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-install.svg" alt="Appendi entrambe le cinghie a un pomello fisso del mobile." width="480" height="410" loading="lazy" decoding="async" />
 </figure>
 
-**Checkpoint:** Bags remain inside when untouched but can be removed without tearing the oval border or yanking the straps off the knob.
+**Controllo:** i sacchetti restano dentro quando non li tocchi, ma si possono tirare fuori senza strappare il bordo dell'ovale e senza staccare le cinghie dal pomello.
 
-### Step 14 — Finish, check dimensions, and install safely
+### Passo 14 — Rifinisci, controlla le misure e installa in sicurezza
 
-After weaving in all tails, smooth the cylinder by hand and check for loose joins at the oval, strap roots, and lemon sew-ons. Measure body length, flat width, and oval opening **on the actual finished item**. Mount the holder on a sound cabinet knob or hook according to that hardware’s instructions. Keep the dispenser away from a stove or other heat source, and out of reach of small children or pets who might pull plastic bags free. Do not store food, sharp utensils, or heavy objects inside.
+Dopo aver nascosto tutti i fili, liscia il cilindro con le mani e controlla che non ci siano giunzioni lente all'ovale, alla base delle cinghie e nelle cuciture dei limoni. Misura la lunghezza del corpo, la larghezza in piano e l'apertura dell'ovale **sul pezzo finito vero**. Monta il porta sacchetti su un pomello o un gancio solido seguendo le istruzioni di quella ferramenta. Tienilo lontano dai fornelli o da altre fonti di calore, e fuori dalla portata di bambini piccoli o animali che potrebbero tirare fuori i sacchetti di plastica. Non metterci dentro cibo, utensili appuntiti od oggetti pesanti.
 
-![Finished pale yellow lemon mesh bag holder](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-21.jpg "Illustration. Finished dual-strap lemon mesh holder.")
+![Porta sacchetti a rete giallo pallido con limoni, finito](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-21.jpg "Illustrazione. Il porta sacchetti finito a rete con limoni e due cinghie.")
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-14.svg" alt="Final check against the locked finished design." width="480" height="200" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-14.svg" alt="Controllo finale rispetto al modello finito di riferimento." width="480" height="200" loading="lazy" decoding="async" />
 </figure>
 
-**Checkpoint:** Front oval works, dual straps stay secure on one knob, three lemons face forward, and the holder matches the locked design — not a bottom-pull or single-loop variant.
+**Controllo:** l'ovale frontale funziona, le due cinghie restano salde su un solo pomello, i tre limoni guardano in avanti e il porta sacchetti corrisponde al modello di riferimento, non a una variante con uscita dal fondo o con un solo anello.
 
-## How to judge the dispenser in everyday use
+## Come valutare il porta sacchetti nell'uso di tutti i giorni
 
-A satisfactory holder should meet four practical tests. First, the top opening should take your usual folded bags without squeezing the rim until it deforms. Second, a few bags should remain in the chamber when the holder is hanging and you are not touching it. Third, pulling one bag through the front oval should not remove several others unexpectedly or require enough force to stretch the strap join. Fourth, the knob and mounting point should remain stable. These checks are a suggested test protocol, not a claim that this exact pattern has passed them on this site.
+Un porta sacchetti riuscito dovrebbe superare quattro prove pratiche. Primo, l'apertura in alto deve accogliere i tuoi soliti sacchetti piegati senza schiacciare il bordo fino a deformarlo. Secondo, qualche sacchetto deve restare nel contenitore quando è appeso e non lo tocchi. Terzo, tirare un sacchetto dall'ovale frontale non deve farne uscire inaspettatamente altri, né richiedere tanta forza da allungare la giunzione delle cinghie. Quarto, il pomello e il punto di fissaggio devono restare stabili. Queste verifiche sono un protocollo di prova suggerito, non una dichiarazione che questo schema le abbia superate su questo sito.
 
-Start by filling with two or three bags rather than packing the tube tightly. Plastic varies widely: a thin grocery sack slides differently from a thicker tote-style bag. If several bags bunch together, fold them separately and arrange their graspable ends near the oval. If a very slippery bag drops out, make a firmer oval reinforcement next time — do not cinch the window so tightly that it tears bags.
+Comincia riempiendolo con due o tre sacchetti invece di stipare il tubo. La plastica varia molto: un sacchetto della spesa sottile scorre in modo diverso da una borsa più spessa tipo shopper. Se diversi sacchetti si ammassano, piegali uno per uno e sistema i lembi da afferrare vicino all'ovale. Se un sacchetto molto scivoloso cade fuori, la prossima volta fai un rinforzo dell'ovale più fermo, ma non stringere la finestra al punto da strappare i sacchetti.
 
-## Understanding the measurements
+## Capire le misure
 
-A crocheted tube is soft, and it can change length after hanging, washing, or filling. A nominal circumference from gauge math does **not** guarantee a perfectly circular mouth. Take measurements after the fabric relaxes and again while lightly filled. Measure the flat width without pulling the sides sideways. Strap rise is the vertical distance from the rim to the knob when the straps are gently supported; it is not the same as the full crocheted length of one strap before the tips were joined.
+Un tubo all'uncinetto è morbido e può cambiare lunghezza dopo essere stato appeso, lavato o riempito. Una circonferenza nominale ricavata dai calcoli del campione **non** garantisce un'apertura perfettamente rotonda. Prendi le misure dopo che il tessuto si è rilassato e di nuovo quando è leggermente pieno. Misura la larghezza in piano senza tirare i lati. L'altezza delle cinghie è la distanza verticale dal bordo al pomello con le cinghie sostenute appena; non è uguale alla lunghezza intera di una cinghia lavorata prima di unire le punte.
 
-### What to write down when you finish
+### Cosa annotare quando finisci
 
-Record four numbers on a scrap of paper or in your phone:
+Annota quattro numeri su un foglietto o sul telefono:
 
-1. Body length, bottom edge to top rim, excluding straps.
-2. Flat width across the mesh midsection.
-3. Oval width and oval height on the finished border.
-4. Strap rise from rim to the top of the joined tips when the holder is hanging empty.
+1. Lunghezza del corpo, dal bordo del fondo al bordo superiore, cinghie escluse.
+2. Larghezza in piano della rete a metà altezza.
+3. Larghezza e altezza dell'ovale sul bordo finito.
+4. Altezza delle cinghie, dal bordo alla cima delle punte unite, con il porta sacchetti appeso vuoto.
 
-Those four numbers let you resize the next one intelligently. If the oval was perfect but the tube was short, add mesh rounds only. If the tube was fine but the oval felt tight, reconsider chain tension or the 12-stitch span on a new sample rather than stretching the finished window until the border thins.
+Quei quattro numeri ti permettono di ridimensionare il prossimo con criterio. Se l'ovale era perfetto ma il tubo era corto, aggiungi solo giri di rete. Se il tubo andava bene ma l'ovale sembrava stretto, rivedi la tensione delle catenelle o il tratto di 12 punti su un nuovo campione, invece di allargare la finestra finita fino ad assottigliarne il bordo.
 
-### Resizing without breaking the design
+### Cambiare le misure senza rovinare il modello
 
-If you prefer a **shorter model**, remove complete mesh rounds before the rim and keep the oval and strap logic unchanged. Removing solid bottom rounds is riskier because the oval needs enough solid fabric below it to keep the window in the wall rather than at the base. For a **taller version**, add complete mesh rounds and check whether the knob position is still comfortable. For a **wider version**, do not merely add random foundation chains: the oval skip count, mesh repeat, and strap spacing must all be recalculated for your gauge. A workable approach is to choose a new even circumference divisible by 2 (so mesh spaces stay even), place the oval as about one-quarter of that circumference, and keep each strap about one-eighth of the circumference wide — then swatch and revise before you call the new numbers final.
+Se preferisci un **modello più basso**, togli giri di rete completi prima del bordo superiore e lascia invariate la logica dell'ovale e quella delle cinghie. Togliere giri pieni dal fondo è più rischioso, perché sotto l'ovale serve abbastanza tessuto pieno da tenere la finestra nella parete e non alla base. Per una **versione più alta**, aggiungi giri di rete completi e controlla che la posizione del pomello sia ancora comoda. Per una **versione più larga**, non limitarti ad aggiungere catenelle di base a caso: il numero di punti saltati per l'ovale, la ripetizione della rete e la distanza tra le cinghie vanno tutti ricalcolati sul tuo campione. Un metodo che funziona è scegliere una nuova circonferenza pari, divisibile per 2 (così gli spazi della rete restano pari), fare l'ovale di circa un quarto di quella circonferenza e tenere ogni cinghia larga circa un ottavo della circonferenza. Poi fai il campione e correggi prima di considerare definitivi i nuovi numeri.
 
-Assumptions that are not visible in the finished illustration are documented in the product notes for this page: strap tips are sewn together for one knob; the oval is formed by chaining across skipped front stitches for eight rounds; sizes come from stated gauge rather than a yarn-tested sample on this site.
+Le scelte che non si vedono nell'illustrazione del lavoro finito sono indicate nelle note di prodotto di questa pagina: le punte delle cinghie sono cucite insieme per un solo pomello; l'ovale si forma facendo catenelle sopra i punti saltati sul davanti per otto giri; le misure vengono dal campione indicato e non da un esemplare provato con il filato su questo sito.
 
-## Troubleshooting: what went wrong?
+## Risoluzione dei problemi: cosa è andato storto?
 
-### Bags fall out the bottom
+### I sacchetti cadono dal fondo
 
-This model’s bottom is closed solid fabric. If bags are falling through, you either left an open bottom ring by mistake or the oval was worked so low that the “window” behaves like a base hole. Compare your work to the locked design: solid cup first, then a **front** oval in the wall.
+Il fondo di questo modello è di tessuto pieno chiuso. Se i sacchetti cadono, o hai lasciato per errore un anello aperto sul fondo, o hai lavorato l'ovale così in basso che la "finestra" si comporta come un foro nella base. Confronta il tuo lavoro con il modello di riferimento: prima la coppa piena, poi un ovale **frontale** nella parete.
 
-### Bags will not pass through the oval
+### I sacchetti non passano dall'ovale
 
-Make sure you are not stuffing the holder too tightly. Confirm you chained 12 and skipped 12 for eight rounds, then reinforced the edge. If the actual window measures much smaller than planned, compare your chain tension and sc gauge; redo the oval section rather than cutting the crochet.
+Controlla di non riempire troppo il porta sacchetti. Verifica di aver fatto 12 catenelle e saltato 12 punti per otto giri, e poi di aver rinforzato il bordo. Se la finestra reale misura molto meno del previsto, confronta la tensione delle catenelle e il campione a maglia bassa; rifai la parte dell'ovale invece di tagliare il lavoro.
 
-### The oval flares into a soft hole
+### L'ovale si allarga in un buco molle
 
-The chain bridges were too loose, or the reinforcement round was skipped. Rebuild the window with firmer chains and a full sc border of about 40 stitches.
+I ponti di catenelle erano troppo lenti, oppure hai saltato il giro di rinforzo. Rifai la finestra con catenelle più ferme e un bordo completo di circa 40 maglie basse.
 
-### My body narrows upward
+### Il corpo si restringe verso l'alto
 
-You may have been missing the first stitch after a join, treating the starting chain as a stitch, or dropping mesh spaces. Put a marker in the first real stitch of every round. Lay the tube flat every few rounds, count 48 solid tops or 24 mesh spaces, and correct mistakes before continuing.
+Forse hai saltato il primo punto dopo una chiusura, hai contato la catenella iniziale come punto o hai perso degli spazi della rete. Metti un marcapunti nel primo punto vero di ogni giro. Appoggia il tubo in piano ogni pochi giri, conta 48 cime nei giri pieni o 24 spazi nei giri a rete e correggi gli errori prima di continuare.
 
-### The mesh looks like diamonds instead of squares
+### La rete sembra fatta di rombi e non di quadretti
 
-You are likely stacking dc into the wrong place relative to the previous ch-1. Aim for vertical posts over posts so the holes read as open squares, matching the finished illustration.
+Probabilmente stai lavorando la maglia alta nel posto sbagliato rispetto alla catenella 1 del giro prima. Cerca di mettere i montanti in verticale sopra i montanti, così i fori si leggono come quadretti aperti, come nell'illustrazione del lavoro finito.
 
-### One strap only, or the holder tips
+### Una sola cinghia, o il porta sacchetti si inclina
 
-This model needs **two** straps from opposite 6-stitch spans, tips joined for one knob. If both roots sit on the same side of the rim, the oval will twist toward the wall. Reattach or re-crochet so the window faces forward.
+Questo modello richiede **due** cinghie da tratti opposti di 6 punti, con le punte unite per un solo pomello. Se le due basi stanno sullo stesso lato del bordo, l'ovale si gira verso il muro. Riattaccale o rifalle in modo che la finestra guardi in avanti.
 
-### The lemons sag or spin
+### I limoni si afflosciano o girano
 
-Sew through several mesh posts and take a second pass through the lemon fabric. One stitch at the tip is not enough for a stuffed appliqué.
+Cuci attraverso diversi montanti della rete e fai un secondo passaggio nel tessuto del limone. Un solo punto sulla punta non basta per un'applicazione imbottita.
 
-### The yarn feels too soft for a filled tube
+### Il filato sembra troppo morbido per un tubo pieno
 
-Choose a smooth, firmly twisted cotton. A loose fluffy yarn allows a filled tube to stretch and can catch bag edges. Swatch and hang a short trial with a few folded clean bags before deciding whether to remake the final version firmer.
+Scegli un cotone liscio e ben ritorto. Un filato lento e soffice lascia allungare il tubo pieno e può impigliare i bordi dei sacchetti. Fai il campione e appendi una prova corta con qualche sacchetto pulito piegato prima di decidere se rifare la versione finale più ferma.
 
-### The join zigzags up the back
+### La chiusura dei giri sale a zigzag sul retro
 
-Joined rounds often show a slight jog. Keep that jog at the back, behind the holder, where the cabinet hides it. Do not add a compensating stitch to “erase” the jog — that changes the count and can spiral the oval off center. If the jog becomes a spiral ramp, you are starting each round one stitch late or early; reset the marker on a known first stitch and continue.
+I giri uniti mostrano spesso un piccolo scalino. Tienilo sul retro, dietro il porta sacchetti, dove il mobile lo nasconde. Non aggiungere un punto di compensazione per "cancellarlo": cambia il conteggio e può far scivolare l'ovale fuori centro a spirale. Se lo scalino diventa una rampa a spirale, stai iniziando ogni giro un punto troppo tardi o troppo presto; rimetti il marcapunti su un primo punto sicuro e continua.
 
-### Color looks wrong next to the illustration
+### Il colore non sembra quello dell'illustrazione
 
-The locked palette is pale buttercream for the body, brighter lemon for the appliqués, and sage-olive for the leaves. A stark white body or a neon lemon will still function as a dispenser, but it will not match the tutorial illustrations. If you substitute, keep value contrast similar: body light, lemons clearly yellower, leaves clearly greener.
+La palette di riferimento è giallo burro pallido per il corpo, un giallo limone più acceso per le applicazioni e verde salvia-oliva per le foglie. Un corpo bianco puro o un limone fluo funzionano comunque come porta sacchetti, ma non corrispondono alle illustrazioni del tutorial. Se sostituisci i colori, mantieni un contrasto di chiaro e scuro simile: corpo chiaro, limoni chiaramente più gialli, foglie chiaramente più verdi.
 
-## Care and maintenance
+## Cura e manutenzione
 
-Follow the actual yarn label rather than assuming all cotton can be machine washed at the same temperature. Remove every plastic bag before cleaning; do not iron the plastic or place the filled dispenser near heat. If the crocheted item is washable, use gentle handling and reshape it while damp. Dry it thoroughly before adding plastic bags. Inspect the strap join, oval border, and lemon sew-ons periodically for wear or loose stitches.
+Segui l'etichetta del filato invece di dare per scontato che ogni cotone si possa lavare in lavatrice alla stessa temperatura. Togli tutti i sacchetti di plastica prima di pulirlo; non stirare la plastica e non mettere il porta sacchetti pieno vicino al calore. Se il pezzo è lavabile, trattalo con delicatezza e rimettilo in forma da umido. Fallo asciugare del tutto prima di rimetterci i sacchetti. Controlla ogni tanto la giunzione delle cinghie, il bordo dell'ovale e le cuciture dei limoni per vedere se ci sono usura o punti allentati.
 
-If you give this as a present, include a small note: bags load at the top and leave through the front oval; keep plastic away from children and pets; use the dispenser for lightweight, clean, dry bags only.
+Se lo regali, aggiungi un biglietto: i sacchetti entrano dall'alto ed escono dall'ovale frontale; tieni la plastica lontano da bambini e animali; usa il porta sacchetti solo per sacchetti leggeri, puliti e asciutti.
 
-## Frequently asked
+## Domande frequenti
 
-### Is this a beginner-friendly crochet pattern?
+### È uno schema adatto ai principianti?
 
-Yes for someone who has completed a basic flat project and understands a joined round. The oval is count-sensitive for eight rounds, and the lemons are small amigurumi. If you are newer, place markers at both edges of the 12-stitch oval span and at both strap roots before you crochet those sections.
+Sì, per chi ha già finito un progetto piatto semplice e capisce come funziona un giro unito. L'ovale richiede attenzione ai conteggi per otto giri, e i limoni sono piccoli amigurumi. Se sei alle prime armi, metti dei marcapunti ai due estremi del tratto di 12 punti dell'ovale e alle basi delle due cinghie prima di lavorare quelle parti.
 
-### Why a front oval instead of a bottom pull hole?
+### Perché un ovale sul davanti invece di un foro di uscita sul fondo?
 
-The locked product hangs with a closed base and a reinforced window on the lower front wall. That is the model this tutorial teaches. A bottom-pull cream-and-sage tube is a different construction and is not covered here.
+Il prodotto di riferimento si appende con una base chiusa e una finestra rinforzata nella parte bassa della parete davanti. È il modello che insegna questo tutorial. Un tubo crema e salvia con uscita dal fondo è un'altra costruzione e qui non è trattato.
 
-### Why two straps instead of one loop?
+### Perché due cinghie invece di un anello?
 
-The finished design uses two integrated straps that meet on one knob. A single tab sewn to the back rim is a different hanging system.
+Il modello finito usa due cinghie integrate che si incontrano su un pomello. Una sola linguetta cucita al bordo posteriore è un altro sistema per appendere.
 
-### Is cotton better than acrylic?
+### Il cotone è meglio dell'acrilico?
 
-Smooth cotton is a practical starting point because it gives clear stitch definition and tolerates routine handling. Acrylic or a cotton blend can work, but stretch, abrasion, and care directions differ. Make a swatch, and do not assume a substitute will retain the same dimensions or be safe near heat.
+Il cotone liscio è un punto di partenza pratico, perché dà punti ben definiti e sopporta l'uso di tutti i giorni. L'acrilico o una mista di cotone possono funzionare, ma elasticità, resistenza all'usura e istruzioni di lavaggio sono diverse. Fai un campione e non dare per scontato che un filato sostitutivo mantenga le stesse misure o sia sicuro vicino al calore.
 
-### Can I skip the lemons?
+### Posso non fare i limoni?
 
-Yes. The tube, oval, and straps still form a working dispenser. The lemon placement is decorative and helps mark the front; without it, mark the oval side somehow so you hang the holder facing outward.
+Sì. Tubo, ovale e cinghie formano comunque un porta sacchetti funzionante. I limoni sono decorativi e aiutano a segnare il davanti; senza, segna in qualche modo il lato dell'ovale, così lo appendi rivolto verso l'esterno.
 
-### How many grocery bags will fit?
+### Quanti sacchetti della spesa ci stanno?
 
-There is no reliable universal number. Thin compact bags occupy far less volume than thick folded bags. Test with a few bags of the kind you actually use, then gradually increase the quantity until the dispenser still allows comfortable retrieval through the oval.
+Non esiste un numero universale affidabile. I sacchetti sottili e compatti occupano molto meno volume di quelli spessi piegati. Fai una prova con qualche sacchetto del tipo che usi davvero, poi aumenta la quantità poco alla volta finché si riescono ancora a tirare fuori comodamente dall'ovale.
 
-### Does this dispense one bag automatically every time?
+### Fa uscire un sacchetto alla volta automaticamente?
 
-No. It is a manual holder with a front exit, not a mechanically separated dispenser. With some bag textures and folds, two bags may catch one another; adjust loading and do not force them through.
+No. È un contenitore manuale con un'uscita sul davanti, non un dispenser che separa i sacchetti in modo meccanico. Con alcune consistenze e alcune pieghe, due sacchetti possono trascinarsi a vicenda; cambia il modo di caricarli e non forzarli a passare.
 
-### Can I hang it on a cupboard door?
+### Posso appenderlo all'anta di un mobile?
 
-You can use a properly installed knob or a stable cabinet-side fixture, provided it is appropriate for the surface and does not damage the cabinetry. Avoid placement where opening doors pinch the yarn, and keep it away from burners, hot water, and children.
+Puoi usare un pomello installato bene o un supporto stabile sul fianco del mobile, purché sia adatto alla superficie e non rovini il mobile. Evita i punti in cui l'apertura delle ante schiaccia il filato e tienilo lontano da fornelli, acqua calda e bambini.
 
-### How long will it take to crochet?
+### Quanto tempo ci vuole a farlo?
 
-Time depends on your skill, yarn, speed, and whether you resize the project. This article is written for careful reading with repeated references to photos and diagrams; the crocheting and finishing are a separate time commitment. Do not interpret the page’s reading-time estimate as a guarantee that the project is completed in that many minutes.
+Il tempo dipende dalla tua abilità, dal filato, dalla velocità e dal fatto che tu cambi o no le misure del progetto. Questo articolo è scritto per una lettura attenta, con continui rimandi a foto e schemi; lavorare il pezzo e rifinirlo è un impegno di tempo a parte. Non prendere la stima del tempo di lettura della pagina come la garanzia che il progetto si finisca in quei minuti.
 
-### Was this pattern yarn-tested on this site?
+### Questo schema è stato provato con il filato su questo sito?
 
-No. Counts are paper-checked from the stated gauge. Illustrations show the locked design. Measure your own fabric and bags.
+No. I conteggi sono verificati su carta a partire dal campione indicato. Le illustrazioni mostrano il modello di riferimento. Misura il tuo tessuto e i tuoi sacchetti.
 
-### Can I sell a handmade holder made from this pattern?
+### Posso vendere un porta sacchetti fatto a mano con questo schema?
 
-You may make your own version of the practical object, but follow applicable laws for your circumstances and do not reproduce this article’s written instructions, photos, or illustrations as your own editorial materials. There is no claim that these measurements reproduce a third-party designer’s pattern.
+Puoi fare la tua versione dell'oggetto pratico, ma rispetta le leggi che valgono nel tuo caso e non riprodurre come materiale editoriale tuo le istruzioni scritte, le foto o le illustrazioni di questo articolo. Non si afferma che queste misure riproducano lo schema di un altro designer.
 
-## A final inspection before you hang it
+## Un'ultima ispezione prima di appenderlo
 
-Look at the finished dispenser from the front, side, and underside. Pale yellow mesh should sit between solid bands. The front oval should be reinforced and usable. Two straps should meet for one knob. Three lemons with sage-olive leaves should mark the front above the window. If the holder looks like a different product — bottom exit only, single loop, striped cream and sage body — stop and compare against the opening illustration before you call the project finished.
+Guarda il porta sacchetti finito dal davanti, di lato e da sotto. La rete giallo pallido deve stare tra due fasce piene. L'ovale frontale deve essere rinforzato e utilizzabile. Le due cinghie devono incontrarsi per un solo pomello. Tre limoni con foglie verde salvia-oliva devono segnare il davanti sopra la finestra. Se il porta sacchetti sembra un altro prodotto, con uscita solo dal fondo, un solo anello o un corpo a righe crema e salvia, fermati e confrontalo con l'illustrazione iniziale prima di considerare finito il progetto.
 
-The reward of this practical project is a repeatable daily routine: fold a grocery bag, slip it into the top, and pull one through the front oval when needed. A cleanly built holder can make that small routine easier and keep a cluttered cupboard more organized.
+Il bello di questo progetto pratico è un piccolo gesto quotidiano che si ripete: pieghi un sacchetto della spesa, lo infili dall'alto e ne tiri fuori uno dall'ovale frontale quando serve. Un porta sacchetti costruito con cura può rendere più facile quel gesto e tenere più in ordine un mobile pieno di cose.
 
-## Next
+## Dopo
 
-If mesh tension still feels unfamiliar, revisit [how to keep a consistent gauge](/crochet-gauge/). For stitch shorthand while you work the oval and straps, keep the [crochet abbreviations chart](/crochet-abbreviations-chart/) nearby. For another kitchen-scale project that practices joined rounds, see the [granny square tote](/how-to-crochet-a-granny-square-tote/).
+Se la tensione della rete ti sembra ancora poco familiare, ripassa [come mantenere un campione regolare](/crochet-gauge/). Per le abbreviazioni mentre lavori l'ovale e le cinghie, tieni a portata di mano la [tabella delle abbreviazioni all'uncinetto](/crochet-abbreviations-chart/). Per un altro progetto di misura casalinga che fa esercitare i giri uniti, guarda il [tote a granny square](/how-to-crochet-a-granny-square-tote/).
+
+La stessa stanza può ospitare un altro porta oggetti. Il [porta sacchetti ad albero di Natale](/crochet-christmas-tree-plastic-bag-holder/) è un albero cavo, non questo tubo con i limoni. Il [porta strofinaccio](/crochet-no-slip-kitchen-towel-holder/) tiene uno strofinaccio appeso a due anelli. Il [porta aglio](/crochet-christmas-tree-garlic-holder/) è un sacchetto a rete per teste d'aglio intere e asciutte. Nessuno di quei conteggi costruisce questo porta sacchetti.

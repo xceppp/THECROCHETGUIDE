@@ -35,8 +35,7 @@ const isActive = (href: string) => {
 
 const nav = localizedNav(locale);
 const homeHref = localizePath("/", locale);
-// The Christmas menu exists in English only, so every locale links to it.
-const christmasMenuHref = "/christmas/";
+const christmasMenuHref = localizePath("/christmas/", locale);
 const christmasLabel = t(locale, "nav.christmas");
 
 /** Subtle seasonal accent on a few browse links — not a nav redesign. */

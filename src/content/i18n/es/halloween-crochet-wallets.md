@@ -36,18 +36,18 @@ Estos cinco fueron dimensionados en papel frente a una tarjeta bancaria estánda
 
 ## Elige un patrón
 
-![Five small Halloween crochet wallets in a row](../../../assets/articles/halloween-wallets-set-illustration.jpg "Ilustración. The five wallets in this set.")
+![Cinco pequeñas carteras de Halloween a ganchillo en fila](../../../assets/articles/halloween-wallets-set-illustration.jpg "Ilustración. Las cinco carteras de esta colección.")
 
 #### gato negro
 
-1. Abra [black cat crochet wallet](/black-cat-crochet-wallet/).
+1. Abra [cartera de gato negro a ganchillo](/black-cat-crochet-wallet/).
 2. Nivel: principiante.
 3. Teje un bolsillo sin costuras en rondas alrededor de ambos lados de una cadena.
 4. Agregue una solapa de 9 filas con ojos dorados, dos orejas triangulares y un broche.
 
 #### Fantasma
 
-1. Abra [ghost crochet wallet](/ghost-crochet-wallet/).
+1. Abra [cartera de fantasma a ganchillo](/ghost-crochet-wallet/).
 2. Nivel: intermedio.
 3. Haz dos paneles con forma y una cara suave bordada con mejillas rosadas.
 4. Une las capas con un ribete que también festonea el dobladillo.
@@ -55,21 +55,21 @@ Estos cinco fueron dimensionados en papel frente a una tarjeta bancaria estánda
 
 #### Calabaza
 
-1. Abra [pumpkin crochet wallet](/pumpkin-crochet-wallet/).
+1. Abra [cartera de calabaza a ganchillo](/pumpkin-crochet-wallet/).
 2. Nivel: principiante.
 3. Tejer una pieza lateral en el punto elástico posterior, luego doblarla y coserla.
 4. Agregue una cara de calabaza, un tallo enrollado y una pestaña de hoja verde que se cierra.
 
 #### sombrero de bruja
 
-1. Abra [witch hat crochet wallet](/witch-hat-crochet-wallet/).
+1. Abra [cartera de sombrero de bruja a ganchillo](/witch-hat-crochet-wallet/).
 2. Nivel: intermedio.
 3. Trabajar un rectángulo morado con un ojal trabajado.
 4. Agrega un divisor interior para dos bolsillos y un aplique de sombrero negro y naranja.
 
 ####Telaraña
 
-1. Abra [spiderweb crochet wallet](/spiderweb-crochet-wallet/).
+1. Abra [cartera de telaraña a ganchillo](/spiderweb-crochet-wallet/).
 2. Nivel: intermedio.
 3. Tejer una billetera negra con solapa en punta.
 4. Haga un pespunte en una red blanca, agregue una pequeña araña morada y ciérrela con un lazo para botones.
@@ -82,13 +82,13 @@ Cada enlace de arriba es un patrón completo. El diagrama es la construcción co
 
 ## como se comparan
 
-| Wallet | Level | Outside size, about | Closure | New technique |
+| Cartera | Nivel | Tamaño exterior, aprox. | Cierre | Técnica nueva |
 | --- | --- | --- | --- | --- |
-| Black cat | Beginner | 4.0 x 2.4 in, plus ears | Snap | Working both sides of a chain |
-| Ghost | Intermediate | 4.6 x 4.9 in | Hidden snap | Shaping and joining two layers with an edging |
-| Pumpkin | Beginner | 4.25 x 2.5 in | Leaf tab and snap | Back-loop ribbing worked sideways |
-| Witch hat | Intermediate | 4.25 x 2.4 in | Button | Buttonhole and a three-layer seam |
-| Spiderweb | Intermediate | 4.25 x 2.6 in | Button loop | Backstitch embroidery |
+| Gato negro | Principiante | 4.0 x 2.4 pulg., más las orejas | Broche | Tejer en ambos lados de una cadena |
+| Fantasma | Intermedio | 4.6 x 4.9 pulg. | Broche oculto | Dar forma y unir dos capas con un ribete |
+| Calabaza | Principiante | 4.25 x 2.5 pulg. | Lengüeta de hoja y broche | Elástico en bucle posterior tejido de lado |
+| Sombrero de bruja | Intermedio | 4.25 x 2.4 pulg. | Botón | Ojal y costura de tres capas |
+| Telaraña | Intermedio | 4.25 x 2.6 pulg. | Lazo para botón | Bordado en pespunte |
 
 #### Lea las pulgadas como un plan de medición.
 
@@ -117,7 +117,7 @@ Cada enlace de arriba es un patrón completo. El diagrama es la construcción co
 
 <div class="tip">
 
-Si necesita una billetera para una cantidad específica de tarjetas, o desea calcular su propio tamaño, comience con el método de tamaño en [Halloween card wallet](/halloween-crochet-card-wallet/). Para ver un fantasma más pequeño con forma de solapa, consulte [ghost mini wallet](/ghost-crochet-mini-wallet/).
+Si necesita una billetera para una cantidad específica de tarjetas, o desea calcular su propio tamaño, comience con el método de tamaño del [tarjetero de Halloween](/halloween-crochet-card-wallet/). Para ver un fantasma más pequeño con forma de solapa, consulte la [minicartera de fantasma](/ghost-crochet-mini-wallet/).
 
 </div>
 
@@ -138,11 +138,11 @@ Si necesita una billetera para una cantidad específica de tarjetas, o desea cal
 4. Si obtienes 17 o 18 puntos, aumenta un tamaño de ganchillo.
 5. Si obtienes 14 o 15, baja uno.
 
-| Stitches in 4 inches | What the fabric is doing | Hook change |
+| Puntos en 4 pulgadas | Qué hace la tela | Cambio de ganchillo |
 | --- | --- | --- |
-| 16, and 20 rows | The plan for cat, ghost, witch hat, and spiderweb | Stay |
-| 17 or 18 | Each stitch is smaller. The same counts make a narrower wallet | Go up a hook size |
-| 14 or 15 | Each stitch is larger. The wallet comes out wide and soft | Go down a hook size |
+| 16, y 20 filas | El plan del gato, el fantasma, el sombrero de bruja y la telaraña | Mantener |
+| 17 o 18 | Cada punto es más pequeño. Los mismos conteos dan una cartera más estrecha | Sube un tamaño de ganchillo |
+| 14 o 15 | Cada punto es más grande. La cartera sale ancha y blanda | Baja un tamaño de ganchillo |
 
 #### La muestra de calabaza es una segunda tela.
 
@@ -225,7 +225,7 @@ Una muestra coincidente solo significa que el tamaño de puntada está dentro de
 4. Cierra con un chasquido.
 5. La nueva habilidad consiste en trabajar ambos lados de una cadena y luego detener el tubo para que pueda comenzar una aleta.
 6. Las uniones redondas pueden desviarse. El patrón del gato te indica que coloques la solapa desde los pliegues laterales que puedes ver, no desde una costura queEstá inclinado.
-7. Lea [black cat crochet wallet](/black-cat-crochet-wallet/) para conocer los recuentos ronda por ronda.
+7. Lea [cartera de gato negro a ganchillo](/black-cat-crochet-wallet/) para conocer los recuentos ronda por ronda.
 8. No inventes un nuevo conteo de rondas en esta página para hacerlo más profundo.
 9. Si la prueba de la tarjeta en la ronda que nombra el patrón es demasiado superficial, esa página es donde se explica una ronda adicional.
 
@@ -257,7 +257,7 @@ La cara se borda con la solapa cerrada, por lo que la fila 1 de la solapa está 
 
 #### Une los paneles fantasma antes de la ronda.
 
-1. Lea [ghost crochet wallet](/ghost-crochet-wallet/) antes de encadenar cualquiera de los paneles.
+1. Lea [cartera de fantasma a ganchillo](/ghost-crochet-wallet/) antes de encadenar cualquiera de los paneles.
 2. Haga coincidir los dobladillos y el número de puntadas mientras ambas piezas están separadas.
 3. Si los números coinciden y un panel es aún más ancho en una regla, rehaga el panel impar.
 4. No lo estires para que encaje. Un panel estirado retrocede y los festones se fruncen.
@@ -271,7 +271,7 @@ La cara se borda con la solapa cerrada, por lo que la fila 1 de la solapa está 
 1. El fantasma toma más tiempo de los cinco debido a esa ronda, no porque los paneles sean duros.
 2. Las filas rectas son filas rectas.
 3. La ronda es donde un salto perdido arruina los cuatro festones, y donde una puntada descuidada en el borde superior del frente elimina el bolsillo.
-4. El [ghost mini wallet](/ghost-crochet-mini-wallet/) es el otro fantasma en este sitio: una pieza más pequeña con forma de solapa, un rectángulo doblado, no estos dos paneles.
+4. La [minicartera de fantasma](/ghost-crochet-mini-wallet/) es el otro fantasma en este sitio: una pieza más pequeña con forma de solapa, un rectángulo doblado, no estos dos paneles.
 5. No mezcles sus cuentas.
 6. Si quieres tener la mayor cantidad de personajes y puedes seguir una ronda contada, haz esta.
 7. Si quieres una solapa, estás mirando el mini, o el gato, el sombrero de bruja o la telaraña.
@@ -294,18 +294,18 @@ Una puntada en el borde superior del panel frontal elimina el bolsillo. Marque e
 
 #### Detén la calabaza en una medida.
 
-1. Lea [pumpkin crochet wallet](/pumpkin-crochet-wallet/)para las instrucciones de la fila.
+1. Lea [cartera de calabaza a ganchillo](/pumpkin-crochet-wallet/) para las instrucciones de la fila.
 2. Este centro no los reformulará como un segundo patrón.
 3. Lo que importa a la hora de elegir es el tejido. Las filas de bucle posterior tienen un calibre diferente al punto bajo simple.
 4. Las otras cuatro billeteras pueden compartir una muestra simple. La calabaza no puede.
 5. Trabaje hasta que la pieza mida 4,25 pulgadas y deténgase en una fila par, en lugar de confiar en un recuento de filas copiado de una muestra de punto bajo simple.
 6. Si te detienes en un número que recuerdas del sombrero de bruja, la calabaza tendrá el ancho incorrecto y las costillas no coincidirán con el diagrama de caras de esa página.
 
-| Pumpkin check | Right | Wrong |
+| Control de la calabaza | Correcto | Incorrecto |
 | --- | --- | --- |
-| Width | Work to 4.25 inches, stop on an even row | A row count borrowed from the witch hat or the plain swatch |
-| Fold | Right side out, ribs and face outside, two rims open at the top | A second fold, or the face on the inside |
-| Seams | Side seams only, loose enough that a card still slides | A tight whipstitch that binds the card at the edge |
+| Ancho | Teje hasta 4.25 pulgadas y para en una fila par | Un número de filas tomado del sombrero de bruja o de la muestra lisa |
+| Pliegue | Derecho hacia fuera, costillas y cara por fuera, dos bordes abiertos arriba | Un segundo pliegue, o la cara por dentro |
+| Costuras | Solo costuras laterales, lo bastante flojas para que una tarjeta siga deslizándose | Un punto por encima apretado que traba la tarjeta en el borde |
 
 1. Doble el lado derecho hacia afuera para que las costillas y la cara queden afuera.
 2. Los dos bordes se juntan en la parte superior y permanecen abiertos.
@@ -325,7 +325,7 @@ Una puntada en el borde superior del panel frontal elimina el bolsillo. Marque e
 
 #### La habilidad que estás eligiendo en el sombrero de bruja.
 
-1. Lea [witch hat crochet wallet](/witch-hat-crochet-wallet/) para conocer los números de fila de la zona y la fila de ojales.
+1. Lea [cartera de sombrero de bruja a ganchillo](/witch-hat-crochet-wallet/) para conocer los números de fila de la zona y la fila de ojales.
 2. La habilidad es un agujero hecho de cadenas y puntos saltados, luego una fila de retorno que pone el conteo de puntos hacia atrás, luego una costura que no deja espacio debajo del divisor.
 3. Un espacio en la parte inferior del divisor permite que una tarjeta se deslice de un bolsillo al otro.
 4. El patrón te indica que pruebes una tarjeta en cada bolsillo antes de confiar en la costura.
@@ -342,20 +342,20 @@ Una puntada en el borde superior del panel frontal elimina el bolsillo. Marque e
 
 #### Elige la telaraña cuando prefieras dibujar
 
-1. Lea [spiderweb crochet wallet](/spiderweb-crochet-wallet/) para las filas de disminución y el bucle.
+1. Lea [cartera de telaraña a ganchillo](/spiderweb-crochet-wallet/) para las filas de disminución y el bucle.
 2. Elige este cuando prefieras dibujar con una aguja que darle forma a un tubo o unir dos paneles.
 3. El crochet debe ser lo suficientemente uniforme para que los radios no se tambaleen y lo suficientemente firme como para que no se rompa un botón.
 4. No es necesario que le enseñe redondeos, nervaduras o costuras de tres capas.
 5. Si borda antes de que se fije la dirección de cierre de la solapa, la red estará al revés cuando se cierre la billetera.
 6. Cierre la solapa, vea qué cara está afuera y luego cosa.
 
-| Build | Fabric path | Closure | When the face goes on |
+| Construcción | Recorrido de la tela | Cierre | Cuándo va la cara |
 | --- | --- | --- | --- |
-| Cat | Tube, both sides of a chain | Snap | Flap closed |
-| Ghost | Two panels, one edging round | Hidden snap | Back panel, before the join |
-| Pumpkin | Sideways back-loop ribs, one fold | Leaf tab and snap | Before the fold, off the tab's rectangle |
-| Witch hat | One rectangle, three zones, divider | Worked buttonhole | Flap closed, hat clear of the hole |
-| Spiderweb | Rectangle, then decreases to a point | Chain loop | After you know which way the point hangs |
+| Gato | Tubo, ambos lados de una cadena | Broche | Con la solapa cerrada |
+| Fantasma | Dos paneles, una vuelta de ribete | Broche oculto | Panel trasero, antes de la unión |
+| Calabaza | Costillas laterales en bucle posterior, un pliegue | Lengüeta de hoja y broche | Antes del pliegue, fuera del rectángulo de la lengüeta |
+| Sombrero de bruja | Un rectángulo, tres zonas, divisor | Ojal tejido | Con la solapa cerrada, el sombrero lejos del ojal |
+| Telaraña | Rectángulo, luego disminuciones hasta una punta | Lazo de cadenetas | Cuando sepas hacia dónde cuelga la punta |
 
 ## Cómo ver el calibre, incluido el de la calabaza.
 
@@ -505,17 +505,17 @@ Siga la cinta hasta 4,25 pulgadas y deténgase en una fila uniforme. Un recuento
 7. Si marca en un bolsillo vacío, la solapa llega más lejos que con las tarjetas adentro y el bucle se tensará o fallará.
 8. La red se borda después de conocer la orientación cerrada y la aguja permanece fuera del bolsillo.
 
-| Wallet | When the card goes in | Outside plan | Inside plan |
+| Cartera | Cuándo entra la tarjeta | Plan exterior | Plan interior |
 | --- | --- | --- | --- |
-| Cat | Round 10, before the flap | about 4.0 by 2.4 in | about 3.8 by 2.3 in |
-| Ghost | On the front panel, before the join | about 4.6 by 4.9 in | about 3.9 by 2.7 in |
-| Pumpkin | On the flat piece, before the fold, and again after the seams | about 4.25 by 2.5 in | about 3.9 by 2.4 in |
-| Witch hat | Button through the hole first, then one card in each pocket | about 4.25 by 2.4 in | about 3.9 by 2.3 in each pocket |
-| Spiderweb | Before the side seams, then again when the loop is marked | about 4.25 by 2.6 in closed | about 3.9 by 2.5 in |
+| Gato | Vuelta 10, antes de la solapa | unas 4.0 por 2.4 pulg. | unas 3.8 por 2.3 pulg. |
+| Fantasma | En el panel delantero, antes de la unión | unas 4.6 por 4.9 pulg. | unas 3.9 por 2.7 pulg. |
+| Calabaza | En la pieza plana, antes del pliegue, y otra vez después de las costuras | unas 4.25 por 2.5 pulg. | unas 3.9 por 2.4 pulg. |
+| Sombrero de bruja | Primero el botón por el ojal, luego una tarjeta en cada bolsillo | unas 4.25 por 2.4 pulg. | unas 3.9 por 2.3 pulg. en cada bolsillo |
+| Telaraña | Antes de las costuras laterales, y otra vez al marcar el lazo | unas 4.25 por 2.6 pulg. cerrada | unas 3.9 por 2.5 pulg. |
 
 <div class="tip">
 
-El [Halloween card wallet](/halloween-crochet-card-wallet/) es la página que debe abrir cuando necesita un bolsillo para una pila específica y está dispuesto a dimensionarlo usted mismo. Estos cinco son planes fijos con una prueba, no una lección de dimensionamiento. Utilice esa otra página para una pila personalizada. Utilice esta página para elegir una construcción de Halloween.
+El [tarjetero de Halloween](/halloween-crochet-card-wallet/) es la página que debe abrir cuando necesita un bolsillo para una pila específica y está dispuesto a dimensionarlo usted mismo. Estos cinco son planes fijos con una prueba, no una lección de dimensionamiento. Utilice esa otra página para una pila personalizada. Utilice esta página para elegir una construcción de Halloween.
 
 </div>
 
@@ -593,12 +593,12 @@ Ninguno de los cinco es un monedero. Las esquinas no son una caja sellada y se r
 9. La ilustración de esta página no establece esas medidas. La prueba de tu tarjeta sí.
 10. Una billetera posterior hecha a partir de la memoria de la imagen no coincidirá con la que tienes en la mano.
 
-| Closure | Wallets | Hardware | Layer |
+| Cierre | Carteras | Material | Capa |
 | --- | --- | --- | --- |
-| Snap on a flap or tab | Cat, pumpkin | 3/8 inch sew-on snap | Front wall only |
-| Hidden snap | Ghost | 3/8 inch sew-on snap | Back of the stitches, panels still separate |
-| Worked buttonhole | Witch hat | 5/8 inch flat button | Front wall, marked through the hole with cards in |
-| Chain loop at the point | Spiderweb | 5/8 inch flat button | Front wall, marked on a loaded wallet |
+| Broche en una solapa o lengüeta | Gato, calabaza | Broche de coser de 3/8 de pulgada | Solo la pared delantera |
+| Broche oculto | Fantasma | Broche de coser de 3/8 de pulgada | Revés de los puntos, con los paneles aún separados |
+| Ojal tejido | Sombrero de bruja | Botón plano de 5/8 de pulgada | Pared delantera, marcado a través del ojal con tarjetas dentro |
+| Lazo de cadenetas en la punta | Telaraña | Botón plano de 5/8 de pulgada | Pared delantera, marcado en una cartera cargada |
 
 ## Cómo elegir uno y luego detenerse
 
@@ -642,9 +642,9 @@ Ninguno de los cinco es un monedero. Las esquinas no son una caja sellada y se r
 
 #### Si la forma que deseas no es una de las cinco
 
-1. Deténgase y abra el [Halloween card wallet](/halloween-crochet-card-wallet/) para un bolsillo de tamaño, o el [ghost mini wallet](/ghost-crochet-mini-wallet/) para el fantasma de solapa pequeña.
+1. Deténgase y abra el [tarjetero de Halloween](/halloween-crochet-card-wallet/) para un bolsillo a medida, o la [minicartera de fantasma](/ghost-crochet-mini-wallet/) para el fantasma pequeño con solapa.
 2. Volver a esta página después de eso seguirá teniendo sentido: las cinco compilaciones siguen siendo las cinco compilaciones.
-3. Conceptos básicos,Si los necesita antes de todo esto, son el [basic crochet stitches](/basic-crochet-stitches/) y el [abbreviations chart](/crochet-abbreviations-chart/).
+3. Si necesita los conceptos básicos antes de todo esto, están en [puntos básicos de ganchillo](/basic-crochet-stitches/) y en la [tabla de abreviaturas](/crochet-abbreviations-chart/).
 4. Cada patrón aquí utiliza términos estadounidenses. El punto bajo estadounidense es el punto corto.
 5. El punto alto de un patrón del Reino Unido es el mismo punto.
 6. No siga una disminución en el Reino Unido en medio de un recuento de filas en EE. UU.
@@ -694,13 +694,13 @@ El punto bajo estadounidense es el punto corto. El punto alto de un patrón del 
 4. El largo de la calabaza es una medida.
 5. Si tiene dos patrones abiertos, cierre uno.
 
-| Mistake | Which wallet | Repair |
+| Error | Qué cartera | Arreglo |
 | --- | --- | --- |
-| 16-stitch cat face copied onto the witch hat | Witch hat | The witch hat rectangle is 17 stitches on its page. Close the cat page |
-| Scallops finishing in the wrong place | Ghost only | Count the hem before the repeat. Do not skip stitches to force the picture |
-| Ribs that appear, then disappear | Pumpkin only | A later row went under both loops. Rip back to back loop only |
-| A buttonhole cut into the point | Spiderweb | The closure is a loop. A buttonhole belongs on the witch hat's straight flap |
-| Divider gapes at the bottom | Witch hat only | The lower edge has to be continuous. A few tacks are not a seam |
+| Cara de gato de 16 puntos copiada en el sombrero de bruja | Sombrero de bruja | El rectángulo del sombrero de bruja tiene 17 puntos en su página. Cierra la página del gato |
+| Festones que terminan en el lugar equivocado | Solo el fantasma | Cuenta el dobladillo antes de la repetición. No saltes puntos para forzar el dibujo |
+| Costillas que aparecen y luego desaparecen | Solo la calabaza | Una fila posterior se tejió bajo ambas hebras. Deshaz hasta volver a solo el bucle posterior |
+| Un ojal cortado en la punta | Telaraña | El cierre es un lazo. Un ojal corresponde a la solapa recta del sombrero de bruja |
+| El divisor se abre en la parte inferior | Solo el sombrero de bruja | El borde inferior tiene que ser continuo. Unas cuantas puntadas sueltas no son una costura |
 
 #### El divisor se abre en la parte inferior.
 
@@ -927,7 +927,7 @@ Sí, las carteras terminadas. Por favor enlace al patrón en lugar de volver a p
 
 **¿Dónde aprendo primero los conceptos básicos?**
 
-Comience con [basic crochet stitches](/basic-crochet-stitches/) y [abbreviations chart](/crochet-abbreviations-chart/). Cada patrón aquí utiliza términos estadounidenses.
+Comience con [puntos básicos de ganchillo](/basic-crochet-stitches/) y la [tabla de abreviaturas](/crochet-abbreviations-chart/). Cada patrón aquí utiliza términos estadounidenses.
 
 **¿Qué cartera si solo he hecho una muestra?**
 
@@ -963,7 +963,7 @@ No se ha medido ninguna pila. Pruebe las tarjetas que piensa llevar antes de cos
 
 **¿En qué se diferencia este fantasma de la mini billetera?**
 
-Este fantasma consta de dos paneles con forma, un broche oculto y un dobladillo festoneado. El [ghost mini wallet](/ghost-crochet-mini-wallet/) es una pieza más pequeña con forma de solapa. Sus recuentos no siguen el mismo patrón.
+Este fantasma consta de dos paneles con forma, un broche oculto y un dobladillo festoneado. La [minicartera de fantasma](/ghost-crochet-mini-wallet/) es una pieza más pequeña con forma de solapa. Sus recuentos no siguen el mismo patrón.
 
 **¿Puede una muestra simple cubrir los cinco?**
 

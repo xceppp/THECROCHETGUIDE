@@ -26,7 +26,7 @@ Les mesures ci-dessous viennent de l'échantillon écrit, pas d'une pièce finie
 
 Termes US. La half double crochet américaine est la demi-bride. Les noms sont dans le [tableau des abréviations](/crochet-abbreviations-chart/).
 
-![Bonnet violet profond au crochet, visage blanc, un clin d'œil, nez orange et un grand pompon lavande sur une couverture crème](../../../assets/articles/snowman-wink-crochet-hat-result.jpg "Le bonnet prévu : couronne violet profond, bande blanche avec un clin d'œil et pompon lavande.")
+![Bonnet violet profond au crochet, visage blanc, un clin d'œil, nez orange et un grand pompon lavande sur une couverture crème](../../../assets/articles/snowman-wink-crochet-hat-result.jpg "Illustration. Le bonnet prévu : couronne violet profond, bande blanche avec un clin d'œil et pompon lavande.")
 
 ## Ce que vous faites
 

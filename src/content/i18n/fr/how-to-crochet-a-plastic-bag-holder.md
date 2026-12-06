@@ -26,7 +26,7 @@ translationOf: "how-to-crochet-a-plastic-bag-holder"
 Les sacs d'épicerie en plastique sont utiles à la réutilisation, mais ils restent rarement rangés lorsqu'ils sont poussés dans un tiroir de cuisine. Un distributeur de crochet suspendu leur donne un endroit dédié et garde le point de récupération visible. Ce tutoriel construit **un seul produit** : le porte-mâchoire jaune clair de la crème-beurre à mailles carrées ouvertes dans l'illustration d'ouverture – bandes solides en haut et en bas, un ovale horizontal renforcé sur l'avant inférieur, deux sangles intégrées qui se rencontrent sur un bouton d'armoire, et trois appliques de citron farcies aux feuilles d'olive sauge.
 
 Chaque photographie et diagramme ci-dessous décrit cette même construction. D'autres formes (rayures de crème et d'âge, un trou de traction en bas seulement, une seule boucle suspendue) sont hors de portée. Les nombres de points sont arithmétiques à partir d'une jauge déterminée. Les diagrammes de construction et les images de processus sont des illustrations. Personne n'a crocheté et testé la charge de cet échantillon exact sur ce site, donc mesurer votre propre tissu et sacs avant que vous accrochez le support.
-![Pale buttercream yellow crochet mesh bag holder with dual straps on a wooden knob, front oval opening, and three 3D lemon appliqués with sage-olive leaves](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-result.jpg "Illustration. Finished dual-strap front-oval lemon mesh holder.")
+![Distributeur de sacs au crochet en maille filet jaune crème pâle, avec deux sangles sur un bouton en bois, une ouverture ovale devant et trois citrons appliqués en relief aux feuilles vert sauge olive](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-result.jpg "Illustration. Le distributeur terminé, en filet, avec deux sangles, un ovale devant et des citrons.")
 
 <div class="warning">
 
@@ -40,10 +40,10 @@ Caractéristiques Modèle verrouillé
 Niveau de compétence : Débutant fiable (rondes jumelées + maille serrée + petite amigurumi)
 Termes de Crochet de la notation américaine; sc, hdc, dc, sl st, ch
 Couleur du corps
-Mesh, maille carrée ouverte (`dc, ch 1, skip 1`)
+Filet, maille carrée ouverte (`dc, ch 1, sauter 1`)
 Bandes de crochet simple solide en haut et en bas
 **Deux** sangles intégrées se rencontrant sur un bouton
-Sortie **One** ovale horizontal renforcé près du front inférieur
+Sortie **Un** ovale horizontal renforcé près du front inférieur
 Décorations **Trois** citrons farcis (`#D8BA59`), feuilles d'olive sauge (`#78894B`)
 Circonférence de 48 points de suture 30–32 cm à la jauge d'échantillonnage
 Environ 15 cm / 5,9 po lorsque le maillage est plat
@@ -51,49 +51,49 @@ Environ 32–36 cm / 13–14 en excluant les sangles
 Estimation du temps de crochet: Plusieurs heures plus finition; varie selon l'expérience:
 Environ 35 minutes avec des diagrammes, des points de contrôle et une pratique prudente
 <figure class="diagram">
-<img src="/diagrams/bag-holder-full-construction.svg" alt="Locked product: dual straps, front oval, three lemons, pale yellow mesh." width="480" height="460" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-full-construction.svg" alt="Le modèle retenu : deux sangles, un ovale devant, trois citrons, un filet jaune pâle." width="480" height="460" loading="lazy" decoding="async" />
 </figure>
 
 ## Qu'est-ce qui rend ce distributeur utile ?
-Les ouvertures ont des emplois séparés. Le **top** reste assez large pour charger une petite pile de sacs repliés sans retirer le support du bouton. Le **front ovale** est la seule sortie : on tire un sac en avant par une fenêtre renforcée près de la bande solide inférieure. Le fond du tube reste en tissu fermé au-dessous de cet ovale, de sorte que les sacs ne tombent pas droit dans un trou dans la base comme ils le font sur un modèle bas-pull.
+Les ouvertures ont des emplois séparés. Le **haut** reste assez large pour charger une petite pile de sacs repliés sans retirer le support du bouton. L'**ovale avant** est la seule sortie : on tire un sac en avant par une fenêtre renforcée près de la bande solide inférieure. Le fond du tube reste en tissu fermé au-dessous de cet ovale, de sorte que les sacs ne tombent pas droit dans un trou dans la base comme ils le font sur un modèle bas-pull.
 
 Entre les bandes solides, le maille carrée ouverte garde la lumière du cylindre et vous permet de voir à quel point le support est plein. Les trois appliques de citron marquent la face avant de sorte que les faces ovales vers l'extérieur quand vous accrochez les sangles. Ce support n'est pas destiné au plastique humide, huileux ou fortement souillé. Il ne remplace pas non plus une solution de stockage résistante aux enfants.
 ### Compétences pratiques de ce projet
 Vous n'avez pas besoin de dentelle avancée ou de tapisserie colorwork. Vous avez besoin de patience pour compter. Le fond solide et le train de jantes ont même rejoint les rondes. L'ovale vous apprend à tenir un espace ouvert pour plusieurs rondes sans perdre le nombre de points latéraux. Le maillage est une courte répétition de style filet qui s'empile dans une grille visible. Les sangles sont des rangées ordinaires de simple crochet travaillé à partir de points marqués sur une jante. Les citrons sont de petits ovales amigurumi — pratique utile si vous n'avez pas farci une forme fermée avant.
 
-Si les rondes jointes se sentent toujours maladroites, examinez [crochet in the round](/crochet-in-the-round/) avant la première ronde. Si vous ne savez pas si une chaîne de rotation compte comme point, la réponse courte pour ce motif est: sur les rondelles solides la ch 1 ne compte pas; sur les rondelles en maille la ch 4 compte comme la première ms plus sa chaîne-1. Écrivez ça sur une note collante à côté de vos marqueurs.
+Si les rondes jointes se sentent toujours maladroites, examinez [crocheter en rond](/crochet-in-the-round/) avant la première ronde. Si vous ne savez pas si une chaîne de rotation compte comme point, la réponse courte pour ce motif est: sur les rondelles solides la ch 1 ne compte pas; sur les rondelles en maille la ch 4 compte comme la première ms plus sa chaîne-1. Écrivez ça sur une note collante à côté de vos marqueurs.
 ### Pourquoi maille au lieu d'un demi-double tube solide
-Un cylindre hdc solide peut fonctionner comme un porte-bags, mais il cache le contenu et utilise plus de fil pour la même hauteur. Le maillage carré ouvert montre à quel point le distributeur est plein, réduit le volume lorsqu'il est vide et correspond au design jaune pâle verrouillé. Le compromis est stretch: le maillage pousse sous une charge plus que le tissu dense. C'est pourquoi l'ovale obtient un solide renfort rond et pourquoi le haut et le bas restent solides bandes sc. Ces bandes agissent en tant que fermes qui empêchent la maille de tirer dans une chaussette baggy.
+Un cylindre hdc solide peut fonctionner comme un porte-sacs, mais il cache le contenu et utilise plus de fil pour la même hauteur. Le maillage carré ouvert montre à quel point le distributeur est plein, réduit le volume lorsqu'il est vide et correspond au design jaune pâle verrouillé. Le compromis, c'est l'élasticité : le maillage s'allonge sous une charge plus que le tissu dense. C'est pourquoi l'ovale obtient un solide renfort rond et pourquoi le haut et le bas restent solides bandes sc. Ces bandes agissent en tant que fermes qui empêchent la maille de se déformer en chaussette avachie.
 
 Ne remplacez pas le maillage par un point ouvert aléatoire que vous préférez, sauf si vous êtes prêt à re-mesurer la hauteur, la largeur plate et le comportement ovale. Changer le tissu change le produit.
 ## Comment fonctionnent les ouvertures
 - **Haut:** charger les sacs repliés pendant que le support reste sur le bouton.
 - **Ovale avant :** la seule sortie. Tirez un sac vers l'avant à travers l'ovale renforcé près de la bande solide inférieure.
-- **Fermé fond:** tissu sous l'ovale reste solide. Les sacs ne tombent pas à travers une bague inférieure sur ce modèle.
+- **Fond fermé :** le tissu sous l'ovale reste solide. Les sacs ne tombent pas à travers une bague inférieure sur ce modèle.
 
 Si vous cherchiez un tube rayé crème-sage avec un petit anneau inférieur et un onglet suspendu, c'est un motif différent. Cette page reste avec le porte-fils de citron seulement.
 ## Matériaux et outils
 
-![Pale yellow, lemon yellow, and sage-olive yarn with hook and tools](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-1.jpg "Illustration. Yarn colors locked to the master palette.")
+![Fils jaune pâle, jaune citron et vert sauge olive avec un crochet et des outils](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-1.jpg "Illustration. Les couleurs de fil de la palette retenue.")
 - Environ 160 à 220 g** de fils de coton pondéreux; il s'agit d'une allocation d'achat*, non mesurée. Permettre un supplément si votre jauge ou votre hauteur diffère.
 - ** Couleur A:** jaune crème au beurre pâle `#E8D49A` — corps, bandes solides, et les deux sangles.
-- **Color B:** jaune citron `#D8BA59` — trois applications farcies.
-- **Color C:** sauge-olive `#78894B` — cinq ou six petites feuilles.
+- **Couleur B :** jaune citron `#D8BA59` — trois applications farcies.
+- **Couleur C :** sauge-olive `#78894B` — cinq ou six petites feuilles.
 - Une petite quantité de fibres de polyester pour les citrons.
 - **5.0 mm / H-8 crochet crochet** comme une suggestion de départ, ajusté après swatching.
 - Aiguille de tapisserie, ciseaux, mesure du ruban, deux marqueurs de point amovibles.
 - Quelques sacs d'épicerie propres et pliés à sec pour les contrôles de conformité; un bouton fixe d'armoire de cuisine ou un crochet solide.
 - En option bande courte de ruban de coton derrière la sangle joindre si vous voulez renfort supplémentaire.
 
-Choisissez le fil lisse qui rend les boucles supérieures en forme de V facile à voir. Évitez les fils délibérément flous si vous voulez des bords en plastique pour snag moins souvent. Un mélange de coton est possible, mais testez comment il s'étire. Si vous remplacez l'épaisseur du fil, recalculez le point compte au lieu de supposer la même forme. Gardez les [abbreviation chart](/crochet-abbreviations-chart/) et [gauge lesson](/crochet-gauge/) ouverts si vous avez besoin d'un rafraîchissement.
+Choisissez le fil lisse qui rend les boucles supérieures en forme de V facile à voir. Évitez les fils délibérément flous si vous voulez que les bords des sacs accrochent moins souvent. Un mélange de coton est possible, mais testez comment il s'étire. Si vous remplacez l'épaisseur du fil, recalculez le point compte au lieu de supposer la même forme. Gardez le [tableau des abréviations](/crochet-abbreviations-chart/) et la [leçon sur l'échantillon](/crochet-gauge/) ouverts si vous avez besoin d'un rafraîchissement.
 ## Mesure et calcul des maths
-L'échantillon *calcul* utilise **14 sc et 16 s lignes = 10 × 10 cm** dans la couleur solide A. Mesh s'étend différemment du tissu solide, ainsi tricoter une bande de maille courte et enregistrer combien `(dc, ch 1)` répète assis en 10 cm de largeur. Une estimation de planification pour ce maillage est d'environ **8 répétitions = 10 cm**, mais votre tissu gagne.
+L'échantillon *calcul* utilise **14 sc et 16 s lignes = 10 × 10 cm** dans la couleur solide A. Le filet s'étend différemment du tissu solide, ainsi tricoter une bande de maille courte et enregistrer combien `(dc, ch 1)` répète assis en 10 cm de largeur. Une estimation de planification pour ce maillage est d'environ **8 répétitions = 10 cm**, mais votre tissu gagne.
 
 Les principales formules horizontales pour la jauge solide sont les suivantes:
 
 - **La circonférence du corps à partir de la jauge solide:** 48 points ÷ 14 points × 10 cm **34 cm**.
 - ** Largeur de la couche de la circonférence :** 34 ÷ 2 ÷ **17 cm** si le tissu était solide et rigide.
-- **Maillage pratique largeur plate:** s'attendre plus près **15 cm / 5,9 po** une fois que le mesh ouvert se détend — mesurer le tube réel, ne pas traiter la formule solide comme une garantie.
+- **Maillage pratique largeur plate:** s'attendre plus près **15 cm / 5,9 po** une fois que le filet ouvert se détend — mesurer le tube réel, ne pas traiter la formule solide comme une garantie.
 
 Si votre montre montre 16 points par 10 cm, 48 points donnent environ 30 cm de circonférence plutôt que 34 cm. Pour conserver une capacité similaire, changez la taille du crochet pour approcher la jauge de l'échantillon ou reconfigurez la fondation avec un nouveau calcul du nombre de points. N'ajoutez pas de points aléatoires dans l'espace ovale ou la maille sans réécrire la carte ronde.
 <div class="tip">
@@ -103,7 +103,7 @@ Vous n'avez pas besoin d'une montre de laboratoire parfaite pour une vaisselle. 
 </div>
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-01.svg" alt="Gauge: fourteen maille serrée stitches and sixteen rows for about 10 by 10 centimeters." width="480" height="340" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-01.svg" alt="Échantillon : quatorze mailles serrées et seize rangs pour environ 10 centimètres sur 10." width="480" height="340" loading="lazy" decoding="async" />
 </figure>
 
 ## Abréviations (États-Unis)
@@ -121,12 +121,12 @@ Un anneau magique
 Déc. sc2tog (simple crochet deux ensemble)
 Répéter les crochets n fois
 
-**Round conventions:** En rondelles solides, le départ **ch 1 ne compte jamais** comme point de suture. Joindre chaque rond solide en glissant-piquant dans le premier point réel, jamais dans la chaîne. Sur les rondelles de mailles, **ch 4 compte comme la première ms + ch 1**; rejoindre la troisième chaîne de ce départ. Ne tournez ni le solide ni les rondelles en maille. Placer un marqueur dans la première maille et le déplacer après chaque tour.
+**Conventions des tours :** En rondelles solides, le départ **ch 1 ne compte jamais** comme point de suture. Joindre chaque rond solide en glissant-piquant dans le premier point réel, jamais dans la chaîne. Sur les rondelles de mailles, **ch 4 compte comme la première ms + ch 1**; rejoindre la troisième chaîne de ce départ. Ne tournez ni le solide ni les rondelles en maille. Placer un marqueur dans la première maille et le déplacer après chaque tour.
 ## Plan de construction et nombre exact de points
 Rondes / pièce Action Récits ou espaces
 - Oui.
 1–6= Bande inférieure solide en couleur A=48 sc=
-7–14:00 Fenêtre ovale avant (skip 12 / ch 12 chaque rnd)
+7–14:00 Fenêtre ovale avant (sauter 12 / ch 12 à chaque tour)
 Rehaussement des bords ovales environ 40 sc
 15–17:00 Tissu solide au-dessus de l'ovale
 18 à 33 , Corps en maille carrée (16 tours) 24 espaces
@@ -135,53 +135,53 @@ Enveloppe A et enveloppe B. Intégrée à partir des travées 6-st opposées.
 Les citrons Trois ovales farcis dans la couleur B. Voir les ronds de citron.
 Feuilles de 5 ou 6 dans la couleur C
 
-**Vérifier les maths :** le tube ne laisse jamais une position de 48 points compte sur des rondelles solides. Mesh rounds convertissent cela en 24 espaces. L'ovale saute 12 points avant et les remplace par un pont en chaîne de 12 pour huit tours, puis vous crochetez dans ces chaînes pour fermer le haut de la fenêtre. Les bouts de bracelet sont cousus ensemble pour environ 2 cm donc les deux accrocher sur **un** bouton.
+**Vérifier les maths :** le tube ne laisse jamais une position de 48 points compte sur des rondelles solides. Les tours en filet convertissent cela en 24 espaces. L'ovale saute 12 points avant et les remplace par un pont en chaîne de 12 pour huit tours, puis vous crochetez dans ces chaînes pour fermer le haut de la fenêtre. Les bouts de bracelet sont cousus ensemble pour environ 2 cm donc les deux accrocher sur **un** bouton.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-13.svg" alt="Round map for the locked dual-strap front-oval lemon holder." width="480" height="348" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-13.svg" alt="Plan des tours du distributeur retenu, avec deux sangles, un ovale devant et des citrons." width="480" height="348" loading="lazy" decoding="async" />
 </figure>
 
 ## Point de maille
-**Raccord:** `dc in next stitch, ch 1, skip 1` autour de 48 points → **24 espaces**.
+**Raccord :** `dc dans la maille suivante, ch 1, sauter 1` autour de 48 points → **24 espaces**.
 
 Sur les rondelles de mailles suivantes, tricoter un mc dans chaque mc précédente et un mc sur (ou dans) chaque ch-1 espace, avec le ch 1 entre eux, de sorte que la grille s'empile en carrés ouverts plutôt que de dériver dans les diamants.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-02.svg" alt="Square mesh: bride, chain one, skip one." width="480" height="348" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-02.svg" alt="Filet carré : bride, une chaînette, sauter une maille." width="480" height="348" loading="lazy" decoding="async" />
 </figure>
 
 ## Schéma illustré étape par étape
-Suivez les rondes dans l'ordre. Chaque étape combine un compte écrit avec un diagramme ou une illustration. **Les illustrations sont conceptuelles**; les instructions numériques sont la source de la vérité. Lisez toute une étape avant de prendre le crochet pour cette étape, surtout pour les rondelles ovales — une fois que la fenêtre est la mauvaise hauteur, la fixer signifie frogging à travers le tissu solide que vous préférez garder.
+Suivez les rondes dans l'ordre. Chaque étape combine un compte écrit avec un diagramme ou une illustration. **Les illustrations sont conceptuelles**; les instructions numériques sont la source de la vérité. Lisez toute une étape avant de prendre le crochet pour cette étape, surtout pour les rondelles ovales — une fois que la fenêtre est la mauvaise hauteur, la corriger oblige à défaire le tissu solide que vous préférez garder.
 
-Travaillez avec une bonne lumière. Pâle jaune cache les points manquants moins que la crème, mais il les cache encore mieux qu'une couleur contrastante. Si vous perdez la jointure, recherchez le petit -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Travaillez avec une bonne lumière. Pâle jaune cache les points manquants moins que la crème, mais il les cache encore mieux qu'une couleur contrastante. Si vous perdez la jointure, cherchez le petit « décrochement » de la maille coulée et replacez le marqueur dans la première vraie maille du nouveau tour avant de continuer.
 ### Étape 1 — Montrez avant de démarrer le tube
 Avec la couleur A et un crochet de 5,0 mm, chaîner environ 22 et travailler un rectangle sc solide au moins 12 cm de chaque côté. Relaxez le tissu, puis mesurez un intérieur carré de 10 cm sans l'étirer. Écrire les points et les lignes. Si vous êtes loin de 14 s / 16 rangs, changez la taille du crochet avant de chaîner la fondation pour le titulaire. Travaillez en option une deuxième bande dans le maille pour que vous sachiez à quel point votre grille sera ouverte.
 
 **Point de contrôle:** Vous avez des chiffres écrits pour la jauge solide, et vous savez si 48 points de suture seront assez larges pour les sacs que vous stockez.
 ### Étape 2 — Bande inférieure solide
-Avec la couleur A, **chain 48**. Poser la chaîne sur la table et vérifier qu'elle n'est pas tordue; joindre avec un point de glissement dans la première chaîne pour former un anneau.
+Avec la couleur A, **chaîne 48**. Poser la chaîne sur la table et vérifier qu'elle n'est pas tordue; joindre avec un point de glissement dans la première chaîne pour former un anneau.
 
-**Rounds 1–6:** Chaîne 1 (pas un point), tricoter une mc dans chaque point autour; joindre avec un point de glissement dans la première mc. **48 mc** chaque tour.
+**Tours 1–6 :** Chaîne 1 (pas un point), tricoter une mc dans chaque point autour; joindre avec un point de glissement dans la première mc. **48 mc** chaque tour.
 
 Cette tasse solide est la base fermée du support. Elle se trouve sous le futur ovale. Ne laissez pas un trou de fond ici. Placer un marqueur dans la première vraie sc de chaque tour et le déplacer.
 
 **Point de contrôle:** Six rondelles solides, 48 points à chaque fois, tissu debout comme un cylindre court.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-03.svg" alt="Solid maille serrée band that will hold the front oval opening." width="480" height="290" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-03.svg" alt="Bande pleine en mailles serrées qui portera l'ouverture ovale avant." width="480" height="290" loading="lazy" decoding="async" />
 </figure>
 Les six premiers tours sont en tissu solide seulement. Les trous de mailles carrées ouvertes viennent plus tard, au-dessus de l'ovale — ils ne font pas partie de cette bande inférieure.
-![Lower solid band under the mesh on the locked pale yellow holder](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-2.jpg "Illustration. Same locked holder: solid lower band under the open mesh.")
+![Bande pleine inférieure sous le filet du distributeur jaune pâle](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-2.jpg "Illustration. Le même distributeur : bande pleine inférieure sous le filet ouvert.")
 
 ### Étape 3 — Marquer et ouvrir l'ovale avant
 Pose le tube pour que la jonction se tienne à l'arrière. Sur le devant, marquez une portée continue de **12 points**. Ces marques sont la fenêtre ovale. Compter à partir de la jointure, de nombreux fabricants trouvent plus facile de sauter un nombre fixe de points de chaque côté de sorte que la fenêtre est centrée sur la moitié avant — par exemple, travailler environ 18 sc, marquer la prochaine 12, puis travailler les 18 restants — puis ajuster par un ou deux points si votre joint n'est pas parfaitement centré. Ce qui compte, c'est un front continu de 12, pas un compas parfait.
 
-**Round 7:** Chaîne 1, sc dans chaque point jusqu'aux marques, **chaîne 12**, sauter les 12 points marqués, sc dans chaque point restant; joindre. Vous avez toujours 48 positions autour de la ronde (36 s + un pont ch-12). Mettez un marqueur amovible dans la première chaîne du pont et un autre dans la dernière chaîne, de sorte que les prochaines rondes atterrissent sur le même espace.
+**Tour 7 :** Chaîne 1, sc dans chaque point jusqu'aux marques, **chaîne 12**, sauter les 12 points marqués, sc dans chaque point restant; joindre. Vous avez toujours 48 positions autour de la ronde (36 s + un pont ch-12). Mettez un marqueur amovible dans la première chaîne du pont et un autre dans la dernière chaîne, de sorte que les prochaines rondes atterrissent sur le même espace.
 
-**Rounds 8–14:** Répétez le même écart. Sc le long des deux côtés solides de l'ovale, et **chaîne 12** sur le front ouvert chaque tour. Ne remplissez pas encore la fenêtre avec sc. Huit rondelles ovales (7 à 14) donnent à l'ouverture une hauteur suffisante pour se comporter comme l'ovale horizontal sur le modèle fini. Si vous arrêtez après seulement trois ou quatre tours d'écart, la fenêtre se lit comme une fente courte. Si vous exécutez l'écart pour douze rondes ou plus, l'ouverture devient une grande fente qui peut s'étirer sous le poids du sac.
+**Tours 8–14 :** Répétez le même écart. Sc le long des deux côtés solides de l'ovale, et **chaîne 12** sur le front ouvert chaque tour. Ne remplissez pas encore la fenêtre avec sc. Huit rondelles ovales (7 à 14) donnent à l'ouverture une hauteur suffisante pour se comporter comme l'ovale horizontal sur le modèle fini. Si vous arrêtez après seulement trois ou quatre tours d'écart, la fenêtre se lit comme une fente courte. Si vous exécutez l'écart pour douze rondes ou plus, l'ouverture devient une grande fente qui peut s'étirer sous le poids du sac.
 
 Travaillez les ponts de la chaîne à une entreprise mais pas étrangler la tension. Les chaînes qui sont beaucoup plus lâches que le tissu sc font une disquette ovale; les chaînes qui sont beaucoup plus serrées pincent une fente au lieu d'une fenêtre utilisable. Correspondre la longueur de la chaîne à l'équerre débordée par les yeux : le pont doit s'asseoir au-delà de l'écart sans dessiner les poteaux latéraux vers l'intérieur.
 
 **Point de contrôle:** Tenez un sac d'épicerie souplement replié contre la fenêtre. Il devrait sembler passable sans forcer le tissu. Compter à nouveau : toujours 48 positions chaque tour.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-04.svg" alt="Lower front oval: skip twelve stitches and chain twelve for eight rounds." width="480" height="330" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-04.svg" alt="Ovale avant bas : sauter douze mailles et faire douze chaînettes pendant huit tours." width="480" height="330" loading="lazy" decoding="async" />
 </figure>
 
 ### Étape 4 — Renforcer le bord ovale
@@ -189,28 +189,28 @@ Avec la couleur A, travailler un tour de crochet unique uniformément autour de 
 
 Cette bordure empêche le tissu en maille d'étirer la fenêtre dans un regard déchiré plus tard. Sautez-le et l'ovale grandira chaque fois que vous tirerez un sac.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-05.svg" alt="Maille serrée reinforcement around the front oval opening." width="480" height="290" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-05.svg" alt="Renfort en mailles serrées autour de l'ouverture ovale avant." width="480" height="290" loading="lazy" decoding="async" />
 </figure>
 
-![Reinforced horizontal front oval on pale yellow solid band, closed bottom](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-3.jpg "Illustration. Front oval reinforced; bottom stays closed.")
+![Ovale avant horizontal renforcé sur une bande pleine jaune pâle, fond fermé](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-3.jpg "Illustration. L'ovale avant est renforcé ; le fond reste fermé.")
 
 ### Étape 5 — Fermer au-dessus de l'ovale et restaurer 48 points solides
-**Rounds 15–17:** Sur le premier de ces tours, tricoter sc à travers le haut de la fenêtre en plaçant une sc dans chacune des 12 chaînes du dernier pont, puis sc même sur le reste du tour pour revenir à un **48 sc** continu. Rejoignez. Travaillez deux tours de plus sur 48.
+**Tours 15–17 :** Sur le premier de ces tours, tricoter sc à travers le haut de la fenêtre en plaçant une sc dans chacune des 12 chaînes du dernier pont, puis sc même sur le reste du tour pour revenir à un **48 sc** continu. Rejoignez. Travaillez deux tours de plus sur 48.
 
 Vous avez maintenant un tissu solide en dessous et au-dessus de l'ovale, avec une ouverture horizontale renforcée sur la face avant seulement.
 
 **Point de contrôle :** Compter 48 sommets en V. L'ovale est une fenêtre dans le mur, pas un fond ouvert.
-### Étape 6 — Corps en mesh
-**Round 18:** Chaîne 4 (comptes en dc + ch 1), sauter le premier point (ou sauter au besoin pour maintenir la grille), puis `*dc in next stitch, ch 1, skip 1; repeat from *` autour. Rejoignez la troisième chaîne du début ch-4. Vous devriez avoir **24 espaces de maille**.
+### Étape 6 — Corps en filet
+**Tour 18 :** Chaîne 4 (comptes en dc + ch 1), sauter le premier point (ou sauter au besoin pour maintenir la grille), puis `*dc dans la maille suivante, ch 1, sauter 1 ; répéter depuis *` autour. Rejoignez la troisième chaîne du début ch-4. Vous devriez avoir **24 espaces de maille**.
 
-**Rounds 19–33:** Mesh even: mc dans chaque mc et sur chaque espace ch-1, avec ch 1 entre eux. C'est-à-dire **16 tours de maille**, y compris la 18e ronde.
+**Tours 19–33 :** Filet sans augmentation : mc dans chaque mc et sur chaque espace ch-1, avec ch 1 entre eux. C'est-à-dire **16 tours de maille**, y compris la 18e ronde.
 
 Gardez la jonction à l'arrière. Les mailles ouvertes grandissent rapidement; si vous voulez un support plus court, retirez des rondelles complètes en mailles par paires afin que la grille reste équilibrée. Si vous voulez un support plus grand, ajoutez des rondelles de mailles complètes et remesurez avant la jante supérieure.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-06.svg" alt="Sixteen mesh rounds at twenty-four spaces." width="480" height="368" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-06.svg" alt="Seize tours de filet à vingt-quatre espaces." width="480" height="368" loading="lazy" decoding="async" />
 </figure>
 
-![Pale yellow open square mesh body above the front oval, same product](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-4.jpg "Illustration. Mesh body rising above the front oval.")
+![Corps en filet carré ouvert jaune pâle au-dessus de l'ovale avant, même modèle](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-4.jpg "Illustration. Le corps en filet monte au-dessus de l'ovale avant.")
 
 ### Étape 7 — Mesurer le tube avant la jante
 Pose la pièce à plat sans étirer. Mesure:
@@ -221,21 +221,21 @@ Pose la pièce à plat sans étirer. Mesure:
 
 Aux numéros de planification de l'échantillon, vous voulez environ **32–36 cm** de hauteur du corps, à l'exclusion des sangles et environ **15 cm** de largeur plate. Crochet tissu est doux, donc traitez-les comme des cibles, pas des tolérances d'usine. Tester plusieurs sacs repliés à travers le haut sans emballer le cylindre dur.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-tension.svg" alt="Measure flat width near fifteen centimeters." width="480" height="270" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-tension.svg" alt="Mesurez une largeur à plat proche de quinze centimètres." width="480" height="270" loading="lazy" decoding="async" />
 </figure>
 **Point de contrôle:** Chambre pour les sacs lâches, un front ovale clair, et des murs qui ne sont pas encolure à la jointure.
 ### Étape 8 — Jante supérieure solide
-**Round 34:** Restaurer le tissu solide en travaillant une mc dans chaque mc et une mc dans chaque espace de ch-1 autour — **48 mc**. Rejoignez.
+**Tour 34 :** Restaurer le tissu solide en travaillant une mc dans chaque mc et une mc dans chaque espace de ch-1 autour — **48 mc**. Rejoignez.
 
-**Rounds 35–38:** Chaîne 1, sc dans chaque point; joindre. Quatre autres rondelles solides après le tour de conversion donnent une bouche de chargement ferme. Attachez-vous, ou gardez le fil attaché si vous commencez la première sangle immédiatement à partir d'une portée marquée.
+**Tours 35–38 :** Chaîne 1, sc dans chaque point; joindre. Quatre autres rondelles solides après le tour de conversion donnent une bouche de chargement ferme. Attachez-vous, ou gardez le fil attaché si vous commencez la première sangle immédiatement à partir d'une portée marquée.
 
 Gardez la tension sc support mais pas si serré que la bouche s'effondre. Si la jante se coupe vers l'intérieur, refaites ces rondelles avec une tension légèrement plus faible ou un crochet de 0,5 mm de plus pour la jante seulement.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-07.svg" alt="Five maille serrée rounds form the firm top rim." width="480" height="270" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-07.svg" alt="Cinq tours de mailles serrées forment le bord supérieur ferme." width="480" height="270" loading="lazy" decoding="async" />
 </figure>
 **Point de contrôle:** La jante supérieure est de 48 s pour cinq rondelles de tissu solide (conversion + quatre rondelles paires, ou cinq rondelles paires si vous comptez le tour 34 comme le premier de cinq - garder vos notes cohérentes).
 ### Étape 9 — Deux sangles intégrées
-Marquez deux ** face** travées de **6 points** sur la jante supérieure. L'ovale doit être orienté vers l'avant entre ces racines de la sangle de sorte que les citrons et la fenêtre s'accrochent vers la pièce. "Opposite" signifie à peu près la moitié de la circonférence à l'écart — environ 24 points depuis le début d'une portée de 6 points jusqu'au début de l'autre — et non pas deux touffes voisines du même côté de la jante.
+Marquez deux travées **opposées** de **6 points** sur la jante supérieure. L'ovale doit être orienté vers l'avant entre ces racines de la sangle de sorte que les citrons et la fenêtre s'accrochent vers la pièce. « Opposées » signifie à peu près la moitié de la circonférence à l'écart — environ 24 points depuis le début d'une portée de 6 points jusqu'au début de l'autre — et non pas deux touffes voisines du même côté de la jante.
 
 **Chaque sangle:** Joindre la couleur A (si nécessaire) dans le premier des six points de suture. Travaillez à travers ces 6 points pour **environ 20 rangs**, enchaîné 1 et tournant à la fin de chaque rang (la chaîne tournante ne compte pas). Gardez les bords droits; si la sangle se rétrécit, vous sautez le premier ou le dernier point après le virage. Attachez-vous avec une longue queue à coudre sur chaque sangle.
 
@@ -243,12 +243,12 @@ Avant de coudre les bouts, accrochez le tube vide sur votre bouton prévu avec d
 
 Coudre les deux bouts de la sangle ensemble pour environ **2 cm** donc les deux accrocher sur **un** bouton. Passer l'aiguille à travers les deux couches de pointe plusieurs fois, puis tisser les queues de couture en arrière à travers plusieurs rangées de sangles. En option, replacez la jointure avec un court morceau de coton sur le mauvais côté pour une sécurité supplémentaire. Ne comptez pas sur un seul noeud à l'extrémité. La charge de travail sécuritaire de cette jointure n'a pas été testée sur ce site; traiter le support comme un stockage de lumière seulement.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-08.svg" alt="Two six-stitch straps, tips sewn together for one knob." width="480" height="310" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-08.svg" alt="Deux sangles de six mailles, extrémités cousues ensemble pour un seul bouton." width="480" height="310" loading="lazy" decoding="async" />
 </figure>
 
-![Dual pale yellow straps on the same mesh holder](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-5.jpg "Illustration. Two integrated straps on the locked model.")
+![Deux sangles jaune pâle sur le même distributeur en filet](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-5.jpg "Illustration. Deux sangles intégrées sur le modèle retenu.")
 
-![Dual pale yellow straps on a wooden cabinet knob, same finished holder](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-14.jpg "Illustration. Two straps on one knob.")
+![Deux sangles jaune pâle sur un bouton de meuble en bois, même distributeur terminé](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-14.jpg "Illustration. Deux sangles sur un seul bouton.")
 **Point de contrôle:** Le support vide s'accroche droit sur un bouton fixe. L'ovale s'éteint. Ni la sangle n'est tordue.
 ### Étape 10 — Trois citrons farcis
 Faites **trois** citrons identiques dans la couleur B. Travaillez en rondelles continues ou en rondelles jointes — choisissez une méthode et restez cohérents.
@@ -261,15 +261,15 @@ Faites **trois** citrons identiques dans la couleur B. Travaillez en rondelles c
 8. (sc, dec) autour de → 12.
 9. Déc vers → 6. Fermer, tisser la fin à travers les boucles restantes, enterrer la queue.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-09.svg" alt="Amigurumi lemon rounds. Make three." width="480" height="398" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-09.svg" alt="Tours du citron amigurumi. En faire trois." width="480" height="398" loading="lazy" decoding="async" />
 </figure>
 
-![Close-up of one stuffed crochet lemon with sage-olive leaf](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-6.jpg "Illustration. One 3D lemon appliqué with leaf.")
+![Gros plan sur un citron rembourré au crochet avec une feuille vert sauge olive](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-6.jpg "Illustration. Un citron appliqué en relief avec sa feuille.")
 **Point de contrôle:** Trois petits ovales de taille semblable, fermement farcis, sans grandes ouvertures au début du cycle magique.
 ### Étape 11 — Feuilles
 Faire **5 ou 6** feuilles en couleur C. Pour chaque feuille : **chaîne 8**. Retravailler le long de la chaîne, placer `sl st, sc, hdc, dc, hdc, sc, sl st` (régler par un seul point si votre chaîne en a besoin afin que les points de la feuille s'assoient proprement). Attachez-vous avec une queue à coudre.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-10.svg" alt="Leaf on a chain of eight in sage-olive green." width="480" height="300" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-10.svg" alt="Feuille sur une chaînette de huit, en vert sauge olive." width="480" height="300" loading="lazy" decoding="async" />
 </figure>
 
 ### Étape 12 — Placez les citrons sur le devant
@@ -277,31 +277,31 @@ Coudre **un citron** sur la maille supérieure devant et un **paire** plus bas s
 
 Ce placement correspond à l'illustration terminée : un citron haut, deux clusters en bas à droite au-dessus de la fenêtre. Si votre ovale se trouve légèrement hors du centre, déplacez tout le groupe de citron pour qu'il se lise toujours comme la face avant.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-11.svg" alt="One lemon high, pair lower above the oval." width="480" height="380" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-11.svg" alt="Un citron en haut, une paire plus bas au-dessus de l'ovale." width="480" height="380" loading="lazy" decoding="async" />
 </figure>
 
-![Three lemons placed on the pale yellow mesh holder above the front oval](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-7.jpg "Illustration. Lemon placement matching the finished model.")
+![Trois citrons placés sur le distributeur en filet jaune pâle, au-dessus de l'ovale avant](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-7.jpg "Illustration. Placement des citrons conforme au modèle terminé.")
 
-![Front of the holder showing lemons and oval](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-22.jpg "Illustration. Lemons and front oval on the finished holder.")
+![Devant du distributeur avec les citrons et l'ovale](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-22.jpg "Illustration. Les citrons et l'ovale avant sur le distributeur terminé.")
 **Point de contrôle:** Trois citrons, feuilles attachées, ovales encore entièrement utilisables et non cousues fermées.
 ### Étape 13 — Charger les sacs du haut et tirer de l'ovale
 Recueillir des sacs d'épicerie propres et secs et vérifier qu'il ne reste aucun objet ou liquide tranchant. Aplatissez chaque sac, portez les poignées vers le corps, puis roulez ou pliez-le de façon à entrer dans l'ouverture supérieure sans force. Placez le premier sac de sorte qu'une petite partie à saisir puisse être atteinte par l'ovale avant, puis ajoutez les sacs suivants doucement depuis le haut.
 
 Accrochez les deux sangles sur un bouton fixe. Tirez un sac dans l'ovale avec une main tandis que l'autre place le distributeur si nécessaire. Il s'agit d'un distributeur de stockage, non d'un mécanisme automatique à la fois garanti : la douceur dépend de la texture du sac, du pliage, de la charge et de la taille de votre ovale.
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-12.svg" alt="Bags load at the top and leave through the front oval." width="480" height="380" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-12.svg" alt="Les sacs entrent par le haut et sortent par l'ovale avant." width="480" height="380" loading="lazy" decoding="async" />
 </figure>
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-install.svg" alt="Hang both straps on a fixed cabinet knob." width="480" height="410" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-install.svg" alt="Accrochez les deux sangles à un bouton de meuble fixe." width="480" height="410" loading="lazy" decoding="async" />
 </figure>
 **Point de contrôle:** Les sacs restent à l'intérieur lorsqu'ils sont intacts, mais peuvent être enlevés sans déchirer la bordure ovale ou enfiler les sangles du bouton.
 ### Étape 14 — Terminer, vérifier les dimensions et installer en toute sécurité
 Après tissage dans toutes les queues, lisser le cylindre à la main et vérifier les jointures lâches à l'ovale, les racines de la sangle et les coutures de citron. Mesurer la longueur du corps, la largeur plate et l'ouverture ovale ** sur l'élément fini réel**. Montez le support sur un bouton ou un crochet d'armoire à son selon les instructions du matériel. Gardez le distributeur loin d'un poêle ou d'une autre source de chaleur, et hors de portée des petits enfants ou des animaux de compagnie qui pourraient tirer des sacs en plastique sans. Ne conservez pas de nourriture, d'ustensiles pointus ou d'objets lourds à l'intérieur.
-![Finished pale yellow lemon mesh bag holder](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-21.jpg "Illustration. Finished dual-strap lemon mesh holder.")
+![Distributeur de sacs en filet jaune pâle terminé, avec ses citrons](../../../assets/articles/how-to-crochet-a-plastic-bag-holder-21.jpg "Illustration. Le distributeur terminé, en filet, avec deux sangles et des citrons.")
 
 <figure class="diagram">
-<img src="/diagrams/bag-holder-step-14.svg" alt="Final check against the locked finished design." width="480" height="200" loading="lazy" decoding="async" />
+<img src="/diagrams/bag-holder-step-14.svg" alt="Vérification finale par rapport au modèle terminé retenu." width="480" height="200" loading="lazy" decoding="async" />
 </figure>
 **Point de contrôle:** Ouvrages ovales avant, doubles sangles restent en place sur un bouton, trois citrons face vers l'avant, et le support correspond à la conception verrouillée — pas une version bas-pull ou une seule boucle.
 ## Comment juger le distributeur dans l'usage quotidien
@@ -320,7 +320,7 @@ Enregistrez quatre numéros sur un bout de papier ou dans votre téléphone :
 
 Ces quatre chiffres vous permettent de redimensionner le prochain intelligemment. Si l'ovale était parfait mais que le tube était court, ajouter des rondelles de mailles seulement. Si le tube était fin mais que l'ovale se sentait serré, reconsidérer la tension de la chaîne ou la portée de 12 points sur un nouvel échantillon plutôt que d'étirer la fenêtre finie jusqu'à ce que la bordure s'éclaircisse.
 ### Redimensionnement sans rupture de la conception
-Si vous préférez un modèle ** plus court**, retirez les ronds de mailles complets avant le bord et gardez la logique ovale et sangle inchangée. L'élimination des rondelles de fond solides est plus risquée parce que l'ovale a besoin d'un tissu suffisamment solide pour garder la fenêtre dans le mur plutôt qu'à la base. Pour une version **Taller**, ajoutez des rondelles complètes et vérifiez si la position du bouton est toujours confortable. Pour une version **large**, n'ajoutez pas simplement des chaînes de fondation aléatoires : le nombre de sauts ovales, la répétition des mailles et l'espacement des sangles doivent tous être recalculés pour votre jauge. Une approche réalisable est de choisir une nouvelle circonférence uniforme divisible par 2 (pour que les espaces de maille restent stables), placer l'ovale comme environ un quart de cette circonférence, et garder chaque sangle environ un huitième de la circonférence large — puis regarder et réviser avant que vous appelez les nouveaux numéros finals.
+Si vous préférez un modèle ** plus court**, retirez les ronds de mailles complets avant le bord et gardez la logique ovale et sangle inchangée. L'élimination des rondelles de fond solides est plus risquée parce que l'ovale a besoin d'un tissu suffisamment solide pour garder la fenêtre dans le mur plutôt qu'à la base. Pour une version **plus haute**, ajoutez des rondelles complètes et vérifiez si la position du bouton est toujours confortable. Pour une version **large**, n'ajoutez pas simplement des chaînes de fondation aléatoires : le nombre de sauts ovales, la répétition des mailles et l'espacement des sangles doivent tous être recalculés pour votre jauge. Une approche réalisable est de choisir une nouvelle circonférence uniforme divisible par 2 (pour que les espaces de maille restent stables), placer l'ovale comme environ un quart de cette circonférence, et garder chaque sangle environ un huitième de la circonférence large — puis regarder et réviser avant que vous appelez les nouveaux numéros finals.
 
 Les hypothèses qui ne sont pas visibles dans l'illustration finie sont documentées dans les notes de produit pour cette page : les pointes de la sangle sont cousues ensemble pour un bouton; l'ovale est formé par l'enchaînement à travers les points avant décrochés pour huit tours; les tailles proviennent de jauge indiquée plutôt que d'un échantillon testé en fil sur ce site.
 ## Dépannage : qu'est-ce qui s'est passé ?
@@ -330,14 +330,14 @@ Ce modèle est en tissu solide fermé. Si les sacs tombent à travers, soit vous
 ### Les sacs ne passeront pas à travers l'ovale
 Assurez-vous de ne pas farcir le support trop étroitement. Confirmez que vous avez enchaîné 12 et que vous avez sauté 12 pour huit rondes, puis renforcé le bord. Si la fenêtre réelle mesure beaucoup plus petit que prévu, comparez votre tension de chaîne et jauge sc; refait la section ovale plutôt que de couper le crochet.
 ### Les éruptions ovales dans un trou doux
-Les ponts de chaîne étaient trop lâches, ou le round de renfort a été ignoré. Reconstruisez la fenêtre avec des chaînes plus fermes et une bordure en sc complète d'environ 40 points.
+Les ponts de chaîne étaient trop lâches, ou le tour de renfort a été ignoré. Reconstruisez la fenêtre avec des chaînes plus fermes et une bordure en sc complète d'environ 40 points.
 ### Mon corps se rétrécit vers le haut
 Vous avez peut-être manqué le premier point après une jointure, en traitant la chaîne de départ comme un point ou en laissant tomber des mailles. Mettez un marqueur dans la première vraie maille de chaque tour. Placez le tube à plat tous les quelques tours, comptez 48 hauts solides ou 24 mailles, et corrigez les erreurs avant de continuer.
 ### Le maillage ressemble à des diamants au lieu de carrés
 Vous empilez probablement DC au mauvais endroit par rapport au ch-1 précédent. Visez les poteaux verticaux sur les poteaux afin que les trous lisent comme des carrés ouverts, correspondant à l'illustration terminée.
 ### Une seule sangle, ou les extrémités du support
-Ce modèle a besoin de **deux** sangles de spans de 6 points opposés, des bouts joints pour un bouton. Si les deux racines s'assoient sur le même côté du bord, l'ovale tournera vers le mur. Recollez ou recroquez pour que la fenêtre se tourne vers l'avant.
-### Les citrons sag ou spin
+Ce modèle a besoin de **deux** sangles partant de travées de 6 points opposées, des bouts joints pour un bouton. Si les deux racines s'assoient sur le même côté du bord, l'ovale tournera vers le mur. Recollez ou recroquez pour que la fenêtre se tourne vers l'avant.
+### Les citrons s'affaissent ou tournent
 Coudre à travers plusieurs mailles et passer un deuxième passage dans le tissu de citron. Un point au bout ne suffit pas pour une application farcie.
 ### Le fil est trop doux pour un tube rempli
 Choisissez un coton lisse et fermement tordu. Un fil souple et souple permet à un tube rempli de s'étirer et peut attraper les bords du sac. Swatch et accrocher un court essai avec quelques sacs propres pliés avant de décider s'il faut refaire la version finale plus ferme.
@@ -378,4 +378,4 @@ Regardez le distributeur fini de l'avant, du côté et du dessous. Les mailles j
 
 La récompense de ce projet pratique est une routine quotidienne répétable: plier un sac d'épicerie, le glisser dans le haut, et tirer un à travers l'ovale avant au besoin. Un support propre peut rendre cette petite routine plus facile et garder un placard encombré plus organisé.
 ## Suivant
-Si la tension des mailles ne se sent toujours pas connue, revisiter [how to keep a consistent gauge](/crochet-gauge/). Pour les shorthands à mailles pendant que vous travaillez l'ovale et les sangles, gardez le [crochet abbreviations chart](/crochet-abbreviations-chart/) à proximité. Pour un autre projet à l'échelle de la cuisine qui pratique les cycles, voir le [granny square tote](/how-to-crochet-a-granny-square-tote/).
+Si la tension des mailles ne se sent toujours pas connue, revisiter [comment garder un échantillon régulier](/crochet-gauge/). Pour les abréviations de points pendant que vous travaillez l'ovale et les sangles, gardez le [tableau des abréviations du crochet](/crochet-abbreviations-chart/) à proximité. Pour un autre projet à l'échelle de la cuisine qui pratique les cycles, voir le [cabas en granny squares](/how-to-crochet-a-granny-square-tote/).

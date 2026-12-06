@@ -126,7 +126,7 @@ Catenella 27.
 
 **Cucitura:** Trova il centro del bordo a catenella. Fissalo al centro dell'estremità del tallone. Cuci 14 maglie sul lato del tallone, poi 6 maglie su ciascun lato sulle ultime 8 file della suola. La parete si alza intorno al tallone. Il bordo superiore resta aperto.
 
-![Breve linguetta del tallone sull'estremità non segnata della suola](../../../assets/articles/how-to-crochet-slippers-4.jpg "Illustration. Il tallone è l'estremità non segnata.")
+![Breve linguetta del tallone sull'estremità non segnata della suola](../../../assets/articles/how-to-crochet-slippers-4.jpg "Illustrazione. Il tallone è l'estremità non segnata.")
 
 ## Fase 4: finitura
 

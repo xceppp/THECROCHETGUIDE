@@ -35,8 +35,6 @@ US uncinetto termini durante tutto. US singolo uncinetto è Regno Unito doppio u
 6. Aggiungere un anello a catena corta che clip a una borsa.
 7. Ricamare la faccia in modo che nulla possa staccare e essere ingoiato.
 
-#
-
 ## Quale AirPods caso questo si adatta
 Misurare il proprio caso con il coperchio chiuso. Questa misura è l'unica guida affidabile. La tabella controlla le cifre contro Apple per i tre casi che questo modello mira. I conteggi di inizio sono lavorati da ogni impronta al calibro di esempio di 4 uncinetto singolo al pollice.
 
@@ -79,8 +77,6 @@ Apple pubblica queste cifre per il caso di ricarica [AirPods Pro 2 USB‐C](  CE
 2. Se i punti sono sciolti e gappy, goccia a un gancio di 3,75 mm o 3,5 mm.
 3. Lasciare i conti scritti da soli su quel primo cambiamento. Il gancio è la riparazione.
 
-#
-
 ## Prima di iniziare: manometro e vestibilità
 
 #### Due manometri, due lavori
@@ -121,8 +117,6 @@ L'esempio lavorato utilizza 4 mb al pollice e 5 giri al pollice.
 4. Tondo al numero più vicino.
 5. Utilizzare la formula di conteggio base qui sotto: tondo 2 totale = 2 × (lato stretto) + 12.
 
-#
-
 ## Come si costruisce il caso
 
 #### Un tubo a fondo piatto
@@ -150,8 +144,6 @@ Lavorare in una spirale senza unire, e mantenere un marcatore nel primo punto di
 ### Fase 1: la base ovale
  CEPROT0000 
 
-#
-
 Lavorare entrambi i lati lunghi della catena di fondazione e mettere tre punti in ogni fine per girare l'angolo.
 
  CEPROT0052   ch 10. Etichetta le catene da 1 a 10 dal gancio verso il nodo di scivolamento; la catena 1 è saltata.
@@ -177,8 +169,6 @@ Lavorare entrambi i lati lunghi della catena di fondazione e mettere tre punti i
 | Cerchio ondulato | Più dei gruppi finali | Aumenta la sinistra delle due estremità |
 
 ### Fase 2: il corpo
-#
-
  CEPROT0055   mb in ogni punto intorno. (26 ogni giro)
 
 #### Metti la custodia nel tubo
@@ -187,8 +177,6 @@ Lavorare entrambi i lati lunghi della catena di fondazione e mettere tre punti i
 3. Fermare quando la cucitura del coperchio cancella il bordo, quindi il coperchio rimane libero di aprire.
 4. Aspettatevi sei giri per raggiungere la cucitura sul caso esempio.
 5. Utilizzare qualsiasi conteggio copre il vostro caso alla sua cucitura.
-
-#
 
 ### Fase 3: il pattino e il pulsante
  CEPROT0002  
@@ -209,11 +197,7 @@ Il pattino viene lavorato avanti e indietro su 7 punti sul retro del cerchio, i 
 5. Puliscilo per tenere il caso per il trasporto.
 6. Sbuccialo e ripiegalo per lasciare il coperchio libero.
 
-#
-
 ### Fase 4: le orecchie
-#
-
 Facciamo due. Ogni orecchio è un piccolo triangolo lavorato piatto, perdendo un punto ad ogni bordo fino a che non punti.
 
  CEPROT0059   ch 7, a partire dal secondo ch dal gancio, mb 6. Cat 1, turn. (6)
@@ -226,8 +210,6 @@ Facciamo due. Ogni orecchio è un piccolo triangolo lavorato piatto, perdendo un
 
 Allontanatevi, lasciando una lunga coda per cucire.
 
-#
-
 ### Fase 5: montaggio e la faccia del gatto
 
 #### Cucire, ricamo, poi il loop
@@ -237,8 +219,6 @@ Allontanatevi, lasciando una lunga coda per cucire.
 4. Tenere la faccia piana e cucire giù. Non usare occhi di plastica. Possono staccarsi e sono un rischio soffocante intorno ai bambini e animali domestici.
 5. Per il ciclo di trasporto, ch 12, unire in un anello con un punto di slittamento, e cucirlo alla parte posteriore sotto la patta.
 6. Aggiungere una piccola zucca vicino all'orlo se vi piace: alcuni punti arancioni riuniti in un urto con un top verde.
-
-#
 
  CEPROT0004  
 
@@ -322,8 +302,6 @@ Traduzione:
 3. Prendere il caso fuori prima di lavarsi.
 4. Lavare a mano fresco e asciutto piatto. Il cotone può restringere e girare uno snug accogliente troppo piccolo.
 
-#
-
 ## Montare il pattino prima di fare il buco del bottone
 
 #### Utilizzare il caso come modulo
@@ -394,8 +372,6 @@ Traduzione:
 3. Round 2 è il round che raggiunge l'esempio lavorato di 26.
 4. Se ti fermi dopo il giro 1 e provi a sopportare la parete, la manica è di quattro punti a breve dell'esempio e il caso combatterà l'apertura.
 
-#
-
 #### Le altre due parti usano la stessa regola
 1. Mantenere la stessa etichettatura. Cambia la lunghezza della catena.
 2. Per gli AirPods 4 esempio, utilizzare 22 punti, lato dritto 5, catena di fondazione 8.
@@ -408,8 +384,6 @@ Traduzione:
 | AirPods Pro 2 ha funzionato esempio | 26 | 7 | ch 10 |
 3 | 24 | 6 | ch 9 |
 | AirPods 4 | 22 | 5 | ch 8
-
-#
 
 ## Come vedere il giro 2
 
@@ -512,8 +486,6 @@ Traduzione:
 7. Non aggiungere giri per abbinare l'esempio se la vostra cucitura è già chiara.
 8. Non fermatevi al 8 round se la vostra cucitura è ancora sepolta.
 
-#
-
 #### Guarda dal lato
 1. Guarda il caso dal lato, non solo dall'alto.
 2. Dall'alto, un cerchio alto può sembrare un colletto pulito.
@@ -597,8 +569,6 @@ Traduzione: Quello che hai lavorato Dove si trova il buco
 7. Se l'esempio è cinque righe semplici già raggiungere quel punto, la riga 6 è il buco del bottone, come lo scrive il modello.
 8. Se il manometro della riga è più breve, aggiungere righe semplici di sette e mantenere la riga del buco del bottone stesso come singolo uncinetto 2, catena 2, saltare 2, singolo uncinetto 3.
 9. Non allargare la patta per farlo raggiungere. La larghezza e la lunghezza sono problemi diversi.
-
-#
 
 #### Controllare il cucito dall'interno
 1. Aprire la patta e guardare dentro.
@@ -717,8 +687,6 @@ Traduzione: Quello che hai lavorato Dove si trova il buco
 1. risolvere un problema alla volta.
 2. Fissare la base prima della parete, la parete prima della patta, e la patta prima del viso.
 3. Ricamo su una manica che non si adatta è il lavoro che estrarrete.
-
-#
 
 #### Il caso non entrerà
 1. Guarda prima se la base è ancora rotonda 1.

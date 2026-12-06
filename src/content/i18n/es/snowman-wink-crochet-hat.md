@@ -26,7 +26,7 @@ Las medidas de abajo salen de la muestra escrita, no de una pieza terminada. La 
 
 Términos de EE. UU. El half double crochet de EE. UU. es el medio punto alto. Los nombres están en la [tabla de abreviaturas](/crochet-abbreviations-chart/).
 
-![Gorro morado intenso a crochet con cara blanca, un guiño, nariz naranja y un pompón lavanda sobre una manta crema](../../../assets/articles/snowman-wink-crochet-hat-result.jpg "El gorro previsto: copa morada intensa, banda blanca con un guiño y pompón lavanda.")
+![Gorro morado intenso a crochet con cara blanca, un guiño, nariz naranja y un pompón lavanda sobre una manta crema](../../../assets/articles/snowman-wink-crochet-hat-result.jpg "Ilustración. El gorro previsto: copa morada intensa, banda blanca con un guiño y pompón lavanda.")
 
 ## Qué vas a hacer
 

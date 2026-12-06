@@ -22,13 +22,13 @@ La plupart des citrouilles au crochet sont rondes, qui est une mauvaise forme po
 
 Vous obtenez ces côtes gratuitement en travaillant latéralement dans la boucle arrière seulement. Pas de changement de couleur, pas de nombre de côtes, et un pli fait la poche.
 
-C'est l'un des cinq modèles du [Halloween crochet wallet collection](/halloween-crochet-wallets/), et le plus indulgent pour un premier projet.
+C'est l'un des cinq modèles du [collection de portefeuilles d'Halloween au crochet](/halloween-crochet-wallets/), et le plus indulgent pour un premier projet.
 
 La taille finie et l'ajustement de la carte ici sont élaborés à partir de la jauge d'exemple plutôt que mesuré à partir d'un portefeuille fini, donc swatch dans les boucles arrière (ces lignes courent plus court) et glisser une vraie carte bancaire avant de plier. Une carte bancaire américaine standard est de 3,370 par 2,125 pouces, la taille ISO/IEC 7810 ID-1.
 ## Matériaux
-- **Fils en poids (CYC 4) en orange. Le coton montre les côtes les plus croustillantes. [Yarn weight chart](/yarn-weight-chart/).
-- **Scraps** de noir pour le visage et vert pour la tige et l'onglet.
-- **US G/6 (4.0 mm) crochet**, ou la taille qui donne la jauge. [Hook size chart](/crochet-hook-size-conversion-chart/).
+- **Fils en poids (CYC 4) en orange. Le coton montre les côtes les plus croustillantes. [Tableau des grosseurs de fil](/yarn-weight-chart/).
+- **Restes de fil** de noir pour le visage et vert pour la tige et l'onglet.
+- **US G/6 (4.0 mm) crochet**, ou la taille qui donne la jauge. [Tableau des tailles de crochet](/crochet-hook-size-conversion-chart/).
 - **Un customisé**, 3/8 po (10 mm) et un fil.
 - Aiguille, ciseaux, marqueur de point, une carte.
 #### Peser une montre arrière
@@ -42,7 +42,7 @@ Une montre à simple crochet n'utilise pas la même quantité de fil par pouce q
 </div>
 
 ## Abréviations et sutures
-termes US. Voir [abbreviations chart](/crochet-abbreviations-chart/).
+termes US. Voir [tableau des abréviations](/crochet-abbreviations-chart/).
 
 Abréviation
 - Oui.
@@ -60,15 +60,15 @@ Un seul crochet trois ensemble: tirer une boucle dans chacun des 3 points, filer
 4. Mettez le premier crochet unique dans le premier point de la rangée ci-dessous, pas dans la chaîne.
 <div class="warning">
 
-A maille serrée worked into the turning chain makes the row 21. That edge grows a bump every row. The chain 1 is not a stitch.
+Une maille serrée travaillée dans la chaînette de tour porte le rang à 21. Ce bord gagne une bosse à chaque rang. La chaîne 1 ne compte pas comme une maille.
 
 </div>
 
 ## Taille et jauge
-**Gauge:** 16 sc et 20 lignes = 4 en un seul crochet, par exemple.
+**Échantillon :** 16 sc et 20 lignes = 4 en un seul crochet, par exemple.
 #### Swatch dans les boucles arrière avant de faire confiance à la bande
 1. Travaillez la montre en BLO. L'écartement de ligne en boucle arrière peut différer du simple crochet.
-2. Mesurez le milieu de la montre, comme le montre le [gauge guide](/crochet-gauge/).
+2. Mesurez le milieu de la montre, comme le montre le [guide de l'échantillon](/crochet-gauge/).
 3. Passez les points de suture lorsque vous mesurez. Ils mentent, et ils placeront une fausse rangée compte si vous les incluez.
 #### Qu'est-ce que les 20 points ensemble, et ce que les lignes ensemble
 1. Tricoter la pièce latéralement.
@@ -85,8 +85,8 @@ L'arrêt de 4,25 pouces est la bande, sur une rangée uniforme. Le chiffre 22 es
 ## Comment lire la pièce latérale
 La citrouille est un rectangle avec les côtes court, puis plié une fois. Rien dans la construction n'est rond.
 <figure class="diagram">
-<img src="/diagrams/pumpkin-wallet-guide-map.svg" alt="A rectangle labeled stitch 1 at the front rim, the fold between stitch 10 and stitch 11, and stitch 20 at the back rim. Rows run from row 1 to the last even row and set the 4.25 inch width." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Stitch 1 is the front rim on every row. The fold never moves.</figcaption>
+<img src="/diagrams/pumpkin-wallet-guide-map.svg" alt="Un rectangle avec la maille 1 indiquée au bord avant, le pli entre la maille 10 et la maille 11, et la maille 20 au bord arrière. Les rangs vont du rang 1 au dernier rang pair et donnent la largeur de 4,25 pouces." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. La maille 1 est au bord avant sur chaque rang. Le pli ne bouge jamais.</figcaption>
 </figure>
 
 #### Arrête si le tissu laisse cette forme
@@ -168,13 +168,13 @@ Le pli reste entre le point 10 et le point 11 même lorsqu'un tour retourne le t
 </div>
 
 #### Regardez une rangée floue avant de continuer
-1. Ouvrez le [abbreviations chart](/crochet-abbreviations-chart/) si une rangée de lettres commence à brouiller. Vérifiez sc, BLO, et sc3tog là.
-2. Ouvrez le [gauge guide](/crochet-gauge/) pour mesurer le milieu d'un swatch de sorte que les points de bord, qui sont couchés, ne fixent pas votre nombre de rangées.
+1. Ouvrez le [tableau des abréviations](/crochet-abbreviations-chart/) si une rangée de lettres commence à brouiller. Vérifiez sc, BLO, et sc3tog là.
+2. Ouvrez le [guide de l'échantillon](/crochet-gauge/) pour mesurer le milieu d'un swatch de sorte que les points de bord, qui sont couchés, ne fixent pas votre nombre de rangées.
 ## À quoi devraient ressembler les côtes
 
 <figure class="diagram">
-<img src="/diagrams/pumpkin-wallet-guide-ribs.svg" alt="Pairs of rows shown as alternating bars. Row 1 uses both loops. Later rows use the back loop only. Twenty-two even rows make about eleven ribs. The note says to measure 4.25 inches and not stop on an odd row." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Two rows, one rib. Stop on an even row at 4.25 inches.</figcaption>
+<img src="/diagrams/pumpkin-wallet-guide-ribs.svg" alt="Des paires de rangs dessinées en bandes alternées. Le rang 1 se travaille dans les deux brins. Les rangs suivants se travaillent dans le brin arrière seulement. Vingt-deux rangs donnent environ onze côtes. La note indique de mesurer 4,25 pouces et de ne pas s'arrêter sur un rang impair." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Deux rangs, une côte. Arrêtez sur un rang pair à 4,25 pouces.</figcaption>
 </figure>
 
 #### La ligne 1 est la seule ligne lisse
@@ -249,7 +249,7 @@ Un fil de travail serré raccourcit la lecture. La poche s'arrête alors à moin
 2. Comptez 20 à la fin de la ligne 2, ligne 4, et chaque ligne même après cela.
 3. Comptez chaque rangée si vos tours ne sont pas fiables.
 4. Comptez toutes les rangées une fois les bords droits.
-5. Rappelez-vous que la chaîne 1 au début de la rangée n'est pas un point. Pour cette raison, le [abbreviations chart](/crochet-abbreviations-chart/) énumère séparément ch et sc.
+5. Rappelez-vous que la chaîne 1 au début de la rangée n'est pas un point. Pour cette raison, le [tableau des abréviations](/crochet-abbreviations-chart/) énumère séparément ch et sc.
 
 Compte à la fin de la rangée Que s'est-il passé ?
 - Oui.
@@ -379,16 +379,16 @@ Une couture à l'envers cache le jogging jusqu'à ce que tu tournes la poche. L'
 ### Étape 1: la première rangée, les deux boucles
 
 <figure class="diagram">
-<img src="/diagrams/pumpkin-wallet-sideways.svg" alt="Stitches run from the front rim at stitch 1 to the back rim at stitch 20. Rows run from row 1 to the last row. The fold is between stitch positions 10 and 11." width="480" height="980" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Rows run up and down. The fold runs across the middle of every row.</figcaption>
+<img src="/diagrams/pumpkin-wallet-sideways.svg" alt="Les mailles vont du bord avant, maille 1, au bord arrière, maille 20. Les rangs vont du rang 1 au dernier rang. Le pli se trouve entre les mailles 10 et 11." width="480" height="980" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Les rangs vont de haut en bas. Le pli traverse le milieu de chaque rang.</figcaption>
 </figure>
 
 <figure class="diagram">
-<img src="/diagrams/pumpkin-wallet-ribbing.svg" alt="Diagramme. A close-up of the top of a maille serrée, with the hook in the back loop and the front loop left as a ridge. Three swatch options: back loop every row for 11 ribs over 22 rows, both loops for a flat face, or two shades of orange changing every 2 rows." width="480" height="716" loading="lazy" decoding="async" />
-<figcaption>Diagramme. One raised rib for every two rows, on one face of the fabric.</figcaption>
+<img src="/diagrams/pumpkin-wallet-ribbing.svg" alt="Diagramme. Gros plan sur le haut d'une maille serrée, le crochet dans le brin arrière et le brin avant laissé en relief. Trois options d'échantillon : brin arrière à chaque rang pour 11 côtes sur 22 rangs, les deux brins pour une face lisse, ou deux tons d'orange alternés tous les 2 rangs." width="480" height="716" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Une côte en relief tous les deux rangs, sur une seule face du tissu.</figcaption>
 </figure>
 
-![The orange piece laid flat, with the ribs running vertically, before the face or the fold](../../../assets/articles/pumpkin-crochet-wallet-result.jpg "Illustration. Back-loop ribs, laid flat, before the fold.")
+![La pièce orange posée à plat, les côtes à la verticale, avant le visage et le pliage](../../../assets/articles/pumpkin-crochet-wallet-result.jpg "Illustration. Côtes au brin arrière, à plat, avant le pliage.")
 Utilisez l'orange.
 
 1. Glisser le nœud sur le crochet. Chaîne 21. Ne comptez pas la boucle sur le crochet.
@@ -409,11 +409,11 @@ La ligne 1 est la seule ligne travaillée à travers les deux boucles de la cha�
 
 ### Étape 2: chaque ligne après la ligne 1, boucle arrière seulement
 
-![Orange ribbed crochet with a hook in one stitch](../../../assets/articles/pumpkin-rib-illustration.jpg "Illustration. The raised lines are the loops left unworked.")
+![Crochet orange à côtes avec un crochet dans une maille](../../../assets/articles/pumpkin-rib-illustration.jpg "Illustration. Les lignes en relief sont les brins laissés non travaillés.")
 
 <figure class="diagram">
-<img src="/diagrams/pumpkin-step-blo.svg" alt="After row 1, every row is worked under the back loop. The front loop stays on the surface and makes the rib." width="480" height="322" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The near loop stays free. That free loop is the rib.</figcaption>
+<img src="/diagrams/pumpkin-step-blo.svg" alt="Après le rang 1, chaque rang se travaille sous le brin arrière. Le brin avant reste en surface et forme la côte." width="480" height="322" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Le brin le plus proche reste libre. Ce brin libre forme la côte.</figcaption>
 </figure>
 
 #### Nommez la boucle arrière sur la ligne que vous allez entrer
@@ -457,11 +457,11 @@ Comptez 20 à la fin de chaque rangée. Les lignes en boucle arrière sont facil
 
 ### Étape 3 : un point par rangée d'extrémité sur chaque jante
 
-![One maille serrée in each row-end bump along the long edge.](../../../assets/articles/pumpkin-step-3.jpg "Illustration. One maille serrée in each row-end bump along the long edge.")
+![Une maille serrée dans chaque bosse de fin de rang le long du grand bord.](../../../assets/articles/pumpkin-step-3.jpg "Illustration. Une maille serrée dans chaque bosse de fin de rang le long du grand bord.")
 
 <figure class="diagram">
-<img src="/diagrams/pumpkin-step-rims.svg" alt="Each long edge gets one maille serrée in each row-end bump. The stitch count matches the row count." width="480" height="322" loading="lazy" decoding="async" />
-<figcaption>Diagramme. One maille serrée in each row-end bump.</figcaption>
+<img src="/diagrams/pumpkin-step-rims.svg" alt="Chaque grand bord reçoit une maille serrée dans chaque bosse de fin de rang. Le nombre de mailles correspond au nombre de rangs." width="480" height="322" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Une maille serrée dans chaque bosse de fin de rang.</figcaption>
 </figure>
 1. Placez la pièce à droite.
 2. Tourner ainsi le long bord au point 20, le bord arrière, est au sommet de la table.
@@ -489,11 +489,11 @@ Une jante qui est plus longue que le bord va à nouveau onduler quand l'onglet t
 
 ### Étape 4: placez le visage sur la moitié avant seulement
 
-![The face sits on the front half, before the fold.](../../../assets/articles/pumpkin-step-4.jpg "Illustration. The face sits on the front half, before the fold.")
+![Le visage se place sur la moitié avant, avant le pliage.](../../../assets/articles/pumpkin-step-4.jpg "Illustration. Le visage se place sur la moitié avant, avant le pliage.")
 
 <figure class="diagram">
-<img src="/diagrams/pumpkin-wallet-face.svg" alt="Diagramme. A grid of the front half with rows 1 to 22 left to right and stitches 1 to 10 down from the rim. The leaf tab covers rows 10 to 13 on stitches 1 to 5. Triangle eyes span rows 5 to 7 and 16 to 18 on stitches 3 to 5. The nose covers rows 11 and 12 on stitches 6 and 7. A zigzag mouth runs from row 6 to row 17 on stitches 8 and 9." width="480" height="652" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Row k mirrors row 23 minus k. Stitch 1 is at the front rim.</figcaption>
+<img src="/diagrams/pumpkin-wallet-face.svg" alt="Diagramme. Une grille de la moitié avant avec les rangs 1 à 22 de gauche à droite et les mailles 1 à 10 en descendant depuis le bord. La languette feuille couvre les rangs 10 à 13 sur les mailles 1 à 5. Des yeux triangulaires couvrent les rangs 5 à 7 et 16 à 18 sur les mailles 3 à 5. Le nez couvre les rangs 11 et 12 sur les mailles 6 et 7. Une bouche en zigzag va du rang 6 au rang 17 sur les mailles 8 et 9." width="480" height="652" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Le rang k répond au rang 23 moins k. La maille 1 est au bord avant.</figcaption>
 </figure>
 
 #### Restez sur le côté droit, sur les points 1 à 10
@@ -540,11 +540,11 @@ Sur une pièce de 22 rangs, la ligne 5 miroirs ligne 18 parce que 23 moins 5 fai
 
 ### Étape 5: plier, puis coudre un bord court à la fois
 
-![Fold right side out so the ribs and face stay outside.](../../../assets/articles/pumpkin-step-5.jpg "Illustration. Fold right side out so the ribs and face stay outside.")
+![Pliez endroit vers l'extérieur pour que les côtes et le visage restent dehors.](../../../assets/articles/pumpkin-step-5.jpg "Illustration. Pliez endroit vers l'extérieur pour que les côtes et le visage restent dehors.")
 
 <figure class="diagram">
-<img src="/diagrams/pumpkin-wallet-fold.svg" alt="Seam the foundation edge and the last-row edge. The two rims meet at the top and stay open. Fold right side out between stitch positions 10 and 11." width="480" height="860" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Fold right side out so the ribs and face stay outside.</figcaption>
+<img src="/diagrams/pumpkin-wallet-fold.svg" alt="Cousez le bord de la fondation et le bord du dernier rang. Les deux bords supérieurs se rejoignent en haut et restent ouverts. Pliez endroit vers l'extérieur entre les mailles 10 et 11." width="480" height="860" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Pliez endroit vers l'extérieur pour que les côtes et le visage restent dehors.</figcaption>
 </figure>
 
 #### Plier entre le point 10 et le point 11
@@ -581,11 +581,11 @@ Dix paires sur chaque bord court est la couture entière. Ajouter un point à la
 
 ### Étape 6 : la tige, plane d'abord, puis roulée
 
-![The stem is a small green strip, rolled into a short cylinder.](../../../assets/articles/pumpkin-step-6.jpg "Illustration. The stem is a small green strip, rolled into a short cylinder.")
+![La tige est une petite bande verte roulée en un court cylindre.](../../../assets/articles/pumpkin-step-6.jpg "Illustration. La tige est une petite bande verte roulée en un court cylindre.")
 
 <figure class="diagram">
-<img src="/diagrams/pumpkin-wallet-stem-tab.svg" alt="A stem of 6 stitches by 3 rows. Roll the six-stitch width so the two three-row edges meet. The three-row direction is the cylinder height. Sew the stem upright on the back rim over the tab base. The tab folds over the opening on its own." width="480" height="1480" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Roll the six-stitch width. Sew the stem on the back rim. The tab closes the opening.</figcaption>
+<img src="/diagrams/pumpkin-wallet-stem-tab.svg" alt="Une tige de 6 mailles sur 3 rangs. Roulez la largeur de six mailles pour que les deux bords de trois rangs se rejoignent. Le sens des trois rangs donne la hauteur du cylindre. Cousez la tige debout sur le bord arrière, par-dessus la base de la languette. La languette se rabat seule sur l'ouverture." width="480" height="1480" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Roulez la largeur de six mailles. Cousez la tige sur le bord arrière. La languette ferme l'ouverture.</figcaption>
 </figure>
 Utilisez vert.
 
@@ -612,11 +612,11 @@ Un rouleau de l'extrémité courte envoie la longueur de 6 points vers le haut c
 
 ### Étape 7 : l'onglet feuille
 
-![The leaf tab is a narrow green strip that ends in a point.](../../../assets/articles/pumpkin-step-7.jpg "Illustration. The leaf tab is a narrow green strip that ends in a point.")
+![La languette feuille est une bande verte étroite qui se termine en pointe.](../../../assets/articles/pumpkin-step-7.jpg "Illustration. La languette feuille est une bande verte étroite qui se termine en pointe.")
 
 <figure class="diagram">
-<img src="/diagrams/pumpkin-step-tab.svg" alt="Chain 4 for 3 stitches, work rows 2 to 6 even, then maille serrée three together on row 7." width="480" height="244" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Six even rows of 3, then one decrease row.</figcaption>
+<img src="/diagrams/pumpkin-step-tab.svg" alt="Chaîne 4 pour 3 mailles, rangs 2 à 6 sans augmentation ni diminution, puis 3 mailles serrées écoulées ensemble au rang 7." width="480" height="244" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Six rangs droits de 3, puis un rang de diminution.</figcaption>
 </figure>
 1. Avec vert, chaîne 4. Crochet unique dans la deuxième chaîne à partir du crochet et dans chaque chaîne à travers. Compte 3.
 2. Lignes 2, 3, 4, 5 et 6: chaîne 1, tourner, crochet unique dans chacun des 3 points. Comptez 3 à la fin de chaque rangée.
@@ -642,11 +642,11 @@ Le premier ou le dernier point a été écourté. L'onglet sera trop étroit pou
 
 ### Étape 8: Coudre l'onglet, le bouton, puis la tige
 
-![The stem stands on the back rim. The tab closes over the opening.](../../../assets/articles/pumpkin-step-8.jpg "Illustration. The stem stands on the back rim. The tab closes over the opening.")
+![La tige se dresse sur le bord arrière. La languette se rabat sur l'ouverture.](../../../assets/articles/pumpkin-step-8.jpg "Illustration. La tige se dresse sur le bord arrière. La languette se rabat sur l'ouverture.")
 
 <figure class="diagram">
-<img src="/diagrams/pumpkin-step-close.svg" alt="Sew the tab inside the back rim, mark the snap with a card inside, then stand the stem on the tab's base." width="480" height="322" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The stem anchors the tab. The snap closes the pouch.</figcaption>
+<img src="/diagrams/pumpkin-step-close.svg" alt="Cousez la languette à l'intérieur du bord arrière, marquez le bouton-pression avec une carte à l'intérieur, puis dressez la tige sur la base de la languette." width="480" height="322" loading="lazy" decoding="async" />
+<figcaption>Diagramme. La tige ancre la languette. Le bouton-pression ferme la pochette.</figcaption>
 </figure>
 
 #### Coudre le bord de la chaîne sur les 3 mailles du milieu
@@ -676,13 +676,13 @@ Un point qui attrape l'arrière de la poche divise la poche. Vous le sentirez qu
 </div>
 
 #### Tisser les extrémités dans la poche
-1. Tisser les extrémités dans la poche le long des coutures. Voir [weaving in ends](/weaving-in-ends-and-blocking/).
-2. Tisser les extrémités dans la poche le long des coutures. Voir [weaving in ends](/weaving-in-ends-and-blocking/).
+1. Tisser les extrémités dans la poche le long des coutures. Voir [rentrer les fils](/weaving-in-ends-and-blocking/).
+2. Tisser les extrémités dans la poche le long des coutures. Voir [rentrer les fils](/weaving-in-ends-and-blocking/).
 ## Tige, languette et bouton, en ordre
 La tige, la feuille et le snap sont trois objets séparés qui se rencontrent à un endroit sur la jante arrière. L'ordre est ce qui empêche la tige de devenir la fermeture.
 <figure class="diagram">
-<img src="/diagrams/pumpkin-wallet-guide-order.svg" alt="Five finishing steps: embroider stitches 1 to 10 and leave the tab rectangle empty, fold between stitch 10 and stitch 11, whipstitch both short edges and test a card, sew the tab inside the back rim and mark the snap, then roll the six-stitch width and stand the stem on the tab base." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The stem goes on last, on the tab's base, and the tab still has to swing.</figcaption>
+<img src="/diagrams/pumpkin-wallet-guide-order.svg" alt="Cinq étapes de finition : broder les mailles 1 à 10 en laissant vide le rectangle de la languette, plier entre la maille 10 et la maille 11, coudre les deux petits côtés à points de surjet et tester une carte, coudre la languette à l'intérieur du bord arrière et marquer le bouton-pression, puis rouler la largeur de six mailles et dresser la tige sur la base de la languette." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. La tige se pose en dernier, sur la base de la languette, et la languette doit encore pouvoir pivoter.</figcaption>
 </figure>
 
 #### Cette tige est une ancre, pas un sommet rassemblé
@@ -790,7 +790,7 @@ Le nombre de points est toujours de 20, et l'arrêt de rang est toujours de 4,25
 4. Tester le noir et le vert sur une serviette en papier blanc avant que l'orange ne se mouille.
 5. Un noir qui court esquivera le visage dans un halo gris qui ne peut pas se défaire.
 ## Fais-le à toi.
-- Deux oranges. Changer de couleur toutes les 2 lignes sur le dernier fil, comme dans [changing yarn color](/changing-yarn-color-crochet/). Portez la couleur inutilisée sur le bord, sous le bord.
+- Deux oranges. Changer de couleur toutes les 2 lignes sur le dernier fil, comme dans [changer de couleur de fil](/changing-yarn-color-crochet/). Portez la couleur inutilisée sur le bord, sous le bord.
 - Pas de côtes. Faites les deux boucles. La jauge de la ligne change, donc toujours travailler à 4,25 pouces.
 - Un visage amical. Yeux ronds et un sourire courbé au lieu de triangles.
 - **Une citrouille blanche ou verte. Mêmes comptes, différents fils.
@@ -852,7 +852,7 @@ Sur papier, oui: environ 3,9 par 2,4 pouces à l'intérieur contre une carte de 
 3. Les deux nombres viennent de l'exemple jauge de 16 crochet unique et 20 lignes à 4 pouces.
 4. Une montre en boucle arrière qui ne correspond pas à cette jauge change l'ajustement même lorsque vous arrêtez toujours à 4,25 pouces de large, parce que la hauteur est réglée par les 20 points, pas par la bande.
 5. Si ces 20 points mesurent plus de 5 pouces, la poche est plus grande que 2,5 pouces plié et la carte a plus de place.
-6. S'ils mesurent moins de 5 pouces, refait le [gauge](/crochet-gauge/) avec un crochet plus grand avant de broder.
+6. S'ils mesurent moins de 5 pouces, refaites l'[échantillon](/crochet-gauge/) avec un crochet plus grand avant de broder.
 7. Ne tombez pas à 18 points pour réduire une grande pièce. C'est un modèle différent.
 <div class="warning">
 
@@ -869,7 +869,7 @@ Les lignes supplémentaires changent la largeur. Ils ne changent pas la hauteur.
 Oui. Il est simple crochet, un pli, et deux coutures courtes. La broderie est la partie la plus lente.
 
 1. La compétence qui nécessite habituellement un second regard est la boucle arrière après un tour, parce que le brin le plus proche change de mains.
-2. Le [abbreviations chart](/crochet-abbreviations-chart/) est assez de vocabulaire: chaîne, crochet unique, boucle arrière seulement, et crochet unique trois ensemble pour la pointe de l'onglet.
+2. Le [tableau des abréviations](/crochet-abbreviations-chart/) est assez de vocabulaire: chaîne, crochet unique, boucle arrière seulement, et crochet unique trois ensemble pour la pointe de l'onglet.
 3. Comptez 20 à la fin de la rangée avant de retourner. Ce compte empêche la plupart des pièces inclinées.
 ### Est-ce que j'ai besoin d'un coup ?
 Pas strictement.
@@ -906,11 +906,11 @@ Onze côtes soutiennent une revendication de 22 rangs. Ils ne remplacent pas la 
 2. Un nombre de rangées différent déplace ces formes de sorte que le nez est assis sur le milieu mesuré.
 3. Il ne les déplace pas sur la moitié arrière, et il ne remplit pas l'onglet rectangle sur les points 1 à 5.
 ## Plus de portefeuilles d'Halloween
-- [Black cat crochet wallet](/black-cat-crochet-wallet/): tube sans soudure avec oreilles
-- [Ghost crochet wallet](/ghost-crochet-wallet/): panneaux en forme et ourlet pétoncle
-- [Witch hat crochet wallet](/witch-hat-crochet-wallet/): deux poches et une boutonnière
-- [Spiderweb crochet wallet](/spiderweb-crochet-wallet/) : une toile brodée sur un rabat pointu
+- [Portefeuille chat noir au crochet](/black-cat-crochet-wallet/) : tube sans soudure avec oreilles
+- [Portefeuille fantôme au crochet](/ghost-crochet-wallet/) : panneaux en forme et ourlet pétoncle
+- [Portefeuille chapeau de sorcière au crochet](/witch-hat-crochet-wallet/) : deux poches et une boutonnière
+- [Portefeuille toile d'araignée au crochet](/spiderweb-crochet-wallet/) : une toile brodée sur un rabat pointu
 
-Pour les citrouilles rondes, voir [how to crochet a pumpkin](/how-to-crochet-a-pumpkin-step-by-step/). Pour une poche en citrouille zippée, voir le [pumpkin zipper pouch](/how-to-crochet-a-pumpkin-zipper-pouch/).
+Pour les citrouilles rondes, voir [comment crocheter une citrouille](/how-to-crochet-a-pumpkin-step-by-step/). Pour une poche en citrouille zippée, voir la [pochette citrouille zippée](/how-to-crochet-a-pumpkin-zipper-pouch/).
 
 La citrouille dépend de deux habitudes: boucles arrière sur chaque rangée, et un seul crochet par rangée en bout sur les jantes. Travailler à 4,25 pouces, broder le visage avant de plier, et laisser la tige ancrer l'onglet.

@@ -1,0 +1,127 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { DEFAULT_LOCALE, localizePath, type Locale } from "../../i18n";
+import { quizText, toolT, type ToolKey } from "../../i18n/toolsUi";
+
+interface Props {
+  locale?: Locale;
+}
+
+const { locale = DEFAULT_LOCALE } = Astro.props;
+const s = (key: ToolKey) => toolT(locale, key);
+---
+
+<BaseLayout title={s("practice.title")} description={s("practice.description")} locale={locale}>
+  <article class="mx-auto max-w-3xl px-6 py-12 sm:px-8 sm:py-16">
+    <p class="text-xs font-semibold tracking-wider text-terracotta-deep uppercase">{s("eyebrow")}</p>
+    <h1 class="mt-3 font-serif text-3xl tracking-tight sm:text-4xl">{s("practice.heading")}</h1>
+    <p class="mt-4 leading-relaxed text-ink-soft">
+      {s("practice.introBefore")} <a class="text-terracotta-deep underline" href={localizePath("/how-to-read-a-crochet-pattern/", locale)}>{s("practice.introLink")}</a>{s("practice.introAfter")}
+    </p>
+    <form
+      id="quiz"
+      class="mt-8 space-y-8"
+      data-questions={JSON.stringify(quizText(locale))}
+      data-check={s("practice.check")}
+      data-choose={s("practice.chooseFirst")}
+      data-correct={s("practice.correct")}
+      data-wrong={s("practice.wrong")}
+      data-finish={s("practice.finish")}
+      data-score-done={s("practice.scoreDone")}
+      data-score-incomplete={s("practice.scoreIncomplete")}
+    ></form>
+    <p id="quiz-score" class="mt-6 font-medium" aria-live="polite"></p>
+  </article>
+</BaseLayout>
+
+<script>
+  import { PATTERN_QUESTIONS, scoreQuiz } from "../../lib/patternQuiz";
+
+  type QuizText = { prompt: string; options: string[]; why: string };
+
+  const form = document.querySelector<HTMLFormElement>("#quiz");
+  const score = document.querySelector<HTMLElement>("#quiz-score");
+  const labels = form?.dataset ?? {};
+  let text: QuizText[] = [];
+  try {
+    text = JSON.parse(labels.questions || "[]");
+  } catch {
+    text = [];
+  }
+  const questions = PATTERN_QUESTIONS.map((question, index) => ({
+    ...question,
+    ...(text[index] ?? {}),
+  }));
+
+  function fill(template: string | undefined, values: Record<string, number>): string {
+    return (template ?? "").replace(/\{(\w+)\}/g, (match, name: string) =>
+      name in values ? String(values[name]) : match,
+    );
+  }
+
+  if (form) {
+    questions.forEach((question, index) => {
+      const field = document.createElement("fieldset");
+      field.className = "rounded-lg border border-rule p-4";
+      const legend = document.createElement("legend");
+      legend.className = "px-1 font-medium";
+      legend.textContent = `${index + 1}. ${question.prompt}`;
+      field.append(legend);
+      question.options.forEach((option, optionIndex) => {
+        const id = `q${index}-${optionIndex}`;
+        const label = document.createElement("label");
+        label.className = "mt-3 flex min-h-11 items-center gap-3";
+        label.setAttribute("for", id);
+        const input = document.createElement("input");
+        input.type = "radio";
+        input.name = `q${index}`;
+        input.id = id;
+        input.value = String(optionIndex);
+        const span = document.createElement("span");
+        span.textContent = option;
+        label.append(input, span);
+        field.append(label);
+      });
+      const check = document.createElement("button");
+      check.type = "button";
+      check.className = "mt-4 min-h-11 rounded border border-rule bg-paper px-3 py-2";
+      check.textContent = labels.check ?? "";
+      const note = document.createElement("p");
+      note.className = "mt-3 text-sm leading-relaxed";
+      note.setAttribute("aria-live", "polite");
+      check.addEventListener("click", () => {
+        const chosen = field.querySelector<HTMLInputElement>("input:checked");
+        if (!chosen) {
+          note.textContent = labels.choose ?? "";
+          return;
+        }
+        const correct = Number(chosen.value) === question.answer;
+        note.textContent = `${correct ? labels.correct : labels.wrong} ${question.why}`;
+      });
+      field.append(check, note);
+      form.append(field);
+    });
+  }
+
+  const finish = document.createElement("button");
+  finish.type = "button";
+  finish.className = "min-h-11 rounded bg-terracotta px-4 py-2 text-paper";
+  finish.textContent = labels.finish ?? "";
+  finish.addEventListener("click", () => {
+    if (!form || !score) return;
+    const answers = questions.map((_, index) => {
+      const chosen = form.querySelector<HTMLInputElement>(`input[name="q${index}"]:checked`);
+      return chosen ? Number(chosen.value) : null;
+    });
+    const result = scoreQuiz(answers);
+    const values = {
+      correct: result.correct,
+      answered: result.answered,
+      total: PATTERN_QUESTIONS.length,
+    };
+    score.textContent = result.complete
+      ? fill(labels.scoreDone, values)
+      : fill(labels.scoreIncomplete, values);
+  });
+  form?.append(finish);
+</script>

@@ -1,0 +1,139 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { SITE, type CategoryId } from "../../../config";
+import { listLocalizedPosts, postSlug } from "../../../lib/i18nContent";
+import { DEFAULT_LOCALE, LOCALES, categoryLabel, isLocale, localizePath, type Locale } from "../../../i18n";
+
+export function getStaticPaths() {
+  return LOCALES.filter((l) => l !== DEFAULT_LOCALE).map((lang) => ({ params: { lang } }));
+}
+
+const langParam = Astro.params.lang as string;
+if (!isLocale(langParam) || langParam === DEFAULT_LOCALE) {
+  return Astro.redirect(SITE.author.url);
+}
+const locale = langParam as Exclude<Locale, "en">;
+
+const copy = {
+  es: {
+    title: `${SITE.author.name}, editor y responsable de la publicación`,
+    description: `${SITE.author.name} publica ${SITE.name}, un sitio de lecciones y patrones de crochet prácticos para principiantes.`,
+    role: "Editor y responsable de la publicación",
+    bio: `${SITE.author.name} publica ${SITE.name} para principiantes que quieren patrones prácticos y explicaciones claras: qué comprar, cómo funciona un punto y cuándo una medida sale de un cálculo de muestra y no de una pieza terminada.`,
+    note: [
+      `${SITE.author.name} no es diseñador de crochet ni tiene un título de enseñanza. Las medidas de los patrones son cálculos a partir de la muestra indicada en la página, y las imágenes de piezas terminadas son ilustraciones, no fotografías de una muestra tejida. Los detalles están en la `,
+      "página de avisos",
+      ". Si un conteo parece incorrecto, usa la ",
+      "página de contacto",
+      " e indica la página y la vuelta.",
+    ],
+    published: "Páginas publicadas",
+    count: (n: number) => `${n} artículos publicados.`,
+  },
+  fr: {
+    title: `${SITE.author.name}, éditeur et responsable de la publication`,
+    description: `${SITE.author.name} publie ${SITE.name}, un site de leçons et de modèles de crochet pratiques pour débutants.`,
+    role: "Éditeur et responsable de la publication",
+    bio: `${SITE.author.name} publie ${SITE.name} pour les débutants qui veulent des modèles pratiques et des explications claires : quoi acheter, comment fonctionne une maille, et quand une taille vient d'un calcul d'échantillon plutôt que d'une pièce terminée.`,
+    note: [
+      `${SITE.author.name} n'est pas créateur de modèles de crochet et n'a pas de diplôme d'enseignement. Les tailles des modèles sont calculées à partir de l'échantillon indiqué sur la page, et les images d'objets terminés sont des illustrations, pas des photographies d'un exemplaire réalisé. Les détails sont sur la `,
+      "page des mentions",
+      ". Si un compte semble faux, passez par la ",
+      "page de contact",
+      " en indiquant la page et le rang.",
+    ],
+    published: "Pages publiées",
+    count: (n: number) => `${n} articles publiés.`,
+  },
+  it: {
+    title: `${SITE.author.name}, editore e curatore`,
+    description: `${SITE.author.name} pubblica ${SITE.name}, un sito di lezioni e schemi di uncinetto pratici per principianti.`,
+    role: "Editore e curatore",
+    bio: `${SITE.author.name} pubblica ${SITE.name} per i principianti che vogliono schemi pratici e spiegazioni chiare: cosa comprare, come funziona un punto e quando una misura deriva da un calcolo sul campione invece che da un lavoro finito.`,
+    note: [
+      `${SITE.author.name} non è un designer di uncinetto e non ha un titolo di insegnamento. Le misure degli schemi sono calcoli basati sul campione indicato nella pagina, e le immagini degli oggetti finiti sono illustrazioni, non fotografie di un campione realizzato. I dettagli sono nella `,
+      "pagina delle informative",
+      ". Se un conteggio sembra sbagliato, usa la ",
+      "pagina dei contatti",
+      " indicando la pagina e il giro.",
+    ],
+    published: "Pagine pubblicate",
+    count: (n: number) => `${n} articoli pubblicati.`,
+  },
+}[locale];
+
+const posts = (await listLocalizedPosts(locale)).sort(
+  (a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime(),
+);
+const order: CategoryId[] = ["skills", "patterns", "charts", "gear"];
+const groups = order
+  .map((id) => ({ id, label: categoryLabel(locale, id), posts: posts.filter((p) => p.data.category === id) }))
+  .filter((group) => group.posts.length > 0);
+
+const pageUrl = new URL(localizePath(SITE.author.url, locale), SITE.url).href;
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  url: pageUrl,
+  mainEntity: {
+    "@type": "Person",
+    name: SITE.author.name,
+    jobTitle: copy.role,
+    description: copy.bio,
+    url: pageUrl,
+    worksFor: { "@type": "Organization", name: SITE.name, url: SITE.url },
+  },
+};
+---
+
+<BaseLayout title={copy.title} description={copy.description} schema={schema} locale={locale}>
+  <div class="mx-auto max-w-3xl px-6 py-10 sm:px-8 sm:py-14">
+    <div class="flex items-center gap-5">
+      <div
+        aria-hidden="true"
+        class="flex h-20 w-20 shrink-0 items-center justify-center rounded-full border border-rule bg-paper-deep font-serif text-2xl text-terracotta-deep"
+      >
+        MA
+      </div>
+      <div>
+        <h1 class="font-serif text-3xl tracking-tight sm:text-4xl">{SITE.author.name}</h1>
+        <p class="mt-1 text-ink-soft">{copy.role}, {SITE.name}</p>
+      </div>
+    </div>
+
+    <div class="prose mt-8">
+      <p>{copy.bio}</p>
+      <p>
+        {copy.note[0]}<a href={localizePath("/disclosures/", locale)}>{copy.note[1]}</a>{copy.note[2]}<a
+          href={localizePath("/contact/", locale)}>{copy.note[3]}</a
+        >{copy.note[4]}
+      </p>
+    </div>
+
+    <section class="mt-12 border-t border-rule pt-8">
+      <h2 class="font-serif text-2xl tracking-tight">{copy.published}</h2>
+      <p class="mt-2 text-sm text-ink-soft">{copy.count(posts.length)}</p>
+      {
+        groups.map((group) => (
+          <div class="mt-6">
+            <h3 class="text-xs font-semibold tracking-wider text-ink-faint uppercase">
+              {group.label} ({group.posts.length})
+            </h3>
+            <ul class="mt-2 space-y-1.5 text-sm">
+              {group.posts.map((post) => (
+                <li>
+                  <a
+                    href={localizePath(`/${postSlug(post, locale)}/`, locale)}
+                    class="text-ink no-underline hover:text-terracotta-deep hover:underline"
+                  >
+                    {post.data.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))
+      }
+    </section>
+  </div>
+</BaseLayout>

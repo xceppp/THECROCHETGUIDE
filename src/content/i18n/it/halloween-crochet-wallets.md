@@ -28,8 +28,6 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 4. Non usare quel orologio per misurare la zucca. La zucca viene lavorata solo nell'anello posteriore.
 5. Ogni modello nomina la riga in cui si scorre una carta reale in.
 
-#
-
 ## Scegli un modello
  CEPROT0000 
 
@@ -64,8 +62,6 @@ Questi cinque sono stati dimensionati su carta contro una carta bancaria standar
 3. Lavorare un portafoglio nero con una patta appuntita.
 4. Backstitch una rete bianca, aggiungere un piccolo ragno viola, e chiudere con un loop pulsante.
 
-#
-
 ## Come si confrontano
 | Wallet | Livello | Dimensione esterna, circa | Chiusura | Nuova tecnica |
 Traduzione: ---
@@ -97,8 +93,6 @@ Traduzione: ---
 4. Come ricamo più di uncinetto: la ragnatela. L'uncinetto è semplice; il web è disegnato su.
 5. Voglio il più carattere: il fantasma. Ci vuole più tempo a causa del giro di giunzione.
 
-#
-
 #### Swatch, poi una vera carta
 1. Ogni modello dà dimensioni lavorate dal calibro esempio di 16 mb e 20 righe a 4 pollici piuttosto che da un portafoglio finito, quindi swatch prima.
 2. Una carta bancaria standard degli Stati Uniti è di 3.370 da 2.125 pollici, la dimensione ISO/IEC 7810 ID-1.
@@ -125,8 +119,6 @@ Traduzione:
 2. Il suo manometro di riga deve essere misurato separatamente dall'uncinetto singolo semplice.
 3. Fare un secondo piccolo orologio in loop posteriori.
 4. Seguire l'istruzione di quel modello per lavorare fino a quando il pezzo misura 4,25 pollici.
-
-#
 
 #### Pesare l'orologio se si desidera filato
 1. Pesare il semplice orologio.
@@ -198,8 +190,6 @@ Traduzione:
 6. Lay esso piatto con l'unione a un lato fold prima di scegliere i 16 punti il pattino crescerà da.
 7. Una lembo che inizia nel mezzo di una faccia si chiuderà storto anche se ogni riga successiva è contata correttamente.
 
-#
-
 #### Il fantasma è due pannelli e uno si unisce
 1. Non c'è pattina.
 2. Il volto è l'esterno del pannello posteriore più alto, sopra la tasca, quindi le carte siedono dietro il centro del fantasma e non allungano il ricamo.
@@ -227,8 +217,6 @@ Traduzione:
 5. Non mescolare i loro conti.
 6. Se si desidera il più carattere e si può seguire un giro contato, fare questo.
 7. Se vuoi un lembo, stai guardando il mini, o al gatto, il cappello della strega, o la ragnatela.
-
-#
 
 #### La zucca è di lato strappando, piegato una volta
 1. Le righe funzionano attraverso la larghezza che si piega in metà.
@@ -300,8 +288,6 @@ Traduzione: Un rettangolo, tre zone, divisore | Pulsante lavorato | Flap chiuso,
 | Spiderweb | Rettangolo, poi diminuisce a un punto | loop catena | Dopo aver saputo in che modo il punto è appeso |
 
 ## Come vedere l'indicatore, incluso quello della zucca
-#
-
 #### Misurare il mezzo, non il bordo
 1. Fare un singolo orologio all'uncinetto circa 5 pollici quadrati sul G/6 US (4,0 mm) gancio.
 2. Misurare il mezzo 4 pollici, non il bordo, il modo in cui descrive il   CEPROT0030  .
@@ -329,8 +315,6 @@ Traduzione: Un rettangolo, tre zone, divisore | Pulsante lavorato | Flap chiuso,
 5. Il modello di zucca funziona a quella lunghezza e chiede una fila anche alla fine.
 6. Se il tuo back-loop swatch dice 4,25 pollici arriva a un numero diverso anche dell'esempio, seguire il nastro.
 7. L'esempio è un'illustrazione del calibro, non un numero che sovrascrive il righello.
-
-#
 
 #### Stima del filato dal proprio modello multipla
 1. Pesare il semplice orologio se si desidera una stima del filato.
@@ -481,8 +465,6 @@ Traduzione:
 5. Un anello segnato su un portafoglio vuoto, o segnato mentre si tira il punto verso il basso per un punto che ti piace, si rompe o si sforza.
 6. Il punto è stretto. Cucire il pulsante attraverso diversi punti della parte anteriore, non attraverso un filo.
 
-#
-
 #### Filo, allora un record
 1. Il filo da cucire deve corrispondere alla nozione, non combatterlo.
 2. Filo nero sul gatto.
@@ -545,8 +527,6 @@ Traduzione:
 4. Ogni modello qui utilizza termini americani. US singolo uncinetto è il punto corto.
 5. Il doppio uncinetto di un modello del Regno Unito è quello stesso punto.
 6. Non seguire una diminuzione del Regno Unito nel mezzo di un conteggio di fila degli Stati Uniti.
-
-#
 
 ## Errori, visti sul portafoglio giusto
 
@@ -721,8 +701,6 @@ Trascorrere la prima ora sullo swatch e la carta, non sulla faccia.
 3. Quindi diminuire verso il punto e fare il ciclo.
 4. Non ricamare fino a quando il pattino è stato chiuso sulle carte e sai quale faccia è fuori.
 
-#
-
 ## La seconda sessione, dopo la scheda già si adatta
 
 #### Ordine, con il fantasma come eccezione
@@ -749,8 +727,6 @@ Trascorrere la prima ora sullo swatch e la carta, non sulla faccia.
 7. Non aggiungere un secondo scatto per aiutare a meno che la pagina stessa del modello descrive un secondo scatto.
 8. La pagina fantasma menziona un secondo scatto come un possibile aiuto per un top gaping, e dice anche carte ottenere più difficile da raggiungere.
 9. Questa è una scelta sulla pagina fantasma, non un default per il gatto.
-
-#
 
 #### Un secondo regalo è una seconda prima ora
 1. Se si sta facendo più di un portafoglio come regali, ripetere l'intera prima ora per la seconda costruzione.

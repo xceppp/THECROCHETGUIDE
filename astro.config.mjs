@@ -251,6 +251,43 @@ function rehypeFigures() {
  * articles are left untouched. Restart the dev server after changing which
  * slugs are published.
  */
+/**
+ * Translations keep English paths in their Markdown so a slug never has to be
+ * translated. This prefixes those links with the article's own locale when a
+ * page exists there, so a Spanish reader stays on Spanish pages. Paths with no
+ * localized route (drafts, privacy notices, files) are left pointing at English.
+ */
+function rehypeLocalizeLinks() {
+  const localized = new Set([
+    ...readdirSync("src/content/posts")
+      .filter((file) => file.endsWith(".md"))
+      .filter((file) => !/^draft:\s*true/m.test(readFileSync(`src/content/posts/${file}`, "utf8")))
+      .map((file) => file.replace(/\.md$/, "")),
+    ...readdirSync("src/pages/[lang]", { withFileTypes: true })
+      .map((entry) => entry.name.replace(/\.astro$/, ""))
+      .filter((name) => !name.startsWith("[") && name !== "index"),
+  ]);
+
+  const visit = (node, locale) => {
+    if (node.type === "element" && node.tagName === "a") {
+      const href = node.properties?.href;
+      if (typeof href === "string" && /^\/(?!\/)/.test(href)) {
+        const first = href.slice(1).split(/[/?#]/)[0];
+        if (first === "" || localized.has(first)) {
+          node.properties.href = `/${locale}${href}`;
+        }
+      }
+    }
+    for (const child of node.children ?? []) visit(child, locale);
+  };
+
+  return (tree, file) => {
+    const filepath = String(file?.path || file?.history?.[0] || "").replace(/\\/g, "/");
+    const locale = filepath.match(/\/content\/i18n\/(es|fr|it)\//)?.[1];
+    if (locale) visit(tree, locale);
+  };
+}
+
 function rehypePremiumMounts() {
   const slugs = new Set(publishedArticleSlugs());
   const mount = (kind) => ({
@@ -365,7 +402,7 @@ export default defineConfig({
     }),
   ],
   markdown: {
-    rehypePlugins: [rehypeWrapTables, rehypeFigures, rehypeArticleRhythm, rehypePremiumMounts],
+    rehypePlugins: [rehypeWrapTables, rehypeFigures, rehypeArticleRhythm, rehypePremiumMounts, rehypeLocalizeLinks],
   },
   vite: {
     plugins: [tailwindcss()],

@@ -26,7 +26,7 @@ Le misure sotto vengono dal campione scritto, non da un pezzo finito. La foto in
 
 Termini USA. La half double crochet americana è la mezza maglia alta. I nomi sono nella [tabella delle abbreviazioni](/crochet-abbreviations-chart/).
 
-![Cappello viola intenso all'uncinetto, viso bianco, un occhiolino, naso arancione e un pompon lavanda su una coperta crema](../../../assets/articles/snowman-wink-crochet-hat-result.jpg "Il cappello previsto: corona viola intensa, fascia bianca con un occhiolino e pompon lavanda.")
+![Cappello viola intenso all'uncinetto, viso bianco, un occhiolino, naso arancione e un pompon lavanda su una coperta crema](../../../assets/articles/snowman-wink-crochet-hat-result.jpg "Illustrazione. Il cappello previsto: corona viola intensa, fascia bianca con un occhiolino e pompon lavanda.")
 
 ## Cosa fai
 

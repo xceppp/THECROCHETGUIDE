@@ -20,18 +20,18 @@ translationOf: "black-cat-crochet-wallet"
 
 Un chat noir est le portefeuille d'Halloween que les gens reconnaissent de l'autre côté de la pièce, et celui-ci est construit de sorte que la poche n'a pas de couture latérale du tout. Vous travaillez autour des deux côtés d'une chaîne de départ, qui transforme la chaîne en pli inférieur. Puis, un rabat pousse de la moitié arrière, deux petits triangles deviennent des oreilles sur le pli, et un bouton le maintient fermé.
 
-Cette page est l'un des cinq modèles du [Halloween crochet wallet collection](/halloween-crochet-wallets/). La compétence qu'elle enseigne est de travailler dans les deux côtés d'une chaîne de fondation, ce qui est également combien de cas de crayon et de corps d'amigurumi commencent. Les rondes jointes, par opposition à une spirale continue, sont couvertes par [crochet in the round](/crochet-in-the-round/). La chaîne 1 qui commence chaque tour et chaque rangée de volets est le même point non expliqué dans [turning chains](/crochet-turning-chain/).
+Cette page est l'un des cinq modèles du [collection de portefeuilles d'Halloween au crochet](/halloween-crochet-wallets/). La compétence qu'elle enseigne est de travailler dans les deux côtés d'une chaîne de fondation, ce qui est également combien de cas de crayon et de corps d'amigurumi commencent. Les rondes jointes, par opposition à une spirale continue, sont couvertes par [crocheter en rond](/crochet-in-the-round/). La chaîne 1 qui commence chaque tour et chaque rangée de volets est le même point non expliqué dans [les chaînettes de tour](/crochet-turning-chain/).
 
 La taille finie et l'ajustement de la carte ici sont élaborés à partir de la jauge d'exemple plutôt que mesuré à partir d'un portefeuille fini, donc faire une montre de jauge rapide et glisser une vraie carte bancaire au tour 10 pour vérifier l'ajustement. Une carte bancaire américaine standard est de 3,370 par 2,125 pouces, la taille ISO/IEC 7810 ID-1.
 ## Comment les 32 points de suture s'assoient
 La poche est un morceau de tissu. Il n'y a pas de couture latérale à coudre. Les bords latéraux sont plis dans un tube.
 <figure class="diagram">
-<img src="/diagrams/cat-wallet-guide-round-map.svg" alt="A flat tube with 16 maille serrée on the back, 16 on the front, a fold at each side, and the foundation chain marked as the bottom fold. The join and chain 1 are labeled as not stitches." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Sixteen stitches on each face. The chain is the bottom fold, and the join is not one of the 32.</figcaption>
+<img src="/diagrams/cat-wallet-guide-round-map.svg" alt="Un tube plat avec 16 mailles serrées au dos, 16 sur le devant, un pli de chaque côté, et la chaîne de fondation indiquée comme pli inférieur. La jointure et la chaîne 1 sont signalées comme ne comptant pas comme des mailles." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Seize mailles sur chaque face. La chaîne forme le pli inférieur, et la jointure ne fait pas partie des 32.</figcaption>
 </figure>
 
-### A quoi ressemble le round 1
-1. Ouvrez le round 1 avec vos doigts, ou maintenez-le jusqu'à une fenêtre.
+### À quoi ressemble le tour 1
+1. Ouvrez le tour 1 avec vos doigts, ou maintenez-le jusqu'à une fenêtre.
 2. Cherchez deux pistes droites et deux virages serrés. C'est un circuit étroit, pas une bande et pas une torsion.
 3. Nommez les parties avant de les compter. Les pistes droites sont l'avant et l'arrière du futur. Les virages sont les plis latéraux futurs. La chaîne se cache sur un seul côté long.
 <div class="warning">
@@ -72,7 +72,7 @@ Ce que vous mesurez Comptez à la jauge d'exemple
 - Oui.
 Un visage, largeur extérieure
 La largeur intérieure, après les plis latéraux prennent un peu le même, 16, pressé à plat, environ 3,8 po
-Hauteur extérieure: 12 rounds à 5 rounds par pouce
+Hauteur extérieure: 12 tours à 5 tours par pouce
 En profondeur intérieure
 ## À quoi ressemble le tissu ferme avant de lancer le tube
 
@@ -88,7 +88,7 @@ Crochet simple serré sans donner La carte n'entrera pas au tour 10, et les bouc
 16 points de suture déjà inférieurs à 3,75 po La carte est serrée aux nombres indiqués.
 <div class="warning">
 
-Les points Taller changent la jauge ronde. Le calcul de la hauteur sur cette page est de 20 tours à 4 pouces. Les rondelles molles font 12 rondelles de plus de 2,4 pouces, et le rabat 9 rangs est suspendu plus loin que les 1,6 pouces décrits dans le modèle.
+Des mailles plus hautes changent la jauge ronde. Le calcul de la hauteur sur cette page est de 20 tours à 4 pouces. Les rondelles molles font 12 rondelles de plus de 2,4 pouces, et le rabat 9 rangs est suspendu plus loin que les 1,6 pouces décrits dans le modèle.
 
 </div>
 
@@ -136,7 +136,7 @@ Le tableau des abréviations appelle ceci sc3tog. C'est la dernière rangée de 
 3. Vérifiez le point. Il devrait s'asseoir au milieu des trois points de suture.
 <div class="tip">
 
-Fermez les boucles par paires, la façon dont certains points d'amas sont fermés, fait un noeud plus volumineux et le point bascule. [Augmentation et diminution](/crochet-augmentation-diminution/) montre le nombre de boucles si la pointe à quatre boucles est nouvelle. Le compte de portefeuille ne change pas si vous connaissez déjà le mouvement.
+Fermez les boucles par paires, la façon dont certains points d'amas sont fermés, fait un noeud plus volumineux et le point bascule. [Augmentation et diminution](/crochet-increase-decrease/) montre le nombre de boucles si la pointe à quatre boucles est nouvelle. Le compte de portefeuille ne change pas si vous connaissez déjà le mouvement.
 
 </div>
 
@@ -147,20 +147,20 @@ Fermez les boucles par paires, la façon dont certains points d'amas sont fermé
 4. Chaîne 1 pour monter à la bonne hauteur. Le premier vrai crochet simple entre dans le même point le point de glissement entré.
 <div class="warning">
 
-If that first maille serrée goes into the next stitch, the join stitch stays empty. The round becomes 31. You will see a small gap in the same place every round, and it stair-steps if you keep skipping.
+Si cette première maille serrée entre dans la maille suivante, la maille de jointure reste vide. Le tour passe à 31. Vous verrez un petit trou au même endroit à chaque tour, et il se décale en escalier si vous continuez à sauter cette maille.
 
 </div>
 
 ## Matériaux
-- **Poids en poids (CYC 4), noir. Le coton ou un mélange de coton tient mieux la forme d'une poche que l'acrylique doux, mais l'acrylique fonctionne. Voir [yarn weight chart](/yarn-weight-chart/).
-- **Scraps** d'or ou de jaune pour les yeux, rose pour le nez, et blanc ou gris clair pour les moustaches. Pire ou un fil plus mince à la fois travailler pour la broderie.
-- **US G/6 (4.0 mm) crochet**, ou la taille qui donne le gabarit ci-dessous. C'est plus petit que ne le suggèrent les bandes de boules les plus piratées. Un portefeuille a besoin de tissu ferme. [Hook size chart](/crochet-hook-size-conversion-chart/).
+- **Poids en poids (CYC 4), noir. Le coton ou un mélange de coton tient mieux la forme d'une poche que l'acrylique doux, mais l'acrylique fonctionne. Voir le [tableau des grosseurs de fil](/yarn-weight-chart/).
+- **Restes de fil** d'or ou de jaune pour les yeux, rose pour le nez, et blanc ou gris clair pour les moustaches. Pire ou un fil plus mince à la fois travailler pour la broderie.
+- **US G/6 (4.0 mm) crochet**, ou la taille qui donne le gabarit ci-dessous. C'est plus petit que ne le suggèrent les bandes de boules les plus piratées. Un portefeuille a besoin de tissu ferme. [Tableau des tailles de crochet](/crochet-hook-size-conversion-chart/).
 - **Un customisé**, 3/8 po (10 mm) et un fil à coudre noir.
 - Aiguille, ciseaux, marqueur de point et une carte pour tester l'ajustement.
 
 **Combien de fils.** Pas pesé à partir d'un portefeuille fait. Le portefeuille est d'environ 27 pouces carrés de tissu. Faites votre jauge swatch, mesurez-le et pèsez-le. Une montre de 4 pouces sur 4 pouces est de 16 pouces carrés, donc le portefeuille utilise environ 1,7 fois son poids. Ajouter 20 % pour les coutures et les queues. Les couleurs de la ferraille utilisent une cour ou deux chacune.
 ## Abréviations et sutures
-termes US. US simple crochet est UK bride. Liste complète dans la [abbreviations chart](/crochet-abbreviations-chart/).
+termes US. US simple crochet est UK bride. Liste complète dans la [tableau des abréviations](/crochet-abbreviations-chart/).
 
 Abréviation
 - Oui.
@@ -172,11 +172,11 @@ Un seul crochet trois ensemble: le même avec 3 points. Deux points de suture de
 D'après le rapport
 (suite)
 
-**Travailler l'autre côté d'une chaîne.** Après le dernier point le long du haut de la chaîne, faire pivoter le travail pour que le dessous de la chaîne s'élève. Chaque chaîne a une seule boucle libre. Insérez le crochet sous cette boucle pour chaque point. Voir [basic stitches](/basic-crochet-stitches/) si un seul crochet est nouveau.
+**Travailler l'autre côté d'une chaîne.** Après le dernier point le long du haut de la chaîne, faire pivoter le travail pour que le dessous de la chaîne s'élève. Chaque chaîne a une seule boucle libre. Insérez le crochet sous cette boucle pour chaque point. Voir [les points de base](/basic-crochet-stitches/) si un seul crochet est nouveau.
 
 ** Des rondes conjointes.** À la fin de chaque tour, glisser le point dans le premier crochet unique. Chaîne 1, qui ne compte pas comme un point, et faire le premier crochet unique du tour suivant dans le même point que la jointure. Ne tourne pas.
 ## Taille et jauge
-**Gauge:** 16 sc et 20 rangs (ou rondes) = 4 en un seul crochet. Faites une montre d'environ 5 pouces carrés et mesurez le milieu, comme dans le [gauge guide](/crochet-gauge/).
+**Échantillon :** 16 sc et 20 rangs (ou rondes) = 4 en un seul crochet. Faites une montre d'environ 5 pouces carrés et mesurez le milieu, comme dans le [guide de l'échantillon](/crochet-gauge/).
 
 La poche est un tube plat 16 points de chaque côté. À 4 points au pouce, c'est 4,0 pouces de large à l'extérieur. Les deux plis latéraux prennent un peu, donc l'intérieur est d'environ 3,8 pouces. Une carte ID-1 mesure 3,37 pouces de large, ce qui laisse environ 0,4 pouce de facilité pour quelques cartes. Douze tours à 5 pouces font 2,4 pouces à l'extérieur, environ 2,3 à l'intérieur, donc une carte de 2,125 pouces se trouve juste sous la jante.
 <div class="warning">
@@ -188,10 +188,10 @@ Si 16 points mesurent moins de 3,75 pouces, la carte sera serrée. Montez un cro
 ### Mesurer le milieu de la montre
 1. Pinez le swatch plat, ou appuyez-le sous un livre pendant une minute. Un seul crochet boucle vers le dos sur les côtés.
 2. Poser la règle sur le centre 16 points. Sautez le bord coulé et sautez un côté bouclé.
-3. Écrire les points par pouce et les rounds par pouce sur un feuillet de papier et le garder avec le crochet.
+3. Écrire les points par pouce et les tours par pouce sur un feuillet de papier et le garder avec le crochet.
 <div class="tip">
 
-La largeur est le nombre de points et le crochet. La profondeur est le nombre rond. Des tours supplémentaires ne feront pas un tube serré plus large. Juger la hauteur à la ronde 12. Au round 10, vous vérifiez seulement que la carte entre.
+La largeur est le nombre de points et le crochet. La profondeur est le nombre rond. Des tours supplémentaires ne feront pas un tube serré plus large. Juger la hauteur à la ronde 12. Au tour 10, vous vérifiez seulement que la carte entre.
 
 </div>
 
@@ -206,11 +206,11 @@ Le modèle indique qu'à l'exemple, le volet fini couvre environ 1,6 pouces de l
 ### Étape 1: mailles des deux côtés d'une chaîne
 
 <figure class="diagram">
-<img src="/diagrams/cat-wallet-tube.svg" alt="Diagramme. A chain of 17 with the chain nearest the hook skipped. Round 1 works 16 maille serrée along the top from right to left, rotates, and works 16 along the other side from left to right, 32 stitches. Rounds 2 to 12 go around without turning, making a flat tube 16 stitches wide and 12 rounds tall." width="480" height="780" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Both sides of the chain make round 1. The chain becomes the bottom fold.</figcaption>
+<img src="/diagrams/cat-wallet-tube.svg" alt="Diagramme. Une chaîne de 17, la maille la plus proche du crochet étant sautée. Le tour 1 fait 16 mailles serrées sur le dessus de droite à gauche, pivote, puis 16 sur l'autre côté de gauche à droite, soit 32 mailles. Les tours 2 à 12 tournent sans retourner le travail et forment un tube plat de 16 mailles de large et 12 tours de haut." width="480" height="780" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Les deux côtés de la chaîne forment le tour 1. La chaîne devient le pli inférieur.</figcaption>
 </figure>
 
-![The black pocket with a card started inside, before the ears and face](../../../assets/articles/black-cat-crochet-wallet-pocket.jpg "Illustration.")
+![La poche noire avec une carte glissée à moitié, avant les oreilles et le visage](../../../assets/articles/black-cat-crochet-wallet-pocket.jpg "Illustration.")
 Utilise le noir.
 
 1. Chaîne 17. Ne comptez pas la boucle sur le crochet.
@@ -221,8 +221,8 @@ Utilise le noir.
 6. Glissez le point dans le premier crochet unique du tour.
 7. Compter tout le tour : 16 + 16 = 32. Trente-et-un signifie que le premier point en dessous a sauté une chaîne. Trente-trois signifie que la chaîne à sauter à côté du crochet a été travaillée.
 <figure class="diagram">
-<img src="/diagrams/cat-wallet-turn.svg" alt="The slip-knot end of the chain of 17, with maille serrée on top and underneath. Correct: the last maille serrée on top and the first one underneath go into the same chain, the one next to the slip knot, giving 16 on each side and 32 in the round. Common mistake: the first underside stitch goes into the next chain instead, leaving 15 underneath and 31 in the round. Working the skipped chain next to the hook gives the opposite error, 33." width="480" height="711" loading="lazy" decoding="async" />
-<figcaption>The turn at the end of the chain. The last sc on top and the first sc underneath share one chain.</figcaption>
+<img src="/diagrams/cat-wallet-turn.svg" alt="L'extrémité côté nœud coulant de la chaîne de 17, avec des mailles serrées au-dessus et en dessous. Correct : la dernière maille serrée du dessus et la première du dessous entrent dans la même maille de chaîne, celle à côté du nœud coulant, ce qui donne 16 de chaque côté et 32 sur le tour. Erreur fréquente : la première maille du dessous entre dans la maille de chaîne suivante, ce qui laisse 15 en dessous et 31 sur le tour. Travailler la maille sautée à côté du crochet donne l'erreur inverse, 33." width="480" height="711" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Le virage au bout de la chaîne. La dernière sc du dessus et la première sc du dessous partagent une même maille de chaîne.</figcaption>
 </figure>
 
 #### Les deux extrémités ne sont pas la même chaîne
@@ -251,11 +251,11 @@ Un trou à l'extrémité du noeud de glissement signifie que le dessous a commen
 3. Gardez le fil de travail sur le crochet. Le 2ème tour commence au même point que le 1ème tour.
 ### Étape 2: douze tours, comptés à chaque fois
 
-![A black pocket of 32 maille serrée each round, before the ears or the face.](../../../assets/articles/black-cat-step-2.jpg "Illustration. A black pocket of 32 maille serrée each round, before the ears or the face.")
+![Une poche noire de 32 mailles serrées par tour, avant les oreilles et le visage.](../../../assets/articles/black-cat-step-2.jpg "Illustration. Une poche noire de 32 mailles serrées par tour, avant les oreilles et le visage.")
 
 <figure class="diagram">
-<img src="/diagrams/cat-step-rounds.svg" alt="Each round is chain 1, 32 maille serrée, slip stitch to the first stitch. Do not turn. Test a card at round 10." width="480" height="322" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Do not turn. Count 32, and test a card at round 10.</figcaption>
+<img src="/diagrams/cat-step-rounds.svg" alt="Chaque tour : chaîne 1, 32 mailles serrées, maille coulée dans la première maille. Ne tournez pas. Testez une carte au tour 10." width="480" height="322" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Ne tournez pas. Comptez 32, et testez une carte au tour 10.</figcaption>
 </figure>
 Faites ceci pour la deuxième manche, puis la même liste pour les troisième et douzième tours. Ne tourne pas.
 
@@ -264,7 +264,7 @@ Faites ceci pour la deuxième manche, puis la même liste pour les troisième et
 3. Crochet unique dans chaque point autour jusqu'à ce que vous êtes de retour au début.
 4. Glissez le point dans le premier crochet unique.
 5. Chef 32. Déplacez un marqueur vers le haut dans la première maille afin que vous puissiez voir où le tour a commencé.
-#### Arrêt au round 10
+#### Arrêt au tour 10
 1. Aplatissez le tube avec la jonction à un pli latéral.
 2. Faites glisser une carte. Il devrait être plat avec une petite pièce de chaque côté.
 3. Sortez la carte avant les tours 11 et 12.
@@ -292,7 +292,7 @@ Crochet avec la carte à l'intérieur courbe les plis latéraux. Les points suiv
 #### Un point manqué est un jogging, pas une masse à cacher
 1. Regardez le bord supérieur. Ça devrait être un anneau de 32 V.
 2. Si les ronds au-dessus d'une tache tirent vers un trou, ce tour est court là.
-3. Retirez-vous au round où le décompte a d'abord échoué. Ne pas tricoter deux points dans le V suivant. Cela fait 32 à nouveau pour un tour, laisse une masse, et le trou en dessous est toujours là.
+3. Défaites jusqu'au tour où le décompte a d'abord échoué. Ne pas tricoter deux points dans le V suivant. Cela fait 32 à nouveau pour un tour, laisse une masse, et le trou en dessous est toujours là.
 4. Comptez les crêtes de la chaîne si vous n'êtes pas sûr du tour que vous êtes. Le premier tour est le tour travaillé dans la chaîne. Le tube est fait à 12 tours. Une 13ème crête est un tour supplémentaire. L'arrêt à 11 laisse le test de la carte un tour en moins de la hauteur que le modèle décrit.
 #### Si la jointure s'est penchée sur le pli
 1. Continuer tout droit dans le rabat si la jointure est toujours sur un pli.
@@ -300,11 +300,11 @@ Crochet avec la carte à l'intérieur courbe les plis latéraux. Les points suiv
 3. Ne pas marcher sur le fil avec un rond de points de glissement. Ça laisse une crête derrière. Le retour est un nouveau départ. Ce n'est pas un 33ème point.
 ### Étape 3: marquer 16 points pour le rabat
 
-![The flap rises from the back. It is not closed yet.](../../../assets/articles/black-cat-step-3.jpg "Illustration. The flap rises from the back. It is not closed yet.")
+![Le rabat monte depuis le dos. Il n'est pas encore fermé.](../../../assets/articles/black-cat-step-3.jpg "Illustration. Le rabat monte depuis le dos. Il n'est pas encore fermé.")
 
 <figure class="diagram">
-<img src="/diagrams/cat-wallet-flap.svg" alt="Diagramme. Side view of the pocket with the flap rising from the back and folding over the front, and a snap on the front. Flap rows as worked: rows 1 to 7 are 16 stitches, row 8 is 14 and row 9 is 12, each with a decrease at both ends." width="480" height="556" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The flap is worked in rows over half of round 12. Decrease at both ends of rows 8 and 9.</figcaption>
+<img src="/diagrams/cat-wallet-flap.svg" alt="Diagramme. Vue de côté de la poche, avec le rabat qui monte depuis le dos et se replie sur le devant, et un bouton-pression sur le devant. Les rangs du rabat dans l'ordre de travail : les rangs 1 à 7 ont 16 mailles, le rang 8 en a 14 et le rang 9 en a 12, chacun avec une diminution à chaque extrémité." width="480" height="556" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Le rabat se travaille en rangs sur la moitié du tour 12. Diminuez aux deux extrémités des rangs 8 et 9.</figcaption>
 </figure>
 
 #### Marquez le dos avant le premier point de rabat
@@ -319,18 +319,18 @@ Crochet avec la carte à l'intérieur courbe les plis latéraux. Les points suiv
 Marquage d'un tube rond met le "plis latéral" partout où vos doigts pincées. Le dos peut être de 15 points et le devant 17.
 
 </div>
-Chaîne **Row 1.** 1. Elle ne compte pas. Crochet unique dans le même point que le joint, puis dans les 15 points suivants. Tourne. Chef 16.
+**Rang 1.** Chaîne 1. Elle ne compte pas. Crochet unique dans le même point que le joint, puis dans les 15 points suivants. Tourne. Chef 16.
 
-**Rows 2 through 7.** Chaque rangée: chaîne 1, crochet unique dans chaque point, tourner, compter 16.
+**Rangs 2 à 7.** Chaque rangée: chaîne 1, crochet unique dans chaque point, tourner, compter 16.
 
-Chaîne **Row 8.** 1. Diminuer sur les 2 premiers points. Crochet simple dans le prochain 12. Diminution par rapport au dernier 2. Tourne. Chef 14. Le maths est de 2 + 12 + 2 = 16 points utilisés dans la rangée ci-dessous.
+**Rang 8.** Chaîne 1. Diminuer sur les 2 premiers points. Crochet simple dans le prochain 12. Diminution par rapport au dernier 2. Tourne. Chef 14. Le maths est de 2 + 12 + 2 = 16 points utilisés dans la rangée ci-dessous.
 
-Chaîne **Row 9.** 1. Diminuer, crochet unique dans le prochain 10, diminuer. Compte 12. Cela utilise 2 + 10 + 2 = 14.
+**Rang 9.** Chaîne 1. Diminuer, crochet unique dans le prochain 10, diminuer. Compte 12. Cela utilise 2 + 10 + 2 = 14.
 
 Attachez-vous et laissez une queue d'environ 6 pouces de long. Pliez le rabat sur l'ouverture. À la jauge d'exemple, il couvre environ 1,6 pouces de l'avant et laisse le tiers inférieur montrant.
 <figure class="diagram">
-<img src="/diagrams/cat-wallet-guide-flap-rows.svg" alt="Closed flap with rows 1 to 7 drawn full width at 16 maille serrée, row 8 narrower at 14, and row 9 narrower at 12. Notes show the decrease math and that the snap uses the middle of row 8." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Rows 1 to 7 stay 16. Rows 8 and 9 step in, and the snap uses the middle of the 14.</figcaption>
+<img src="/diagrams/cat-wallet-guide-flap-rows.svg" alt="Le rabat fermé, avec les rangs 1 à 7 dessinés sur toute la largeur à 16 mailles serrées, le rang 8 plus étroit à 14 et le rang 9 plus étroit à 12. Des notes montrent le calcul des diminutions et indiquent que le bouton-pression se place au milieu du rang 8." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Les rangs 1 à 7 restent à 16. Les rangs 8 et 9 se rétrécissent, et le bouton-pression se place au milieu des 14.</figcaption>
 </figure>
 
 #### Vérifiez les lignes 1 à 7 avant de former
@@ -373,11 +373,11 @@ Si vous numérotez des rangées alors que le rabat est toujours debout, la rang�
 ### Étape 4: deux oreilles, trois rangées chacune
 
 <figure class="diagram">
-<img src="/diagrams/cat-wallet-ears.svg" alt="Diagramme. One ear: row 1 is 5 maille serrée, row 2 is 3, row 3 is a single stitch. Placement on the 16-stitch fold: 1 stitch, an ear over 5, a gap of 4, an ear over 5, 1 stitch." width="480" height="780" loading="lazy" decoding="async" />
-<figcaption>Diagramme. 1 + 5 + 4 + 5 + 1 = 16, so the ears sit symmetrically.</figcaption>
+<img src="/diagrams/cat-wallet-ears.svg" alt="Diagramme. Une oreille : le rang 1 compte 5 mailles serrées, le rang 2 en compte 3, le rang 3 une seule maille. Placement sur le pli de 16 mailles : 1 maille, une oreille sur 5, un écart de 4, une oreille sur 5, 1 maille." width="480" height="780" loading="lazy" decoding="async" />
+<figcaption>Diagramme. 1 + 5 + 4 + 5 + 1 = 16, donc les oreilles sont placées symétriquement.</figcaption>
 </figure>
 
-![Two small black ears on the top fold of the wallet](../../../assets/articles/black-cat-crochet-wallet-ears.jpg "Illustration.")
+![Deux petites oreilles noires sur le pli supérieur du portefeuille](../../../assets/articles/black-cat-crochet-wallet-ears.jpg "Illustration.")
 Faites 2 en noir. Laisser une queue d'environ 10 pouces de long au début de chaque, pour coudre.
 
 1. Chaîne 6. Crochet unique dans la deuxième chaîne du crochet et dans chaque chaîne à travers. Tourne. Compte 5.
@@ -387,8 +387,8 @@ Faites 2 en noir. Laisser une queue d'environ 10 pouces de long au début de cha
 
 À l'exemple, chaque oreille mesure environ 1,25 pouce sur la base et 0,6 pouce de hauteur.
 <figure class="diagram">
-<img src="/diagrams/cat-wallet-guide-ear-base.svg" alt="Sixteen fold stitches in a row. Stitch 1 and stitch 16 are skips. Stitches 2 to 6 and 11 to 15 are the ear bases. Stitches 7 to 10 are the gap between the ears." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The ear bases and the gap between them use the fold in one pass: 1, then 5, then 4, then 5, then 1.</figcaption>
+<img src="/diagrams/cat-wallet-guide-ear-base.svg" alt="Seize mailles du pli alignées. Les mailles 1 et 16 sont laissées libres. Les mailles 2 à 6 et 11 à 15 portent les bases des oreilles. Les mailles 7 à 10 forment l'écart entre les oreilles." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Les bases des oreilles et l'écart entre elles occupent le pli en un seul passage : 1, puis 5, puis 4, puis 5, puis 1.</figcaption>
 </figure>
 
 #### La ligne 1 est la base que vous coudreez
@@ -431,62 +431,48 @@ La hauteur à la jauge d'exemple est d'environ 0,6 pouce, ce qui est de 3 rangé
 ### Étape 5 : fermer le rabat, puis broder
 
 <figure class="diagram">
-<img src="/diagrams/cat-wallet-face.svg" alt="Diagramme. The closed flap as a grid 16 stitches across and 9 rows tall, row 1 at the top fold. Gold eyes on rows 3 and 4 over stitches 4 to 5 and 12 to 13, with black vertical pupils. A pink nose on rows 5 and 6 o#### Place the eyes from one edge
+<img src="/diagrams/cat-wallet-face.svg" alt="Diagramme. Le rabat fermé dessiné comme une grille de 16 mailles de large et 9 rangs de haut, le rang 1 contre le pli supérieur. Des yeux dorés sur les rangs 3 et 4, au-dessus des mailles 4 et 5 et des mailles 12 et 13, avec des pupilles noires verticales. Un nez rose sur les rangs 5 et 6, au-dessus des mailles 8 et 9. Trois moustaches blanches de chaque côté, sur les rangs 5 à 7. Le bouton-pression se trouve sous le rang 8, au centre." width="480" height="780" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Comptez les mailles et les rangs du rabat avant le premier point de broderie.</figcaption>
+</figure>
 
-1. Lay a finger on stitch 1 before every eye. Count from the fold, from that same edge.
-2. First eye: stitches 4 and 5, rows 3 and 4.
-3. Second eye: stitches 12 and 13, the same two rows.
-4. Check the mirror. On a 16-stitch row, stitch 4 pairs with stitch 13, because 4 + 13 = 17. Stitch 5 pairs with stitch 12.
+![Gros plan sur les yeux dorés, le nez rose et les trois moustaches de chaque côté](../../../assets/articles/black-cat-crochet-wallet-face.jpg "Illustration.")
 
-<div class="tip">
-
-
-
-</div>
-
-The gap between the eyes is stitches 6 through 11. That space is the forehead. If the second eye sits on 11 and 12, the face crowds the center and the nose on stitches 8 and 9 will collide with it. Counting from the other edge by mistake puts both eyes on the same pair of numbers.
-
-</div>
-
-#### Fill the gold, then the pupil
-
-1. Lay 4 or 5 straight gold stitches side by side, each running from the top of row 3 to the bottom of row 4.
-2. Cover the two-stitch width. A single outline stitch reads as a dash from across the room.
-3. Put one black vertical stitch down the middle. Keep it shorter than the gold so a rim of gold shows.
-4. Skip a French knot and skip a horizontal dash. A horizontal pupil reads as a closed eye.
-
-#### Nose, then whiskers
-
-1. Find the center pair on the 16-stitch row: stitches 8 and 9. Seven stitches sit on each side (1 through 7, and 10 through 16).
-2. Fan 3 or 4 pink stitches. They share a point at the bottom, on the lower edge of row 6, and spread as they go up into row 5. The point faces row 9, toward the bottom of the flap.
-3. Start the whiskers beside the nose, after the nose is in. Three on each side, across rows 5 to 7.
-4. Stop the outer ends near stitch 2 and stitch 15. Each whisker stays under half an inch.
-5. Tack each whisker at its middle with one short stitch laid across it, through the flap only.
+1. Fermez le rabat avant le premier point de broderie. Le rang 1 se trouve alors contre le pli supérieur. Les rangs 8 et 9, les plus étroits, sont en bas du rabat.
+2. Comptez toujours sur le rabat fermé à partir du même bord. Les rangs 1 à 7 ont 16 mailles. Le rang 8 en a 14, donc son milieu ne porte pas le même numéro de maille que celui du rang 1.
+3. Après le premier œil, arrêtez-vous et vérifiez l'orientation avant de broder le second. Les rangs rétrécis sont du côté de la table. Le pli est du côté où iront les oreilles.
 
 <div class="warning">
 
-
-
-</div>
-
-A dense satin nose covers the place the whiskers should start. A whisker that reaches the side edge snags every time the wallet opens. A whisker with no tack pulls out the first time something slides past.
+Si vous brodez avec le rabat relevé, le visage sort à l'envers. Retirez les points par l'envers. Comme vous ne les avez pas noués, ils se défont facilement.
 
 </div>
 
-#### Keep the underside tidy after each shape
+**Yeux.** Avec le fil doré, sur les rangs 3 et 4, au-dessus des mailles 4 et 5, posez 4 ou 5 points droits côte à côte jusqu'à ce qu'ils forment un seul ovale. Répétez au-dessus des mailles 12 et 13.
 
-1. After each eye, run the gold tail under the backs of the stitches you just made.
-2. Cut it short. Do the same with the pink and the white.
-3. Do not leave a long tail until the end. It tangles, and any tail that passes through to the right side is a speck on the black.
-4. Do not knot. Knots and long ends make a lump under the flap and show as a bump on the front.
+**Pupilles.** Avec le fil noir, un point droit vertical au milieu de chaque ovale doré, du haut du rang 3 au bas du rang 4.
 
-#2. Count the fold from the same edge you used for the face, with the flap closed. Stitch 1 of the fold is the same side as stitch 1 of the flap.
-3. Skip 1 stitch, place an ear over the next 5, leave a gap of 4, place the second ear over the next 5, leave 1 stitch. That is 1 + 5 + 4 + 5 + 1 = 16.
-ver 5, gap of 4, ear over 5, skip 1. The bases must not bridge the opening." width="480" height="244" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The two ears and the gap between them use all 16 fold stitches.</figcaption>
-</figure>
+**Nez.** Avec le fil rose, sur les rangs 5 et 6, entre les mailles 8 et 9, faites 3 ou 4 points qui partent d'une même pointe en bas et s'ouvrent en éventail vers le haut. La pointe est tournée vers le bas.
 
-e à côte, chacun allant du haut de la rangée 3 au bas de la rangée 4.
+**Moustaches.** Avec le fil blanc, trois points droits de chaque côté du nez. Déployez-les sur les rangs 5 à 7, jusqu'à environ la maille 2 d'un côté et la maille 15 de l'autre. Gardez chaque moustache sous un demi-pouce pour qu'elle n'accroche pas. Fixez chaque moustache en son milieu par un tout petit point posé en travers.
+
+Chaque point traverse uniquement le rabat. Sur l'envers, gardez les fils courts et ne les nouez pas. Cet envers frotte contre le devant du portefeuille à chaque ouverture.
+
+#### Placer les yeux à partir d'un seul bord
+
+1. Posez un doigt sur la maille 1 avant chaque œil. Comptez depuis le pli, à partir de ce même bord.
+2. Premier œil : mailles 4 et 5, rangs 3 et 4.
+3. Second œil : mailles 12 et 13, sur les deux mêmes rangs.
+4. Vérifiez la symétrie. Sur un rang de 16 mailles, la maille 4 correspond à la maille 13, car 4 + 13 = 17. La maille 5 correspond à la maille 12.
+
+<div class="tip">
+
+L'écart entre les yeux couvre les mailles 6 à 11. Cet espace est le front. Si le second œil tombe sur les mailles 11 et 12, le visage se resserre vers le centre et le nez, sur les mailles 8 et 9, vient le heurter. Compter par erreur depuis l'autre bord place les deux yeux sur la même paire de numéros.
+
+</div>
+
+#### Remplir l'or, puis la pupille
+
+1. Posez 4 ou 5 points droits dorés côte à côte, chacun allant du haut de la rangée 3 au bas de la rangée 4.
 2. Couvrir la largeur à deux points. Un seul point de contour se lit comme un tiret de l'autre côté de la pièce.
 3. Mettez une maille verticale noire au milieu. Gardez-le plus court que l'or ainsi un bord d'or montre.
 4. Sauter un noeud français et sauter un tiret horizontal. Une pupille horizontale se lit comme un œil fermé.
@@ -509,11 +495,11 @@ Un nez de satin dense recouvre l'endroit où les moustaches devraient commencer.
 4. Ne pas nouer. Les noeuds et les extrémités longues font une bosse sous le rabat et se présentent comme une bosse à l'avant.
 ### Étape 6 : oreilles sur le pli
 
-![Two black triangles on the top edge of a black rectangle](../../../assets/articles/cat-ears-illustration.jpg "Illustration. Two ears on the fold, with a gap between them.")
+![Deux triangles noirs sur le bord supérieur d'un rectangle noir](../../../assets/articles/cat-ears-illustration.jpg "Illustration. Deux oreilles sur le pli, avec un écart entre elles.")
 
 <figure class="diagram">
-<img src="/diagrams/cat-step-ears-on.svg" alt="Skip 1 stitch, ear over 5, gap of 4, ear over 5, skip 1. The bases must not bridge the opening." width="480" height="244" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The two ears and the gap between them use all 16 fold stitches.</figcaption>
+<img src="/diagrams/cat-step-ears-on.svg" alt="Sautez 1 maille, une oreille sur 5, un écart de 4, une oreille sur 5, sautez 1. Les bases ne doivent pas enjamber l'ouverture." width="480" height="244" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Les deux oreilles et l'écart entre elles occupent les 16 mailles du pli.</figcaption>
 </figure>
 1. Tenez une oreille droite. Son bord de ligne 1, la base à 5 points, se trouve le long du pli supérieur où le rabat rencontre le dos.
 2. Comptez le pli du même bord que vous avez utilisé pour le visage, le rabat étant fermé. La maille 1 du pli est du même côté que la maille 1 du rabat.
@@ -551,11 +537,11 @@ Une base qui relie l'ouverture prend le mur avant. Le rabat arrête alors un poi
 4. Si elle se couche sur le visage, la base a été cousue à l'avant du rabat. Les points de fouet doivent être sur la ligne de repli, et non sur une rangée inférieure.
 ### Étape 7 : la touche
 
-![Mark the snap with a card inside, then sew the front wall only.](../../../assets/articles/black-cat-step-7.jpg "Illustration. Mark the snap with a card inside, then sew the front wall only.")
+![Marquez le bouton-pression avec une carte à l'intérieur, puis cousez uniquement la paroi avant.](../../../assets/articles/black-cat-step-7.jpg "Illustration. Marquez le bouton-pression avec une carte à l'intérieur, puis cousez uniquement la paroi avant.")
 
 <figure class="diagram">
-<img src="/diagrams/cat-step-snap.svg" alt="Mark with a card inside. Ball under flap row 8 at its middle. Socket on the front at the mark, through the front only." width="480" height="244" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Mark with a card in the pocket, then sew the front wall only.</figcaption>
+<img src="/diagrams/cat-step-snap.svg" alt="Marquez avec une carte à l'intérieur. La partie mâle sous le rang 8 du rabat, en son milieu. La partie femelle sur le devant, à la marque, cousue à travers le devant seulement." width="480" height="244" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Marquez avec une carte dans la poche, puis cousez uniquement la paroi avant.</figcaption>
 </figure>
 1. Mettez une carte. Une poche vide s'effondre, et le rabat atteint plus bas qu'il ne le fera avec une carte à l'intérieur.
 2. Fermez le rabat et déposez le portefeuille à plat.
@@ -587,25 +573,25 @@ Un point qui entre dans le tube frottera la carte et affichera à l'intérieur c
 3. Si la rangée 9 est farcie sous le bouton, la marque a été faite avec le rabat tendu. Marquez encore avec la carte.
 ### Étape 8: queues
 
-![Weave each tail inside the tube, then change direction once.](../../../assets/articles/black-cat-step-8.jpg "Illustration. Weave each tail inside the tube, then change direction once.")
+![Rentrez chaque fil à l'intérieur du tube, puis changez une fois de direction.](../../../assets/articles/black-cat-step-8.jpg "Illustration. Rentrez chaque fil à l'intérieur du tube, puis changez une fois de direction.")
 
 <figure class="diagram">
-<img src="/diagrams/cat-step-tails.svg" alt="Run each tail inside the tube along a fold, then change direction once before you cut it." width="480" height="244" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Weave inside the tube, then turn the tail once.</figcaption>
+<img src="/diagrams/cat-step-tails.svg" alt="Passez chaque fil à l'intérieur du tube le long d'un pli, puis changez une fois de direction avant de le couper." width="480" height="244" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Rentrez le fil à l'intérieur du tube, puis faites-le repartir une fois en sens inverse.</figcaption>
 </figure>
-Tisser les queues à l'intérieur du tube le long d'un pli, puis changer de direction une fois, comme dans [weaving in ends](/weaving-in-ends-and-blocking/).
+Tisser les queues à l'intérieur du tube le long d'un pli, puis changer de direction une fois, comme dans [rentrer les fils](/weaving-in-ends-and-blocking/).
 <figure class="diagram">
-<img src="/diagrams/cat-wallet-finished.svg" alt="Diagram to scale. The closed wallet about 4 inches wide and 2.4 inches tall with ears above. The open pocket with an ID-1 card drawn inside, about 3.8 inches wide and 2.3 inches deep inside on paper." width="480" height="652" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The card fits on paper with a little room. Your gauge decides whether it fits in yarn.</figcaption>
+<img src="/diagrams/cat-wallet-finished.svg" alt="Diagramme à l'échelle. Le portefeuille fermé, d'environ 4 pouces de large et 2,4 pouces de haut, avec les oreilles au-dessus. La poche ouverte avec une carte ID-1 dessinée à l'intérieur, d'environ 3,8 pouces de large et 2,3 pouces de profondeur intérieure sur le papier." width="480" height="652" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Sur le papier, la carte entre avec un peu de marge. C'est votre échantillon qui décide si elle entre dans le fil.</figcaption>
 </figure>
 
 <figure class="diagram">
-<img src="/diagrams/cat-wallet-guide-finish-order.svg" alt="Six finishing stages in order: count the tube and test a card at round 10, work the flap, embroider with the flap closed, sew the ears on the fold, set the snap with a card inside, then weave the tails inside the tube." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Face, ears, and snap land in the right place only if the flap is closed before the embroidery and the card is in before the mark.</figcaption>
+<img src="/diagrams/cat-wallet-guide-finish-order.svg" alt="Six étapes de finition dans l'ordre : compter le tube et tester une carte au tour 10, crocheter le rabat, broder avec le rabat fermé, coudre les oreilles sur le pli, poser le bouton-pression avec une carte à l'intérieur, puis rentrer les fils à l'intérieur du tube." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Le visage, les oreilles et le bouton-pression ne tombent au bon endroit que si le rabat est fermé avant la broderie et la carte en place avant le marquage.</figcaption>
 </figure>
 
 #### Faites les étapes dans cet ordre
-1. Comptez le tube jusqu'à 32 à la ronde 12. Testez la carte au round 10. Alors démarrez le rabat.
+1. Comptez le tube jusqu'à 32 à la ronde 12. Testez la carte au tour 10. Alors démarrez le rabat.
 2. Terminez le rabat, y compris les deux rangées diminuées, avant de coudre une oreille. Les oreilles sont assises sur le pli, et le pli est la rangée 1 de ce rabat.
 3. Fermez le rabat avant le premier point de broderie. Les lignes 3 et 4 sont comptées à partir du pli, et non à partir de l'extrémité fermée.
 4. Frappez les oreilles et ouvrez le rabat jusqu'à ce que le point de fouet soit permanent. C'est le seul moment où vous pouvez voir une base reliant l'ouverture.
@@ -637,7 +623,7 @@ Une oreille a atterri sur le bord avant. Déplacez-la vers le pli arrière une f
 5. Ouvrez et fermez-le plusieurs fois avant de fixer les queues de couture.
 6. Sur une version plus large, plus récent le visage et faire une nouvelle marque de fermeture. Ne pas réutiliser ce graphique.
 ## Erreurs et corrections courantes
-**Round 1 has 31 or 33 stitches.** La chaîne a été travaillée, ou la première chaîne de l'autre côté a été sautée. Le premier crochet simple sur le dessous entre dans la même chaîne que le dernier sur le dessus.
+**Le tour 1 compte 31 ou 33 mailles.** La chaîne a été travaillée, ou la première chaîne de l'autre côté a été sautée. Le premier crochet simple sur le dessous entre dans la même chaîne que le dernier sur le dessus.
 
 **La jointure se penche.** Un léger maigre peut se produire même avec des nombres corrects joints. Comptez 32 points, excluez le point de jointure et le ch 1, et tricotez le premier sc dans le même point que le joint. Réglez la position du rabat à partir des replis latéraux réels, pas à partir d'une couture qui a dérivé.
 
@@ -649,7 +635,7 @@ Le visage est à l'envers. Il était brodé avec le rabat debout. Choisissez-le 
 
 **Le snap ne se rencontrera pas.** Le rabat a été fermé lâchement quand vous l'avez marqué. Marquez avec une carte dans le portefeuille.
 
-**Row 8 comes out to 13 or 15.** Une extrémité a été diminuée et l'autre n'a pas été, ou une diminution a mangé trois points.
+**Le rang 8 donne 13 ou 15.** Une extrémité a été diminuée et l'autre n'a pas été, ou une diminution a mangé trois points.
 
 1. La ligne ci-dessous a 16.
 2. Diminution sur la paire de points 1 à 2.
@@ -680,7 +666,7 @@ C'est pas vrai. Le rabat couvre l'ouverture, mais les coins sont ouverts, et un 
 ### Puis-je utiliser des yeux de sécurité ?
 C'est pas vrai. Leur dos presse dans la poche et attraper des cartes. La broderie est plate.
 ### Est-ce que c'est un ami gaucher ?
-Oui. Les rondes vont de l'autre côté. Les comptes et le placement ne changent pas. Voir [left-handed crochet](/left-handed-crochet/).
+Oui. Les rondes vont de l'autre côté. Les comptes et le placement ne changent pas. Voir [le crochet pour gauchers](/left-handed-crochet/).
 ### Je peux vendre ce que je fais ?
 Oui, les portefeuilles finis. Veuillez lier cette page plutôt que de repositionner le modèle.
 ### Pourquoi chaîner 17 si chaque côté est 16 points?
@@ -697,7 +683,7 @@ C'est pas vrai. Il apporte le fil jusqu'à la hauteur d'un seul crochet.
 ### Et si la jointure ne s'assied pas sur un pli latéral ?
 1. Comptez 32 d'abord.
 2. Un compte correct avec une jointure errante est un maigre. Attachez-vous et revenez au premier point de dos marqué.
-3. Un nombre de 31 ou 33 est un point oublié ou ajouté. Rejoindre ne centrera pas le rabat. Répare le round avant de marquer quoi que ce soit.
+3. Un nombre de 31 ou 33 est un point oublié ou ajouté. Rejoindre ne centrera pas le rabat. Réparez le tour avant de marquer quoi que ce soit.
 4. Marquer les plis du tube aplati, pas le chemin du maigre.
 ### Puis-je broder le visage avant de coudre les oreilles ?
 Oui. Les oreilles vont sur le pli après le visage, de sorte qu'elles ne bloquent pas les points sur les rangs 3 à 7.
@@ -735,11 +721,11 @@ Il peut, dans un lavage, si le fil de broderie n'est pas coloré.
 ## Plus de portefeuilles d'Halloween
 Chaque portefeuille de l'ensemble enseigne une construction différente:
 
-- [Ghost crochet wallet](/ghost-crochet-wallet/) : deux panneaux en forme et un ourlet pétoncle
-- [Pumpkin crochet wallet](/pumpkin-crochet-wallet/): côtelettes latérales à l'arrière et languette
-- [Witch hat crochet wallet](/witch-hat-crochet-wallet/): un diviseur intérieur et une boutonnière travaillée
-- [Spiderweb crochet wallet](/spiderweb-crochet-wallet/): un rabat pointu et une toile brodée
+- [Portefeuille fantôme au crochet](/ghost-crochet-wallet/) : deux panneaux en forme et un ourlet pétoncle
+- [Portefeuille citrouille au crochet](/pumpkin-crochet-wallet/) : côtelettes latérales à l'arrière et languette
+- [Portefeuille chapeau de sorcière au crochet](/witch-hat-crochet-wallet/) : un diviseur intérieur et une boutonnière travaillée
+- [Portefeuille toile d'araignée au crochet](/spiderweb-crochet-wallet/) : un rabat pointu et une toile brodée
 
-Pour tailler un portefeuille rabat pour n'importe quelle pile de carte, voir le [Halloween card wallet](/halloween-crochet-card-wallet/). Les diminutions sont expliquées dans [increases and decreases](/crochet-increase-decrease/).
+Pour tailler un portefeuille rabat pour n'importe quelle pile de carte, voir le [porte-cartes d'Halloween](/halloween-crochet-card-wallet/). Les diminutions sont expliquées dans [augmentations et diminutions](/crochet-increase-decrease/).
 
 Le portefeuille de chat descend à un tour travaillé autour des deux côtés d'une chaîne. Comptez 32 à la fin de chaque ronde, testez la carte au tour 10 et brodez avec le rabat fermé.

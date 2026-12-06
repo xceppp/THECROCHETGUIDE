@@ -1,1401 +1,1401 @@
 ---
-title: "Cómo tejer un portarrollos de labial a crochet"
-description: "Una funda abierta pequeña para un labial, a la medida del tubo que tengas. Términos EE. UU., algodón DK, 18 puntos como conteo inicial."
+title: "Comment crocheter un porte-rouge à lèvres"
+description: "Un petit étui ouvert au crochet pour un rouge à lèvres, à la taille du tube que vous avez. Termes US, coton DK, 18 mailles pour commencer."
 pubDate: 2026-10-13
 category: patterns
 level: beginner
 howTo: true
 printable: true
 draft: false
-tags: ["portarrollos de labial", "llavero", "principiante", "algodón", "restos de hilo"]
+tags: ["porte-rouge à lèvres", "porte-clés", "débutant", "coton", "restes de fil"]
 translationOf: how-to-crochet-a-lipstick-holder
-quickAnswer: "Una funda abierta en punto bajo con una correa plegada. La base de 18 puntos es un conteo de partida. Las medidas salen de los conteos de puntos, no de una muestra terminada; comprueba la base con tu propio labial antes de tejer el tubo."
+quickAnswer: "Un étui ouvert en mailles serrées avec une languette pliée. La base de 18 mailles est un nombre de départ. Les tailles sont calculées à partir des nombres de mailles, pas d’un exemplaire fini : vérifiez la base contre votre propre rouge à lèvres avant de monter le tube."
 glance:
-  time: "Un tubo corto y luego una correa plegada"
-  size: "A la medida del labial cerrado que tengas"
-  yarn: "Algodón DK, o un hilo firme de grosor similar"
-  hook: "3,0 mm para empezar, luego el ganchillo que coincida con tu tejido"
-  yardage: "Sin pesar. Un ovillo pequeño de restos."
+  time: "Un tube court, puis une languette pliée"
+  size: "À la taille du rouge à lèvres fermé que vous avez"
+  yarn: "Coton DK, ou un fil ferme d’épaisseur proche"
+  hook: "3,0 mm pour commencer, puis le crochet qui convient à votre tissu"
+  yardage: "Non pesé. Une petite pelote de restes."
 ---
 
-Un tubo de labial no se queda en una funda hecha para otra marca. Este portarrollos es un cilindro abierto pequeño en [punto bajo](/basic-crochet-stitches/), trabajado desde una base redonda, con una correa plegada para un aro o un mosquetón.
+Un tube de rouge à lèvres ne tient pas dans un étui taillé pour une autre marque. Ce porte-rouge à lèvres est un petit cylindre ouvert en [maille serrée](/basic-crochet-stitches/), travaillé à partir d’un fond rond, avec une languette pliée pour un anneau ou un fermoir.
 
-#### Comprueba la base antes de las paredes
+#### Vérifiez le fond avant les parois
 
-1. Trata los conteos de abajo como cifras obtenidas a partir de las vueltas.
-2. Apoya la base contra tu labial cerrado antes de tejer las paredes.
-3. Lee las fotos como ilustraciones de la forma.
-4. Lee los dibujos como los conteos de puntos.
-
-<div class="tip">
-
-Se usan términos estadounidenses. El punto bajo de EE. UU. es el punto bajo británico. El medio punto de EE. UU., solo en la flor opcional, es el medio punto alto británico.
-
-</div>
-
-## Qué es el portarrollos
-
-#### Nombra el objeto antes de contar puntos
-
-1. Haz una funda para un labial cerrado, bálsamo labial o un tubo de tamaño parecido.
-2. Déjalo como un solo bolsillo. No es un neceser.
-3. Coloca el tubo en vertical dentro del bolsillo.
-4. Pon una correa cerca de la parte superior para un mosquetón, un cierre giratorio o un aro partido y poder colgarlo del bolso.
-
-<div class="warning">
-
-La funda no sustituye la tapa del labial. Mantén la tapa original. El crochet es una cubierta extra alrededor del tubo cerrado.
-
-</div>
-
-#### Cómo se unen las piezas
-
-1. Trabaja la pieza principal en espiral continua.
-2. No couses un rectángulo para formar un tubo.
-3. Teje una tira aparte para la correa.
-4. Habrá menos uniones que en un estuche hecho de paneles planos.
-5. Si quieres un bolsillo para varios objetos, usa el [neceser de maquillaje](/how-to-crochet-a-makeup-pouch/) en su lugar.
-
-Cinco partes:
-
-- Una base redonda.
-- Un cilindro en punto bajo, con el mismo conteo en cada vuelta después de la base.
-- Una abertura superior abierta.
-- Una correa plegada cosida por fuera.
-- Una flor opcional de cinco pétalos.
-
-## Proyecto de un vistazo
-
-| Detalle | Qué usar |
-| --- | --- |
-| Nivel | Principiante con confianza |
-| Puntos | Anillo mágico o inicio en cadena, punto bajo, aumentos, solo hebra trasera, costura |
-| Hilo | Algodón DK u otro hilo liso que forme un tejido firme |
-| Ganchillo | 3,0 mm para empezar |
-| Circunferencia inicial | 18 puntos bajos |
-| Construcción | De abajo arriba, vueltas continuas |
-| Correa | Tira aparte, 5 puntos de ancho, plegada a través del hardware |
-| Términos | EE. UU. |
-
-<div class="warning">
-
-Dieciocho puntos es un conteo de partida, no una medida que valga para todo labial. El hilo, el ganchillo y la tensión cambian el diámetro. Mide el tubo que tengas.
-
-</div>
-
-## Materiales
-
-#### Prepara la superficie para contar
-
-1. Trabaja en una superficie plana con buena luz.
-2. Cuenta el círculo pequeño mientras avanzas. Un punto omitido se nota enseguida.
-
-### Hilo
-
-#### Elige un hilo que puedas contar
-
-1. Usa algodón DK liso, o un hilo de grosor similar que no se emborrone.
-2. Prefiere algodón cuando cuentes aumentos en redondo, porque los puntos se ven.
-3. Pide al tejido que mantenga la forma.
-4. Deja a un lado un hilo muy caído o muy elástico. Se hunde y el tubo suena dentro.
-
-#### Cuánto hilo, y cuándo un segundo color es seguro
-
-1. Calcula poco hilo para la funda y la correa.
-2. A menudo basta un ovillo de restos.
-3. No empieces una raya a menos que tengas suficiente de cada color para terminar la vuelta en la que estás.
-
-#### Color en una pieza tan pequeña
-
-1. Colores que se leen bien: rosa empolvado, crema, salvia, lavanda, negro, burdeos.
-2. Reserva un poco de color de contraste para la flor.
-3. Una funda rosa empolvado con flor crema es un contraste, no un patrón de muchos colores.
+1. Considérez les nombres de mailles ci-dessous comme des nombres calculés à partir des tours.
+2. Posez le fond contre votre propre rouge à lèvres fermé avant de crocheter les parois.
+3. Lisez les images comme des illustrations de la forme.
+4. Lisez les schémas comme les nombres de mailles.
 
 <div class="tip">
 
-El acrílico puede servir si el tejido a tu ganchillo queda firme. Un hilo borroso, muy suelto o muy elástico dificulta ver los puntos y ablanda la funda. Omítelos en el primero.
+Termes US partout. La single crochet américaine est la maille serrée, appelée double crochet en anglais britannique. La half double crochet américaine, utilisée seulement pour la fleur facultative, est la demi-bride, appelée half treble en anglais britannique.
 
 </div>
 
-Las etiquetas de hilo y los números de grosor estándar están en la [tabla de grosores](/yarn-weight-chart/).
+## Ce qu’est ce porte-rouge à lèvres
 
-### Ganchillo
+#### Nommez l’objet avant de compter les mailles
 
-#### Empieza en 3,0 mm, luego ajusta al tejido
-
-1. Empieza con un ganchillo de 3,0 mm para algodón DK.
-2. Ese tamaño queda entre las letras de la [tabla de ganchillos](/crochet-hook-size-conversion-chart/).
-3. Si el tejido queda rígido y incómodo de trabajar, sube un tamaño de ganchillo.
-4. Si ves huecos por donde el labial podría resbalar, o los puntos se ven flojos, baja un tamaño de ganchillo o afloja la tensión.
+1. Faites un étui pour un seul rouge à lèvres fermé, un baume à lèvres ou un tube de taille proche.
+2. Gardez-le comme une seule poche. Ce n’est pas une trousse de maquillage.
+3. Le tube se tient debout dans la poche.
+4. Placez une languette près du haut pour un fermoir mousqueton, un mousqueton pivotant ou un anneau brisé, afin de l’accrocher à un sac.
 
 <div class="warning">
 
-La funda debe ser lo bastante flexible para meter el tubo y lo bastante densa para que el tubo no se caiga por la abertura cuando inclines el portarrollos.
+L’étui ne remplace pas le capuchon du rouge à lèvres. Gardez le capuchon d’origine. Le crochet est une protection en plus autour du tube fermé.
 
 </div>
 
-### Lo demás
+#### Comment les pièces s’assemblent
 
-- Un marcador de puntos. Las vueltas continuas lo necesitan. Un retazo de hilo vale.
-- Tijeras y aguja de lana.
-- El labial cerrado con el que estás tomando medidas.
-- Cinta métrica o regla.
-- Mosquetón, cierre giratorio o aro partido, sin filo afilado contra el hilo.
-- Hilo de contraste opcional para la flor.
-- Pinzas opcionales para sujetar la correa mientras coses.
+1. Travaillez la pièce principale en une seule spirale.
+2. Ne cousez pas un rectangle pour en faire un tube.
+3. Crochetez une bande séparée pour la languette.
+4. Attendez-vous à moins d’assemblages que sur une pochette faite de panneaux plats.
+5. Si vous voulez une poche pour plusieurs objets, faites plutôt la [trousse de maquillage](/how-to-crochet-a-makeup-pouch/).
+
+Cinq parties :
+
+- Un fond rond.
+- Un cylindre en maille serrée, avec le même nombre de mailles à chaque tour après le fond.
+- Un haut ouvert.
+- Une languette pliée cousue à l’extérieur.
+- Une fleur facultative à cinq pétales.
+
+## Le projet en bref
+
+| Détail | Ce qu’il faut |
+| --- | --- |
+| Niveau | Débutant à l’aise |
+| Mailles | Anneau magique ou départ en chaînette, maille serrée, augmentations, brin arrière seulement, couture |
+| Fil | Coton DK, ou un autre fil lisse qui donne un tissu ferme |
+| Crochet | 3,0 mm pour commencer |
+| Tour de départ | 18 mailles serrées |
+| Construction | Du bas vers le haut, en tours continus |
+| Languette | Une bande séparée, 5 mailles de large, pliée autour de l’accessoire métallique |
+| Termes | US |
 
 <div class="warning">
 
-No confíes en pegamento para la correa. La unión debe soportar el peso del tubo. Cósela.
+Dix-huit mailles est un nombre de départ, pas une taille qui va à tous les rouges à lèvres. Le fil, le crochet et la tension changent le diamètre. Mesurez le tube que vous avez.
 
 </div>
 
-## Mide el labial primero
+## Fournitures
 
-Coloca el tubo cerrado sobre la mesa. Anota cuatro números. Son solo para ese tubo.
+#### Préparez votre surface de comptage
 
-1. Altura, desde la base del tubo hasta la parte superior de la tapa cerrada.
-2. El punto más ancho. En un tubo redondo, es el diámetro. En uno cuadrado, mide ancho y profundidad. La parte más ancha decide si entra.
-3. Cuánto del tubo quieres cubrir. Deja parte de la tapa por encima de la funda para poder pellizcarla y sacar el labial.
-4. Circunferencia, si el tubo es redondo. Envuelve la cinta en el punto más ancho.
+1. Travaillez sur une surface plane, avec une bonne lumière.
+2. Comptez le petit cercle au fur et à mesure. Une maille oubliée se voit vite.
 
-### Un ejemplo, no una talla estándar
+### Fil
 
-#### Recorre la aritmética del ejemplo
+#### Choisissez un fil que vous pouvez compter
 
-1. Supón un tubo de unos 7,5 cm de alto y unos 2,2 cm en el punto más ancho.
-2. Una funda que cubra unos 5,5 cm dejaría unos 2 cm de tapa para agarrar.
-3. Trata esas cifras como un ejemplo de la cuenta.
-4. No son la medida de una marca concreta, ni la medida que este patrón da en todo hilo.
+1. Utilisez un coton DK lisse, ou un fil d’épaisseur proche qui ne peluche pas.
+2. Préférez le coton quand vous comptez des augmentations en rond, parce que les mailles se voient.
+3. L’étui doit garder une forme.
+4. Mettez de côté un fil fluide ou très élastique. Il s’affaisse, et le tube ballotte dedans.
+
+#### Combien, et quand une deuxième couleur est sans risque
+
+1. Prévoyez une petite quantité pour l’étui et la languette.
+2. Une pelote de restes suffit souvent.
+3. Ne commencez pas une rayure si vous n’avez pas assez de chaque couleur pour finir le tour en cours.
+
+#### La couleur sur une pièce aussi petite
+
+1. Couleurs qui se lisent bien : vieux rose, crème, sauge, lavande, noir, bordeaux.
+2. Gardez une deuxième petite quantité d’une couleur contrastée pour la fleur.
+3. Un étui rose poudré avec une fleur crème, c’est un seul contraste, pas un motif à plusieurs couleurs.
 
 <div class="tip">
 
-7,5 cm de tubo, menos unos 5,5 cm de funda, dejan unos 2 cm de tapa. Úsalo solo para ver la resta. Mide tu propio tubo para los números reales.
+L’acrylique peut convenir si le tissu sous votre crochet est ferme. Un fil duveteux, peu tordu ou très élastique rend les mailles difficiles à voir et l’étui mou. Évitez-les pour le premier.
 
 </div>
 
-### La regla que importa
+Les étiquettes de fil et les numéros d’épaisseur standard sont dans le [tableau des épaisseurs de fil](/yarn-weight-chart/).
+
+### Crochet
+
+#### Commencez à 3,0 mm, puis adaptez au tissu
+
+1. Commencez avec un crochet de 3,0 mm pour le coton DK.
+2. Cette taille tombe entre deux tailles à lettre du [tableau des crochets](/crochet-hook-size-conversion-chart/).
+3. Si le tissu est raide et désagréable à travailler, montez d’une taille de crochet.
+4. Si vous voyez des trous contre lesquels le rouge à lèvres pourrait glisser, ou si les mailles semblent lâches, descendez d’une taille de crochet ou relâchez votre tension.
 
 <div class="warning">
 
-Usa el tubo que tienes en la mano. Un conteo de puntos no puede prometer un ajuste, porque el grosor del hilo, el ganchillo y la tensión mueven el tejido.
+L’étui doit être assez souple pour accueillir le tube et assez dense pour que le tube ne passe pas par l’ouverture quand le porte-rouge à lèvres bascule.
 
 </div>
 
-## Abreviaturas
+### Le reste
 
-| Abreviatura | Significado |
-| --- | --- |
-| AM | Anillo mágico |
-| cad | Cadeneta |
-| pb | Punto bajo (EE. UU.) |
-| mp | Medio punto (EE. UU.) |
-| p.desl | Punto deslizado |
-| p, pts | Punto, puntos |
-| aum | Aumento: 2 puntos bajos en el mismo punto |
-| HT | Solo hebra trasera |
-| v | Vuelta |
-| FO | Rematar |
-
-#### Lee (1 pb, aum) x 6 antes de la vuelta 3
-
-1. Haz un punto bajo en el punto siguiente.
-2. Haz dos puntos bajos en el punto posterior.
-3. Repite ese par seis veces.
-4. Cada par convierte 2 puntos en 3.
-5. Seis pares dan 18 puntos.
-
-La lista completa está en la [tabla de abreviaturas](/crochet-abbreviations-chart/). Trabajar en espiral, sin unir cada vuelta, se explica en [crochet en redondo](/crochet-in-the-round/).
-
-## El patrón
-
-#### Antes de la vuelta 1
-
-1. Trabaja de abajo arriba.
-2. No cierres una vuelta con punto deslizado salvo que la línea lo indique.
-3. Marca el primer punto de la vuelta y mueve el marcador cada vez que lo pases.
-4. Cuenta después de cada vuelta de aumentos.
-
-#### Qué pueden cambiar los pasos posteriores
-
-1. Teje la correa como una tira aparte.
-2. Mantén la correa fuera del conteo del bolsillo.
-3. Deja que la altura del tubo dependa de tu labial y de lo altas que sean tus vueltas.
-4. Trata las vueltas 5 a 20 como una longitud de trabajo donde puedes parar, no una altura obligatoria.
-
-## Paso 1: Haz un anillo mágico
-
-<figure class="diagram">
-<img src="/diagrams/lipstick-step-ring.svg" alt="Un anillo ajustable. Seis puntos bajos van dentro. La cadena inicial no cuenta como punto." width="480" height="260" loading="lazy" decoding="async" />
-<figcaption>Diagrama. La cadena que cierra el anillo no es un punto.</figcaption>
-</figure>
-
-![Manos empezando un anillo mágico rosa empolvado](../../../assets/articles/lipstick-step-1.jpg "Ilustración. El ganchillo entra en el anillo antes de los seis puntos bajos de la vuelta 1.")
-
-#### Para qué sirve el anillo
-
-1. Trata el anillo mágico como un lazo ajustable.
-2. Teje dentro, luego tira de la cola para cerrar el hueco.
-3. La base de un labial quiere ese hueco cerrado.
-
-1. Enrolla el hilo formando un lazo.
-2. Inserta el ganchillo a través del lazo.
-3. Hebra sobre el ganchillo y sube una lazada.
-4. Cad 1 para fijar el inicio. Esa cadena no es un punto bajo.
-5. Deja el anillo abierto hasta que los seis puntos de la vuelta 1 estén dentro.
+- Un marqueur de mailles. Les tours continus en demandent un. Un bout de fil fait l’affaire.
+- Des ciseaux et une aiguille à laine.
+- Le rouge à lèvres fermé sur lequel vous prenez la taille.
+- Un mètre ruban ou une règle.
+- Un fermoir mousqueton, un mousqueton pivotant ou un anneau brisé, sans arête vive contre le fil.
+- Du fil contrasté facultatif pour la fleur.
+- Des pinces facultatives pour tenir la languette pendant la couture.
 
 <div class="warning">
 
-Si el anillo es nuevo para ti, practícalo en un retazo antes de contar la vuelta real. Cerrarlo antes de hacer los seis puntos hace miserable la primera vuelta.
+Ne comptez pas sur la colle pour la languette. L’attache doit supporter le poids du tube. Cousez-la.
 
 </div>
 
-#### Cad 2, si omites el anillo
+## Mesurez d’abord le rouge à lèvres
 
-1. Cad 2.
-2. Trabaja los seis puntos bajos de la vuelta 1 en la segunda cadena desde el ganchillo.
-3. Espera que el centro quede un poco abierto.
-4. Ciérralo después con la cola y la aguja.
-5. Revisa el fondo a la luz antes de darlo por bueno.
+Posez le tube fermé sur la table. Notez quatre chiffres. Ils valent pour ce tube seulement.
 
-## Paso 2: Vuelta 1, seis puntos bajos
+1. La hauteur, du bas du tube au sommet du capuchon fermé.
+2. Le point le plus large. Sur un tube rond, c’est le diamètre. Sur un tube carré, mesurez la largeur et la profondeur. C’est la partie la plus large qui décide si le tube entre.
+3. La part du tube que vous voulez couvrir. Laissez une partie du capuchon au-dessus de l’étui pour pouvoir le pincer et le sortir.
+4. La circonférence, si le tube est rond. Enroulez le mètre autour du point le plus large.
 
-<figure class="diagram">
-<img src="/diagrams/lipstick-step-r1.svg" alt="Seis puntos bajos alrededor del anillo." width="480" height="280" loading="lazy" decoding="async" />
-<figcaption>Diagrama. La vuelta 1 son seis puntos. La cadena inicial no es uno de ellos.</figcaption>
-</figure>
+### Un exemple, pas une taille standard
 
-![Un pequeño disco de crochet rosa empolvado con un marcador](../../../assets/articles/lipstick-step-2.jpg "Ilustración. La vuelta 1 cierra en un disco pequeño. El marcador está en el primer punto.")
+#### Suivez le calcul de l’exemple
 
-**Vuelta 1:** 6 pb en el anillo mágico. (6 pts)
-
-#### Haz seis puntos bajos en el anillo
-
-1. Inserta el ganchillo en el anillo.
-2. Hebra sobre el ganchillo y sube una lazada.
-3. Hebra sobre el ganchillo y pasa por las dos lazadas. Eso es un punto bajo.
-4. Repítelo seis veces.
-5. Tira de la cola hasta que el centro quede cerrado.
-6. Pon el marcador en el primer punto bajo.
-
-#### Mira el disco antes de la vuelta 2
-
-1. Cuenta seis puntos.
-2. Debes ver un disco pequeño, no un hueco por donde pase un lápiz.
-3. Si queda un hueco, aprieta la cola otra vez.
-4. No cortes la cola. La enterrarás en la base más tarde.
-
-| Lo que contaste | Qué significa |
-| --- | --- |
-| 6 puntos bajos, cadena excluida | Vuelta 1. El marcador está en el primer punto bajo. |
-| La cadena del paso 1 contada como punto número uno | Las vueltas siguientes van desfasadas uno. Esa cadena no es un punto. |
-
-<div class="warning">
-
-La cadena del paso 1 es el error que descompensa las vueltas siguientes. No es el punto número uno. La vuelta 1 son seis puntos bajos, nada más.
-
-</div>
-
-## Paso 3: Aumenta a 12
-
-<figure class="diagram">
-<img src="/diagrams/lipstick-step-r2.svg" alt="La vuelta 2 pone dos puntos bajos en cada punto, así seis puntos pasan a doce." width="480" height="280" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Dos puntos en cada uno de los seis. El conteo es 12.</figcaption>
-</figure>
-
-![Un círculo plano rosa empolvado aún en el ganchillo](../../../assets/articles/lipstick-step-3.jpg "Ilustración. La base se mantiene plana mientras los aumentos la llevan de 6 a 12 puntos.")
-
-**Vuelta 2:** 2 pb en cada punto alrededor. (12 pts)
-
-#### Pon dos puntos bajos en cada uno de los seis
-
-1. Empieza en el punto marcado.
-2. Haz un punto bajo y otro punto bajo en el mismo punto.
-3. Pasa al punto siguiente y repite.
-4. Seis aumentos dan 12 puntos.
-5. Mueve el marcador al primer punto de esta vuelta cuando vuelvas a él.
+1. Supposons un tube d’environ 7,5 cm de haut et d’environ 2,2 cm au point le plus large.
+2. Un étui qui couvre environ 5,5 cm laisserait environ 2 cm de capuchon à saisir.
+3. Considérez ces chiffres comme un exemple de calcul.
+4. Ce ne sont pas les mesures d’une marque précise, ni la taille que ce modèle donne avec tous les fils.
 
 <div class="tip">
 
-Un círculo plano tiene que ganar puntos al crecer. Un punto en cada punto desde el inicio forma un tubo demasiado pronto. Esta vuelta dobla 6 en 12.
+7,5 cm de tube, moins environ 5,5 cm d’étui, laissent environ 2 cm de capuchon. Servez-vous-en seulement pour voir la soustraction. Mesurez votre propre tube pour les vrais chiffres.
 
 </div>
 
-#### Alisa el disco y cuenta 12
-
-1. El disco sigue siendo pequeño. Ponlo en la mesa y alísalo sin estirar.
-2. Una copa marcada suele significar tensión apretada.
-3. Un borde ondulado suele significar un punto de más o tensión desigual.
-4. Cuenta 12 antes de seguir.
-
-| Conteo | Qué pasó |
-| --- | --- |
-| 12 | Dos puntos bajos en cada uno de los seis puntos de la vuelta 1. |
-| 11 | Un punto de la vuelta 1 recibió solo un punto bajo. |
-| 13 | Un punto recibió tres, o trabajaste en la cadena. |
-
-## Paso 4: Aumenta a 18, luego compáralo con el labial
-
-<figure class="diagram">
-<img src="/diagrams/lipstick-step-r3.svg" alt="La vuelta 3 es un punto bajo, luego un aumento, seis veces, terminando en 18 puntos." width="480" height="300" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Un punto bajo, luego dos en el punto siguiente, seis veces.</figcaption>
-</figure>
-
-![Un círculo plano de crochet rosa empolvado](../../../assets/articles/lipstick-base-illustration.jpg "Ilustración. La base redonda, antes de que los lados se levanten.")
-
-**Vuelta 3:** (1 pb, aum) x 6. (18 pts)
-
-1. Punto bajo en el punto siguiente.
-2. Dos puntos bajos en el punto posterior.
-3. Repite ese par hasta haberlo hecho seis veces.
-
-#### Coloca el labial sobre el disco de 18 puntos
-
-1. Tienes 18 puntos.
-2. El diámetro es lo que hayan dado tu hilo y tu tensión. No es un centímetro fijo.
-3. Pon el labial cerrado sobre el disco.
-4. El círculo debe quedar cerca de la huella del tubo.
-5. No deberías tener que estirar el tejido con fuerza para imaginar el tubo encima.
+### La règle qui compte
 
 <div class="warning">
 
-Si el disco es claramente demasiado pequeño, otra vuelta entera de aumentos puede saltar demasiado de tamaño. Lee las opciones antes de añadir puntos.
+Prenez le tube que vous avez en main. Un nombre de mailles ne peut pas garantir l’ajustement, parce que l’épaisseur, le crochet et la tension font tous varier le tissu.
 
 </div>
 
-**Tubo más ancho, vuelta opcional siguiente:** (2 pb, aum) x 6. (24 pts)
+## Abréviations
 
-#### Pasa a 24 solo cuando 18 sea claramente pequeño
-
-1. Trabaja dos puntos bajos, luego un aumento, seis veces.
-2. 6 veces 4 puntos son 24.
-3. Úsalo solo si el disco de 18 puntos es claramente pequeño para el tubo que tienes en la mano.
-4. Si tomas esta vuelta, cada vuelta del cuerpo después será de 24 puntos.
-5. No vuelvas a 18.
-
-**Tubo estrecho:** para después de la vuelta 2, en 12 puntos, y haz el cuerpo a 12.
-
-#### Para en 12 solo después de ver el disco
-
-1. Comprueba ese disco contra el tubo antes de decidir.
-2. Un círculo de 12 puntos en hilo grueso puede ser ancho igualmente.
-3. Un círculo de 12 puntos en hilo fino puede ser minúsculo.
-4. Decide según el tejido en la mesa, no según un número que sonaba típico.
-
-| Base que mantienes | Conteo del cuerpo después |
+| Abréviation | Signification |
 | --- | --- |
-| 12, parada tras la vuelta 2 | 12 en cada vuelta posterior |
-| 18, tras (1 pb, aum) x 6 | 18 en cada vuelta posterior |
-| 24, tras (2 pb, aum) x 6 | 24 en cada vuelta posterior. No vuelvas a 18. |
+| MR | Anneau magique |
+| ch | Maille en l’air (chaînette) |
+| sc | Maille serrée (single crochet US) |
+| hdc | Demi-bride (half double crochet US) |
+| sl st | Maille coulée |
+| st, sts | Maille, mailles |
+| inc | Augmentation : 2 mailles serrées dans la même maille |
+| BLO | Brin arrière seulement |
+| rnd | Tour |
+| FO | Arrêter le travail |
 
-## Paso 5: Levanta el borde
+#### Lire (1 sc, inc) x 6 avant le tour 3
+
+1. Faites une maille serrée dans la maille suivante.
+2. Faites deux mailles serrées dans la maille d’après.
+3. Faites cette paire six fois.
+4. Chaque paire transforme 2 mailles en 3.
+5. Six paires donnent 18 mailles.
+
+La liste complète des abréviations est dans le [tableau des abréviations au crochet](/crochet-abbreviations-chart/). Le travail en spirale, sans fermer chaque tour, est expliqué dans [le crochet en rond](/crochet-in-the-round/).
+
+## Le modèle
+
+#### Avant le tour 1
+
+1. Travaillez du bas vers le haut.
+2. Ne fermez pas un tour sauf si la ligne le demande.
+3. Marquez la première maille du tour, et déplacez le marqueur chaque fois que vous le dépassez.
+4. Comptez après chaque tour d’augmentations.
+
+#### Ce que les étapes suivantes peuvent changer
+
+1. Crochetez la languette comme une bande séparée.
+2. Laissez la languette en dehors du nombre de mailles de la poche.
+3. La hauteur du tube dépend de votre rouge à lèvres et de la hauteur de vos tours.
+4. Considérez les tours 5 à 20 comme une longueur de travail où faire une pause, pas comme une hauteur finie obligatoire.
+
+## Étape 1 : faire un anneau magique
 
 <figure class="diagram">
-<img src="/diagrams/lipstick-step-blo.svg" alt="Una vuelta solo hebra trasera forma un resalte para que las vueltas siguientes se levanten de la base. El conteo sigue en 18." width="480" height="300" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Solo hebra trasera una vuelta. El conteo no cambia.</figcaption>
+<img src="/diagrams/lipstick-step-ring.svg" alt="Un anneau réglable. Six mailles serrées y entrent. La chaînette de départ ne compte pas comme maille." width="480" height="260" loading="lazy" decoding="async" />
+<figcaption>Schéma. La maille en l’air qui bloque l’anneau n’est pas une maille du tour.</figcaption>
 </figure>
 
-![Una copa de crochet rosa empolvado con el borde levantado](../../../assets/articles/lipstick-step-5.jpg "Ilustración. Una vuelta solo hebra trasera levanta el borde. El conteo de puntos se mantiene.")
+![Mains qui commencent un anneau magique vieux rose](../../../assets/articles/lipstick-step-1.jpg "Illustration. Le crochet entre dans la boucle avant les six mailles serrées du tour 1.")
 
-La vuelta siguiente es la esquina entre el suelo y la pared.
+#### À quoi sert l’anneau
 
-**Vuelta 4:** 1 pb solo en la hebra trasera de cada punto alrededor. (18 pts)
+1. L’anneau magique est une boucle réglable.
+2. Crochetez dedans, puis tirez sur la queue de fil pour fermer le trou.
+3. Le fond d’un porte-rouge à lèvres demande ce trou fermé.
 
-#### Localiza la hebra trasera y usa solo esa
-
-1. La parte superior de un punto bajo es una V de dos hebras.
-2. La hebra delantera es la más cercana a ti.
-3. La hebra trasera es la más lejana cuando el derecho te mira.
-4. Inserta el ganchillo bajo solo la hebra trasera y termina el punto bajo como siempre.
-5. Hazlo en los 18 puntos.
-6. Si elegiste la base de 24 puntos, esta vuelta son 24 puntos bajos solo hebra trasera. Si paraste en 12, son 12.
-
-#### Lee el resalte
-
-1. Las hebras delanteras no trabajadas forman un resalte.
-2. Las vueltas siguientes se levantan de ese resalte más fácilmente que de una vuelta trabajada en ambas hebras.
-3. Trabajar ambas hebras también hace un bolsillo. El fondo queda más redondo y el resalte es más débil.
-4. Usa la hebra trasera en el primer portarrollos para ver la esquina.
+1. Enroulez le fil en boucle.
+2. Passez le crochet dans la boucle.
+3. Faites un jeté et ramenez une boucle.
+4. Faites 1 maille en l’air pour bloquer le départ. Cette maille en l’air n’est pas une maille serrée.
+5. Laissez l’anneau ouvert jusqu’à ce que les six mailles du tour 1 y soient.
 
 <div class="warning">
 
-Después de esta vuelta: el mismo conteo que la base elegida, el tejido empezando a levantarse, sin aumentos nuevos. Corrige un conteo mal aquí. Cada vuelta después repite ese número.
+Si l’anneau est nouveau pour vous, entraînez-vous sur un bout de fil avant de compter le vrai tour. Le fermer avant d’avoir fait les six mailles rend le premier tour pénible.
 
 </div>
 
-| Base elegida | Vuelta solo hebra trasera |
-| --- | --- |
-| 18 | 18 puntos bajos solo hebra trasera |
-| 12 | 12 puntos bajos solo hebra trasera |
-| 24 | 24 puntos bajos solo hebra trasera |
+#### Chaînette de 2, si vous sautez l’anneau
 
-## Paso 6: Teje el tubo
+1. Faites 2 mailles en l’air.
+2. Travaillez les six mailles serrées du tour 1 dans la deuxième maille en l’air à partir du crochet.
+3. Attendez-vous à ce que le centre reste un peu ouvert.
+4. Fermez-le ensuite avec la queue de fil et une aiguille.
+5. Regardez le fond à la lumière avant de le considérer comme fini.
+
+## Étape 2 : tour 1, six mailles serrées
 
 <figure class="diagram">
-<img src="/diagrams/lipstick-step-body.svg" alt="El cuerpo es punto bajo en cada punto, 18 por vuelta, sin aumentos." width="480" height="320" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Mismo conteo cada vuelta. Los lados ganan altura. El ancho se mantiene.</figcaption>
+<img src="/diagrams/lipstick-step-r1.svg" alt="Six mailles serrées autour de l’anneau." width="480" height="280" loading="lazy" decoding="async" />
+<figcaption>Schéma. Le tour 1 fait six mailles. La maille en l’air de départ n’en fait pas partie.</figcaption>
 </figure>
 
-![Un cilindro abierto de crochet rosa empolvado](../../../assets/articles/lipstick-tube-illustration.jpg "Ilustración. La funda es un tubo abierto. No lleva relleno dentro.")
+![Un petit disque vieux rose au crochet avec un marqueur](../../../assets/articles/lipstick-step-2.jpg "Illustration. Le tour 1 se referme en un petit disque. Le marqueur est dans la première maille.")
 
-**Vueltas 5 a 20:** 1 pb en cada punto alrededor. (18 pts en cada vuelta)
+**Tour 1 :** 6 sc dans l’anneau magique. (6 mailles)
 
-#### Un punto, un sitio, sin aumento
+#### Faites six mailles serrées dans l’anneau
 
-1. Haz un punto bajo en el punto siguiente, luego el siguiente, hasta volver al marcador.
-2. Sube el marcador.
-3. No aumentes.
+1. Passez le crochet dans l’anneau.
+2. Faites un jeté et ramenez une boucle.
+3. Faites un jeté et passez dans les deux boucles. C’est une maille serrée.
+4. Faites-le six fois.
+5. Tirez sur la queue de fil jusqu’à ce que le centre soit fermé.
+6. Placez le marqueur dans la première maille serrée.
 
-#### Cómo puede verse la espiral
+#### Regardez le disque avant le tour 2
 
-1. El fondo puede verse abombado las primeras vueltas. Se asienta cuando la pared gana altura.
-2. Mantén el hilo en el mismo sitio en la mano.
-3. No aprietes el último punto de la vuelta más que los demás.
-4. En espiral, el inicio de la vuelta se desplaza lentamente alrededor del tubo.
-5. Ese salto es normal. No es una costura que hayas fallado en ocultar.
+1. Comptez six mailles.
+2. Vous devez voir un petit disque, pas un trou où passerait un crayon.
+3. S’il reste un jour, resserrez la queue de fil.
+4. Ne coupez pas la queue de fil. Vous la passerez dans le fond plus tard.
 
-#### Cuenta cada pocas vueltas
-
-1. Cuenta dieciocho, o 12, o 24, según la base que mantuviste.
-2. Diecinueve significa que dos puntos cayeron en un mismo punto.
-3. Diecisiete significa que se saltó un punto.
-4. En un tubo estrecho, un solo punto basta para cambiar el ajuste.
-
-| Conteo en un cuerpo de 18 puntos | Qué pasó |
+| Ce que vous avez compté | Ce que cela veut dire |
 | --- | --- |
-| 18 | Un punto bajo en cada punto. Sigue. |
-| 19 | Dos puntos en un mismo punto. |
-| 17 | Se saltó un punto. |
+| 6 mailles serrées, maille en l’air non comptée | Tour 1. Le marqueur est dans la première maille serrée. |
+| La maille en l’air de l’étape 1 comptée comme maille numéro un | Les tours suivants sont décalés d’une maille. Cette maille en l’air n’est pas une maille. |
 
 <div class="warning">
 
-En un cuerpo de 12 o 24 puntos, usa ese número en lugar de 18. Diecinueve y diecisiete son los conteos desfasados uno solo para el inicio de 18 puntos.
+La maille en l’air de l’étape 1 est l’erreur qui décale les tours suivants. Ce n’est pas la maille numéro un. Le tour 1, ce sont six mailles serrées, rien d’autre.
 
 </div>
 
-#### Desliza el labial tras unas cinco vueltas de cuerpo
-
-Tras unas cinco vueltas de cuerpo, desliza el labial cerrado dentro.
-
-- Si entra sin forcejeo, continúa.
-- Si ya va justo, para. Forzarlo estira los puntos y no arregla la talla.
-- Si va suelto, la circunferencia es grande para ese tubo. Un conteo menor, un ganchillo más pequeño o una tensión más firme es la solución. No esperes hasta coser la correa.
-
-#### Valora la fricción
-
-1. Un poco de fricción ayuda.
-2. Un tirón que dobla el tubo, no.
-3. Si el primer intento va justo y el conteo es correcto, rehaz desde la base con un ganchillo más grande, o usa la base de 24 puntos para un tubo claramente más ancho.
-4. Encoger una funda terminada tirando no da un ajuste uniforme.
-
-<div class="warning">
-
-No rellenes el portarrollos. El labial es lo que lo llena. El relleno y las colas sueltas en el centro bloquean el tubo.
-
-</div>
-
-## Paso 7: Marca la altura según el tubo
+## Étape 3 : augmenter à 12
 
 <figure class="diagram">
-<img src="/diagrams/lipstick-step-height.svg" alt="La funda cubre la parte inferior del labial cerrado. La tapa queda sobre la abertura para poder pellizcarla." width="480" height="320" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Cubre lo bastante para sostener el tubo. Deja la tapa donde lleguen tus dedos.</figcaption>
+<img src="/diagrams/lipstick-step-r2.svg" alt="Le tour 2 met deux mailles serrées dans chaque maille, donc six mailles deviennent douze." width="480" height="280" loading="lazy" decoding="async" />
+<figcaption>Schéma. Deux mailles dans chacune des six. Le total est 12.</figcaption>
 </figure>
 
-![Un labial cerrado dentro de una funda corta rosa empolvado](../../../assets/articles/lipstick-step-7.jpg "Ilustración. La tapa queda sobre la abertura para poder pellizcarla y sacar el labial.")
+![Un cercle plat vieux rose encore sur le crochet](../../../assets/articles/lipstick-step-3.jpg "Illustration. Le fond reste plat pendant que les augmentations le font passer de 6 mailles à 12.")
 
-#### Para en la vuelta 20 y mira la tapa
+**Tour 2 :** 2 sc dans chaque maille du tour. (12 mailles)
 
-1. En la vuelta 20, mete el labial cerrado.
-2. Mira cuánta tapa queda sobre la abertura.
-3. Si la funda es corta, sigue.
+#### Deux mailles serrées dans chacune des six
 
-**Vueltas posteriores:** 1 pb en cada punto alrededor, mismo conteo, hasta que la altura sea la correcta.
-
-#### No hay un número único de vueltas correcto
-
-1. La altura de tu vuelta forma parte de la respuesta.
-2. Una funda corta deja inclinar el tubo.
-3. Una funda alta esconde la tapa y acabas tirando del hilo.
-4. Pon el portarrollos en la mesa con el labial dentro.
-5. Luego saca el labial como lo harías en un bolso.
-6. Si cualquiera de esos gestos resulta incómodo, cambia la altura antes de rematar.
+1. Commencez à la maille marquée.
+2. Faites une maille serrée, puis une deuxième maille serrée dans la même maille.
+3. Passez à la maille suivante et faites pareil.
+4. Six augmentations donnent 12 mailles.
+5. Déplacez le marqueur sur la première maille de ce tour quand vous y arrivez.
 
 <div class="tip">
 
-La base es crochet, no un vaso rígido. Un hilo blando cederá. Quieres el tubo sostenido, no una funda que imite plástico.
+Un cercle plat doit gagner des mailles en grandissant. Une maille dans chaque maille dès le départ fait un tube trop tôt. Ce tour double 6 en 12.
 
 </div>
 
-## Paso 8: Termina la abertura
+#### Lissez le disque et comptez 12
+
+1. Le disque est encore petit. Posez-le sur la table et lissez-le sans l’étirer.
+2. S’il se creuse beaucoup, la tension est souvent trop serrée.
+3. Un bord ondulé signale souvent une maille en trop ou une tension irrégulière.
+4. Comptez 12 avant de continuer.
+
+| Total | Ce qui s’est passé |
+| --- | --- |
+| 12 | Deux mailles serrées dans chacune des six mailles du tour 1. |
+| 11 | Une maille du tour 1 n’a reçu qu’une seule maille serrée. |
+| 13 | Une maille en a reçu trois, ou vous avez travaillé dans la maille en l’air. |
+
+## Étape 4 : augmenter à 18, puis comparer au rouge à lèvres
 
 <figure class="diagram">
-<img src="/diagrams/lipstick-step-edge.svg" alt="La abertura superior sigue siendo un círculo completo. Una vuelta apretada de puntos deslizados la encogería." width="480" height="260" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Si puntos deslizados en el borde, mantén esos puntos flojos.</figcaption>
+<img src="/diagrams/lipstick-step-r3.svg" alt="Le tour 3 est une maille serrée, puis une augmentation, six fois, pour finir à 18 mailles." width="480" height="300" loading="lazy" decoding="async" />
+<figcaption>Schéma. Une maille serrée, puis deux dans la maille suivante, six fois.</figcaption>
 </figure>
 
-![Vista desde arriba de la abertura del tubo rosa empolvado](../../../assets/articles/lipstick-step-8.jpg "Ilustración. La abertura sigue siendo un círculo completo. Una vuelta apretada de puntos deslizados la encogería.")
+![Un cercle plat vieux rose au crochet](../../../assets/articles/lipstick-base-illustration.jpg "Illustration. Le fond rond, avant que les côtés se relèvent.")
 
-#### Remata, o añade una vuelta floja de puntos deslizados
+**Tour 3 :** (1 sc, inc) x 6. (18 mailles)
 
-1. Puedes rematar tras la última vuelta de punto bajo. Es un borde limpio.
-2. Una vuelta de puntos deslizados es opcional.
-3. Punto deslizado flojo en cada punto alrededor de la abertura.
-4. Puntos deslizados apretados encogen la boca, y entonces el labial pelea al salir.
-5. Si pasa, deshaz la vuelta de puntos deslizados y remata desde el punto bajo.
+1. Une maille serrée dans la maille suivante.
+2. Deux mailles serrées dans la maille d’après.
+3. Répétez cette paire jusqu’à l’avoir faite six fois.
 
-#### Enterra la cola
+#### Posez le rouge à lèvres sur le disque de 18 mailles
 
-1. Deja una cola.
-2. Pásala por varios puntos por dentro.
-3. Cambia de dirección una vez.
-4. Corta solo cuando esté enterrada.
+1. Vous avez 18 mailles.
+2. Le diamètre est celui que votre fil et votre tension ont donné. Ce n’est pas une mesure fixe en centimètres.
+3. Posez le rouge à lèvres fermé sur le disque.
+4. Le cercle doit être proche de l’empreinte du tube.
+5. Vous ne devriez pas avoir à tirer fort sur le tissu pour imaginer le tube posé dessus.
 
 <div class="warning">
 
-Omite un borde festoneado en una pieza tan pequeña. Los festones apiñan la abertura y pelean con la flor si añades una. Un borde recto es el que deja salir el tubo.
+Si le disque est beaucoup trop petit, un tour d’augmentations complet de plus peut faire grandir la taille trop d’un coup. Lisez les options avant d’ajouter des mailles.
 
 </div>
 
-## Paso 9: Teje la correa
+**Tube plus large, tour suivant facultatif :** (2 sc, inc) x 6. (24 mailles)
+
+#### Passez à 24 seulement si 18 est nettement trop petit
+
+1. Faites deux mailles serrées, puis une augmentation, six fois.
+2. 6 fois 4 mailles font 24.
+3. Ne l’utilisez que si le disque de 18 mailles est nettement trop petit pour le tube que vous avez en main.
+4. Si vous faites ce tour, chaque tour du corps qui suit fait 24 mailles.
+5. Ne revenez pas à 18.
+
+**Tube étroit :** arrêtez-vous après le tour 2, à 12 mailles, et faites le corps à 12.
+
+#### Arrêtez-vous à 12 seulement après avoir vu le disque
+
+1. Vérifiez ce disque contre le tube avant de vous décider.
+2. Un cercle de 12 mailles dans un fil épais peut quand même être large.
+3. Un cercle de 12 mailles dans un fil fin peut être minuscule.
+4. Décidez d’après le tissu sur la table, pas d’après un chiffre qui semblait habituel.
+
+| Fond que vous gardez | Nombre du corps ensuite |
+| --- | --- |
+| 12, arrêt après le tour 2 | 12 à chaque tour suivant |
+| 18, après (1 sc, inc) x 6 | 18 à chaque tour suivant |
+| 24, après (2 sc, inc) x 6 | 24 à chaque tour suivant. Ne revenez pas à 18. |
+
+## Étape 5 : relever le bord
 
 <figure class="diagram">
-<img src="/diagrams/lipstick-step-strap.svg" alt="La correa es una tira estrecha, cinco puntos bajos de ancho." width="480" height="280" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Cad 6 da cinco puntos bajos. La cadena de vuelta no es un punto.</figcaption>
+<img src="/diagrams/lipstick-step-blo.svg" alt="Un tour en brin arrière forme une arête pour que les tours suivants se dressent depuis le fond. Le total reste 18." width="480" height="300" loading="lazy" decoding="async" />
+<figcaption>Schéma. Brin arrière seulement pendant un tour. Le total ne change pas.</figcaption>
 </figure>
 
-![Una tira estrecha de crochet rosa empolvado](../../../assets/articles/lipstick-step-9.jpg "Ilustración. La correa es una tira aparte, cinco puntos de ancho, antes de plegarla.")
+![Une coupelle vieux rose au crochet avec le bord relevé](../../../assets/articles/lipstick-step-5.jpg "Illustration. Un tour en brin arrière relève le bord. Le nombre de mailles reste le même.")
 
-#### Por qué la correa es una tira
+Le tour suivant forme l’angle entre le fond et la paroi.
 
-1. La correa es una tira aparte, plegada, con el hardware en el pliegue.
-2. Un solo lazo de cadena cuelga todo el labial de un solo hilo.
-3. La tira reparte la costura en varios puntos de la funda.
+**Tour 4 :** 1 sc dans le brin arrière seulement de chaque maille du tour. (18 mailles)
 
-**Base:** cad 6.
+#### Trouvez le brin arrière, puis prenez seulement celui-là
 
-**Fila 1:** Empezando en la segunda cadena desde el ganchillo, 1 pb en cada cadena. (5 pts)
+1. Le haut d’une maille serrée forme un V de deux brins.
+2. Le brin avant est celui qui est le plus près de vous.
+3. Le brin arrière est celui qui est le plus loin de vous quand l’endroit est face à vous.
+4. Passez le crochet sous le brin arrière seulement, et terminez la maille serrée comme d’habitude.
+5. Faites-le dans les 18 mailles.
+6. Si vous avez choisi le fond de 24 mailles, ce tour fait 24 mailles serrées en brin arrière. Si vous vous êtes arrêté à 12, il en fait 12.
 
-**Filas 2 a 18:** Cad 1, girar, 1 pb en cada punto. (5 pts)
+#### Lisez l’arête
 
-#### Cuenta cinco, luego pliega
+1. Les brins avant non travaillés forment une arête.
+2. Les tours suivants se dressent plus facilement depuis cette arête que depuis un tour travaillé dans les deux brins.
+3. Travailler dans les deux brins donne quand même une poche. Le fond reste plus arrondi, et l’arête est moins marquée.
+4. Utilisez le brin arrière pour le premier porte-rouge à lèvres, afin de bien voir l’angle.
 
-1. La cadena de vuelta no cuenta.
-2. Remata y deja una cola larga para coser.
-3. Pliega la tira por la mitad antes de coser nada.
-4. El aro o el mosquetón va en el pliegue.
-5. Los dos extremos van al exterior de la funda.
-6. Si el pliegue no rodea el hardware con sitio para coser, añade filas.
-7. Si la correa colgará muy por debajo de la funda, para antes de la fila 18.
-8. El hardware decide la longitud. Dieciocho filas es una tira de partida, no una caída medida.
+<div class="warning">
 
-| Puntos a lo ancho de la correa | Qué pasó |
+Après ce tour : le même nombre de mailles que le fond choisi, le tissu qui commence à se relever, aucune nouvelle augmentation. Corrigez ici un mauvais total. Chaque tour suivant répète ce nombre.
+
+</div>
+
+| Fond choisi | Tour en brin arrière |
 | --- | --- |
-| 5 | La fila 1 empezó en la segunda cadena y las filas posteriores saltaron la cadena de vuelta. |
-| 6 | Tejiste en la cadena de vuelta. |
-| 4 | Omitiste un punto del borde. |
+| 18 | 18 mailles serrées en brin arrière seulement |
+| 12 | 12 mailles serrées en brin arrière seulement |
+| 24 | 24 mailles serrées en brin arrière seulement |
+
+## Étape 6 : crocheter le tube
+
+<figure class="diagram">
+<img src="/diagrams/lipstick-step-body.svg" alt="Le corps est une maille serrée dans chaque maille, 18 par tour, sans augmentation." width="480" height="320" loading="lazy" decoding="async" />
+<figcaption>Schéma. Le même total à chaque tour. Les côtés montent. La largeur ne bouge pas.</figcaption>
+</figure>
+
+![Un cylindre ouvert vieux rose au crochet](../../../assets/articles/lipstick-tube-illustration.jpg "Illustration. L’étui est un tube ouvert. Rien n’est rembourré à l’intérieur.")
+
+**Tours 5 à 20 :** 1 sc dans chaque maille du tour. (18 mailles à chaque tour)
+
+#### Une maille, une place, aucune augmentation
+
+1. Faites une maille serrée dans la maille suivante, puis la suivante, jusqu’à revenir au marqueur.
+2. Remontez le marqueur.
+3. N’augmentez pas.
+
+#### À quoi la spirale peut ressembler
+
+1. Le fond peut paraître bombé pendant les premiers tours. Cela se tasse quand la paroi monte.
+2. Gardez le fil au même endroit dans votre main.
+3. Ne tirez pas la dernière maille du tour plus serrée que les autres.
+4. En spirale, le début du tour se déplace lentement autour du tube.
+5. Ce décalage est normal. Ce n’est pas une couture que vous n’auriez pas su cacher.
+
+#### Comptez tous les quelques tours
+
+1. Comptez dix-huit, ou 12, ou 24, selon le fond que vous avez gardé.
+2. Dix-neuf veut dire que deux mailles sont tombées dans une même maille.
+3. Dix-sept veut dire qu’une maille a été sautée.
+4. Sur un tube étroit, une seule maille suffit à changer l’ajustement.
+
+| Total sur un corps de 18 mailles | Ce qui s’est passé |
+| --- | --- |
+| 18 | Une maille serrée dans chaque maille. Continuez. |
+| 19 | Deux mailles sont tombées dans une même maille. |
+| 17 | Une maille a été sautée. |
+
+<div class="warning">
+
+Sur un corps de 12 ou de 24 mailles, prenez ce nombre à la place de 18. Dix-neuf et dix-sept sont les totaux décalés d’une maille pour le départ à 18 mailles seulement.
+
+</div>
+
+#### Glissez le rouge à lèvres après environ cinq tours du corps
+
+Après environ cinq tours du corps, glissez le rouge à lèvres fermé dedans.
+
+- S’il entre sans forcer, continuez.
+- S’il est déjà serré, arrêtez. Forcer étire les mailles et ne corrige pas la taille.
+- S’il ballotte, la circonférence est grande pour ce tube. Un nombre de mailles plus petit, un crochet plus petit ou une tension plus ferme corrige cela. N’attendez pas que la languette soit cousue.
+
+#### Jugez le frottement
+
+1. Un peu de frottement est utile.
+2. Une traction qui fait plier le tube ne l’est pas.
+3. Si le premier essai est serré et que le total est bon, refaites à partir du fond avec un crochet plus gros, ou prenez le fond de 24 mailles pour un tube nettement plus large.
+4. Rétrécir un étui fini en tirant dessus ne donne pas un ajustement régulier.
+
+<div class="warning">
+
+Ne rembourrez pas le porte-rouge à lèvres. C’est le rouge à lèvres qui le remplit. Le rembourrage, et les queues de fil oubliées au milieu, bloquent le tube.
+
+</div>
+
+## Étape 7 : régler la hauteur d’après le tube
+
+<figure class="diagram">
+<img src="/diagrams/lipstick-step-height.svg" alt="L’étui couvre la partie basse du rouge à lèvres fermé. Le capuchon reste au-dessus de l’ouverture pour pouvoir être pincé." width="480" height="320" loading="lazy" decoding="async" />
+<figcaption>Schéma. Couvrez assez pour soutenir le tube. Laissez le capuchon à portée de doigts.</figcaption>
+</figure>
+
+![Un rouge à lèvres fermé debout dans un court étui vieux rose au crochet](../../../assets/articles/lipstick-step-7.jpg "Illustration. Le capuchon reste au-dessus de l’ouverture pour que vous puissiez le pincer et le sortir.")
+
+#### Faites une pause au tour 20 et regardez le capuchon
+
+1. Au tour 20, mettez le rouge à lèvres fermé dedans.
+2. Regardez quelle part du capuchon dépasse encore de l’ouverture.
+3. Si l’étui est court, continuez.
+
+**Tours suivants :** 1 sc dans chaque maille du tour, même total, jusqu’à la bonne hauteur.
+
+#### Il n’y a pas un seul bon nombre de tours
+
+1. La hauteur de vos tours fait partie de la réponse.
+2. Un étui court laisse le tube basculer.
+3. Un étui haut cache le capuchon, et vous finissez par tirer sur le fil.
+4. Posez le porte-rouge à lèvres debout sur la table avec le rouge à lèvres dedans.
+5. Puis sortez le rouge à lèvres comme vous le feriez dans un sac.
+6. Si l’un des deux gestes est malcommode, changez la hauteur avant d’arrêter le travail.
 
 <div class="tip">
 
-Una correa aparte puede sustituirse después sin rehacer el tubo. También puedes elegir qué lado de la funda queda hacia fuera cuando cuelga.
+Le fond est du crochet, pas une coupelle rigide. Un fil doux va fléchir. Vous voulez un tube soutenu, pas un étui qui imite le plastique.
 
 </div>
 
-## Paso 10: Cose la correa y el hardware
+## Étape 8 : finir l’ouverture
 
 <figure class="diagram">
-<img src="/diagrams/lipstick-step-hardware.svg" alt="La tira se pliega a través de un aro. Ambos extremos se cosen al exterior de la funda, bajo la abertura." width="480" height="300" loading="lazy" decoding="async" />
-<figcaption>Diagrama. El aro va en el pliegue. Ambos extremos se cosen abajo.</figcaption>
+<img src="/diagrams/lipstick-step-edge.svg" alt="L’ouverture du haut reste un cercle complet. Un tour serré de mailles coulées la rétrécirait." width="480" height="260" loading="lazy" decoding="async" />
+<figcaption>Schéma. Si vous faites des mailles coulées sur le bord, gardez-les lâches.</figcaption>
 </figure>
 
-![Un cilindro de crochet rosa empolvado con correa plegada y aro metálico](../../../assets/articles/lipstick-strap-illustration.jpg "Ilustración. La correa es una tira plegada. El aro va en el pliegue y ambos extremos se cosen a la funda.")
+![Vue plongeante dans le haut ouvert de l’étui vieux rose](../../../assets/articles/lipstick-step-8.jpg "Illustration. L’ouverture reste un cercle complet. Un tour serré de mailles coulées la rétrécirait.")
 
-#### Asienta el hardware en el pliegue
+#### Arrêtez, ou ajoutez un tour lâche de mailles coulées
 
-1. Pasa la tira por el mosquetón o el aro.
-2. Plíegala para que los extremos cortos se encuentren.
-3. El metal queda en el pliegue.
+1. Vous pouvez arrêter le travail après le dernier tour de mailles serrées. Cela donne un bord net.
+2. Un tour de mailles coulées est facultatif.
+3. Faites une maille coulée lâche dans chaque maille autour de l’ouverture.
+4. Des mailles coulées serrées rétrécissent l’ouverture, et le rouge à lèvres résiste alors à la sortie.
+5. Si cela arrive, défaites le tour de mailles coulées et arrêtez plutôt après les mailles serrées.
 
-#### Coloca ambos extremos antes de coser
+#### Rentrez la queue de fil
 
-1. Pon los extremos en el exterior de la funda, cerca de la parte superior, bajando por el lateral.
-2. La abertura queda libre.
-3. Sujétalos con pinzas.
-4. Comprueba que el labial sigue saliendo sin engancharse en la correa.
-5. Cuando cuelgue, la funda debe apuntar como quieres que apunte el labial.
-6. Gira el mosquetón ahora si va al revés.
-
-#### Cose ambos extremos, dos veces
-
-1. Cose con la cola larga.
-2. Pasa por la correa y entra en la funda, a lo ancho de la tira, y atraviesa más de una vuelta del cuerpo para que el tirón no caiga en una sola fila.
-3. Cose ambos extremos.
-4. Repite la unión una segunda vez.
-5. Iguala el color del hilo si quieres puntadas discretas.
-
-#### Mira por dentro, luego levanta
-
-1. Mira por dentro. Lazadas de cola enganchan el labial. Escóndelas.
-2. Vuelve a meter el labial después de coser, no solo antes.
-3. Sujeta el mosquetón y levanta la funda vacía sobre una superficie blanda.
-4. Luego levántala con el labial cerrado dentro.
-5. Busca puntadas que se abran o un aro que pueda salirse del pliegue.
+1. Laissez une queue de fil.
+2. Passez-la dans plusieurs mailles à l’intérieur.
+3. Changez une fois de direction.
+4. Coupez-la seulement une fois qu’elle est rentrée.
 
 <div class="warning">
 
-No lo cuelgues de un bolso que te importe hasta que la unión se vea sólida. El hilo no es garantía. Un tubo pesado en una unión fina puede soltarse. Guarda labiales caros dentro del bolso en lugar de colgarlos de un mosquetón exterior.
+Évitez une bordure festonnée sur une pièce aussi petite. Les festons encombrent l’ouverture et gênent la fleur si vous en ajoutez une. Un bord droit est celui qui laisse encore sortir le tube.
 
 </div>
 
-## Paso 11: La flor, si quieres una
+## Étape 9 : crocheter la languette
 
 <figure class="diagram">
-<img src="/diagrams/lipstick-step-flower.svg" alt="Cinco pétalos, uno en cada uno de cinco puntos centrales. La flor va bajo la abertura." width="480" height="300" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Cinco pétalos, uno en cada punto de un anillo de cinco puntos.</figcaption>
+<img src="/diagrams/lipstick-step-strap.svg" alt="La languette est une bande étroite, de cinq mailles serrées de large." width="480" height="280" loading="lazy" decoding="async" />
+<figcaption>Schéma. Une chaînette de 6 donne cinq mailles serrées. La maille en l’air pour tourner n’est pas une maille.</figcaption>
 </figure>
 
-![Una flor de cinco pétalos crema en un cilindro rosa empolvado](../../../assets/articles/lipstick-flower-illustration.jpg "Ilustración. Cinco pétalos, cosidos al frente, lejos de la abertura.")
+![Une bande étroite vieux rose au crochet](../../../assets/articles/lipstick-step-9.jpg "Illustration. La languette est une bande séparée, de cinq mailles de large, avant d’être pliée.")
 
-#### Elige el contraste
+#### Pourquoi la languette est une bande
 
-1. Usa un color de contraste.
-2. Crema, blanco o amarillo pálido se leen sobre rosa empolvado.
+1. La languette est une bande séparée, pliée, avec l’accessoire métallique dans le pli.
+2. Une simple boucle de chaînette fait porter tout le rouge à lèvres sur un seul brin.
+3. La bande répartit la couture sur plusieurs mailles de l’étui.
 
-**Centro:** Anillo mágico, 5 pb en el anillo, cierra el anillo, punto deslizado al primer punto bajo para unir. Cinco puntos.
+**Base :** ch 6.
 
-**Cada pétalo,** trabajado en el punto base siguiente, y luego en cada uno de los otros cuatro:
+**Rang 1 :** en commençant dans la deuxième maille en l’air à partir du crochet, 1 sc dans chaque maille en l’air. (5 mailles)
 
-(p.desl, cad 2, 2 mp, cad 2, p.desl)
+**Rangs 2 à 18 :** ch 1, tournez, 1 sc dans chaque maille. (5 mailles)
 
-#### Cinco pétalos, un punto cada uno
+#### Comptez cinq, puis pliez
 
-1. Mantén las cadenetas lo bastante flojas para que el pétalo pueda redondearse.
-2. Cinco pétalos, uno en cada punto base.
-3. Como varios puntos comparten un punto base, la flor se abre en lugar de apilarse en tubo.
-4. Remata. Deja una cola bastante larga para coser.
+1. La maille en l’air pour tourner ne compte pas.
+2. Arrêtez le travail et laissez une longue queue de fil pour la couture.
+3. Pliez la bande en deux avant de coudre quoi que ce soit.
+4. L’anneau ou le fermoir se place dans le pli.
+5. Les deux bouts vont sur l’extérieur de l’étui.
+6. Si le pli ne passe pas autour de l’accessoire avec de la place pour coudre, ajoutez des rangs.
+7. Si la languette pend loin sous l’étui, arrêtez avant le rang 18.
+8. C’est l’accessoire qui décide de la longueur. Dix-huit rangs est une bande de départ, pas une longueur mesurée.
 
-| Pétalos | Qué ves |
+| Mailles en largeur sur la languette | Ce qui s’est passé |
 | --- | --- |
-| 5, uno en cada uno de los 5 puntos centrales | La flor que describe el patrón. |
-| Un punto vacío | Ese punto base no tiene pétalo. |
-| Dos pétalos en un punto | Ese punto sostiene dos pétalos. El patrón pone un pétalo en cada uno de los cinco. |
+| 5 | Le rang 1 a commencé dans la deuxième maille en l’air, et les rangs suivants ont sauté la maille en l’air pour tourner. |
+| 6 | Vous avez crocheté dans la maille en l’air pour tourner. |
+| 4 | Vous avez oublié une maille de bord. |
 
 <div class="tip">
 
-Coloca los pétalos con los dedos. No tires de ellos. Una flor hecha a mano no será idéntica en todos los lados.
+Une languette séparée peut être remplacée plus tard sans refaire le tube. Vous pouvez aussi choisir quel côté de l’étui est tourné vers l’extérieur quand il pend.
 
 </div>
 
-#### Cose bajo la abertura
-
-1. Cósela al frente, bajo la abertura, para que no tape la boca.
-2. Coge la parte interior de los pétalos para que la flor no caiga hacia delante.
-3. Un centro bordado en un segundo color es opcional.
-4. Omite botones y cuentas si un niño puede manipular la pieza.
-5. Si la flor ahoga la funda, hazla con hilo más fino o ganchillo más pequeño, o sustitúyela por unas puntadas bordadas.
-
-## Paso 12: Entierra las colas
-
-![Una aguja enterrando una cola de hilo en la funda](../../../assets/articles/lipstick-step-12.jpg "Ilustración. Pasa cada cola por los puntos. No la dejes dentro del bolsillo.")
-
-#### Entierra para que el labial no enganche
-
-1. Una pieza pequeña muestra cada cola, y una pieza que vive en un bolso frota esas colas hasta soltarlas.
-2. Pasa cada cola por varios puntos.
-3. No amontones todas las colas en un solo sitio dentro de la funda, o el labial enganchará.
-4. Repártelas.
-
-#### Cierra, correa, pétalos
-
-1. Revisa el centro del anillo otra vez. Si se abrió, usa la cola original para cerrarlo por dentro.
-2. Revisa la correa una segunda vez. Ambos extremos cosidos.
-3. El aro o mosquetón no debe poder salirse del pliegue.
-4. Ningún filo afilado debe cortar el hilo.
-5. Levanta cada pétalo. Si uno solo está sujeto por un lazo flojo, añade una puntada.
-
-## Paso 13: Prueba el portarrollos terminado
+## Étape 10 : coudre la languette et l’accessoire
 
 <figure class="diagram">
-<img src="/diagrams/lipstick-step-fit.svg" alt="El labial cerrado está en la funda con la tapa puesta y en parte sobre la abertura." width="480" height="280" loading="lazy" decoding="async" />
-<figcaption>Diagrama. Tapa puesta. La funda es una cubierta, no una segunda tapa.</figcaption>
+<img src="/diagrams/lipstick-step-hardware.svg" alt="La bande se plie autour d’un anneau. Les deux bouts sont cousus sur l’extérieur de l’étui, sous l’ouverture." width="480" height="300" loading="lazy" decoding="async" />
+<figcaption>Schéma. L’anneau est dans le pli. Les deux bouts sont cousus.</figcaption>
 </figure>
 
-![Una mano bajando un labial cerrado al portarrollos terminado](../../../assets/articles/lipstick-step-13.jpg "Ilustración. La tapa sigue puesta. La funda es una cubierta, no una segunda tapa.")
+![Un cylindre vieux rose au crochet avec une languette pliée et un anneau métallique](../../../assets/articles/lipstick-strap-illustration.jpg "Illustration. La languette est une bande pliée. L’anneau est dans le pli, et les deux bouts sont cousus sur l’étui.")
 
-#### Mete y saca el tubo cerrado
+#### Placez l’accessoire dans le pli
 
-1. Desliza el labial cerrado dentro. No lo forces.
-2. Quieres que se mueva, y un poco de agarre para que no quede obviamente suelto.
-3. Cuélgalo del mosquetón sobre una superficie blanda.
-4. Saca el labial y vuelve a meterlo varias veces.
+1. Passez la bande dans le fermoir ou l’anneau.
+2. Pliez-la pour que les bouts courts se rejoignent.
+3. Le métal se trouve dans le pli.
 
-#### Qué buscar
+#### Placez les deux bouts avant de coudre
 
-1. Un ajuste con el que puedas vivir.
-2. Una tapa que puedas pellizcar.
-3. Una abertura que siga más o menos redonda.
-4. Una correa que no se abra.
-5. Una flor que se quede puesta.
-6. Ninguna cola asomando al bolsillo.
+1. Posez les bouts sur l’extérieur de l’étui, près du haut, dans le sens de la hauteur.
+2. L’ouverture reste dégagée.
+3. Fixez-les avec des pinces.
+4. Vérifiez que le rouge à lèvres sort toujours sans accrocher la languette.
+5. Quand la pièce pend, l’étui doit être orienté dans le sens où vous voulez que le rouge à lèvres soit orienté.
+6. Retournez le fermoir maintenant s’il est à l’envers.
+
+#### Cousez les deux bouts, deux fois
+
+1. Cousez avec la longue queue de fil.
+2. Passez dans la languette puis dans l’étui, sur toute la largeur de la bande, et à travers plus d’un tour du corps, pour que la traction ne porte pas sur un seul rang.
+3. Cousez les deux bouts.
+4. Repassez une deuxième fois sur l’attache.
+5. Prenez un fil de la même couleur si vous voulez des points discrets.
+
+#### Regardez à l’intérieur, puis soulevez
+
+1. Regardez à l’intérieur. Les boucles de fil accrocheront le rouge à lèvres. Rentrez-les.
+2. Remettez le rouge à lèvres après la couture, pas seulement avant.
+3. Tenez le fermoir et soulevez l’étui vide au-dessus d’une surface douce.
+4. Puis soulevez-le avec le rouge à lèvres fermé dedans.
+5. Cherchez des points qui s’ouvrent ou un anneau qui pourrait glisser hors du pli.
 
 <div class="warning">
 
-La funda no es un estuche hermético. El calor puede estropear el labial esté o no en hilo. Si un tubo pierde producto, sácalo. El pigmento del maquillaje no siempre sale del algodón.
+Ne l’accrochez pas à un sac auquel vous tenez avant que cette attache paraisse solide. Le fil n’est pas une garantie. Un tube lourd sur une attache fine peut se détacher. Gardez un rouge à lèvres coûteux dans le sac plutôt que de le laisser se balancer à un fermoir extérieur.
 
 </div>
 
-## El portarrollos terminado
+## Étape 11 : la fleur, si vous en voulez une
 
-#### Nombra cada parte
+<figure class="diagram">
+<img src="/diagrams/lipstick-step-flower.svg" alt="Cinq pétales, chacun travaillé dans l’une des cinq mailles du centre. La fleur se place sous l’ouverture." width="480" height="300" loading="lazy" decoding="async" />
+<figcaption>Schéma. Cinq pétales, un dans chaque maille d’un anneau de cinq mailles.</figcaption>
+</figure>
 
-1. Cuando la costura esté hecha, deberías poder nombrar cada parte sin dar la vuelta dos veces.
-2. El cuerpo es una copa abierta.
-3. La parte superior es una boca redonda, el mismo conteo que la última vuelta del cuerpo, sin nada relleno dentro.
-4. La flor, si la añadiste, está en la pared delantera bajo esa boca.
-5. No tapa la abertura, y tiene cinco pétalos.
-6. La correa está por fuera, cerca de la parte superior.
-7. El aro o mosquetón va en el pliegue.
-8. Ambos extremos de la tira están cosidos a la funda, así el hardware no es un aro suelto al lado de la copa ni un solo lazo de cadena.
-9. Colgado del aro, la abertura queda arriba y la base abajo.
-10. Ese es el motivo de coser la correa arriba y no abajo.
+![Une fleur crème à cinq pétales sur un cylindre vieux rose au crochet](../../../assets/articles/lipstick-flower-illustration.jpg "Illustration. Cinq pétales, cousus sur le devant, à l’écart de l’ouverture.")
+
+#### Choisissez le contraste
+
+1. Utilisez une couleur contrastée.
+2. Le crème, le blanc ou un jaune pâle se détachent sur le vieux rose.
+
+**Centre :** anneau magique, 5 sc dans l’anneau, fermez l’anneau en tirant, maille coulée dans la première maille serrée pour joindre. Cinq mailles.
+
+**Chaque pétale,** travaillé dans la maille suivante du centre, puis dans chacune des quatre autres :
+
+(sl st, ch 2, 2 hdc, ch 2, sl st)
+
+#### Cinq pétales, une maille chacun
+
+1. Gardez les mailles en l’air assez lâches pour que le pétale puisse s’arrondir.
+2. Cinq pétales, un sur chaque maille du centre.
+3. Comme plusieurs mailles partagent une même maille de base, la fleur s’étale au lieu de s’empiler en tube.
+4. Arrêtez le travail. Laissez une queue de fil assez longue pour coudre.
+
+| Pétales | Ce que vous voyez |
+| --- | --- |
+| 5, un dans chacune des 5 mailles du centre | La fleur que décrit le modèle. |
+| Une maille laissée vide | Cette maille de base n’a pas de pétale. |
+| Deux pétales dans une maille | Cette maille porte deux pétales. Le modèle met un pétale dans chacune des cinq. |
 
 <div class="tip">
 
-Estos dibujos muestran ese arreglo. Son ilustraciones de la forma, no fotografías de una muestra terminada.
+Arrangez les pétales avec les doigts. Ne tirez pas dessus. Une fleur faite main ne sera pas identique de tous les côtés.
 
 </div>
 
-![El portarrollos terminado de frente, con flor y aro](../../../assets/articles/lipstick-result-front.jpg "Ilustración. Flor al frente, bajo la abertura. El aro va en una correa corta al lateral.")
+#### Cousez sous l’ouverture
 
-![La abertura superior del portarrollos, con la flor bajo el borde](../../../assets/articles/lipstick-result-opening.jpg "Ilustración. La boca sigue abierta. La flor está en la pared, no cruzando la abertura.")
+1. Cousez-la sur le devant, sous l’ouverture, pour qu’elle ne couvre pas l’entrée.
+2. Prenez la partie intérieure des pétales pour que la fleur ne tombe pas vers l’avant.
+3. Un cœur brodé dans une deuxième couleur est facultatif.
+4. Évitez boutons et perles si un enfant risque de manipuler la pièce.
+5. Si la fleur écrase l’étui, faites-la dans un fil plus fin ou avec un crochet plus petit, ou remplacez-la par quelques points brodés.
 
-![El portarrollos colgando del aro, abertura hacia arriba](../../../assets/articles/lipstick-result-hang2.jpg "Ilustración. La correa está arriba, así la funda cuelga con la abertura arriba.")
+## Étape 12 : rentrer les fils
 
-![La correa cosida al lateral de la funda](../../../assets/articles/lipstick-result-side.jpg "Ilustración. La tira plegada está cosida por fuera. El aro va en el pliegue.")
+![Une aiguille qui rentre une queue de fil dans l’étui](../../../assets/articles/lipstick-step-12.jpg "Illustration. Passez chaque queue de fil dans les mailles. Ne la laissez pas dans la poche.")
 
-![Cinco pétalos crema cosidos en la funda rosa](../../../assets/articles/lipstick-result-flower.jpg "Ilustración. Cinco pétalos. La flor está cosida y la abertura queda libre.")
+#### Rentrez les fils pour que le rouge à lèvres n’accroche pas
+
+1. Une petite pièce montre chaque queue de fil, et une pièce qui vit dans un sac fait ressortir ces fils par frottement.
+2. Passez chaque queue de fil dans plusieurs mailles.
+3. N’entassez pas toutes les queues de fil au même endroit dans l’étui, sinon le rouge à lèvres accrochera.
+4. Répartissez-les.
+
+#### Centre, languette, pétales
+
+1. Revérifiez le centre de l’anneau. S’il s’est ouvert, refermez-le de l’intérieur avec la queue de fil d’origine.
+2. Revérifiez la languette. Les deux bouts sont cousus.
+3. L’anneau ou le fermoir ne doit pas pouvoir glisser hors du pli.
+4. Aucune arête vive ne doit couper le fil.
+5. Soulevez chaque pétale. S’il ne tient que par une seule boucle lâche, ajoutez un point.
+
+## Étape 13 : essayer le porte-rouge à lèvres fini
+
+<figure class="diagram">
+<img src="/diagrams/lipstick-step-fit.svg" alt="Le rouge à lèvres fermé est dans l’étui, capuchon en place et en partie au-dessus de l’ouverture." width="480" height="280" loading="lazy" decoding="async" />
+<figcaption>Schéma. Capuchon en place. L’étui est une protection, pas un second couvercle.</figcaption>
+</figure>
+
+![Une main qui glisse un rouge à lèvres fermé dans le porte-rouge à lèvres fini](../../../assets/articles/lipstick-step-13.jpg "Illustration. Le capuchon reste en place. L’étui est une protection, pas un second couvercle.")
+
+#### Mettez le tube fermé dedans et ressortez-le
+
+1. Glissez le rouge à lèvres fermé dedans. Ne forcez pas.
+2. Il doit pouvoir bouger, avec un peu de prise pour ne pas être franchement lâche.
+3. Suspendez-le par le fermoir au-dessus d’une surface douce.
+4. Sortez le rouge à lèvres et remettez-le plusieurs fois.
+
+#### Ce qu’il faut regarder
+
+1. Un ajustement qui vous convient.
+2. Un capuchon que vous pouvez pincer.
+3. Une ouverture qui reste à peu près ronde.
+4. Une languette qui ne s’ouvre pas.
+5. Une fleur qui reste en place.
+6. Aucune queue de fil qui dépasse dans la poche.
 
 <div class="warning">
 
-Si tu pieza no coincide con este arreglo, corrige la colocación antes de enterrar la última cola. Una flor cruzando la boca, una correa en la base o un aro que puede salirse del pliegue se notará la primera vez que lo cuelgues.
+L’étui n’est pas un boîtier étanche. La chaleur peut abîmer le rouge à lèvres, qu’il soit dans du fil ou non. Si un tube coule, sortez-le. Le pigment du maquillage ne part pas toujours du coton.
 
 </div>
 
-## Patrón rápido
+## Le porte-rouge à lèvres fini
 
-Usa esto cuando los pasos de arriba ya te resulten familiares.
+#### Nommez chaque partie
 
-### Funda, inicio de 18 puntos
-
-- V 1: 6 pb en anillo mágico. (6)
-- V 2: aum en cada p. (12)
-- V 3: (1 pb, aum) x 6. (18)
-- V 4: pb solo hebra trasera. (18)
-- V 5 a 20: pb alrededor. (18)
-- Más vueltas: pb alrededor hasta que la altura coincida con tu tubo.
-- Opcional: punto deslizado flojo alrededor de la abertura.
-- Rematar. Enterrar colas.
-
-Base más ancha opcional, solo si la vuelta 3 es demasiado pequeña: (2 pb, aum) x 6. (24). Luego cada vuelta posterior es 24.
-
-Base más estrecha opcional: para en 12 tras la vuelta 2, y mantén 12 en el tubo.
-
-### Correa
-
-- Cad 6.
-- Fila 1: pb en la segunda cadena desde el ganchillo y a lo largo. (5)
-- Filas 2 a 18, o hasta que el pliegue encaje con el hardware: cad 1, girar, pb a lo largo. (5)
-- Rematar. Dejar cola para coser.
-- Plegar a través del hardware. Coser ambos extremos al exterior superior de la funda.
-
-### Flor
-
-- Anillo mágico, 5 pb, unir.
-- En cada uno de los 5 puntos: p.desl, cad 2, 2 mp, cad 2, p.desl.
-- Rematar. Coser bajo la abertura.
-
-| Etapa | Puntos |
-| --- | --- |
-| Vuelta 1 | 6 |
-| Vuelta 2 | 12 |
-| Vuelta 3 | 18 |
-| Vuelta solo hebra trasera | 18, o 12, o 24 si cambiaste la base |
-| Cada vuelta del cuerpo | Igual que la vuelta solo hebra trasera |
-| Cada fila de la correa | 5 |
-| Base más ancha | 24, luego 24 en cada vuelta del cuerpo |
-
-## Ajustar otro tubo
-
-#### Cambia el conteo, no el 18 impreso
-
-1. Unos milímetros cambian este objeto.
-2. Ajusta el conteo.
-3. No sigas 18 solo porque estaba impreso.
-
-#### Labial fino o muchos bálsamos
-
-1. Prueba la base de 12 puntos.
-2. Comprueba tras unas vueltas de cuerpo.
-3. Si 12 cuesta, cambia ganchillo o hilo.
-4. No estires 12 puntos alrededor de un tubo que pide 18.
-
-#### Labial ancho
-
-1. Usa la vuelta de 24 puntos.
-2. Luego una vuelta solo hebra trasera de 24.
-3. Luego un cuerpo de 24.
-4. Prueba tras unas vueltas.
-
-#### Envase cuadrado
-
-1. Un círculo puede rodear un cuadrado, y las esquinas presionarán.
-2. Mide el ancho y la distancia de esquina a esquina.
-3. Un compacto muy caja es un [neceser de maquillaje](/how-to-crochet-a-makeup-pouch/), no este cilindro.
-
-#### Tubo más alto
-
-1. Añade vueltas de cuerpo.
-2. No aumentes si el ancho se mantiene.
-3. Si el tubo se ensancha cerca de la tapa, la abertura debe despejar esa parte más ancha.
-
-#### Tubo más corto
-
-1. Para el cuerpo antes.
-2. Una funda más alta que el producto esconde la tapa.
-
-### Una estimación de muestra, luego una prueba real
-
-#### Multiplica, luego prueba el disco
-
-1. Teje una muestra pequeña en punto bajo con el hilo y ganchillo que usarás.
-2. Supón que la muestra tiene 20 puntos en 8 cm.
-3. Eso es 20 dividido por 8, o 2,5 puntos por centímetro.
-4. Supón que el tubo mide 7,2 cm de contorno.
-5. 7,2 por 2,5 son 18 puntos.
-6. Por eso 18 es el conteo inicial en este patrón.
-7. Es un ejemplo de la multiplicación, no una promesa de que tu muestra dé 2,5 puntos por centímetro.
-
-| Parte del ejemplo | Número |
-| --- | --- |
-| Puntos a lo ancho de la muestra | 20 |
-| Ancho de esa muestra | 8 cm |
-| Puntos por centímetro | 2,5 |
-| Contorno del tubo | 7,2 cm |
-| 7,2 por 2,5 | 18 puntos, el conteo inicial |
-
-<div class="warning">
-
-Una muestra plana no es un tubo. La espiral, la fibra y lo ajustado que quieras la funda mueven el resultado. Usa el número para elegir un inicio. Usa el labial para aceptarlo.
-
-</div>
-
-#### Qué tan ajustado ayuda
-
-1. Ajustado ayuda a que el tubo se quede.
-2. Demasiado ajustado lo convierte en lucha.
-3. Demasiado suelto y se cae cuando el portarrollos se voltea.
-4. Un tubo metálico liso resbala más que uno con textura.
-5. No hay un solo número de holgura que cubra ambos.
-
-## Cuando sale mal
-
-#### Demasiado ancho
-
-1. Cuenta el cuerpo.
-2. Un aumento tras la base es la causa habitual.
-3. Si el conteo es correcto, el ganchillo es grande para ese tubo, o necesitabas 12 puntos en lugar de 18.
-4. Rehaz una funda claramente demasiado grande.
-5. Disminuir solo en el borde hace un cuello, no un ajuste.
-
-#### Demasiado estrecho
-
-1. Deja de empujar el labial.
-2. Revisa conteo, hilo y ganchillo.
-3. Un ganchillo más grande o la base de 24 puntos es la reparación habitual.
-
-#### Un hueco en el fondo
-
-1. Tira de la cola del anillo mágico, luego entiérrala.
-2. Si usaste cad 2, cierra el centro con la aguja.
-
-#### El tubo se inclina
-
-1. Una espiral tiene un salto pequeño.
-2. Una inclinación fuerte significa un punto omitido o de más, o tensión que cambió a mitad de camino.
-3. Ponlo en la mesa y mira a lo largo de los puntos.
-
-#### Una boca apretada
-
-1. Quita una vuelta apretada de puntos deslizados.
-2. Remata desde el punto bajo, o rehaz los puntos deslizados flojos.
-
-#### La correa se estira
-
-1. Hilo blando y puntos flojos se estiran.
-2. Cose a lo ancho de más funda, acorta la tira o rehaz la tira con tensión más firme.
-3. Averigua si crece la tira o se abre la costura.
-
-#### Puntos desiguales
-
-1. Mantén el hilo sujeto igual.
-2. No retuerzas puntos sueltos para alinearlos después.
-
-#### Una flor demasiado grande
-
-1. Usa hilo más fino, ganchillo más pequeño o bordado en su lugar.
-
-## Color, sin ahogar la forma
-
-#### Mantén la paleta pequeña
-
-1. Un color principal, un contraste y hardware acorde a la escala de la funda bastan.
-2. Un mosquetón desproporcionado hace colgar mal una pieza ligera.
-3. Un aro minúsculo cuesta coser alrededor.
-
-#### Cambia de color en el marcador
-
-1. Una funda bicolor cambia en el inicio de una vuelta.
-2. Entierra ambas colas.
-3. En espiral, el cambio de color muestra un pequeño escalón.
-4. Ese escalón puede quedar atrás, bajo la correa.
-
-#### Las rayas usan el mismo conteo
-
-1. Las rayas siguen la misma regla: mismo conteo, cambio de color en una vuelta, colas enterradas.
-2. El escalón en la espiral sigue ahí.
+1. Quand la couture est finie, vous devez pouvoir nommer chaque partie sans retourner la pièce deux fois.
+2. Le corps est une seule coupelle ouverte.
+3. Le haut est une ouverture ronde, avec le même nombre de mailles que le dernier tour du corps, et rien de rembourré dedans.
+4. La fleur, si vous en avez ajouté une, est sur la paroi avant, sous cette ouverture.
+5. Elle ne couvre pas l’ouverture, et elle a cinq pétales.
+6. La languette est à l’extérieur, près du haut.
+7. L’anneau ou le fermoir est dans le pli.
+8. Les deux bouts de la bande sont cousus sur l’étui, donc l’accessoire n’est ni un anneau libre posé à côté de la coupelle, ni une simple boucle de chaînette.
+9. Suspendu par l’anneau, l’ouverture reste en haut et le fond en bas.
+10. C’est pour cela qu’on coud la languette en haut plutôt qu’en bas.
 
 <div class="tip">
 
-La correa debe ser lo bastante larga para usarla y lo bastante corta para que la funda no cuelgue lejos bajo el mosquetón.
+Ces dessins montrent cette disposition. Ce sont des illustrations de la forme, pas des photographies d’un exemplaire fini.
 
 </div>
 
-## Regalos y venta
+![Le porte-rouge à lèvres fini vu de face, avec une fleur et un anneau](../../../assets/articles/lipstick-result-front.jpg "Illustration. La fleur sur le devant, sous l’ouverture. L’anneau est dans une courte languette sur le côté.")
 
-#### Un regalo necesita un tubo comprobado
+![Le haut ouvert du porte-rouge à lèvres, avec la fleur sous le bord](../../../assets/articles/lipstick-result-opening.jpg "Illustration. L’ouverture reste dégagée. La fleur est sur la paroi, pas en travers de l’ouverture.")
 
-1. La pieza es pequeña, así que es un regalo razonable si la has probado con el tipo de tubo del destinatario, o incluyes las medidas de la funda que realmente hiciste.
-2. Omite adornos que se desprendan en un bolso.
+![Le porte-rouge à lèvres suspendu par l’anneau, ouverture vers le haut](../../../assets/articles/lipstick-result-hang2.jpg "Illustration. La languette est en haut, donc l’étui pend avec l’ouverture vers le haut.")
 
-#### Si vendes un portarrollos terminado
+![La languette cousue sur le côté de l’étui](../../../assets/articles/lipstick-result-side.jpg "Illustration. La bande pliée est cousue à l’extérieur. L’anneau est dans le pli.")
 
-1. Di lo que sabes del que tienes en la mano: la fibra, el mosquetón, más o menos qué tan ancha es la abertura, más o menos qué tan alta es la funda, y que no valdrá para toda marca.
-2. No escribas que vale para todos los labiales.
-3. Pon precio según tu tiempo, hilo, hardware y el resto de costes.
-
-#### Mira antes de que se vaya
-
-1. Mira la base.
-2. Mira las paredes.
-3. Mira la abertura con el tubo dentro.
-4. Mira la correa, el hardware, la flor y las colas.
-
-## Cuidado
-
-#### Limpieza localizada
-
-1. Limpia con un paño húmedo y un poco de jabón suave.
-2. Seca dando toques.
-3. No empapes el metal si puedes evitarlo.
-4. Sécalo del todo antes de volver al bolso.
-
-#### Si la etiqueta permite lavar
-
-1. Lavado a mano.
-2. Da forma a la funda húmeda y sécala en plano.
-3. No retuerzas.
-4. Quita hardware que pueda oxidarse.
+![Cinq pétales crème cousus sur l’étui rose](../../../assets/articles/lipstick-result-flower.jpg "Illustration. Cinq pétales. La fleur est cousue, et l’ouverture reste dégagée.")
 
 <div class="warning">
 
-El labial y otros cosméticos manchan el algodón. La tapa sigue puesta para que el producto no roce el hilo. Si pierde producto, sácalo.
+Si votre pièce ne correspond pas à cette disposition, corrigez l’emplacement avant de rentrer la dernière queue de fil. Une fleur en travers de l’ouverture, une languette au fond ou un anneau qui peut glisser hors du pli se verront dès la première fois que vous le suspendrez.
 
 </div>
 
-Revisa la correa cuando revisarías cualquier lazo blando que lleva un peso pequeño.
+## Modèle express
 
-## Vueltas 1 a 4, punto a punto
+Utilisez-le une fois que les étapes ci-dessus vous sont familières.
 
-#### Usa solo los puntos de la lista
+### Étui, départ à 18 mailles
 
-1. Si las abreviaturas aún confunden, trabaja la base estándar de 18 puntos así.
-2. No añadas puntos que no estén en la lista.
+- Tour 1 : 6 sc dans un anneau magique. (6)
+- Tour 2 : inc dans chaque maille. (12)
+- Tour 3 : (1 sc, inc) x 6. (18)
+- Tour 4 : sc en brin arrière seulement. (18)
+- Tours 5 à 20 : sc tout autour. (18)
+- Tours suivants : sc tout autour jusqu’à ce que la hauteur corresponde à votre tube.
+- Facultatif : mailles coulées lâches autour de l’ouverture.
+- Arrêtez le travail. Rentrez les fils.
 
-### Vuelta 1
+Fond plus large facultatif, seulement si le tour 3 est trop petit : (2 sc, inc) x 6. (24). Ensuite, chaque tour suivant fait 24.
 
-#### La cadena en el ganchillo no es el punto 1
+Fond plus étroit facultatif : arrêtez-vous à 12 après le tour 2, et gardez 12 pour le tube.
 
-1. El anillo está abierto.
-2. La cadena que hiciste para fijarlo está en el ganchillo y no cuenta.
+### Languette
 
-1. Inserta el ganchillo en el anillo.
-2. Hebra sobre, sube una lazada. Dos lazadas en el ganchillo.
-3. Hebra sobre, pasa por las dos lazadas. Eso es el punto 1.
-4. Repite ese par de hebras sobre hasta tener los puntos 2, 3, 4, 5 y 6.
-5. Para. Cuenta los postes, no la cadena.
-6. Tira de la cola hasta que el hueco se cierre.
-7. Marcador en el punto 1.
+- Ch 6.
+- Rang 1 : sc dans la deuxième maille en l’air à partir du crochet et jusqu’au bout. (5)
+- Rangs 2 à 18, ou jusqu’à ce que le pli entoure l’accessoire : ch 1, tournez, sc jusqu’au bout. (5)
+- Arrêtez le travail. Laissez une queue de fil pour coudre.
+- Pliez autour de l’accessoire. Cousez les deux bouts sur le haut de l’extérieur de l’étui.
 
-### Vuelta 2
+### Fleur
 
-#### Dos puntos bajos en cada punto de la vuelta 1
+- Anneau magique, 5 sc, joindre.
+- Dans chacune des 5 mailles : sl st, ch 2, 2 hdc, ch 2, sl st.
+- Arrêtez le travail. Cousez-la sous l’ouverture.
 
-1. Vas a poner dos puntos bajos en cada punto.
-2. Di los pares en voz alta si pierdes la cuenta.
-
-1. Punto 1 de la vuelta 1: un punto bajo, luego otro en el mismo punto.
-2. Punto 2: dos puntos bajos.
-3. Punto 3: dos puntos bajos.
-4. Punto 4: dos puntos bajos.
-5. Punto 5: dos puntos bajos.
-6. Punto 6: dos puntos bajos.
-
-#### El conteo nuevo es 12
-
-1. Has usado cada punto de la vuelta 1 exactamente una vez como sitio de un aumento.
-2. El conteo nuevo es 12.
-3. Mueve el marcador al primero de esos 12.
-
-| Conteo | Qué pasó |
+| Étape | Mailles |
 | --- | --- |
-| 12 | Cada punto de la vuelta 1 tiene dos puntos bajos. |
-| 11 | Un punto de la vuelta 1 recibió solo un punto bajo. |
-| 13 | Un punto recibió tres, o trabajaste en la cadena. |
+| Tour 1 | 6 |
+| Tour 2 | 12 |
+| Tour 3 | 18 |
+| Tour en brin arrière | 18, ou 12, ou 24 si vous avez changé le fond |
+| Chaque tour du corps | Comme le tour en brin arrière |
+| Chaque rang de la languette | 5 |
+| Fond plus large | 24, puis 24 à chaque tour du corps |
 
-### Vuelta 3
+## Adapter à un autre tube
 
-#### La repetición es uno, luego dos
+#### Changez le nombre, pas le 18 imprimé
 
-1. La repetición es «uno, luego dos».
-2. Recórrela.
+1. Quelques millimètres changent cet objet.
+2. Ajustez le nombre de mailles.
+3. Ne suivez pas 18 parce que c’est écrit.
 
-1. Punto siguiente: 1 pb. Punto posterior: 2 pb. Fin del par 1. Conteo parcial 3.
-2. Par 2. Conteo parcial 6.
-3. Par 3. Conteo parcial 9.
-4. Par 4. Conteo parcial 12.
-5. Par 5. Conteo parcial 15.
-6. Par 6. Conteo parcial 18.
+#### Rouge à lèvres fin ou beaucoup de baumes à lèvres
 
-#### Seis pares deben dar 18
+1. Essayez le fond de 12 mailles.
+2. Vérifiez après quelques tours du corps.
+3. Si 12 est difficile, changez de crochet ou de fil.
+4. N’étirez pas 12 mailles autour d’un tube qui en demande 18.
 
-1. Seis pares, y deberías volver al marcador.
+#### Rouge à lèvres large
 
-| Dónde llega el marcador | Qué pasó |
+1. Prenez le tour à 24 mailles.
+2. Puis un tour en brin arrière de 24.
+3. Puis un corps de 24.
+4. Essayez après quelques tours.
+
+#### Emballage carré
+
+1. Un cercle peut entourer un carré, et les angles vont appuyer.
+2. Mesurez la largeur et la distance d’un angle à l’autre.
+3. Un boîtier très carré relève de la [trousse de maquillage](/how-to-crochet-a-makeup-pouch/), pas de ce cylindre.
+
+#### Tube plus haut
+
+1. Ajoutez des tours au corps.
+2. N’augmentez pas si la largeur reste la même.
+3. Si le tube s’élargit près du capuchon, l’ouverture doit laisser passer cette partie plus large.
+
+#### Tube plus court
+
+1. Arrêtez le corps plus tôt.
+2. Un étui plus haut que le produit cache le capuchon.
+
+### Une estimation par l’échantillon, puis un vrai essai
+
+#### Multipliez, puis testez le disque
+
+1. Crochetez un petit échantillon en mailles serrées avec le fil et le crochet que vous allez utiliser.
+2. Supposons que l’échantillon fasse 20 mailles sur 8 cm.
+3. Cela fait 20 divisé par 8, soit 2,5 mailles par centimètre.
+4. Supposons que le tube mesure 7,2 cm de tour.
+5. 7,2 fois 2,5 font 18 mailles.
+6. C’est pour cela que 18 est le nombre de départ de ce modèle.
+7. C’est un exemple de multiplication, pas une promesse que votre échantillon fait 2,5 mailles par centimètre.
+
+| Élément de l’exemple | Chiffre |
 | --- | --- |
-| 18 | Seis pares de un punto bajo, luego un aumento. |
-| 15 | Omitiste un par. |
-| 21 | Uno de los «uno» fue en realidad un aumento. |
+| Mailles sur la largeur de l’échantillon | 20 |
+| Largeur de cet échantillon | 8 cm |
+| Mailles par centimètre | 2,5 |
+| Tour du tube | 7,2 cm |
+| 7,2 fois 2,5 | 18 mailles, le nombre de départ |
+
+<div class="warning">
+
+Un échantillon plat n’est pas un tube. La spirale, la fibre et le degré d’ajustement que vous voulez font tous varier le résultat. Servez-vous du chiffre pour choisir un départ. Servez-vous du rouge à lèvres pour le valider.
+
+</div>
+
+#### Quel ajustement est utile
+
+1. Un ajustement près du tube aide le tube à rester en place.
+2. Trop serré, et cela devient une lutte.
+3. Trop lâche, et il tombe quand le porte-rouge à lèvres se retourne.
+4. Un tube en métal lisse glisse plus qu’un tube texturé.
+5. Il n’existe pas un seul chiffre d’aisance qui convienne aux deux.
+
+## Quand ça ne va pas
+
+#### Trop large
+
+1. Comptez le corps.
+2. Une augmentation après le fond en est la cause habituelle.
+3. Si le total est bon, le crochet est gros pour ce tube, ou il vous fallait 12 mailles au lieu de 18.
+4. Refaites un étui beaucoup trop grand.
+5. Diminuer seulement au bord fait un col, pas un ajustement.
+
+#### Trop étroit
+
+1. Arrêtez de pousser le rouge à lèvres dedans.
+2. Vérifiez le total, le fil et le crochet.
+3. Un crochet plus gros ou le fond de 24 mailles est la réparation habituelle.
+
+#### Un trou dans le fond
+
+1. Tirez sur la queue de fil de l’anneau magique, puis rentrez-la.
+2. Si vous avez commencé par une chaînette de 2, fermez le centre avec l’aiguille.
+
+#### Le tube penche
+
+1. Une spirale a un petit décalage.
+2. Une forte inclinaison signale une maille oubliée ou une maille en trop, ou une tension qui a changé à mi-hauteur.
+3. Posez-le à plat et regardez le long des mailles.
+
+#### Une ouverture serrée
+
+1. Défaites un tour serré de mailles coulées.
+2. Arrêtez après les mailles serrées, ou refaites les mailles coulées plus lâches.
+
+#### La languette s’allonge
+
+1. Un fil doux et des mailles lâches s’étirent.
+2. Cousez sur une plus grande partie de l’étui, raccourcissez la bande, ou refaites la bande avec une tension plus ferme.
+3. Voyez si c’est la bande elle-même qui s’allonge ou la couture qui s’ouvre.
+
+#### Mailles irrégulières
+
+1. Tenez le fil toujours de la même façon.
+2. Ne tripotez pas les mailles une à une pour les forcer à s’aligner après coup.
+
+#### Une fleur trop grande
+
+1. Prenez un fil plus fin, un crochet plus petit, ou faites de la broderie à la place.
+
+## La couleur, sans encombrer la forme
+
+#### Gardez une palette réduite
+
+1. Une couleur principale, un contraste et un accessoire à l’échelle de l’étui suffisent.
+2. Un fermoir surdimensionné fait mal pendre une pièce légère.
+3. Un anneau minuscule est difficile à entourer en cousant.
+
+#### Changez de couleur au marqueur
+
+1. Un étui bicolore change de couleur au début d’un tour.
+2. Rentrez les deux fils.
+3. En spirale, le changement de couleur forme une petite marche.
+4. Cette marche peut se trouver à l’arrière, sous la languette.
+
+#### Les rayures gardent le même nombre de mailles
+
+1. Les rayures suivent la même règle : même nombre de mailles, changement de couleur sur un tour, fils rentrés.
+2. La marche de la spirale est toujours là.
 
 <div class="tip">
 
-Coloca el labial sobre el disco ahora, antes de la vuelta 4. Es el momento más barato para cambiar de idea.
+La languette doit être assez longue pour servir et assez courte pour que l’étui ne pende pas loin sous le fermoir.
 
 </div>
 
-### Vuelta 4
+## Cadeaux et vente
 
-#### Solo hebra trasera, sin extras
+#### Un cadeau demande un tube vérifié
 
-1. Solo hebra trasera, un punto bajo por punto, sin extras.
+1. La pièce est petite, c’est donc un cadeau raisonnable si vous l’avez vérifiée sur le type de tube de la personne, ou si vous joignez les mesures de l’étui que vous avez réellement fait.
+2. Évitez les décorations qui se cassent dans un sac.
 
-1. Localiza la V en la parte superior del primer punto.
-2. Ganchillo bajo solo la hebra trasera.
-3. Termina el punto bajo.
-4. Hazlo 18 veces.
-5. Cuenta 18. Las hebras delanteras que saltaste deben verse como un resalte en la esquina.
+#### Si vous vendez un porte-rouge à lèvres fini
 
-#### El cuerpo vuelve a ambas hebras
+1. Dites ce que vous savez de celui que vous avez en main : la fibre, le fermoir, la largeur approximative de l’ouverture, la hauteur approximative de l’étui, et qu’il n’ira pas à toutes les marques.
+2. N’écrivez pas qu’il convient à tous les rouges à lèvres.
+3. Fixez le prix d’après votre temps, le fil, l’accessoire et vos autres coûts.
 
-1. Luego el cuerpo es el mismo movimiento que la vuelta 4, excepto que vuelves bajo ambas hebras.
-2. Un punto, un sitio, marcador, cuenta, repetir.
+#### Regardez avant qu’il parte
 
-## Un segundo ejemplo de ajuste
+1. Regardez le fond.
+2. Regardez les parois.
+3. Regardez l’ouverture avec le tube dedans.
+4. Regardez la languette, l’accessoire, la fleur et les queues de fil.
 
-#### Cuándo 18 es el inicio equivocado
+## Entretien
 
-1. La circunferencia de 7,2 cm en la sección de muestra fue una multiplicación.
-2. Aquí hay otra, también ejemplo, para ver cuándo 18 es el inicio equivocado.
+#### Nettoyage localisé
 
-#### Un bálsamo fino a 2,25 puntos por centímetro
+1. Nettoyez localement avec un chiffon humide et un peu de savon doux.
+2. Tamponnez.
+3. Évitez de faire tremper le métal si possible.
+4. Laissez-le sécher complètement avant de le remettre dans un sac.
 
-1. Supón que tu muestra tiene 18 puntos en 8 cm.
-2. Eso es 18 dividido por 8, o 2,25 puntos por centímetro.
-3. Supón que el tubo mide 6 cm de contorno, un bálsamo fino.
-4. 6 por 2,25 son 13,5.
-5. No puedes tejer medio punto, así que probarías 12 y luego 14 solo si 12 no admite el tubo.
-6. No empezarías en 18 esperando que el tejido encoja.
+#### Si l’étiquette autorise le lavage
 
-#### Un tubo de 10 cm con la misma muestra
+1. Lavez à la main.
+2. Remettez l’étui humide en forme, et faites-le sécher à plat.
+3. Ne l’essorez pas en le tordant.
+4. Retirez l’accessoire s’il risque de rouiller.
 
-1. Supón que el tubo mide 10 cm de contorno y la misma muestra da 2,25 puntos por centímetro.
-2. 10 por 2,25 son 22,5.
-3. El siguiente aumento completo del patrón cae en 24, que es la repetición entera más cercana.
-4. Prueba 24, y comprueba tras unas vueltas.
-5. No inventes una vuelta de 23 puntos aumentando una vez a mitad de la pared.
-6. Un aumento suelto hace un bulto, no una talla.
+<div class="warning">
 
-| Ejemplo | Producto | Inicio que encaja con la repetición | Inicio a rechazar |
+Le rouge à lèvres et les autres produits de maquillage tachent le coton. Le capuchon reste en place pour que le produit ne frotte pas contre le fil. S’il coule, sortez-le.
+
+</div>
+
+Vérifiez la languette comme vous vérifieriez n’importe quelle boucle souple qui porte un petit poids.
+
+## Tours 1 à 4, maille par maille
+
+#### Utilisez seulement les mailles de la liste
+
+1. Si les abréviations restent confuses, travaillez le fond standard de 18 mailles de cette façon.
+2. N’ajoutez pas de mailles qui ne sont pas dans la liste.
+
+### Tour 1
+
+#### La maille en l’air sur le crochet n’est pas la maille 1
+
+1. L’anneau est ouvert.
+2. La maille en l’air faite pour le bloquer est sur le crochet et ne compte pas.
+
+1. Passez le crochet dans l’anneau.
+2. Jeté, ramenez une boucle. Deux boucles sur le crochet.
+3. Jeté, passez dans les deux boucles. C’est la maille 1.
+4. Répétez cette paire de jetés jusqu’à avoir la maille 2, la maille 3, la maille 4, la maille 5 et la maille 6.
+5. Arrêtez. Comptez les mailles, pas la maille en l’air.
+6. Tirez sur la queue de fil jusqu’à ce que le trou se ferme.
+7. Marqueur dans la maille 1.
+
+### Tour 2
+
+#### Deux mailles serrées dans chaque maille du tour 1
+
+1. Vous mettez deux mailles serrées dans chaque maille.
+2. Dites les paires à voix haute si vous perdez le compte.
+
+1. Maille 1 du tour 1 : une maille serrée, puis une autre dans la même maille.
+2. Maille 2 : deux mailles serrées.
+3. Maille 3 : deux mailles serrées.
+4. Maille 4 : deux mailles serrées.
+5. Maille 5 : deux mailles serrées.
+6. Maille 6 : deux mailles serrées.
+
+#### Le nouveau total est 12
+
+1. Vous avez utilisé chaque maille du tour 1 exactement une fois comme place pour une augmentation.
+2. Le nouveau total est 12.
+3. Déplacez le marqueur sur la première de ces 12.
+
+| Total | Ce qui s’est passé |
+| --- | --- |
+| 12 | Chaque maille du tour 1 porte deux mailles serrées. |
+| 11 | Une maille du tour 1 n’a reçu qu’une seule maille serrée. |
+| 13 | Une maille en a reçu trois, ou vous avez travaillé dans la maille en l’air. |
+
+### Tour 3
+
+#### La répétition est une, puis deux
+
+1. La répétition est « une, puis deux ».
+2. Suivez-la pas à pas.
+
+1. Maille suivante : 1 sc. Maille d’après : 2 sc. Fin de la paire 1. Total en cours 3.
+2. Paire 2. Total en cours 6.
+3. Paire 3. Total en cours 9.
+4. Paire 4. Total en cours 12.
+5. Paire 5. Total en cours 15.
+6. Paire 6. Total en cours 18.
+
+#### Six paires doivent tomber sur 18
+
+1. Six paires, et vous devez être revenu au marqueur.
+
+| Où le marqueur arrive | Ce qui s’est passé |
+| --- | --- |
+| 18 | Six paires d’une maille serrée, puis une augmentation. |
+| 15 | Vous avez sauté une paire. |
+| 21 | L’une des mailles « une » était en fait une augmentation. |
+
+<div class="tip">
+
+Posez le rouge à lèvres sur le disque maintenant, avant le tour 4. C’est le moment où changer d’avis coûte le moins.
+
+</div>
+
+### Tour 4
+
+#### Brin arrière seulement, rien de plus
+
+1. Brin arrière seulement, une maille serrée par maille, rien de plus.
+
+1. Trouvez le V sur le haut de la première maille.
+2. Passez le crochet sous le brin arrière seulement.
+3. Terminez la maille serrée.
+4. Faites-le 18 fois.
+5. Comptez 18. Les brins avant que vous avez laissés doivent former une arête à l’angle.
+
+#### Le corps se travaille à nouveau dans les deux brins
+
+1. Ensuite, le corps reprend le même geste que le tour 4, sauf que vous passez à nouveau sous les deux brins.
+2. Une maille, une place, marqueur, total, et on recommence.
+
+## Un deuxième exemple d’ajustement
+
+#### Voyez quand 18 n’est pas le bon départ
+
+1. La circonférence de 7,2 cm de la partie sur l’échantillon était une multiplication.
+2. En voici une autre, toujours un exemple, pour voir quand 18 n’est pas le bon départ.
+
+#### Un baume fin à 2,25 mailles par centimètre
+
+1. Supposons que votre échantillon fasse 18 mailles sur 8 cm.
+2. Cela fait 18 divisé par 8, soit 2,25 mailles par centimètre.
+3. Supposons que le tube fasse 6 cm de tour, un baume fin.
+4. 6 fois 2,25 font 13,5.
+5. On ne peut pas crocheter une demi-maille, donc vous essaieriez 12, puis 14 seulement si 12 ne prend pas le tube.
+6. Vous ne commenceriez pas à 18 en espérant que le tissu rétrécisse.
+
+#### Un tube de 10 cm avec le même échantillon
+
+1. Supposons que le tube fasse 10 cm de tour et que le même échantillon donne 2,25 mailles par centimètre.
+2. 10 fois 2,25 font 22,5.
+3. L’augmentation complète suivante du modèle tombe sur 24, qui est la répétition entière la plus proche.
+4. Essayez 24, et testez après quelques tours.
+5. N’inventez pas un tour de 23 mailles en augmentant une fois au milieu de la paroi.
+6. Une seule augmentation en plus fait une bosse, pas une taille.
+
+| Exemple | Produit | Départ qui correspond à la répétition | Départ à refuser |
 | --- | --- | --- | --- |
-| 20 puntos en 8 cm, tubo 7,2 cm, 2,5 por cm | 18 | 18, el conteo inicial impreso | Tratar 18 como promesa para otra muestra |
-| 18 puntos en 8 cm, tubo 6 cm, 2,25 por cm | 13,5 | 12, luego 14 solo si 12 no admite el tubo | 18, esperando que el tejido encoja |
-| Misma muestra 2,25, tubo 10 cm | 22,5 | 24, el siguiente aumento completo | Vuelta de 23 hecha con un aumento extra en la pared |
+| 20 mailles sur 8 cm, tube de 7,2 cm de tour, 2,5 par cm | 18 | 18, le nombre de départ imprimé | Considérer 18 comme une promesse pour un autre échantillon |
+| 18 mailles sur 8 cm, tube de 6 cm de tour, 2,25 par cm | 13,5 | 12, puis 14 seulement si 12 ne prend pas le tube | 18, en espérant que le tissu rétrécisse |
+| Même échantillon à 2,25, tube de 10 cm de tour | 22,5 | 24, l’augmentation complète suivante | Un tour de 23 mailles fait avec une augmentation en plus dans la paroi |
 
 <div class="tip">
 
-Escribe tus dos números, puntos por centímetro y centímetros alrededor del tubo, y multiplica. Luego ignora el producto si el disco en la mesa no coincide.
+Notez vos deux chiffres, mailles par centimètre et centimètres de tour du tube, et multipliez. Puis ignorez le produit si le disque sur la table le contredit.
 
 </div>
 
-## Cambiar de color en el tubo
+## Changer de couleur sur le tube
 
-#### Empieza el color nuevo en el marcador
+#### Commencez la nouvelle couleur au marqueur
 
-1. Un segundo color empieza al inicio de una vuelta, en el marcador.
+1. Une deuxième couleur commence au début d’un tour, au marqueur.
 
-1. En el último punto del color viejo, para cuando queden dos lazadas en el ganchillo.
-2. Suelta el color viejo. Pon el color nuevo sobre el ganchillo y pásalo por esas dos lazadas.
-3. El siguiente punto bajo es el primer punto del color nuevo. Ahí se mueve el marcador.
-4. No subas nada por dentro salvo que vuelvas a ese color en una vuelta o dos. En una funda tan pequeña, corta el color viejo y entiérralo.
-5. Entierra la cola nueva en dirección opuesta a la cola vieja para que no formen un bulto en un solo sitio.
+1. Sur la dernière maille de l’ancienne couleur, arrêtez-vous quand il reste deux boucles sur le crochet.
+2. Lâchez l’ancienne couleur. Posez la nouvelle couleur sur le crochet et passez-la dans ces deux boucles.
+3. La maille serrée suivante est la première maille de la nouvelle couleur. C’est là que va le marqueur.
+4. Ne faites rien courir à l’intérieur, sauf si vous reprenez cette couleur dans un tour ou deux. Pour un étui aussi petit, coupez l’ancienne couleur et rentrez-la.
+5. Rentrez la nouvelle queue de fil dans le sens opposé à l’ancienne, pour qu’elles ne fassent pas une bosse au même endroit.
 
-#### Pon el escalón atrás
+#### Placez la marche à l’arrière
 
-1. En espiral el cambio de color parece un escalón, no una línea recta alrededor del tubo.
-2. Pon ese escalón atrás, del mismo lado que la correa, si te importa dónde se ve.
+1. En spirale, le changement de couleur ressemble à une marche, pas à une ligne droite autour du tube.
+2. Placez cette marche à l’arrière, du même côté que la languette, si l’endroit où elle se voit vous importe.
 
-#### Rayas estrechas
+#### Rayures étroites
 
-1. Para rayas estrechas, cambia cada dos o tres vueltas y mantén el mismo conteo.
-2. Si cambias a mitad de vuelta, obtienes un parche irregular.
-3. Espera al marcador.
+1. Pour des rayures étroites, changez tous les deux ou trois tours et gardez le même nombre de mailles.
+2. Si vous changez au milieu d’un tour, vous obtenez une zone en dents de scie.
+3. Attendez le marqueur.
 
-## Correa, fila a fila
+## La languette, rang par rang
 
-#### El lazo en el ganchillo no es uno de los seis
+#### La boucle sur le crochet ne fait pas partie des six
 
-1. Cad 6.
-2. El lazo en el ganchillo no es uno de los seis.
+1. Faites 6 mailles en l’air.
+2. La boucle sur le crochet ne fait pas partie des six.
 
-1. Salta la cadena más cercana al ganchillo. Punto bajo en la cadena siguiente. Ese es el punto 1 de la correa.
-2. Un punto bajo en cada una de las cuatro cadenas restantes. Cinco puntos.
-3. Cad 1, girar. La cadena no es un punto.
-4. Punto bajo en cada uno de los cinco puntos.
-5. Repite girar y cinco hasta que la tira plegada rodee el hardware con ambos extremos lo bastante largos para coser.
+1. Sautez la maille en l’air la plus proche du crochet. Une maille serrée dans la maille en l’air suivante. C’est la maille 1 de la languette.
+2. Une maille serrée dans chacune des quatre mailles en l’air restantes. Cinq mailles.
+3. 1 maille en l’air, tournez. La maille en l’air n’est pas une maille.
+4. Une maille serrée dans chacune des cinq mailles.
+5. Répétez le tour-et-cinq jusqu’à ce que la bande pliée entoure l’accessoire avec les deux bouts assez longs pour coudre.
 
-#### Pliega cuando el hardware encaje
+#### Pliez quand l’accessoire passe
 
-1. Dieciocho filas es solo un sitio donde parar y plegar.
-2. Pliega en la fila 12 si el mosquetón es pequeño.
-3. Sigue más allá de 18 si el mosquetón es grueso.
-4. Cuenta cinco a lo ancho en cada fila.
+1. Dix-huit rangs, c’est seulement un endroit où s’arrêter pour plier.
+2. Pliez au rang 12 si le fermoir est petit.
+3. Continuez au-delà de 18 si le fermoir est épais.
+4. Comptez cinq en largeur à chaque rang.
 
-| Puntos a lo ancho de la fila | Qué pasó |
+| Mailles en largeur sur le rang | Ce qui s’est passé |
 | --- | --- |
-| 5 | Se saltó la cadena de vuelta. |
-| 6 | Tejiste en la cadena de vuelta. |
-| 4 | Omitiste un punto del borde. |
+| 5 | La maille en l’air pour tourner a été sautée. |
+| 6 | Vous avez crocheté dans la maille en l’air pour tourner. |
+| 4 | Vous avez oublié une maille de bord. |
 
 <div class="tip">
 
-Al plegar, el aro debe quedar en hilo, no en un solo hilo que hayas sacado al lateral. Ambos extremos yacen planos en la funda, uno sobre otro o lado a lado, y la aguja atraviesa ambos.
+Quand vous pliez, l’anneau doit reposer dans le tissu, pas sur un seul brin tiré sur le côté. Les deux bouts sont à plat sur l’étui, l’un sur l’autre ou côte à côte, et l’aiguille passe dans les deux.
 
 </div>
 
-## Cose la correa en dos pasadas
+## Coudre la languette en deux passages
 
-#### Pinza antes de la primera puntada
+#### Fixez avec des pinces avant le premier point
 
-1. Pinza los extremos plegados donde los quieras, con la abertura aún libre.
-2. Usa la cola larga.
-3. No empieces hilo nuevo si la cola basta.
+1. Fixez les bouts pliés là où vous les voulez, avec l’ouverture toujours dégagée.
+2. Utilisez la longue queue de fil.
+3. Ne commencez pas un nouveau fil si la queue est assez longue.
 
-Pasada uno:
+Premier passage :
 
-1. Sube desde el interior de la funda, a través del extremo inferior de la correa.
-2. Toma una puntada pequeña a lo ancho de la correa, luego vuelve a la funda una vuelta más abajo o un punto al lado.
-3. Recorre el ancho de la tira de cinco puntos. Son varias puntadas, no una.
-4. Haz lo mismo con el extremo superior del pliegue, para coger ambas capas de la tira.
-5. Para en el interior. Mira el recorrido. Si un extremo solo está fijado en una esquina, se despegará cuando cuelgue el labial.
+1. Sortez de l’intérieur de l’étui, à travers le bout inférieur de la languette.
+2. Faites un petit point en travers de la languette, puis revenez dans l’étui un tour plus bas ou une maille à côté.
+3. Avancez sur toute la largeur de la bande de cinq mailles. Cela fait plusieurs mailles, pas une seule.
+4. Faites de même pour le bout supérieur du pli, pour que les deux épaisseurs de la bande soient prises.
+5. Arrêtez-vous à l’intérieur. Regardez le trajet. Si un bout n’est fixé qu’à un angle, il se décollera quand le rouge à lèvres pendra.
 
-Pasada dos:
+Deuxième passage :
 
-1. Repite el recorrido, desplazado un punto, para que la segunda línea quede junto a la primera.
-2. Termina en el interior.
-3. Entierra la cola por los puntos interiores, cambia de dirección una vez y recorta.
+1. Refaites le trajet, décalé d’une maille, pour que la deuxième ligne se place à côté de la première.
+2. Terminez à l’intérieur.
+3. Passez la queue de fil dans les mailles intérieures, changez une fois de direction, et coupez.
 
-#### Tira del mosquetón
+#### Tirez sur le fermoir
 
-1. Tira del mosquetón. La funda debe venir con él como una pieza.
-2. Si la correa gira dentro del aro, el pliegue está demasiado suelto.
-3. Cose un par de puntadas a través del pliegue justo bajo el metal para que el aro se quede en el bolsillo de hilo que hiciste.
-4. Esas puntadas no deben cerrar la abertura de la funda.
+1. Tirez sur le fermoir. L’étui doit suivre d’un seul bloc.
+2. Si la languette tourne dans l’anneau, le pli est trop lâche.
+3. Cousez quelques points à travers le pli juste sous le métal, pour que l’anneau reste dans la poche de fil que vous lui avez faite.
+4. Ces points ne doivent pas fermer l’ouverture de l’étui.
 
-## La flor, pétalo a pétalo
+## La fleur, pétale par pétale
 
-#### Cinco tallos, un pétalo cada uno
+#### Cinq bases, un pétale chacune
 
-1. Tras los cinco puntos bajos y el punto deslizado de unión, tienes cinco tallos para un pétalo.
-2. Mantén la flor plana en la mesa mientras lo haces, para ver qué punto sigue.
+1. Après les cinq mailles serrées et la maille coulée de jonction, vous avez cinq bases où placer un pétale.
+2. Gardez la fleur à plat sur la table pendant ce temps, pour voir quelle maille vient ensuite.
 
-1. Pétalo 1, en el primero de los cinco puntos: punto deslizado, cad 2, medio punto, medio punto, cad 2, punto deslizado. Todo en el mismo punto.
-2. Pétalo 2, en el punto siguiente: la misma secuencia.
-3. Pétalos 3, 4 y 5: la misma secuencia, un punto cada uno.
-4. Deberías volver al primer pétalo, sin punto vacío ni punto con dos pétalos.
-5. Remata.
+1. Pétale 1, dans la première des cinq mailles : maille coulée, 2 mailles en l’air, demi-bride, demi-bride, 2 mailles en l’air, maille coulée. Tout cela dans la même maille.
+2. Pétale 2, dans la maille suivante : la même séquence.
+3. Pétale 3, pétale 4 et pétale 5 : la même séquence, une maille chacun.
+4. Vous devez être revenu au premier pétale, sans maille laissée vide et sans maille portant deux pétales.
+5. Arrêtez le travail.
 
-#### Medio punto, no punto alto
+#### Demi-bride, pas bride
 
-1. Un medio punto es hebra sobre, insertar ganchillo, subir lazada, hebra sobre, pasar por las tres lazadas.
-2. Si pasas por dos y luego por dos, has hecho un punto alto, y el pétalo será más alto que los demás.
-3. Deshaz ese pétalo y usa el paso de tres lazadas.
+1. Une demi-bride, c’est un jeté, piquer le crochet, ramener une boucle, un jeté, passer dans les trois boucles.
+2. Si vous passez dans deux boucles puis dans deux, vous avez fait une bride, et le pétale sera plus haut que les autres.
+3. Défaites ce pétale et passez dans les trois boucles d’un coup.
 
 <div class="warning">
 
-Un pétalo en punto alto es más alto que los pétalos en medio punto a su lado. La secuencia es 2 mp, no 2 pa.
+Un pétale en brides est plus haut que les pétales en demi-brides à côté. La séquence est 2 hdc, pas 2 dc.
 
 </div>
 
-#### Cose a través del centro
+#### Cousez par le centre
 
-1. Cose la flor con la cola, a través del anillo central y la funda, cuatro o cinco puntadas.
-2. Luego coge la base de cualquier pétalo que salga recto.
-3. La abertura de la funda queda sobre la flor.
+1. Cousez la fleur avec la queue de fil, à travers l’anneau du centre et l’étui, en quatre ou cinq points.
+2. Puis prenez la base de tout pétale qui dépasse tout droit.
+3. L’ouverture de l’étui reste au-dessus de la fleur.
 
-## Qué comprobar antes de regalarlo
+## Ce qu’il faut vérifier avant de l’offrir
 
-#### Ocho comprobaciones sí o no
+#### Huit vérifications par oui ou non
 
-1. Ve en este orden. Cada una es sí o no.
+1. Suivez cet ordre. Chaque point se répond par oui ou par non.
 
-1. El centro de la base está cerrado.
-2. El conteo del cuerpo coincide con la base elegida, en una vuelta cerca de arriba y en una cerca del resalte.
-3. El labial cerrado entra y sale sin sujetar la funda con la otra mano.
-4. Parte de la tapa sigue visible.
-5. Ambos extremos de la correa están cosidos, y un levantamiento suave no abre una puntada.
-6. El metal no se desliza fuera del pliegue.
-7. La flor, si hay, está bajo la abertura.
-8. Por dentro no hay cola que puedas pellizcar.
+1. Le centre du fond est fermé.
+2. Le total du corps correspond au fond choisi, sur un tour près du haut et sur un tour près de l’arête.
+3. Le rouge à lèvres fermé entre et sort sans que vous teniez l’étui de l’autre main.
+4. Une partie du capuchon reste visible.
+5. Les deux bouts de la languette sont cousus, et un léger soulèvement n’ouvre aucun point.
+6. Le métal ne glisse pas hors du pli.
+7. La fleur, s’il y en a une, est sous l’ouverture.
+8. L’intérieur n’a aucune queue de fil que vous pourriez pincer.
 
-#### Si las ocho comprobaciones son un anuncio de venta
+#### Si les huit vérifications deviennent une annonce
 
-1. Si vendes el portarrollos, esas ocho comprobaciones son el anuncio, en palabras más simples: fibra, tipo de mosquetón, más o menos qué tan ancha es la abertura en el que mediste, más o menos qué tan alta es la funda, y que otra marca puede no coincidir.
-2. Mide con cinta en la funda terminada.
-3. No copies los centímetros de ejemplo de esta página en una nota de producto.
+1. Si vous vendez le porte-rouge à lèvres, ces huit vérifications sont l’annonce, en mots plus simples : fibre, type de fermoir, largeur approximative de l’ouverture sur celui que vous avez mesuré, hauteur approximative de l’étui, et qu’une autre marque peut ne pas correspondre.
+2. Mesurez au mètre ruban sur l’étui fini.
+3. Ne recopiez pas les centimètres d’exemple de cette page dans une description de produit.
 
-## Preguntas frecuentes
+## Questions fréquentes
 
-### ¿Es un proyecto para principiantes?
+### Est-ce un projet pour débutant ?
 
-La funda es anillo mágico, punto bajo, aumentos y espiral. La correa son filas y costura. Lo que pide paciencia es el marcador y el conteo, no un punto complicado.
+L’étui, c’est un anneau magique, des mailles serrées, des augmentations et une spirale. La languette, ce sont des rangs et de la couture. Ce qui demande de la patience, c’est le marqueur et le comptage, pas une maille compliquée.
 
-### ¿Cuánto tarda el crochet?
+### Combien de temps faut-il pour le crocheter ?
 
-#### Qué consume el tiempo
+#### Ce qui prend du temps
 
-1. El tubo es la mayor parte del trabajo.
-2. La correa y la flor son cortas.
-3. Un primer anillo mágico, o un primer mosquetón cosido, tarda más que las mismas etapas la siguiente vez.
-4. No hay una muestra cronometrada detrás de un solo número de minutos.
+1. Le tube représente l’essentiel du travail.
+2. La languette et la fleur sont courtes.
+3. Un premier anneau magique, ou un premier fermoir cousu, prend plus de temps que les mêmes étapes la fois suivante.
+4. Aucun exemplaire chronométré ne justifie un chiffre unique en minutes.
 
-### ¿Qué hilo debo usar?
+### Quel fil utiliser ?
 
-#### Empieza donde se ven los puntos
+#### Commencez là où les mailles se voient
 
-1. Algodón DK liso es el inicio útil, porque ves los puntos y el tejido puede quedar firme.
-2. El ganchillo con el que empiezas es 3,0 mm.
-3. Cámbialo si el tejido queda rígido o lleno de huecos.
+1. Un coton DK lisse est le bon point de départ, parce qu’on voit les mailles et que le tissu peut rester ferme.
+2. Le crochet de départ fait 3,0 mm.
+3. Changez-le si le tissu est raide ou troué.
 
-### ¿Puedo omitir el anillo mágico?
+### Puis-je me passer de l’anneau magique ?
 
-Sí. Cad 2, y pon los seis puntos bajos en la segunda cadena desde el ganchillo. Cierra el centro con la cola al terminar.
+Oui. Faites 2 mailles en l’air, et mettez les six mailles serrées dans la deuxième maille en l’air à partir du crochet. Fermez le centre avec la queue de fil à la fin.
 
-### ¿18 puntos valdrán para mi labial?
+### Est-ce que 18 mailles iront à mon rouge à lèvres ?
 
-#### 18 es un inicio, luego decide el tubo
+#### 18 est un départ, puis le tube décide
 
-1. Quizá.
-2. Es el conteo que obtienes de 6, luego 12, luego 18, y coincide con la muestra de ejemplo de la sección de arriba.
-3. Tu tubo y tu tensión deciden.
-4. Prueba la base antes de la vuelta 5.
+1. Peut-être.
+2. C’est le nombre que donnent 6, puis 12, puis 18, et il correspond à l’échantillon d’exemple de la partie ci-dessus.
+3. Votre tube et votre tension décident.
+4. Essayez le fond avant le tour 5.
 
-### ¿Puedo usar acrílico?
+### Puis-je utiliser de l’acrylique ?
 
-Sí, si el tejido es lo bastante firme y no se estira como un calcetín suelto alrededor del tubo.
+Oui, si le tissu est assez ferme et ne s’étire pas en chaussette lâche autour du tube.
 
-### ¿Necesito un marcador de puntos?
+### Ai-je besoin d’un marqueur de mailles ?
 
-Sí. En espiral no hay unión que te diga que terminó la vuelta.
+Oui. En spirale, aucune jonction ne vous indique la fin du tour.
 
-### ¿Puedo usar otro tipo de mosquetón?
+### Puis-je utiliser un autre fermoir ?
 
-Sí. Mosquetón, giratorio o aro partido, siempre que la correa plegada encaje en la barra y el metal no corte el hilo.
+Oui. Mousqueton, mousqueton pivotant ou anneau brisé, à condition que la languette pliée passe autour de la barre et que le métal ne coupe pas le fil.
 
-### ¿Valdrá para toda marca?
+### Est-ce qu’il ira à toutes les marques ?
 
-No. Compara tu tubo con la funda que hiciste.
+Non. Comparez votre tube à l’étui que vous avez fait.
 
-### ¿Puede llevar bálsamo labial?
+### Peut-il contenir un baume à lèvres ?
 
-#### Ajusta al bálsamo, a menudo a 12
+#### Adaptez au baume, souvent à 12
 
-1. El mismo tubo puede, con un conteo que coincida con ese bálsamo.
-2. Muchos bálsamos son más finos.
-3. Empieza en 12 y prueba.
+1. Le même étui le peut, avec un nombre de mailles adapté à ce baume.
+2. Beaucoup de tubes de baume sont plus fins.
+3. Commencez à 12 et testez.
 
-### ¿Cómo evito que se caiga el labial?
+### Comment éviter que le rouge à lèvres tombe ?
 
-#### Ajustado ayuda. Una boca abierta no cierra
+#### L’ajustement aide. Un haut ouvert ne verrouille rien
 
-1. Una funda ajustada ayuda.
-2. Una boca abierta no puede prometer que el tubo se quede si el portarrollos se voltea boca abajo y recibe un golpe.
-3. Déjalo dentro del bolso, o planifica una solapa que hayas probado de verdad con la tapa puesta.
+1. Un étui bien ajusté aide.
+2. Un haut ouvert ne peut pas garantir que le tube restera dedans si le porte-rouge à lèvres se retourne et reçoit un choc.
+3. Gardez-le dans le sac, ou prévoyez un rabat que vous avez vraiment essayé avec le capuchon en place.
 
-### ¿Puedo añadir un botón?
+### Puis-je ajouter un bouton ?
 
-Solo con una solapa o un lazo que hayas probado, para que la tapa siga saliendo y el botón no presione sobre ella. Omite botones pequeños en algo que maneje un niño pequeño.
+Seulement avec un rabat ou une boucle que vous avez testés, pour que le capuchon sorte toujours et que le bouton n’appuie pas dessus. Évitez les petits boutons sur tout ce qu’un jeune enfant manipulera.
 
-### ¿Debo forrarlo?
+### Faut-il le doubler ?
 
-No hace falta. Si añades tela, el labial aún tiene que caber en lo que queda.
+Ce n’est pas nécessaire. Si vous ajoutez du tissu, le rouge à lèvres doit encore entrer dans ce qui reste.
 
-### ¿Puedo vender portarrollos con este patrón?
+### Puis-je vendre des porte-rouges à lèvres faits avec ce modèle ?
 
-#### Di lo que mediste
+#### Dites ce que vous avez mesuré
 
-1. Puedes vender uno que hayas hecho y comprobado.
-2. Di qué mide ese portarrollos.
-3. No describas un conteo no probado como un ajuste que hayas confirmado.
+1. Vous pouvez vendre un porte-rouge à lèvres que vous avez fait et vérifié.
+2. Indiquez les mesures de ce porte-rouge à lèvres.
+3. Ne présentez pas un nombre de mailles non essayé comme un ajustement confirmé.
 
-### ¿Qué más usa estas vueltas?
+### Qu’est-ce qui utilise aussi ces tours ?
 
-La misma idea de base y tubo aparece en la [funda de AirPods](/halloween-crochet-airpods-case/) y en cualquier cilindro pequeño. El [neceser de maquillaje](/how-to-crochet-a-makeup-pouch/) es la versión de rectángulo plano, para más de un objeto.
+La même idée de fond et de tube se retrouve dans l’[étui pour AirPods](/halloween-crochet-airpods-case/) et dans tout petit cylindre. La [trousse de maquillage](/how-to-crochet-a-makeup-pouch/) en est la version en rectangle plat, pour plus d’un objet.
 
-## Errores habituales
+## Erreurs fréquentes
 
-- Contar la cadena inicial como punto en la vuelta 1, desfasando cada vuelta posterior uno.
-- Añadir aumentos en el cuerpo, haciendo que la funda se abra en campana.
-- Esperar a coser la correa antes del primer intento con el labial.
-- Puntos deslizados apretados en el borde.
-- Coser solo un extremo de la correa plegada, o coser a través de una sola vuelta.
-- Dejar colas dentro del bolsillo.
-- Rellenar la funda.
-- Llamar 18 puntos una talla universal de labial.
+- Compter la maille en l’air de départ comme une maille du tour 1, ce qui décale chaque tour suivant d’une maille.
+- Ajouter des augmentations dans le corps, ce qui fait évaser l’étui.
+- Attendre que la languette soit en place pour le premier essai avec le rouge à lèvres.
+- Faire des mailles coulées serrées sur le bord.
+- Coudre un seul bout de la languette pliée, ou coudre à travers un seul tour.
+- Laisser des queues de fil dans la poche.
+- Rembourrer l’étui.
+- Présenter 18 mailles comme une taille universelle de rouge à lèvres.
 
 <div class="tip">
 
-La comprobación útil es la misma al inicio y al final. El tubo cerrado entra, la tapa sale, y la correa aguanta cuando la levantas.
+La vérification utile est la même au début et à la fin. Le tube fermé entre, le capuchon sort, et la languette tient quand vous soulevez.
 
 </div>
 
-#### Cuenta otra vez la vuelta superior antes de la última cola
+#### Recomptez le dernier tour avant la dernière queue de fil
 
-1. Si dejas el portarrollos un día y vuelves, cuenta la vuelta superior una vez más antes de enterrar la última cola.
-2. Una funda que era 18 en el medio y 19 en el borde no coincidirá con la base que probaste.
-3. Corrige esa vuelta, luego entierra.
-4. El marcador está para que este conteo tarde unos segundos.
-5. Cuando la vuelta superior coincide con la base, la funda que mediste es la que estás terminando.
-6. Cuéntala con la misma luz que usaste cuando pusiste el labial sobre el disco por primera vez.
+1. Si vous laissez le porte-rouge à lèvres de côté une journée et que vous y revenez, recomptez le dernier tour avant de rentrer la dernière queue de fil.
+2. Un étui qui faisait 18 au milieu et 19 au bord ne correspondra pas au fond que vous avez testé.
+3. Corrigez ce tour, puis rentrez le fil.
+4. Le marqueur est là pour que ce comptage prenne quelques secondes.
+5. Quand le dernier tour correspond au fond, l’étui que vous avez mesuré est bien celui que vous finissez.
+6. Comptez-le sous la même lumière que celle de votre premier essai du rouge à lèvres sur le disque.
 
-| Dónde cuentas una funda de 18 puntos | Qué hacer |
+| Où vous comptez un étui de 18 mailles | Ce qu’il faut faire |
 | --- | --- |
-| 18 en el medio y 18 en el borde | Entierra la última cola. |
-| 18 en el medio y 19 en el borde | Corrige esa vuelta, luego entierra. La base que probaste no es el borde que tienes. |
+| 18 au milieu et 18 au bord | Rentrez la dernière queue de fil. |
+| 18 au milieu et 19 au bord | Corrigez ce tour, puis rentrez le fil. Le fond que vous avez testé ne correspond pas au bord que vous avez. |

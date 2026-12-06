@@ -14,63 +14,63 @@ translationOf: "crochet-christmas-gift-ideas"
 
 La question utile de Noël n'est pas ce que vous pouvez inventer en décembre. C'est l'objet fini que vous pouvez réellement compléter avant la date sur le calendrier.
 
-Chaque projet ci-dessous a déjà un tutoriel sur ce site. Le fil qui se comporte dans les petites mailles de vacances est couvert en [yarn for Christmas crochet](/yarn-for-christmas-crochet/).
+Chaque projet ci-dessous a déjà un tutoriel sur ce site. Le fil qui se comporte dans les petites mailles de vacances est couvert en [fil pour le crochet de Noël](/yarn-for-christmas-crochet/).
 <div class="warning">
 
 C'est un guide des tutoriels existants plutôt qu'un nouveau modèle. Choisissez le projet que vous pouvez terminer, pas celui avec la date la plus récente.
 
 </div>
 
-![Crochet holiday gifts: a holly ornament, a red mug cozy with a tree, a gingerbread keychain, and a green snowflake pouch](../../../assets/articles/crochet-christmas-gift-ideas-thumb.png)
+![Cadeaux de fêtes au crochet : une décoration en houx, un couvre-tasse rouge avec un sapin, un porte-clés en pain d'épice et une pochette verte à flocon de neige](../../../assets/articles/crochet-christmas-gift-ideas-thumb.png "Illustration. Petits cadeaux de fêtes à réaliser en une soirée ou un week-end.")
 
 ## Si vous avez une soirée
-- [Christmas gift card holder](/how-to-crochet-a-christmas-gift-card-holder/). Une poche plate. Un des rares cadeaux qui est fini quand la couture est faite.
-- [Mug cozy](/crochet-mug-cozy-for-beginners/). Mesurez d'abord la tasse ou elle ne fermera pas.
-- [Snowflake](/how-to-crochet-a-snowflake/). Trois tours, puis raidissement. Laisser sécher dur une journée.
-- [Scrunchie](/how-to-crochet-a-scrunchie/). Sized à partir d'un élastique de cheveux, de sorte que vous n'avez pas besoin des mesures de la personne.
-- [Simple flower](/how-to-crochet-a-simple-flower/). Coudre-le à un cadeau simple ou à la tasse confortable.
-- [Fall leaf](/how-to-crochet-a-fall-leaf/). Une petite application. Le point compte sur du papier, pas sur une feuille finie.
-- [Halloween coasters](/free-pattern-halloween-coasters/). Un disque de citrouille plat, plus un ensemble de mamies. Pas un tampon chaud.
+- [Porte-carte cadeau de Noël](/how-to-crochet-a-christmas-gift-card-holder/). Une poche plate. Un des rares cadeaux qui est fini quand la couture est faite.
+- [Couvre-tasse](/crochet-mug-cozy-for-beginners/). Mesurez d'abord la tasse ou elle ne fermera pas.
+- [Flocon de neige](/how-to-crochet-a-snowflake/). Trois tours, puis raidissement. Laisser sécher dur une journée.
+- [Chouchou](/how-to-crochet-a-scrunchie/). Dimensionné à partir d'un élastique de cheveux, de sorte que vous n'avez pas besoin des mesures de la personne.
+- [Fleur simple](/how-to-crochet-a-simple-flower/). Coudre-le à un cadeau simple ou à la tasse confortable.
+- [Feuille d'automne](/how-to-crochet-a-fall-leaf/). Une petite application. Le point compte sur du papier, pas sur une feuille finie.
+- [Dessous de verre d'Halloween](/free-pattern-halloween-coasters/). Un disque de citrouille plat, plus un ensemble de mamies. Pas un tampon chaud.
 #### La page d'ornement est un menu
-1. La page [ornament ideas](/easy-crochet-christmas-ornaments/) énumère quinze formes et écrit une étoile plate en entier.
+1. La page [idées de décorations](/easy-crochet-christmas-ornaments/) énumère quinze formes et écrit une étoile plate en entier.
 2. Utilisez cette étoile si vous voulez un motif écrit.
 3. Utilisez les liens sur cette page pour l'arbre et le flocon de neige.
 4. Quinze idées sont un menu. Une étoile finie est un cadeau.
 ## Si vous avez un week-end
-- [Chunky beanie](/how-to-crochet-a-chunky-beanie/). Le fil volumineux se termine plus vite que le pire. Mesurez la tête.
-- [Ear warmer](/how-to-crochet-an-ear-warmer/). Un bon cadeau quand vous ne connaissez pas la taille du chapeau.
-- [Fingerless gloves](/how-to-crochet-fingerless-gloves/). Mesurez la main d'abord. Avec l'écart du pouce en face de la jointure ronde, les deux gants sont travaillés de la même façon.
-- [Book or e-reader sleeve](/how-to-crochet-a-device-case/). Mesurez l'appareil. La même forme pliée convient à de nombreux lecteurs électroniques si vous le mesurez au lieu de deviner une taille de marque.
-- [Wine bottle bag](/how-to-crochet-a-wine-bottle-bag/). La bouteille est le formulaire. Crocheter sur cette bouteille.
+- [Bonnet en grosse laine](/how-to-crochet-a-chunky-beanie/). Le fil volumineux se termine plus vite que le pire. Mesurez la tête.
+- [Cache-oreilles](/how-to-crochet-an-ear-warmer/). Un bon cadeau quand vous ne connaissez pas la taille du chapeau.
+- [Mitaines](/how-to-crochet-fingerless-gloves/). Mesurez la main d'abord. Avec l'écart du pouce en face de la jointure ronde, les deux gants sont travaillés de la même façon.
+- [Housse pour livre ou liseuse](/how-to-crochet-a-device-case/). Mesurez l'appareil. La même forme pliée convient à de nombreux lecteurs électroniques si vous le mesurez au lieu de deviner une taille de marque.
+- [Sac à bouteille de vin](/how-to-crochet-a-wine-bottle-bag/). La bouteille est le formulaire. Crocheter sur cette bouteille.
 ## Si vous débutez en octobre
 - [Gnome](/how-to-crochet-a-gnome/). Quatre petits morceaux. La longueur du chapeau est ce qui le fait lire comme un gnome.
-- [Christmas tree](/how-to-crochet-a-christmas-tree/). Un cône, pas une couverture.
-- [Beginner scarf](/how-to-crochet-a-beginner-scarf/). Un point, répété. Faites confiance à la largeur.
-- [Hooded scarf](/how-to-crochet-a-hooded-scarf/). Longue. Commencez avant décembre.
-- [Baby blanket](/how-to-crochet-a-baby-blanket/). Un rectangle simple. Lavez une montre avant d'acheter tout le fil. Pas de boutons et pas d'applications.
-- [Slippers](/how-to-crochet-slippers/). Une semelle qui est du fil pur est glissante sur les planchers de bois. Lisez les notes de fin avant de les donner.
+- [Sapin de Noël](/how-to-crochet-a-christmas-tree/). Un cône, pas une couverture.
+- [Écharpe pour débutants](/how-to-crochet-a-beginner-scarf/). Un point, répété. Faites confiance à la largeur.
+- [Écharpe à capuche](/how-to-crochet-a-hooded-scarf/). Longue. Commencez avant décembre.
+- [Couverture pour bébé](/how-to-crochet-a-baby-blanket/). Un rectangle simple. Lavez une montre avant d'acheter tout le fil. Pas de boutons et pas d'applications.
+- [Chaussons](/how-to-crochet-slippers/). Une semelle qui est du fil pur est glissante sur les planchers de bois. Lisez les notes de fin avant de les donner.
 ## Les gens qui ne veulent pas d'un autre chapeau
-- [Drawstring bag](/how-to-crochet-a-drawstring-bag/) si le fil d'Halloween est toujours sorti, ou les [makeup pouch](/how-to-crochet-a-makeup-pouch/) et [pumpkin zipper pouch](/how-to-crochet-a-pumpkin-zipper-pouch/).
-- [Laptop sleeve](/how-to-crochet-a-device-case/) ou [phone case](/how-to-crochet-a-phone-case/) seulement si vous pouvez mesurer l'appareil. Une taille de téléphone devinée est un cadeau qui ne convient pas. Un téléphone avec une sangle est le [phone crossbody](/how-to-crochet-a-strap-bag/).
-- [Market bag](/how-to-crochet-a-market-bag/) pour quelqu'un qui en porte un.
-- [Bowl cozy](/how-to-crochet-a-bowl-cozy/) seulement si vous lisez d'abord la section chaleur. C'est du coton, ce n'est pas un tampon chaud, et il ne prétend pas être micro-ondes.
+- [Sac à cordon](/how-to-crochet-a-drawstring-bag/) si le fil d'Halloween est toujours sorti, ou la [trousse à maquillage](/how-to-crochet-a-makeup-pouch/) et la [pochette citrouille zippée](/how-to-crochet-a-pumpkin-zipper-pouch/).
+- [Housse d'ordinateur portable](/how-to-crochet-a-device-case/) ou [étui de téléphone](/how-to-crochet-a-phone-case/) seulement si vous pouvez mesurer l'appareil. Une taille de téléphone devinée est un cadeau qui ne convient pas. Un téléphone avec une sangle est le [sac bandoulière pour téléphone](/how-to-crochet-a-strap-bag/).
+- [Sac de marché](/how-to-crochet-a-market-bag/) pour quelqu'un qui en porte un.
+- [Couvre-bol](/how-to-crochet-a-bowl-cozy/) seulement si vous lisez d'abord la section chaleur. C'est du coton, ce n'est pas un tampon chaud, et il ne prétend pas être micro-ondes.
 ## Tailler un cadeau sans demander
 La moitié des projets ci-dessus ont besoin d'une mesure, et demander gâche la surprise. Mesurez quelque chose que la personne possède déjà.
 #### Un chapeau qu'ils portent
 1. Mettez-le à plat.
 2. Mesurez à travers le bord et doublez-le.
 3. C'est la taille détendue du chapeau, qui inclut déjà la facilité qu'ils aiment.
-4. Utilisez-le comme cible dans le [chunky beanie](/how-to-crochet-a-chunky-beanie/).
+4. Utilisez-le comme cible dans le [bonnet en grosse laine](/how-to-crochet-a-chunky-beanie/).
 #### Un téléphone ou un lecteur électronique
 1. Mesurer le dispositif dans le cas où il est utilisé, car c'est ce qui doit s'adapter.
-2. La [phone case](/how-to-crochet-a-phone-case/) explique pourquoi l'épaisseur compte autant que la largeur.
+2. L'[étui de téléphone](/how-to-crochet-a-phone-case/) explique pourquoi l'épaisseur compte autant que la largeur.
 #### Gants
 1. Mesurez autour de la paume d'un gant qui leur convient, couché à plat, et doublez-le.
 2. Apportez ce numéro au tutoriel sur les gants. Ne devinez pas une main que vous n'avez pas vue.
 #### Pantoufles ou chaussures
 1. Mesurez la longueur intérieure d'une chaussure qu'ils portent, talon à orteil.
 2. C'est près de la longueur du pied, bien qu'une chaussure ait généralement un peu de place supplémentaire.
-3. [Slippers](/how-to-crochet-slippers/) a également besoin d'une mesure sur le dessus du pied, que seul le pied peut donner, donc ils sont difficiles à faire comme une surprise.
+3. [Les chaussons](/how-to-crochet-slippers/) ont également besoin d'une mesure sur le dessus du pied, que seul le pied peut donner, donc ils sont difficiles à faire comme une surprise.
 <div class="tip">
 
 Si vous ne pouvez rien mesurer, choisissez un projet qui n'en a pas besoin : le scunchie, un ornement, le porte-carte cadeau, ou l'oreille chaude, qui a un certain étirement.
@@ -91,9 +91,9 @@ Gardez la bande de boule vous-même, épinglé à une longueur restante de fil, 
 
 ## Que ne pas promettre
 1. Ne dites pas à quelqu'un qu'un projet est réalisé quand les fins sont toujours en train de traîner.
-2. [Weaving ends](/weaving-in-ends-and-blocking/) fait partie du don.
+2. [Rentrer les fils](/weaving-in-ends-and-blocking/) fait partie du don.
 3. Ne pas farcir un nouveau motif d'amigurumi dans la même semaine qu'une couverture.
-4. Le tutoriel [Santa](/crochet-santa-amigurumi-for-beginners/) est une page technique pour cette forme, séparée du gnome.
+4. Le tutoriel [Père Noël](/crochet-santa-amigurumi-for-beginners/) est une page technique pour cette forme, séparée du gnome.
 ## Choisissez un tutoriel que vous pouvez tailler et terminer
 
 #### Lire la page liée avant d'acheter
@@ -114,8 +114,8 @@ Gardez la bande de boule vous-même, épinglé à une longueur restante de fil, 
 4. Les comtes y vivent.
 5. Ce qui vit ici est la décision: quel tutoriel vous pouvez terminer, ce que vous devez mesurer avant d'acheter du fil, comment le mettre sur un calendrier, et ce que signifie fini après le dernier point.
 <figure class="diagram">
-<img src="/diagrams/christmas-gifts-guide-choose.svg" alt="Two columns. If you can measure an owned object, choose a beanie, gloves, a sleeve, a bottle bag, or a mug cozy. If you cannot measure, choose a scrunchie, an ornament, a gift card holder, or an ear warmer." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Choose from what you can know. The stitch pattern stays on the linked page.</figcaption>
+<img src="/diagrams/christmas-gifts-guide-choose.svg" alt="Deux colonnes. Si vous pouvez mesurer un objet que la personne possède, choisissez un bonnet, des mitaines, une housse, un sac à bouteille ou un couvre-tasse. Si vous ne pouvez rien mesurer, choisissez un chouchou, une décoration, un porte-carte cadeau ou un cache-oreilles." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Choisissez en fonction de ce que vous pouvez savoir. Le motif de points reste sur la page liée.</figcaption>
 </figure>
 
 #### Quatre lignes, puis votre propre vitesse
@@ -130,15 +130,15 @@ Gardez la bande de boule vous-même, épinglé à une longueur restante de fil, 
 9. Ne gardez pas le grand et sautez le tissage des extrémités.
 <div class="tip">
 
-Fil qui se comporte dans les petits points de vacances est couvert dans [fil pour crochet de Noël](/fil-pour-noël-crochet/). La version courte, donc vous pouvez choisir un projet avant de choisir une fibre: acrylique piraté pour les pièces farcies, fil de coton ou de crochet lorsque la pièce doit tenir une forme bloquée, fil métallique seulement comme un accent court, et aucun crochet à côté d'une bougie allumée. Un brin métallique qui semble festif dans la boutique est plus difficile à voir des points de suture, et c'est un mauvais choix pour le premier projet de Décembre.
+Fil qui se comporte dans les petits points de vacances est couvert dans [fil pour le crochet de Noël](/yarn-for-christmas-crochet/). La version courte, donc vous pouvez choisir un projet avant de choisir une fibre: acrylique piraté pour les pièces farcies, fil de coton ou de crochet lorsque la pièce doit tenir une forme bloquée, fil métallique seulement comme un accent court, et aucun crochet à côté d'une bougie allumée. Un brin métallique qui semble festif dans la boutique est plus difficile à voir des points de suture, et c'est un mauvais choix pour le premier projet de Décembre.
 
 </div>
 
 ## Mettez le cadeau sur un calendrier
 
 <figure class="diagram">
-<img src="/diagrams/christmas-gifts-guide-schedule.svg" alt="Three time windows. One evening for small flat gifts, with a note that stiffener needs a day. A weekend for a beanie, ear warmer, gloves, a sleeve, or a bottle bag. From October for a gnome, tree, scarf, hood, blanket, or slippers." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Match the tutorial to the days you have, then add drying and end-weaving.</figcaption>
+<img src="/diagrams/christmas-gifts-guide-schedule.svg" alt="Trois créneaux. Une soirée pour les petits cadeaux plats, avec une note indiquant que l'apprêt a besoin d'une journée. Un week-end pour un bonnet, un cache-oreilles, des mitaines, une housse ou un sac à bouteille. Dès octobre pour un gnome, un sapin, une écharpe, une capuche, une couverture ou des chaussons." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Choisissez le tutoriel selon les jours dont vous disposez, puis ajoutez le séchage et le temps pour rentrer les fils.</figcaption>
 </figure>
 
 #### Compter à l'envers de la remise
@@ -147,7 +147,7 @@ Fil qui se comporte dans les petits points de vacances est couvert dans [fil pou
 3. Mettre le séchage sur le calendrier comme son propre jour si le tutoriel utilise le raidisseur ou vous demande de laver une montre.
 4. Mettre les extrémités de tissage sur le calendrier comme son propre bloc si la pièce est longue.
 5. Une écharpe avec une queue chaque rangée n'est pas terminée lorsque la dernière rangée est travaillée.
-6. [Weaving in ends](/weaving-in-ends-and-blocking/) fait partie du don.
+6. [Rentrer les fils](/weaving-in-ends-and-blocking/) fait partie du don.
 7. Utilisez trois fenêtres, et ne pas promouvoir un projet dans une fenêtre plus petite parce que vous l'aimez.
 #### Un soir
 1. Un soir signifie le crochet et la couture peut se produire en une seule séance.
@@ -166,7 +166,7 @@ Fil qui se comporte dans les petits points de vacances est couvert dans [fil pou
 3. Les commencer dans la deuxième semaine de décembre est comment ils deviennent des cadeaux inachevés avec un arc sur l'œuvre en cours.
 <div class="warning">
 
-Ne mettez pas le tutoriel [Santa](/crochet-santa-amigurumi-pour-débutants/) dans la même semaine qu'une couverture. Le Père Noël est une page technique pour cette forme, séparée du [gnome](/how-to-crochet-a-gnome/). Deux pièces farcies plus un grand rectangle est trois projets. Choisissez-en un.
+Ne mettez pas le tutoriel [Père Noël](/crochet-santa-amigurumi-for-beginners/) dans la même semaine qu'une couverture. Le Père Noël est une page technique pour cette forme, séparée du [gnome](/how-to-crochet-a-gnome/). Deux pièces farcies plus un grand rectangle est trois projets. Choisissez-en un.
 
 </div>
 Fenêtre Qu'est-ce qui peut finir ?
@@ -234,7 +234,7 @@ D'octobre, Gnome, arbre, écharpe, capot, couverture, pantoufles. Décembre comm
 7. Terminer en tissant les extrémités et en posant le plateau.
 8. Un sous-verre qui ne se boucle pas sous un verre.
 #### Page des ornements
-1. La page [ornament ideas](/easy-crochet-christmas-ornaments/) énumère quinze formes et écrit une étoile plate en entier.
+1. La page [idées de décorations](/easy-crochet-christmas-ornaments/) énumère quinze formes et écrit une étoile plate en entier.
 2. Utilisez cette étoile si vous voulez un motif écrit ce soir.
 3. Utilisez les liens sur cette page pour un arbre ou un flocon de neige plutôt que d'inventer l'un ou l'autre ici.
 4. Choisissez l'étoile quand vous voulez un cadeau suspendu avec des comptes déjà écrits.
@@ -247,7 +247,7 @@ Le cadeau du soir Ce que vous devez avoir d'abord signifie fini
 - Oui.
 Une carte ID-1, 3.370 par 2.125 en. Pas d'attente de nuit.
 Tasse confortable Le vrai mug, la poignée inclus. La boucle passe à l'intérieur du manche.
-Un jour libre après les trois rounds
+Un jour libre après les trois tours
 Crèche L'élastique des cheveux, avant de vous chaîner. La couture n'est pas une masse.
 Fleur ou feuille : quelque chose pour le coudre vers le fil sécurisé, dégagé des boutons, des boucles et des cordons de tiroirs.
 Dessous-verres Une utilisation de table, et la limite de carte de soins. Pas un pad chaud.
@@ -283,7 +283,7 @@ Dessous-verres Une utilisation de table, et la limite de carte de soins. Pas un 
 9. Terminer par le tissage se termine sur les deux gants et vérifier que l'écart du pouce est opposé à la jonction sur chacun.
 10. Un écart qui dérive vers la jointure sera assis au mauvais endroit sur la main.
 #### Manchon de livre ou de lecture électronique
-1. Le tutoriel [device case](/how-to-crochet-a-device-case/) est une méthode par forme: une manche plate pliée pour un ordinateur portable, un livre ou une tablette, ou une pochette ronde pour quelque chose de petit.
+1. Le tutoriel [housse pour appareil](/how-to-crochet-a-device-case/) est une méthode par forme: une manche plate pliée pour un ordinateur portable, un livre ou une tablette, ou une pochette ronde pour quelque chose de petit.
 2. Pour un cadeau de week-end, choisissez la manche plate et seulement si vous pouvez mesurer l'appareil, idéalement dans le cas où ils utilisent déjà.
 3. Largeur et épaisseur des deux matières.
 4. Un manchon prévu à partir d'un comprimé nu ne prendra pas ce comprimé dans un cas épais.
@@ -373,22 +373,22 @@ Slippers, orteil, mur de talon. Instep seul le pied peut donner: Pas de mesure d
 ## Les gens qui ne veulent pas d'un autre chapeau
 Un chapeau est le cadeau de crochet par défaut, et beaucoup de gens en possèdent déjà un. Choisissez dans cette liste quand la personne l'a dit, ou quand vous ne les avez jamais vus dans un chapeau.
 #### Sac à cordons, pochette de maquillage ou poche à fermeture éclair en citrouille
-1. Le [drawstring bag](/how-to-crochet-a-drawstring-bag/) est la méthode de base ronde, y compris un cordon à travers un rond oeillet.
+1. Le [sac à cordon](/how-to-crochet-a-drawstring-bag/) est la méthode de base ronde, y compris un cordon à travers un rond oeillet.
 2. Utilisez-le si le fil d'Halloween est toujours dehors et un petit sac est bienvenu.
-3. La [makeup pouch](/how-to-crochet-a-makeup-pouch/) est dimensionnée à partir des choses les plus larges, les plus épaisses et les plus hautes que la personne porte, vous devez donc connaître ces objets ou demander.
-4. Le [pumpkin zipper pouch](/how-to-crochet-a-pumpkin-zipper-pouch/) ajoute une fermeture éclair cousue à la main sur une ouverture ronde et une tige.
+3. La [trousse à maquillage](/how-to-crochet-a-makeup-pouch/) est dimensionnée à partir des choses les plus larges, les plus épaisses et les plus hautes que la personne porte, vous devez donc connaître ces objets ou demander.
+4. La [pochette citrouille zippée](/how-to-crochet-a-pumpkin-zipper-pouch/) ajoute une fermeture éclair cousue à la main sur une ouverture ronde et une tige.
 5. Une fermeture éclair est une notion que vous achetez avant le dernier tour, pas après, parce que l'ouverture et la bande de fermeture éclair doivent être d'accord.
 6. Terminer un cordon en testant le cordon.
 7. Finissez une fermeture éclair en l'ouvrant et en la fermant avec la poche vide, puis avec les choses pour lesquelles elle a été dimensionnée.
 8. Une fermeture éclair cousu dans une ouverture ronde que les puckers ne s'amélioreront pas dans le lavage.
 #### Manchon portable, étui téléphonique ou crossbody téléphonique
 1. Tous les trois ont besoin d'une mesure.
-2. Le manchon pour ordinateur portable ou tablette est la forme pliée dans le tutoriel [device case](/how-to-crochet-a-device-case/).
-3. Le [phone case](/how-to-crochet-a-phone-case/) explique pourquoi l'épaisseur compte autant que la largeur.
+2. Le manchon pour ordinateur portable ou tablette est la forme pliée dans le tutoriel [housse pour appareil](/how-to-crochet-a-device-case/).
+3. L'[étui de téléphone](/how-to-crochet-a-phone-case/) explique pourquoi l'épaisseur compte autant que la largeur.
 4. Mesurer le téléphone dans le cas où ils utilisent.
 5. Ne pas copier un exemple de marque de cette page sur un téléphone différent.
 6. Une taille de téléphone devinée est un cadeau qui ne convient pas.
-7. Un téléphone avec une sangle est le [phone crossbody](/how-to-crochet-a-strap-bag/).
+7. Un téléphone avec une sangle est le [sac bandoulière pour téléphone](/how-to-crochet-a-strap-bag/).
 8. Cette page taille la sangle, la fixe ainsi qu'elle tient, et s'adapte après qu'elle s'étire.
 9. Une sangle qui était de la bonne longueur le soir que vous cousiez peut pousser.
 10. Vérifiez la longueur après qu'elle ait accroché, avant de l'envelopper.
@@ -401,7 +401,7 @@ Un chapeau est le cadeau de crochet par défaut, et beaucoup de gens en possède
 5. Terminer par le tissage se termine aux poignées, où une queue lâche est à la fois laid et faible, et en écrivant sur la carte de soins que le sac est du coton et non un fourre-tout.
 6. Si vous ne savez pas s'ils utiliseraient un sac de marché, faites un scunchie.
 #### Bol confortable
-1. Choisissez ceci seulement après avoir lu la section chaleur sur la page [bowl cozy](/how-to-crochet-a-bowl-cozy/).
+1. Choisissez ceci seulement après avoir lu la section chaleur sur la page [couvre-bol](/how-to-crochet-a-bowl-cozy/).
 2. C'est un coton deux couches confortable prévu de votre bol.
 3. Ce n'est pas un tampon chaud.
 4. Elle ne prétend pas être sans micro-ondes.
@@ -413,20 +413,20 @@ Un chapeau est le cadeau de crochet par défaut, et beaucoup de gens en possède
 ## Mesurer sans demander
 
 <figure class="diagram">
-<img src="/diagrams/christmas-gifts-guide-measure.svg" alt="Four measurements from owned objects: a hat laid flat and doubled, a phone measured in its case including thickness, a glove measured across the palm and doubled, and a shoe measured inside from heel to toe." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Measure something they already use. A guess is a gift that does not fit.</figcaption>
+<img src="/diagrams/christmas-gifts-guide-measure.svg" alt="Quatre mesures prises sur des objets que la personne possède : un bonnet posé à plat, mesure doublée, un téléphone mesuré dans sa coque épaisseur comprise, un gant mesuré en travers de la paume, mesure doublée, et une chaussure mesurée à l'intérieur du talon aux orteils." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Mesurez un objet que la personne utilise déjà. Une taille devinée donne un cadeau qui ne va pas.</figcaption>
 </figure>
 La moitié des projets ont besoin d'un nombre, et demander gâche la surprise. Mesurez un objet qu'ils utilisent déjà. Écrivez le numéro sur papier. Ne le tenez pas dans votre tête avant d'être au crochet.
 #### Un chapeau qu'ils portent
 1. Mettez-la à plat, mesurez à travers le bord, et doublez-le.
 2. Cette taille détendu inclut déjà la facilité qu'ils aiment.
-3. Utilisez-le comme cible dans le [chunky beanie](/how-to-crochet-a-chunky-beanie/).
+3. Utilisez-le comme cible dans le [bonnet en grosse laine](/how-to-crochet-a-chunky-beanie/).
 4. Mesurez le bord, pas le pom-pom et pas le poignet plié à moins que le tutoriel vous indique que le poignet est la mesure.
 5. Un nombre pris à travers une couronne lisse est plus grand que la tête.
 #### Un téléphone ou un lecteur électronique
 1. Mesurer le dispositif dans le cas où il est utilisé, car c'est ce qui doit s'adapter.
 2. Enregistrez la largeur, la hauteur et l'épaisseur.
-3. La [phone case](/how-to-crochet-a-phone-case/) est celle où l ' épaisseur est expliquée.
+3. L'[étui de téléphone](/how-to-crochet-a-phone-case/) est le tutoriel où l ' épaisseur est expliquée.
 4. Un manchon avec la bonne largeur et trop peu de profondeur ne se fermera pas autour d'un téléphone casé.
 #### Gants
 1. Mesurez à travers la paume d'un gant qui convient, couché à plat, et doublez-le.
@@ -435,7 +435,7 @@ La moitié des projets ont besoin d'un nombre, et demander gâche la surprise. M
 #### Pantoufles ou chaussures
 1. Mesurez la longueur intérieure d'une chaussure qu'ils portent, talon à orteil.
 2. C'est près de la longueur du pied, bien qu'une chaussure ait généralement un peu de place supplémentaire.
-3. [Slippers](/how-to-crochet-slippers/) a également besoin d'une mesure sur le dessus du pied, que seul le pied peut donner.
+3. [Les chaussons](/how-to-crochet-slippers/) ont également besoin d'une mesure sur le dessus du pied, que seul le pied peut donner.
 4. Si vous n'avez que la longueur de la chaussure, vous n'avez pas assez.
 5. Choisissez un autre cadeau.
 #### Une tasse
@@ -451,7 +451,7 @@ La moitié des projets ont besoin d'un nombre, et demander gâche la surprise. M
 3. Le confortable n'est toujours pas un hot pad.
 <div class="tip">
 
-If you cannot measure anything, pick a project that does not need a body or a device: the scrunchie, an ornament or the flat star, the gift card holder, or the ear warmer, which has some stretch. The flower and the leaf are appliqués. They need something to be sewn to, not a body measurement.
+Si vous ne pouvez rien mesurer, choisissez un projet qui ne dépend ni d'un corps ni d'un appareil : le chouchou, une décoration ou l'étoile plate, le porte-carte cadeau, ou le cache-oreilles, qui a un peu d'élasticité. La fleur et la feuille sont des appliqués. Elles ont besoin d'un support sur lequel être cousues, pas d'une mesure du corps.
 
 </div>
 Objet que vous pouvez emprunter Quoi écrire en bas
@@ -466,8 +466,8 @@ Le vrai bol Ce bol est confortable, avec la limite de chaleur sur la carte
 ## Terminer pour qu'il puisse être emballé
 
 <figure class="diagram">
-<img src="/diagrams/christmas-gifts-guide-finish.svg" alt="Four finishing steps: weave every end, let stiffener or a washed swatch dry, write a care card, and keep the ball band pinned to a spare strand." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Fastening off is not the same as finished. Weave, dry, label, then wrap.</figcaption>
+<img src="/diagrams/christmas-gifts-guide-finish.svg" alt="Quatre étapes de finition : rentrer chaque fil, laisser sécher l'apprêt ou un échantillon lavé, rédiger une carte d'entretien, et garder l'étiquette de la pelote épinglée à un brin de réserve." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Arrêter le fil ne veut pas dire avoir fini. Rentrez les fils, faites sécher, étiquetez, puis emballez.</figcaption>
 </figure>
 
 #### Tisser avant que vous l'appeliez fait
@@ -566,7 +566,7 @@ Un plan glissé est un projet qui a encore des rangées le jour où vous en avie
 5. Vous pouvez toujours faire la couverture en janvier à partir d'une montre que vous avez confiance.
 #### Un manchon qui ne prendra pas l'appareil
 1. Si une manche ne prend pas l'appareil, n'ajoutez pas de rondes aléatoires et d'espoir.
-2. Revenez aux mesures [device case](/how-to-crochet-a-device-case/), y compris l'épaisseur.
+2. Revenez aux mesures de la [housse pour appareil](/how-to-crochet-a-device-case/), y compris l'épaisseur.
 3. Si vous mesurez le téléphone nu et qu'ils utilisent un cas, remesurez dans le cas.
 4. Si vous ne pouvez pas récupérer l'appareil, changez de cadeau.
 5. Une manche qui s'adapte presque est une manche qu'ils n'utiliseront pas.
@@ -589,7 +589,7 @@ Un flocon de neige encore humide Donnez autre chose, ou donnez-lui le lendemain.
 Ce sont des opérations différentes. Utiliser le mauvais gaspille le jour que vous avez sauvé pour finir.
 #### Fins de tissage
 1. Les fins de tissage appartiennent à tous.
-2. La [weaving page](/weaving-in-ends-and-blocking/) est la méthode.
+2. La [page pour rentrer les fils](/weaving-in-ends-and-blocking/) donne la méthode.
 3. Faites-le avant que le cadeau soit enveloppé, y compris sur une fleur, vous allez coudre à une tasse confortable.
 4. Une queue cousue sous une fleur sort encore du côté.
 #### Laver une montre
@@ -615,9 +615,9 @@ Ce sont des opérations différentes. Utiliser le mauvais gaspille le jour que v
 1. Un ascenseur manipulé appartient au sac de bouteille de vin.
 2. Le test de finition est la bouteille dans le sac et votre main sur la poignée, pas sur le cordon.
 #### Un contrôle d'étirement
-1. Un contrôle stretch appartient à la courroie du corps du téléphone.
+1. Un contrôle de l'élasticité appartient à la courroie du corps du téléphone.
 2. Accrochez-le, puis mesurez à nouveau, avant d'envelopper.
-3. La page de sangle est sur l'ajustement après stretch.
+3. La page de sangle est sur l'ajustement après étirement.
 4. Une sangle mesurée uniquement sur la nuit de couture n'est pas la longueur qu'ils porteront.
 #### Une phrase de chaleur
 1. Une phrase de chaleur appartient au bol confortable et les sous-verres.
@@ -685,7 +685,7 @@ Si le chèque échoue, vous ne l'enveloppez pas. Vous le corrigez à partir du t
 La boutique est où le crochet de Noël va mal, parce que l'écheveau est plus beau que le calendrier.
 #### Marcher avec quatre lignes
 1. Entrez avec les quatre lignes de la page liée: forme, mesures, notions, et la limite.
-2. Faites correspondre la fibre au travail en utilisant [yarn for Christmas crochet](/yarn-for-christmas-crochet/).
+2. Faites correspondre la fibre au travail en utilisant [fil pour le crochet de Noël](/yarn-for-christmas-crochet/).
 3. Gnome ou arbre farci: acrylique piraté est la suggestion de la page.
 4. Flocon de neige ou tout ce qui doit tenir une forme bloquée: coton ou crochet fil.
 5. Métallique: un petit accent, pas tout le bonnet.
@@ -707,7 +707,7 @@ La boutique est où le crochet de Noël va mal, parce que l'écheveau est plus b
 Choisissez une ligne et restez avec. Voici à quoi ressemble le séjour pour trois fenêtres différentes, sans ajouter de points de suture cette page ne possède pas.
 #### Chemin du soir, titulaire de la carte cadeau
 1. Confirmez que la carte est ID-1, 3.370 par 2.125 pouces.
-2. Ouvrir [how to crochet a Christmas gift card holder](/how-to-crochet-a-christmas-gift-card-holder/).
+2. Ouvrir [comment crocheter un porte-carte cadeau de Noël](/how-to-crochet-a-christmas-gift-card-holder/).
 3. Copier sa note de plis: hors centre, donc la carte reste facile à retirer.
 4. Travaillez cette page.
 5. Coudre comme le dit cette page.
@@ -719,7 +719,7 @@ Choisissez une ligne et restez avec. Voici à quoi ressemble le séjour pour tro
 11. Sinon, arrêtez.
 #### Chemin de fin de semaine, bonnet en morceaux
 1. Deux jours avant, posez leur chapeau à plat, mesurez le bord, doublez-le, et écrivez le nombre.
-2. Ouvrir [how to crochet a chunky beanie](/how-to-crochet-a-chunky-beanie/).
+2. Ouvrir [comment crocheter un bonnet en grosse laine](/how-to-crochet-a-chunky-beanie/).
 3. Montre dans le fil volumineux.
 4. Commencez le bord côtelé latéral seulement si la montre est honnête.
 5. Ramassez le corps de la façon dont cette page montre de sorte que le chapeau n'éclate pas.
@@ -728,7 +728,7 @@ Choisissez une ligne et restez avec. Voici à quoi ressemble le séjour pour tro
 8. Si ça s'explose, fixez le relevé à partir de cette page.
 9. Ne pas donner un bord évasé parce que le fil était cher.
 #### Chemin d'octobre, couverture bébé
-1. En octobre, swatch en moitié bride comme [the blanket tutorial](/how-to-crochet-a-baby-blanket/) décrit.
+1. En octobre, swatch en moitié bride comme le décrit [le tutoriel de la couverture](/how-to-crochet-a-baby-blanket/).
 2. Laver la montre et la sécher à plat.
 3. Mesurer la montre sèche.
 4. Acheter le fil de ce résultat, même lot de teinture.

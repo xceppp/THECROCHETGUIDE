@@ -12,6 +12,7 @@ import {
   type Locale,
   type UiKey,
 } from "../i18n";
+import { toolT } from "../i18n/toolsUi";
 import { listPostsForLocale } from "../lib/i18nContent";
 
 interface Props {
@@ -53,25 +54,25 @@ const posts = await listPostsForLocale(locale, category);
           {
             category === "charts" && (
               <section class="mt-12 border-t border-rule pt-8">
-                <h2 class="font-serif text-2xl tracking-tight">Practice tools</h2>
+                <h2 class="font-serif text-2xl tracking-tight">{toolT(locale, "list.heading")}</h2>
                 <ul class="mt-4 space-y-3 text-ink-soft">
                   <li>
-                    <a href="/crochet-gauge-calculator/" class="text-terracotta-deep underline">
-                      Gauge calculator
+                    <a href={localizePath("/crochet-gauge-calculator/", locale)} class="text-terracotta-deep underline">
+                      {toolT(locale, "list.gauge")}
                     </a>
-                    . Predicted width from your swatch. Not a measurement of the finished piece.
+                    {toolT(locale, "list.gaugeNote")}
                   </li>
                   <li>
-                    <a href="/crochet-stitch-counter/" class="text-terracotta-deep underline">
-                      Stitch counter
+                    <a href={localizePath("/crochet-stitch-counter/", locale)} class="text-terracotta-deep underline">
+                      {toolT(locale, "list.counter")}
                     </a>
-                    . Increase, decrease, and reset. Nothing is stored in an account.
+                    {toolT(locale, "list.counterNote")}
                   </li>
                   <li>
-                    <a href="/crochet-pattern-practice/" class="text-terracotta-deep underline">
-                      Pattern practice
+                    <a href={localizePath("/crochet-pattern-practice/", locale)} class="text-terracotta-deep underline">
+                      {toolT(locale, "list.practice")}
                     </a>
-                    . Five questions on abbreviations, repeats, and stitch counts.
+                    {toolT(locale, "list.practiceNote")}
                   </li>
                 </ul>
               </section>

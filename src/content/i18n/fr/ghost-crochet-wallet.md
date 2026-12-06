@@ -20,7 +20,7 @@ translationOf: "ghost-crochet-wallet"
 
 Un portefeuille fantôme ne fonctionne que s'il ressemble encore à un fantôme avec des cartes dedans. Celui-ci garde le visage au-dessus de la poche, donc les cartes s'assoient derrière le milieu du fantôme et le visage ne s'étire jamais. Deux panneaux plats, un rond qui les rejoint et ronfle l'ourlet, et un coup que vous ne pouvez pas voir de l'extérieur.
 
-C'est l'un des cinq modèles du [Halloween crochet wallet collection](/halloween-crochet-wallets/). Si vous voulez un fantôme plus petit et plus simple avec un rabat repliable, le [ghost mini wallet](/ghost-crochet-mini-wallet/) est un design différent qui mérite un look. Celui-ci enseigne la façonnage avec des diminutions et joint deux couches avec une bordure. La chaîne 1 qui commence chaque rangée est le point non décrit dans [turning chains](/crochet-turning-chain/). Les diminutions sont le même mouvement que dans [increases and decreases](/crochet-increase-decrease/), utilisé ici aux deux extrémités de quatre lignes seulement.
+C'est l'un des cinq modèles du [collection de portefeuilles d'Halloween au crochet](/halloween-crochet-wallets/). Si vous voulez un fantôme plus petit et plus simple avec un rabat repliable, le [mini portefeuille fantôme](/ghost-crochet-mini-wallet/) est un design différent qui mérite un look. Celui-ci enseigne la façonnage avec des diminutions et joint deux couches avec une bordure. La chaîne 1 qui commence chaque rangée est le point non décrit dans [les chaînettes de tour](/crochet-turning-chain/). Les diminutions sont le même mouvement que dans [augmentations et diminutions](/crochet-increase-decrease/), utilisé ici aux deux extrémités de quatre lignes seulement.
 
 La taille finie et l'ajustement de la carte ici sont élaborés à partir de la jauge d'exemple plutôt que mesuré à partir d'un portefeuille fini, donc swatch d'abord et déposer une vraie carte bancaire sur le panneau avant que vous rejoigniez. Une carte bancaire américaine standard est de 3,370 par 2,125 pouces, la taille ISO/IEC 7810 ID-1.
 ## Lorsque les deux panneaux se chevauchent
@@ -34,8 +34,8 @@ La taille finie et l'ajustement de la carte ici sont élaborés à partir de la 
 6. Le devant est le mur de poche. Elle est aussi large de 17 points et s'arrête à la rangée 14.
 7. Lorsque les ourlets sont appariés, huit rangées du dos montrent au-dessus de l'avant : les rangées 15, 16, 17 et 18, encore 17 mailles de largeur, puis les quatre rangées rétrécies.
 <figure class="diagram">
-<img src="/diagrams/ghost-wallet-guide-panel-map.svg" alt="Back panel 17 stitches wide through row 18, then stepping in to 9 stitches at row 22, beside a front panel of 14 rows. A line marks row 14 as the opening. The face sits above that line." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The front covers the lower back. The face and the head stay above row 14.</figcaption>
+<img src="/diagrams/ghost-wallet-guide-panel-map.svg" alt="Le panneau arrière, large de 17 mailles jusqu'au rang 18, puis rétréci par paliers jusqu'à 9 mailles au rang 22, à côté d'un panneau avant de 14 rangs. Une ligne marque le rang 14 comme l'ouverture. Le visage se trouve au-dessus de cette ligne." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Le devant couvre le bas du dos. Le visage et la tête restent au-dessus du rang 14.</figcaption>
 </figure>
 
 #### Où l'ouverture, le visage et le snap s'assoient
@@ -101,7 +101,7 @@ Une rangée de 16 ou 18 sur le rectangle devient la largeur de chaque rangée au
 3. Les nombres de points simples sont différents sur chaque rangée de forme parce que la rangée ci-dessous est deux points plus courts à chaque fois.
 4. Ces nombres simples sont les points de suture entre les diminutions, pas le nombre fini.
 
-# Row # Pointes simples entre les diminutions # Comptabilité terminée #
+# Rang # Mailles serrées entre les diminutions # Total obtenu #
 - Oui.
 * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 20 , 11 , 13 ,
@@ -137,9 +137,9 @@ Un seul point relie les deux couches. Le premier côté peut encore être 14 + 4
 Deux points sur le même panneau Ce panneau est scellé à lui-même. L'autre panneau est oublié.
 La boucle de la chaîne tournante comme un trou supplémentaire Le compte latéral n'inclut pas cette boucle. Un extra fait 24, et le côté retour ne correspond pas. - Oui.
 ## Matériaux
-- **Poids en papier (CYC 4) en fils** en crème, ivoire ou blanc. La crème cache mieux que le blanc vif. [Yarn weight chart](/yarn-weight-chart/).
-- **Scraps** de noir pour les yeux et la bouche et rose doux pour les joues.
-- **US G/6 (4.0 mm) crochet**, ou la taille qui donne la jauge. Le tissu d'entreprise compte plus que le nombre. [Hook size chart](/crochet-hook-size-conversion-chart/).
+- **Poids en papier (CYC 4) en fils** en crème, ivoire ou blanc. La crème cache mieux que le blanc vif. [Tableau des grosseurs de fil](/yarn-weight-chart/).
+- **Restes de fil** de noir pour les yeux et la bouche et rose doux pour les joues.
+- **US G/6 (4.0 mm) crochet**, ou la taille qui donne la jauge. Le tissu d'entreprise compte plus que le nombre. [Tableau des tailles de crochet](/crochet-hook-size-conversion-chart/).
 - **Un customisé**, 3/8 po (10 mm), avec un fil blanc ou crème. Un snap en plastique clair disparaît le mieux.
 - Aiguille, deux marqueurs de point, ciseaux, une carte.
 #### Combien de fils peser
@@ -147,7 +147,7 @@ La boucle de la chaîne tournante comme un trou supplémentaire Le compte latér
 2. Les deux panneaux et la bordure viennent à environ 33 pouces carrés, environ 2 fois une montre de 4 pouces.
 3. Peser votre montre, doubler et ajouter 20 pour cent.
 ## Abréviations et sutures
-termes US. US moitié bride est UK moitié triple. Voir [abbreviations chart](/crochet-abbreviations-chart/).
+termes US. US moitié bride est UK moitié triple. Voir [tableau des abréviations](/crochet-abbreviations-chart/).
 
 Abréviation
 - Oui.
@@ -155,7 +155,7 @@ Chaîne
 Un seul crochet
 Crocheter la moitié du double
 Point de glissement
-"Ski" skip"
+Sauter (skip)
 Un seul crochet deux ensemble: tirer une boucle dans chacun de 2 points, filer sur, tirer à travers toutes les 3 boucles. Un point de moins.
 (suite)
 RS / WS.
@@ -167,7 +167,7 @@ RS / WS.
 1. Insérez le crochet à travers le panneau avant, puis le panneau arrière, correspondant aux bords.
 2. Travaillez le point comme d'habitude.
 ## Taille et jauge
-**Gauge :** 16 sc et 20 lignes = 4 po. Faites et mesurez d'abord une montre, comme dans le [gauge guide](/crochet-gauge/).
+**Échantillon :** 16 sc et 20 lignes = 4 po. Faites et mesurez d'abord une montre, comme dans le [guide de l'échantillon](/crochet-gauge/).
 #### Largeur, profondeur et emplacement de la carte
 1. Chaque panneau est de 17 points, 4,25 pouces de large.
 2. La bordure latérale prend un peu de chaque côté, ce qui laisse la poche d'environ 3,9 pouces de large à l'intérieur, contre une carte de 3,37 pouces.
@@ -208,11 +208,11 @@ Les pétoncles suivent les 17 points de suture. Une jauge de rangée plus haute 
 ### Étape 1: chaîner le panneau arrière
 
 <figure class="diagram">
-<img src="/diagrams/ghost-wallet-panels.svg" alt="The back is 17 stitches wide for rows 1 to 18. The foundation hem is the straight bottom. Rows 19 to 22 decrease at the top to 15, 13, 11, and 9. The front is 17 stitches by 14 rows. Its row-14 edge is the opening, below the face." width="480" height="980" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The hem is the wide bottom. Rows 19 to 22 narrow at the top.</figcaption>
+<img src="/diagrams/ghost-wallet-panels.svg" alt="Le dos fait 17 mailles de large pour les rangs 1 à 18. L'ourlet de fondation forme le bas droit. Les rangs 19 à 22 diminuent en haut à 15, 13, 11 et 9. Le devant fait 17 mailles sur 14 rangs. Son bord au rang 14 est l'ouverture, sous le visage." width="480" height="980" loading="lazy" decoding="async" />
+<figcaption>Diagramme. L'ourlet forme le bas large. Les rangs 19 à 22 se rétrécissent en haut.</figcaption>
 </figure>
 
-![The two cream panels before joining: a taller back with a stepped top, and a shorter front](../../../assets/articles/ghost-crochet-wallet-panels.jpg "Illustration.")
+![Les deux panneaux crème avant l'assemblage : un dos plus haut au sommet en paliers, et un devant plus court](../../../assets/articles/ghost-crochet-wallet-panels.jpg "Illustration.")
 Utilisez de la crème. La chaîne que vous fabriquez maintenant est l'ourlet, le large fond du fantôme.
 
 1. Mettez un noeud de glissement sur le crochet.
@@ -225,10 +225,10 @@ Utilisez de la crème. La chaîne que vous fabriquez maintenant est l'ourlet, le
 1. La chaîne des 18 est l'ourlet, et il reste l'ourlet.
 2. Ne commencez pas le panneau avec une rangée de fondation au crochet unique qui remplace la chaîne.
 3. Le pétoncle rond cherche 17 points d'ourlet avec un bord de chaîne qu'il peut entrer à travers les deux couches.
-4. Une ligne de fondation a un bord inférieur différent, et le skip, fan, skip, glisser la répétition de point n'aura pas les mêmes boucles à entrer.
+4. Une ligne de fondation a un bord inférieur différent, et la répétition sauter, éventail, sauter, maille coulée n'aura pas les mêmes boucles à entrer.
 <div class="warning">
 
-Foundation maille serrée replaces the chain the scallops need. The hem of this pattern is the chain of 18, with 17 maille serrée worked into it.
+Un rang de mailles serrées de fondation remplace la chaîne dont les festons ont besoin. L'ourlet de ce modèle est la chaîne de 18, dans laquelle on travaille 17 mailles serrées.
 
 </div>
 
@@ -249,7 +249,7 @@ Des boucles que vous pouvez voir le long de l'ourlet Que faire?
 2. Mettez-le quand le panneau est terminé, avant que les panneaux ne soient assemblés, le long de l'ourlet du mauvais côté.
 3. Une queue gauche jusqu'à ce que les pétoncles soient piégés sous les ventilateurs, où vous ne pouvez pas l'atteindre sans tirer la bordure.
 4. Il en va de même de la queue à la ligne 22.
-5. Portez celui-ci dès que vous fermez le dos, parce que le round de jointure couvre le bord qu'il aurait parcouru.
+5. Portez celui-ci dès que vous fermez le dos, parce que le tour d'assemblage couvre le bord qu'il aurait parcouru.
 #### Un fond droit, et rien d'autre encore
 1. Le côté droit de la ligne 1 est la face que vous préférez une fois la mise en forme faite.
 2. Pour l'instant, la seule vérification est le compte et un fond droit.
@@ -258,11 +258,11 @@ Des boucles que vous pouvez voir le long de l'ourlet Que faire?
 5. Retirez-vous au premier point court et revenez sous toute la chaîne, comme vous l'avez fait sur les points qui semblent pleins.
 ### Étape 2: lignes droites 2 à 18
 
-![Rows 2 through 18 stay a straight rectangle of 17 maille serrée.](../../../assets/articles/ghost-step-2.jpg "Illustration. Rows 2 through 18 stay a straight rectangle of 17 maille serrée.")
+![Les rangs 2 à 18 restent un rectangle droit de 17 mailles serrées.](../../../assets/articles/ghost-step-2.jpg "Illustration. Les rangs 2 à 18 restent un rectangle droit de 17 mailles serrées.")
 
 <figure class="diagram">
-<img src="/diagrams/ghost-step-straight-rows.svg" alt="Each straight row is chain 1, turn, 17 maille serrée. The chain 1 is not a stitch. Stop at row 18, still a rectangle." width="480" height="322" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Chain 1 does not count. Each of these rows is 17 maille serrée.</figcaption>
+<img src="/diagrams/ghost-step-straight-rows.svg" alt="Chaque rang droit : chaîne 1, tourner, 17 mailles serrées. La chaîne 1 ne compte pas comme une maille. Arrêtez au rang 18, la pièce est toujours un rectangle." width="480" height="322" loading="lazy" decoding="async" />
+<figcaption>Diagramme. La chaîne 1 ne compte pas. Chacun de ces rangs fait 17 mailles serrées.</figcaption>
 </figure>
 Faites cette même liste courte pour la ligne 2. Puis refaites-le pour le rang 3, rang 4, et ainsi de suite, jusqu'à ce que le bord latéral ait 18 crêtes qui comptent depuis la chaîne.
 
@@ -319,21 +319,21 @@ La répétition utilise exactement l'ourlet.
 La répétition ne peut pas atterrir. Une chaîne a été ajoutée, ou la chaîne de tournage a été comptée comme un point.
 ### Étape 3: rétrécir le haut, une rangée à la fois
 
-![Only the top rows step inward. The hem stays wide.](../../../assets/articles/ghost-step-3.jpg "Illustration. Only the top rows step inward. The hem stays wide.")
+![Seuls les rangs du haut se rétrécissent. L'ourlet reste large.](../../../assets/articles/ghost-step-3.jpg "Illustration. Seuls les rangs du haut se rétrécissent. L'ourlet reste large.")
 
 <figure class="diagram">
-<img src="/diagrams/ghost-step-decreases.svg" alt="Rows 1 to 18 stay 17 stitches wide. Only rows 19 to 22 step inward at the top, ending at 9 stitches. The hem is the wide bottom." width="480" height="560" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The hem stays wide. Only rows 19 to 22 get smaller.</figcaption>
+<img src="/diagrams/ghost-step-decreases.svg" alt="Les rangs 1 à 18 restent larges de 17 mailles. Seuls les rangs 19 à 22 se rétrécissent en haut, jusqu'à 9 mailles. L'ourlet forme le bas large." width="480" height="560" loading="lazy" decoding="async" />
+<figcaption>Diagramme. L'ourlet reste large. Seuls les rangs 19 à 22 rétrécissent.</figcaption>
 </figure>
 Chacune de ces lignes commence et se termine par une diminution. Une diminution est de deux points qui deviennent un : insérer le crochet dans le premier point et tirer une boucle, l'insérer dans le point suivant et tirer une boucle, filer sur, tirer à travers les trois boucles.
 
-**Row 19.** Chaîne 1, tourner. Diminution sur les points 1 et 2. Crochet simple dans les 13 points suivants, les compter comme vous allez. Diminution par rapport aux 2 dernières mailles. Comptez la ligne : 15.
+**Rang 19.** Chaîne 1, tourner. Diminution sur les points 1 et 2. Crochet simple dans les 13 points suivants, les compter comme vous allez. Diminution par rapport aux 2 dernières mailles. Comptez la ligne : 15.
 
-**Row 20.** Chaîne 1, tourner. Diminuer, crochet unique dans le prochain 11, diminuer. Chef : 13.
+**Rang 20.** Chaîne 1, tourner. Diminuer, crochet unique dans le prochain 11, diminuer. Chef : 13.
 
-**Row 21.** Chaîne 1, tourner. Diminution, crochet unique dans la prochaine 9, diminution. Compte : 11.
+**Rang 21.** Chaîne 1, tourner. Diminution, crochet unique dans la prochaine 9, diminution. Compte : 11.
 
-**Row 22.** Chaîne 1, tourner. Diminuer, crochet unique dans le prochain 7, diminuer. Compte : 9.
+**Rang 22.** Chaîne 1, tourner. Diminuer, crochet unique dans le prochain 7, diminuer. Compte : 9.
 
 Couper le fil, tirer la queue à travers la boucle sur le crochet, et tisser cette queue maintenant. Après l'assemblage des panneaux, cette queue est piégée.
 #### Vérifiez l'étape aux deux extrémités
@@ -379,7 +379,7 @@ Comptez les points simples avec un doigt pendant que vous les travaillez. Puis c
 6. La ligne 22 reste 9.
 <div class="warning">
 
-Three maille serrée on the slope, worked later, pull the head to a point. Row 22 itself stays 9. Do not add stitches to it to round the head early.
+Les trois mailles serrées de la pente, travaillées plus tard, donnent sa pointe à la tête. Le rang 22 lui-même reste à 9. N'y ajoutez pas de mailles pour arrondir la tête trop tôt.
 
 </div>
 
@@ -391,11 +391,11 @@ Three maille serrée on the slope, worked later, pull the head to a point. Row 2
 5. Gardez la queue tissée au bord.
 ### Étape 4: le panneau avant
 
-![The front is the same width as the back and stops at row 14.](../../../assets/articles/ghost-step-4.jpg "Illustration. The front is the same width as the back and stops at row 14.")
+![Le devant a la même largeur que le dos et s'arrête au rang 14.](../../../assets/articles/ghost-step-4.jpg "Illustration. Le devant a la même largeur que le dos et s'arrête au rang 14.")
 
 <figure class="diagram">
-<img src="/diagrams/ghost-step-front.svg" alt="The front is 17 stitches by 14 rows. Its top edge is the pocket opening and stays unworked." width="480" height="322" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Stop at row 14. That top edge is the opening.</figcaption>
+<img src="/diagrams/ghost-step-front.svg" alt="Le devant fait 17 mailles sur 14 rangs. Son bord supérieur est l'ouverture de la poche et reste non travaillé." width="480" height="322" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Arrêtez au rang 14. Ce bord supérieur est l'ouverture.</figcaption>
 </figure>
 Ce panneau est la poche. C'est la même largeur que le dos et plus court.
 
@@ -437,11 +437,11 @@ Une rangée supplémentaire à travers les deux couches. L'ouverture est plus ha
 4. Vous sauteriez un ensemble différent de points sur chaque couche, et les fans se branleraient.
 ### Étape 5 : vérifiez les deux panneaux avant de décorer
 
-![Match the hems before any embroidery or snap.](../../../assets/articles/ghost-step-5.jpg "Illustration. Match the hems before any embroidery or snap.")
+![Alignez les ourlets avant toute broderie et avant le bouton-pression.](../../../assets/articles/ghost-step-5.jpg "Illustration. Alignez les ourlets avant toute broderie et avant le bouton-pression.")
 
 <figure class="diagram">
-<img src="/diagrams/ghost-step-match.svg" alt="Hems together, 17 stitches on both, eight back rows showing above the front. Remake a panel that is a different width." width="480" height="322" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Match the hems before any embroidery or snap.</figcaption>
+<img src="/diagrams/ghost-step-match.svg" alt="Les ourlets l'un contre l'autre, 17 mailles sur chacun, huit rangs du dos visibles au-dessus du devant. Refaites un panneau dont la largeur diffère." width="480" height="322" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Alignez les ourlets avant toute broderie et avant le bouton-pression.</figcaption>
 </figure>
 1. Poser les deux panneaux avec les bords de la chaîne au bas.
 2. Alignez les deux ourlets, point pour point.
@@ -476,11 +476,11 @@ Les yeux sur la poche signifient que la bande au-dessus du devant était courte.
 ### Étape 6: marquez le visage avant toute broderie
 
 <figure class="diagram">
-<img src="/diagrams/ghost-wallet-face.svg" alt="Diagramme. The back panel from row 14 to row 22, 17 stitches across with stitch 9 at the center. Black oval eyes on rows 17 and 18 at stitches 6 and 12. A small black mouth on row 16 at stitch 9. Pink cheeks on row 16 at stitches 5 and 13. A dashed line at the top of row 14 marks the pocket opening." width="480" height="556" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Stitch k mirrors stitch 18 minus k, so the face stays centered.</figcaption>
+<img src="/diagrams/ghost-wallet-face.svg" alt="Diagramme. Le panneau arrière du rang 14 au rang 22, 17 mailles de large avec la maille 9 au centre. Des yeux ovales noirs sur les rangs 17 et 18, aux mailles 6 et 12. Une petite bouche noire au rang 16, à la maille 9. Des joues roses au rang 16, aux mailles 5 et 13. Une ligne pointillée en haut du rang 14 marque l'ouverture de la poche." width="480" height="556" loading="lazy" decoding="async" />
+<figcaption>Diagramme. La maille k répond à la maille 18 moins k, donc le visage reste centré.</figcaption>
 </figure>
 
-![Black oval eyes, a small mouth, and pink cheeks on cream crochet, above the pocket opening](../../../assets/articles/ghost-crochet-wallet-face.jpg "Illustration.")
+![Des yeux ovales noirs, une petite bouche et des joues roses sur un crochet crème, au-dessus de l'ouverture de la poche](../../../assets/articles/ghost-crochet-wallet-face.jpg "Illustration.")
 1. Regardez les deux faces du panneau arrière. Choisissez celui que vous voulez. C'est le bon côté. Le visage continue.
 2. Reposez ce côté vers le haut, chaînez l'ourlet en bas, rétrécissez les rangs en haut.
 3. Compter les points du bord droit. La maille 1 est le bord droit. Le point 9 est le centre. Le point 17 est le bord gauche. Mettez une épingle au point 9 pour ne pas perdre le centre.
@@ -490,14 +490,14 @@ Les yeux sur la poche signifient que la bande au-dessus du devant était courte.
 
 **Oeil droit.** Faites la même chose au point 12, toujours sur les rangées 17 et 18.
 
-**Mouth.** Au rang 16 au point 9, faire un point horizontal court, ou un petit ovale de 2 ou 3 points. Une ligne semble calme. Un petit ovale ressemble plus à une bouche.
+**Bouche.** Au rang 16 au point 9, faire un point horizontal court, ou un petit ovale de 2 ou 3 points. Une ligne semble calme. Un petit ovale ressemble plus à une bouche.
 
-**Chefs.** Passez au rose. Si le rose semble lourd, retirez le fil et utilisez un plis. Au rang 16 au point 5, empilez 2 ou 3 points courts dans un point. Répéter au point 13.
+**Joues.** Passez au rose. Si le rose semble lourd, retirez le fil et utilisez un plis. Au rang 16 au point 5, empilez 2 ou 3 points courts dans un point. Répéter au point 13.
 
 Chaque point passe par le panneau arrière seulement. Du mauvais côté, ne pas nouer un nœud. Passez la queue sous le dos des points que vous venez de faire, puis coupez-la courte. Ce mauvais côté devient l'arrière extérieur du portefeuille, donc un nœud se montrerait.
 <figure class="diagram">
-<img src="/diagrams/ghost-wallet-guide-face-order.svg" alt="Four stages while the panels are separate: choose the right side and mark stitch 9, embroider the face above row 14, sew the snap at row 13 on each panel, then join." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The face and both snap halves are finished before the joining round starts.</figcaption>
+<img src="/diagrams/ghost-wallet-guide-face-order.svg" alt="Quatre étapes tant que les panneaux sont séparés : choisir l'endroit et marquer la maille 9, broder le visage au-dessus du rang 14, coudre le bouton-pression au rang 13 sur chaque panneau, puis assembler." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Le visage et les deux moitiés du bouton-pression sont terminés avant le début du tour d'assemblage.</figcaption>
 </figure>
 
 #### Marquer le point 9 et laisser l'épingle jusqu'à ce que le bouton
@@ -561,17 +561,17 @@ Chaque point du visage passe par le panneau arrière seulement. Les noeuds et le
 
 ### Étape 7: Coudre le bouton pendant que les panneaux sont encore plats
 
-![Sew the snap while both panels are still flat.](../../../assets/articles/ghost-step-7.jpg "Illustration. Sew the snap while both panels are still flat.")
+![Cousez le bouton-pression pendant que les deux panneaux sont encore à plat.](../../../assets/articles/ghost-step-7.jpg "Illustration. Cousez le bouton-pression pendant que les deux panneaux sont encore à plat.")
 
 <figure class="diagram">
-<img src="/diagrams/ghost-pocket-orientation.svg" alt="The wide foundation hem is at the bottom. Rows 19 to 22 narrow at the top. The front covers rows 1 to 14. The face sits above the unworked row-14 opening." width="480" height="860" loading="lazy" decoding="async" />
-<figcaption>The two pocket-facing surfaces and the edge that must remain open.</figcaption>
+<img src="/diagrams/ghost-pocket-orientation.svg" alt="L'ourlet de fondation large est en bas. Les rangs 19 à 22 se rétrécissent en haut. Le devant couvre les rangs 1 à 14. Le visage se trouve au-dessus de l'ouverture non travaillée du rang 14." width="480" height="860" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Les deux faces tournées vers l'intérieur de la poche et le bord qui doit rester ouvert.</figcaption>
 </figure>
 
 
 <figure class="diagram">
-<img src="/diagrams/ghost-wallet-snap.svg" alt="Socket on the back's right side at row 13, stitch 9. Ball on the front's wrong side at the same place. Both face into the pocket." width="480" height="720" loading="lazy" decoding="async" />
-<figcaption>Diagramme. The snap closes the top of the pocket from inside, so nothing shows on the ghost.</figcaption>
+<img src="/diagrams/ghost-wallet-snap.svg" alt="La partie femelle sur l'endroit du dos, au rang 13, maille 9. La partie mâle sur l'envers du devant, au même endroit. Les deux sont tournées vers l'intérieur de la poche." width="480" height="720" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Le bouton-pression ferme le haut de la poche par l'intérieur, donc rien ne se voit sur le fantôme.</figcaption>
 </figure>
 Le snap vit dans la poche. Rien ne devrait apparaître sur le visage du fantôme.
 
@@ -626,11 +626,11 @@ Fil à coudre noir dessine une bague sur la crème. Utilisez de la crème, du bl
 ### Étape 8: couper les panneaux et marquer l'ouverture
 
 <figure class="diagram">
-<img src="/diagrams/ghost-wallet-join.svg" alt="Join the hem through both layers. Up each side, 14 maille serrée go through both layers. At front row 14, continue through the back alone. Do not cross the front's top edge." width="480" height="1280" loading="lazy" decoding="async" />
-<figcaption>Diagramme. One round joins the panels, scallops the hem, and leaves the front's top edge open.</figcaption>
+<img src="/diagrams/ghost-wallet-join.svg" alt="Assemblez l'ourlet à travers les deux épaisseurs. En remontant chaque côté, 14 mailles serrées traversent les deux épaisseurs. Au rang 14 du devant, continuez à travers le dos seul. Ne passez pas sur le bord supérieur du devant." width="480" height="1280" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Un seul tour assemble les panneaux, festonne l'ourlet et laisse ouvert le bord supérieur du devant.</figcaption>
 </figure>
 
-![The hem edging, four scallops across the bottom](../../../assets/articles/ghost-crochet-wallet-hem.jpg "Illustration. The pattern's repeat makes four scallops.")
+![La bordure de l'ourlet, quatre festons sur le bas](../../../assets/articles/ghost-crochet-wallet-hem.jpg "Illustration. La répétition du motif donne quatre festons.")
 1. Placez l'avant sur le côté droit du dos. Le visage regarde du mauvais côté du devant. Les deux ouïes touchent.
 2. Couper les deux bords latéraux.
 3. De chaque côté du dos, placer un marqueur à l'extrémité de la rangée 1, ligne 14 et ligne 18. La ligne 14 est la dernière ligne qui a un panneau avant à côté.
@@ -673,11 +673,11 @@ Le test de carte après les clips est le même test que vous répétez après le
 5. Les deux bords ont 17 ans.
 ### Étape 9 : quatre pétoncles à travers l'ourlet
 
-![Four fans along the bottom of a cream rectangle](../../../assets/articles/ghost-scallop-illustration.jpg "Illustration. Four fans across the hem.")
+![Quatre éventails le long du bas d'un rectangle crème](../../../assets/articles/ghost-scallop-illustration.jpg "Illustration. Quatre éventails sur l'ourlet.")
 
 <figure class="diagram">
-<img src="/diagrams/ghost-step-scallops.svg" alt="Slip stitch in stitch 1, then four repeats of skip 1, 5 demi-bride, skip 1, slip stitch. That uses all 17 hem stitches." width="480" height="322" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Four scallops use the 17 hem stitches exactly.</figcaption>
+<img src="/diagrams/ghost-step-scallops.svg" alt="Maille coulée dans la maille 1, puis quatre fois : sauter 1, 5 demi-brides, sauter 1, maille coulée. Cela utilise les 17 mailles de l'ourlet." width="480" height="322" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Quatre festons utilisent exactement les 17 mailles de l'ourlet.</figcaption>
 </figure>
 Joindre de la crème dans un coin inférieur, à la maille 1, le crochet passant par les deux panneaux. Le diagramme commence en bas à gauche. Si vous êtes droitier et que l'avant est face à vous, vous commencerez par le bas à droite. Les comptes ne changent pas.
 
@@ -688,13 +688,13 @@ Joindre de la crème dans un coin inférieur, à la maille 1, le crochet passant
 5. Quatrième pétoncle : la même chose.
 6. Arrêtez et comptez l'ourlet. Le premier point de glissement plus quatre pétoncles de 4 points utilise chacun les 17 points d'ourlet. Si vous avez des points de suture, un saut a été manqué. Si tu t'es enfui tôt, un point de suture supplémentaire est tombé dans un pétoncle.
 <figure class="diagram">
-<img src="/diagrams/ghost-wallet-guide-scallops.svg" alt="Seventeen hem stitches. Stitch 1 is a slip stitch. Each of four scallops uses the next four stitches: skip, five demi-bride in one stitch, skip, slip stitch. The last slip stitch is stitch 17." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Stitch 1, then four groups of four. The fans sit on stitches 3, 7, 11, and 15.</figcaption>
+<img src="/diagrams/ghost-wallet-guide-scallops.svg" alt="Dix-sept mailles d'ourlet. La maille 1 reçoit une maille coulée. Chacun des quatre festons utilise les quatre mailles suivantes : sauter, cinq demi-brides dans une maille, sauter, maille coulée. La dernière maille coulée tombe sur la maille 17." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. La maille 1, puis quatre groupes de quatre. Les éventails se trouvent sur les mailles 3, 7, 11 et 15.</figcaption>
 </figure>
 
 #### Dites les 17 points que vous utilisez
 1. La maille 1 est la maille de départ, à travers les deux couches.
-2. Les points 2, 3, 4, et 5 sont les premiers pétoncles: skip 2, cinq demi-bride dans 3, skip 4, glisser le point dans 5.
+2. Les points 2, 3, 4, et 5 sont les premiers pétoncles: sauter 2, cinq demi-brides dans 3, sauter 4, maille coulée dans 5.
 3. Les points 6 à 9 sont le deuxième ventilateur, sur le point 7.
 4. Les mailles 10 à 13 sont le troisième ventilateur, sur le point 11.
 5. Les mailles 14 à 17 sont le quatrième ventilateur, sur le point 15, et le point de glissement qui termine est le point 17.
@@ -737,16 +737,16 @@ La propagation des cinq demi-rides sur cinq points utilise les skips et le point
 2. Le diagramme commence en bas à gauche.
 3. Un travailleur droitier avec la face avant commence en bas à droite.
 4. Le point 1 est le coin auquel vous vous joignez.
-5. La séquence ne tourne pas. Tu sautes toujours, fan, saute, glisse la maille, quatre fois.
+5. La séquence ne tourne pas. Vous faites toujours sauter, éventail, sauter, maille coulée, quatre fois.
 6. Ne pas inverser les ventilateurs pour correspondre au dessin de gauche à droite du diagramme.
-7. [Left-handed crochet](/left-handed-crochet/) est la même idée : le séjour des comtes, la direction du voyage change.
+7. [Le crochet pour gauchers](/left-handed-crochet/) est la même idée : le séjour des comtes, la direction du voyage change.
 ### Étape 10: premier côté, puis arrêter à l'ouverture
 
-![Seam up the first side and stop at the pocket opening.](../../../assets/articles/ghost-step-10.jpg "Illustration. Seam up the first side and stop at the pocket opening.")
+![Assemblez le premier côté en remontant et arrêtez à l'ouverture de la poche.](../../../assets/articles/ghost-step-10.jpg "Illustration. Assemblez le premier côté en remontant et arrêtez à l'ouverture de la poche.")
 
 <figure class="diagram">
-<img src="/diagrams/ghost-step-first-side.svg" alt="14 maille serrée through both layers, then 4 through the back only, then 5 along the slope. Do not cross the front's top." width="480" height="322" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Fourteen through both layers, then the back alone.</figcaption>
+<img src="/diagrams/ghost-step-first-side.svg" alt="14 mailles serrées à travers les deux épaisseurs, puis 4 à travers le dos seul, puis 5 le long de la pente. Ne passez pas sur le haut du devant." width="480" height="322" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Quatorze à travers les deux épaisseurs, puis le dos seul.</figcaption>
 </figure>
 1. Chaîne 1.
 2. Travailler jusqu'à la ligne se termine, faire 1 crochet unique dans chacune des lignes 1 à 14. Ça fait 14 points. Le crochet passe par un bout de ligne sur le devant et un bout de ligne sur le dos en même temps. Répartir les deux couches sur la table pour que vous puissiez voir les deux trous.
@@ -786,24 +786,24 @@ Côté de la ligne 22, le coin, pas un des 9 points supérieurs
 1. Vingt-trois est tout le côté.
 2. Comptez-le avant de traverser le sommet.
 3. Si vous avez 22, l'extrémité d'une rangée a été ignorée.
-4. Le skip habituel est le rang 1, juste après l'ourlet, parce que le dernier point de glissement des pétoncles semble déjà terminé le coin.
+4. La maille habituellement sautée est le rang 1, juste après l'ourlet, parce que le dernier point de glissement des pétoncles semble déjà terminé le coin.
 5. Chaîne 1, puis un seul crochet dans la rangée 1 de ligne-extrémité.
 6. Le point de glissement ne le remplace pas.
 7. Si vous avez 24 ans, la chaîne de rotation d'une rangée a été utilisée comme un trou supplémentaire.
 8. Retirez-vous au marqueur que vous faites confiance, qui est à la ligne 14, et comptez 14 au-dessous et 4 plus 5 au-dessus.
 
-Le compte latéral avant le top
+Le compte latéral avant le haut
 - Oui.
 Un bout de ligne a été sauté, habituellement le rang 1. Le point de glissement de l'ourlet ne remplace pas ce crochet unique. - Oui.
 23:14 à travers les deux couches, 4 à travers le dos, 5 sur la pente. Traversez le haut.
 Une chaîne de rotation a été utilisée comme un trou supplémentaire. Retirez-vous sur le marqueur de la rangée 14 et comptez 14 au-dessous et 4 plus 5 au-dessus. - Oui.
 ### Étape 11: le haut de la tête
 
-![Nine maille serrée across the top of row 22.](../../../assets/articles/ghost-step-11.jpg "Illustration. Nine maille serrée across the top of row 22.")
+![Neuf mailles serrées sur le haut du rang 22.](../../../assets/articles/ghost-step-11.jpg "Illustration. Neuf mailles serrées sur le haut du rang 22.")
 
 <figure class="diagram">
-<img src="/diagrams/ghost-step-top.svg" alt="Nine maille serrée across row 22. Do not reuse the corner stitch the slope already used." width="480" height="244" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Nine stitches across the top of row 22.</figcaption>
+<img src="/diagrams/ghost-step-top.svg" alt="Neuf mailles serrées sur le rang 22. Ne réutilisez pas la maille d'angle déjà prise par la pente." width="480" height="244" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Neuf mailles sur le haut du rang 22.</figcaption>
 </figure>
 
 #### Neuf V en haut, et pas le coin
@@ -820,11 +820,11 @@ Le coin de la rangée 22 appartient à la pente. Les neuf en haut sont un compte
 
 ### Étape 12: le chemin du retour
 
-![Mirror the first side, then test the opening with a card.](../../../assets/articles/ghost-step-12.jpg "Illustration. Mirror the first side, then test the opening with a card.")
+![Reproduisez le premier côté en miroir, puis testez l'ouverture avec une carte.](../../../assets/articles/ghost-step-12.jpg "Illustration. Reproduisez le premier côté en miroir, puis testez l'ouverture avec une carte.")
 
 <figure class="diagram">
-<img src="/diagrams/ghost-step-return.svg" alt="Mirror the first side: 5 down the slope, 4 through the back only, 14 through both layers. Then slip stitch to the hem." width="480" height="322" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Mirror the first side, then test the opening with a card.</figcaption>
+<img src="/diagrams/ghost-step-return.svg" alt="Reproduisez le premier côté en miroir : 5 en descendant la pente, 4 à travers le dos seul, 14 à travers les deux épaisseurs. Puis une maille coulée jusqu'à l'ourlet." width="480" height="322" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Reproduisez le premier côté en miroir, puis testez l'ouverture avec une carte.</figcaption>
 </figure>
 1. Faites 5 crochet simple vers le bas de l'autre pente: 1 à la rangée 22 côté, 2 le long de la rangée 21, 1 à la rangée 20, 1 à la rangée 19. Si la tête coupe ou les vagues, tirez ces 5 en arrière et espacez-les à nouveau. Le tissu plat est le test.
 2. Faites 4 crochet unique à travers le dos seulement, en rangées 18, 17, 16 et 15.
@@ -834,8 +834,8 @@ Le coin de la rangée 22 appartient à la pente. Les neuf en haut sont un compte
 6. Glissez le point dans le premier point de glissement de l'ourlet. Couper le fil et tisser la queue à l'intérieur de la bordure, pas à travers l'ouverture de poche.
 7. Faites glisser la carte à nouveau. Il devrait passer l'ouverture. Si le bord supérieur de l'avant est fermé, vous avez travaillé dessus. Retirez-vous sur le marqueur de rang 14 et refait le côté.
 <figure class="diagram">
-<img src="/diagrams/ghost-wallet-guide-join-path.svg" alt="Joining round around a ghost shape. The hem is four scallops through both layers. Each side is 14 maille serrée through both layers, then 4 through the back only, then 5 on the slope. Nine maille serrée cross the top. The front top edge is marked as unworked." width="640" height="420" loading="lazy" decoding="async" />
-<figcaption>Diagramme. Both sides are 23 stitches. The front's top edge is not on the path.</figcaption>
+<img src="/diagrams/ghost-wallet-guide-join-path.svg" alt="Le tour d'assemblage autour d'une silhouette de fantôme. L'ourlet compte quatre festons à travers les deux épaisseurs. Chaque côté compte 14 mailles serrées à travers les deux épaisseurs, puis 4 à travers le dos seul, puis 5 sur la pente. Neuf mailles serrées traversent le haut. Le bord supérieur du devant est indiqué comme non travaillé." width="640" height="420" loading="lazy" decoding="async" />
+<figcaption>Diagramme. Chaque côté compte 23 mailles. Le bord supérieur du devant ne fait pas partie du trajet.</figcaption>
 </figure>
 
 #### Lire le premier côté du haut vers le bas
@@ -896,7 +896,7 @@ Le bord supérieur du panneau avant est l'ouverture de la poche. Le rebord le pa
 8. Cette variation n ' est pas indiquée dans les diagrammes à 17 points.
 <div class="warning">
 
-The 17-stitch diagrams do not show this wider pocket. The hem is 19 maille serrée through both layers, and the face numbers move with stitch 10.
+Les diagrammes à 17 mailles ne montrent pas cette poche plus large. L'ourlet compte 19 mailles serrées à travers les deux épaisseurs, et les numéros du visage se décalent avec la maille 10.
 
 </div>
 
@@ -999,7 +999,7 @@ Oui. Veuillez lier ici au lieu de poster le modèle.
 3. Lorsque le mauvais côté de l'avant est posé contre le visage, les moitiés se rencontrent à l'intérieur de la poche.
 4. Coudre la balle sur le côté droit de l'avant la place sur l'extérieur du mur de poche, face loin de la prise.
 ### Puis-je rejoindre les panneaux en spirale au lieu d'un tour de pointage ?
-1. Le motif est un round joint: un départ à l'ourlet, un sentier autour, et un point de glissement retour dans le premier point de glissement.
+1. Le motif est un tour fermé : un départ à l'ourlet, un sentier autour, et un point de glissement retour dans le premier point de glissement.
 2. Une spirale n'a pas de joint et aucun endroit propre pour passer des deux couches à l'arrière seul à l'extrémité de ligne marquée.
 3. L'interrupteur à la ligne 14 est le point entier du compte.
 4. Gardez le point de glissement à la fin.
@@ -1029,11 +1029,11 @@ Oui. Veuillez lier ici au lieu de poster le modèle.
 5. Conservez le graphique à moins que vous ne soyez prêt à re-compter chaque fonctionnalité de l'ourlet avant de vous joindre.
 6. Point 6 miroirs encore point 12, et point 5 miroirs encore point 13, seulement lorsque vous comptez du même bord.
 ## Plus de portefeuilles d'Halloween
-- [Black cat crochet wallet](/black-cat-crochet-wallet/): un tube sans soudure avec oreilles
-- [Pumpkin crochet wallet](/pumpkin-crochet-wallet/): côtes latérales arrière
-- [Witch hat crochet wallet](/witch-hat-crochet-wallet/): deux poches et une boutonnière
-- [Spiderweb crochet wallet](/spiderweb-crochet-wallet/): broderie sur rabat pointu
+- [Portefeuille chat noir au crochet](/black-cat-crochet-wallet/) : un tube sans soudure avec oreilles
+- [Portefeuille citrouille au crochet](/pumpkin-crochet-wallet/) : côtes latérales arrière
+- [Portefeuille chapeau de sorcière au crochet](/witch-hat-crochet-wallet/) : deux poches et une boutonnière
+- [Portefeuille toile d'araignée au crochet](/spiderweb-crochet-wallet/) : broderie sur rabat pointu
 
-Pour les diminutions, voir [increases and decreases](/crochet-increase-decrease/). Pour cacher les queues dans un tissu crème, voir [weaving in ends](/weaving-in-ends-and-blocking/).
+Pour les diminutions, voir [augmentations et diminutions](/crochet-increase-decrease/). Pour cacher les queues dans un tissu crème, voir [rentrer les fils](/weaving-in-ends-and-blocking/).
 
 Le fantôme descend pour faire les choses dans le bon ordre: visage et craquer pendant que les panneaux sont plats, puis un soigneusement compté rond. Comptez l'ourlet avant que vous ne le commenciez, et laissez le front tranquille.

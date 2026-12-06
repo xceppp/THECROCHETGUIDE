@@ -22,15 +22,15 @@ La mayoría de las calabazas de crochet son redondas, lo cual no tiene buena for
 
 Obtendrás esas costillas gratis trabajando de lado solo en el bucle posterior. Sin cambios de color, sin contar costillas, y un pliegue forma el bolsillo.
 
-Es uno de los cinco patrones del [Halloween crochet wallet collection](/halloween-crochet-wallets/) y el más indulgente para un primer proyecto.
+Es uno de los cinco patrones de la [colección de carteras de Halloween a ganchillo](/halloween-crochet-wallets/) y el más indulgente para un primer proyecto.
 
 El tamaño final y el ajuste de la tarjeta aquí se calculan a partir del calibre del ejemplo en lugar de medirse a partir de una billetera terminada, así que haga una muestra en los bucles posteriores (esas filas son más cortas) y deslice una tarjeta bancaria real antes de doblar. Una tarjeta bancaria estándar de EE. UU. mide 3,370 por 2,125 pulgadas, el tamaño ISO/IEC 7810 ID-1.
 
 ##Materiales
 
-- **Hilo de estambre (CYC 4)** en naranja. El algodón muestra las costillas más nítidas. [Yarn weight chart](/yarn-weight-chart/).
+- **Hilo de estambre (CYC 4)** en naranja. El algodón muestra las costillas más nítidas. [Tabla de grosores de hilo](/yarn-weight-chart/).
 - **Retales** de color negro para la cara y verde para el tallo y la pestaña.
-- Gancho **US G/6 (4.0 mm)**, o el tamaño que da el calibre. [Hook size chart](/crochet-hook-size-conversion-chart/).
+- Gancho **US G/6 (4.0 mm)**, o el tamaño que da el calibre. [Tabla de tamaños de ganchillo](/crochet-hook-size-conversion-chart/).
 - **Un broche para coser**, 3/8 pulg. (10 mm) e hilo.
 - Aguja de tapiz, tijeras, marcador de puntos, una cartulina.
 
@@ -48,15 +48,15 @@ Una muestra simple de punto bajo no utiliza la misma cantidad de hilo por pulgad
 
 ## Abreviaturas y puntos
 
-Términos estadounidenses. Consulte el [abbreviations chart](/crochet-abbreviations-chart/).
+Términos estadounidenses. Consulte la [tabla de abreviaturas](/crochet-abbreviations-chart/).
 
-| Abbreviation | Meaning |
+| Abreviatura | Significado |
 | --- | --- |
-| ch | chain |
-| sc | single crochet |
-| BLO | back loop only: insert the hook under the loop farther from you |
-| sc3tog | single crochet three together: pull up a loop in each of 3 stitches, yarn over, pull through all 4 loops |
-| st(s) | stitch(es) |
+| ch | cadeneta |
+| sc | punto bajo |
+| BLO | solo bucle posterior: inserta el ganchillo bajo la hebra más alejada de ti |
+| sc3tog | tres puntos bajos juntos: saca una lazada en cada uno de 3 puntos, echa hebra y pasa por las 4 lazadas |
+| st(s) | punto(s) |
 
 **Regla de la cadena de giro.** Cada fila: ch 1, girar. El ch 1 no cuenta como punto.
 
@@ -126,14 +126,14 @@ La calabaza es un rectángulo con las costillas dispuestas en sentido corto y lu
 
 En el calibre del ejemplo, 16 puntos bajos equivalen a 4 pulgadas, por lo que una puntada equivale a un cuarto de pulgada.
 
-| What you are measuring | Count at the example gauge | Figured size |
+| Qué estás midiendo | Conteo con la tensión de ejemplo | Tamaño calculado |
 | --- | --- | --- |
-| One stitch | 16 single crochet = 4 inches | a quarter inch |
-| Full row, before the fold | 20 stitches | 5 inches |
-| Front half, rim down to the fold | 10 stitches | 2.5 inches |
-| Inside depth on paper | the same front half, after the opening | about 2.4 inches |
-| Card, short side | ID-1 | 2.125 inches |
-| Paper clearance that way | 2.4 minus 2.125 | about a quarter inch |
+| Un punto | 16 puntos bajos = 4 pulgadas | un cuarto de pulgada |
+| Fila completa, antes del pliegue | 20 puntos | 5 pulgadas |
+| Mitad delantera, del borde al pliegue | 10 puntos | 2.5 pulgadas |
+| Profundidad interior en papel | la misma mitad delantera, después de la abertura | unas 2.4 pulgadas |
+| Tarjeta, lado corto | ID-1 | 2.125 pulgadas |
+| Holgura en papel en ese sentido | 2.4 menos 2.125 | un cuarto de pulgada, aprox. |
 
 1. Trate esa figura de 2,5 pulgadas como la altura exterior antes de que las costuras laterales tomen un poco de tela.
 2. Trate la profundidad interior en papel como aproximadamente 2,4 pulgadas.
@@ -153,10 +153,10 @@ La altura exterior es la mitad de 20 puntadas, 2,5 pulgadas en el calibre del ej
 2. Un ancho de 4,25 pulgadas es 4,25 dividido por 0,2, que son 21,25 filas.
 3. Las filas tienen que ser enteras y este patrón termina en una fila par, por lo que 20 filas y 22 filas son los dos vecinos pares de 21,25.
 
-| Even row | Width at 0.2 inch per row | Against the 4.25 inch target |
+| Fila par | Ancho a 0.2 pulgadas por fila | Frente al objetivo de 4.25 pulgadas |
 | --- | --- | --- |
-| 20 | exactly 4 inches | short of 4.25 |
-| 22 | 4.4 inches | a little over 4.25 |
+| 20 | exactamente 4 pulgadas | por debajo de 4.25 |
+| 22 | 4.4 pulgadas | un poco por encima de 4.25 |
 
 1. Espere que las filas de bucle posterior salgan más cortas que los puntos bajos simples. Es por eso que el patrón dice "alrededor de 22 filas" y luego te indica que midas.
 2. Continúe hasta la siguiente fila par que llegue a la cinta si su muestra de bucle posterior está más apretada y todavía tiene menos de 4,25 pulgadas en la fila 22.
@@ -198,7 +198,7 @@ El pliegue permanece entre los puntos 10 y 11 incluso cuando un giro voltea la t
 
 #### Busque una fila borrosa antes de continuar
 
-1. Abra el [abbreviations chart](/crochet-abbreviations-chart/) si una fila de letras comienza a desdibujarse. Marque sc, BLO y sc3tog allí.
+1. Abra la [tabla de abreviaturas](/crochet-abbreviations-chart/) si una fila de letras comienza a desdibujarse. Marque sc, BLO y sc3tog allí.
 2. Abra el [guía de tensión](/crochet-gauge/) para medir el centro de una muestra de modo que las puntadas del borde, que se encuentran, no establezcan el número de filas.
 
 ## Cómo deberían verse las costillas
@@ -253,11 +253,11 @@ El marcador sólo está ahí para que el lado derecho permanezca visible. No es 
 
 Cada nervadura son los bucles frontales de un par de filas. Aproximadamente en 22 filas, deberías ver aproximadamente 11 nervaduras que van desde el borde delantero hacia el borde trasero, paralelas entre sí, a la misma distancia.
 
-| What you see | What it means | What to do |
+| Qué ves | Qué significa | Qué hacer |
 | --- | --- | --- |
-| About 11 ribs | That supports a 22-row claim | Keep the row tally and the 4.25 inch tape as the stop rules |
-| Ten and a half, with one unpaired row at the chain edge or the last-row edge | The last row is odd | Pull back to the last even row that still measures at least 4.25 inches, or add the one row that makes the count even and measure again |
-| A stop at 21 because 21 is close to 21.25 | The even-row rule was skipped | Do not split the difference. The two side seams need matching rib pairs |
+| Unas 11 costillas | Eso respalda una pieza de 22 filas | Mantén el recuento de filas y la cinta de 4.25 pulgadas como reglas para parar |
+| Diez y media, con una fila sin pareja en el borde de la cadena o en el de la última fila | La última fila es impar | Deshaz hasta la última fila par que aún mida al menos 4.25 pulgadas, o añade la fila que deja el conteo par y vuelve a medir |
+| Una parada en 21 porque 21 está cerca de 21.25 | Se saltó la regla de la fila par | No partas la diferencia. Las dos costuras laterales necesitan pares de costillas que coincidan |
 
 1. Cuente las costillas una vez, al final, para verificar el recuento de las filas.
 2. Un borde extraño desaparece en una costura lateral y no en la otra, por lo que un lado corto de la calabaza parece más pesado.
@@ -293,13 +293,13 @@ Un hilo de trabajo apretado acorta la lectura. Luego, la bolsa se detiene por de
 2. Cuente 20 al final de la fila 2, la fila 4 y cada fila par posterior.
 3. Cuente cada fila si sus turnos no son confiables.
 4. Cuente cada pocas filas una vez que los bordes se vean rectos.
-5. Recuerda que la cadena 1 al inicio de laLa fila no es una puntada. El [abbreviations chart](/crochet-abbreviations-chart/) enumera ch y sc por separado por este motivo.
+5. Recuerda que la cadena 1 al inicio de la fila no es una puntada. La [tabla de abreviaturas](/crochet-abbreviations-chart/) enumera ch y sc por separado por este motivo.
 
-| Count at the end of the row | What happened |
+| Conteo al final de la fila | Qué pasó |
 | --- | --- |
-| 19 | The first stitch under the turning chain was skipped. The rib at that edge looks like it started one stitch late. |
-| 20 | The first stitch and the last stitch were both worked. This is the row. |
-| 21 | The turning chain was worked as well as the first stitch. That edge grows a bump every row. |
+| 19 | Se saltó el primer punto bajo la cadeneta de vuelta. La costilla de ese borde parece empezar un punto tarde. |
+| 20 | Se tejieron el primer y el último punto. Esta es la fila. |
+| 21 | Se tejió la cadeneta de vuelta además del primer punto. Ese borde gana un bulto en cada fila. |
 
 #### Ambos bordes largos necesitan un cabezal de punta.
 
@@ -320,7 +320,7 @@ Un hilo de trabajo apretado acorta la lectura. Luego, la bolsa se detiene por de
 5. Establezca el número de puntadas del borde según el número de filas que anotó. No es automáticamente 22.
 6. Escribe el número antes de unir el hilo. Eso es lo que te impide llenar un hueco con una segunda puntada.
 
-| Rows worked to hit 4.25 inches | Rim stitches on each long edge |
+| Filas tejidas hasta llegar a 4.25 pulgadas | Puntos del borde en cada lado largo |
 | --- | --- |
 | 20 | 20 |
 | 22 | 22 |
@@ -328,11 +328,11 @@ Un hilo de trabajo apretado acorta la lectura. Luego, la bolsa se detiene por de
 
 #### Una ola es una puntada extra. Un pliegue es un salto.
 
-| What the rim does | What went into the bumps | What to do |
+| Qué hace el borde | Qué entró en los bultos | Qué hacer |
 | --- | --- | --- |
-| Ripples, longer than the edge | Two stitches in one bump | Pull the rim out and match the written row count |
-| Pulls in, and the rib next to a bump bends | A bump was skipped | Pull the rim out and match the written row count |
-| Lies along the edge without a wave or a tuck | One single crochet in each bump | Leave it |
+| Se ondula, más largo que el canto | Dos puntos en un bulto | Deshaz el borde y haz coincidir el número de filas anotado |
+| Tira hacia dentro y la costilla junto a un bulto se dobla | Se saltó un bulto | Deshaz el borde y haz coincidir el número de filas anotado |
+| Queda a lo largo del canto sin ondas ni frunces | Un punto bajo en cada bulto | Déjalo así |
 
 <div class="warning">
 
@@ -365,13 +365,13 @@ No empujes la aguja más allá del punto 10. Coserás el pliegue y la tarjeta se
 
 La fila 5 refleja la fila 18, porque 23 menos 5 es 18. La fila 6 refleja la fila 17. La fila 7 refleja la fila 16.
 
-| Shape | Rows | Stitches | What it has to do |
+| Forma | Filas | Puntos | Qué tiene que hacer |
 | --- | --- | --- | --- |
-| Left eye | 5, 6, and 7 | 3, 4, and 5 | Sit the same distance down from the front rim as the right eye |
-| Right eye | 16, 17, and 18 | 3, 4, and 5 | Mirror the left eye |
-| Nose | 11 and 12 | 6 and 7 only | Use the two middle rows of a 22-row piece |
-| Mouth | 6 to 17 | 8 and 9 | Step between stitch 8 and stitch 9 every two rows |
-| Empty tab rectangle | 10 through 13 | 1 through 5 | Stay empty. The leaf tab covers it |
+| Ojo izquierdo | 5, 6 y 7 | 3, 4 y 5 | Quedar a la misma distancia del borde delantero que el ojo derecho |
+| Ojo derecho | 16, 17 y 18 | 3, 4 y 5 | Reflejar el ojo izquierdo |
+| Nariz | 11 y 12 | solo 6 y 7 | Usar las dos filas centrales de una pieza de 22 filas |
+| Boca | 6 a 17 | 8 y 9 | Alternar entre el punto 8 y el punto 9 cada dos filas |
+| Rectángulo vacío de la lengüeta | 10 a 13 | 1 a 5 | Quedar vacío. La lengüeta de hoja lo cubre |
 
 1. Mantenga ambos ojos a la misma distancia desde el borde delantero.
 2. Deje el rectángulo en las filas 10 a 13, puntos 1 a 5, vacío.
@@ -407,7 +407,7 @@ Copiar las filas 11 y 12 en una pieza de 18 o 26 filas coloca la nariz fuera del
 
 Doblar entre los puntos 10 y 11, con el derecho hacia afuera. Las costillas y la cara quedan afuera.
 
-| Front stitch | Meets this back stitch |
+| Punto delantero | Se une con este punto trasero |
 | --- | --- |
 | 10 | 11 |
 | 9 | 12 |
@@ -453,7 +453,7 @@ Una costura del revés oculta el jogging hasta que giras la bolsa. La abertura e
 <figcaption>Diagrama. Un elástico elevado por cada dos hileras, en una cara de la tela.</figcaption>
 </figure>
 
-![The orange piece laid flat, with the ribs running vertically, before the face or the fold](../../../assets/articles/pumpkin-crochet-wallet-result.jpg "Ilustración. Back-loop ribs, laid flat, before the fold.")
+![La pieza naranja extendida, con las costillas en vertical, antes de la cara o el pliegue](../../../assets/articles/pumpkin-crochet-wallet-result.jpg "Ilustración. Costillas en bucle posterior, extendidas, antes del pliegue.")
 
 Usa naranja.
 
@@ -464,11 +464,11 @@ Usa naranja.
 
 #### Cuenta 20 antes de girar por primera vez.
 
-| Count | What happened |
+| Conteo | Qué pasó |
 | --- | --- |
-| 19 | A chain was skipped |
-| 20 | One single crochet in each chain after the skipped chain. This is row 1. |
-| 21 | The chain next to the hook was used |
+| 19 | Se saltó una cadeneta |
+| 20 | Un punto bajo en cada cadeneta después de la cadeneta saltada. Esta es la fila 1. |
+| 21 | Se usó la cadeneta junto al ganchillo |
 
 <div class="tip">
 
@@ -478,7 +478,7 @@ La fila 1 es la única fila trabajada a través de ambos bucles de la cadena. A 
 
 ### Paso 2: cada fila después de la fila 1, solo bucle posterior
 
-![Orange ribbed crochet with a hook in one stitch](../../../assets/articles/pumpkin-rib-illustration.jpg "Ilustración. The raised lines are the loops left unworked.")
+![Ganchillo naranja acanalado con un ganchillo en un punto](../../../assets/articles/pumpkin-rib-illustration.jpg "Ilustración. Las líneas en relieve son las hebras que quedan sin tejer.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-step-blo.svg" alt="Después de la fila 1, cada fila se teje debajo del bucle posterior. El bucle frontal permanece en la superficie y forma la nervadura." width="480" height="322" loading="lazy" decoding="async" />
@@ -532,7 +532,7 @@ Cuente 20 al final de cada pocas filas. Es fácil contar mal las filas de bucle 
 
 ### Paso 3: un punto por final de fila en cada borde
 
-![One single crochet in each row-end bump along the long edge.](../../../assets/articles/pumpkin-step-3.jpg "Ilustración. One single crochet in each row-end bump along the long edge.")
+![Un punto bajo en cada bulto de final de fila a lo largo del borde largo.](../../../assets/articles/pumpkin-step-3.jpg "Ilustración. Un punto bajo en cada bulto de final de fila a lo largo del borde largo.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-step-rims.svg" alt="Cada borde largo recibe un punto bajo en cada protuberancia del final de la fila. El número de puntadas coincide con el número de hileras." width="480" height="322" loading="lazy" decoding="async" />
@@ -550,11 +550,11 @@ Cuente 20 al final de cada pocas filas. Es fácil contar mal las filas de bucle 
 
 #### Si el borde se ondula o se arruga
 
-| What you see | What happened |
+| Qué ves | Qué pasó |
 | --- | --- |
-| A ripple | Two stitches went into one row end |
-| A pucker | A row end was skipped |
-| A rim that matches the written row count | One single crochet in each bump |
+| Una onda | Entraron dos puntos en un mismo final de fila |
+| Un frunce | Se saltó un final de fila |
+| Un borde que coincide con el número de filas anotado | Un punto bajo en cada bulto |
 
 1. Saque ese borde.
 2. Haz coincidir el conteo que anotaste antes de unir el hilo.
@@ -568,7 +568,7 @@ Un borde que es más largo que el borde se ondulará nuevamente cuando la pesta�
 
 ### Paso 4: coloca la cara solo en la mitad frontal
 
-![The face sits on the front half, before the fold.](../../../assets/articles/pumpkin-step-4.jpg "Ilustración. The face sits on the front half, before the fold.")
+![La cara va en la mitad delantera, antes del pliegue.](../../../assets/articles/pumpkin-step-4.jpg "Ilustración. La cara va en la mitad delantera, antes del pliegue.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-wallet-face.svg" alt="Diagrama. Una cuadrícula de la mitad delantera con las filas 1 a 22 de izquierda a derecha y puntadas 1 a 10 hacia abajo desde el borde. La pestaña de la hoja cubre las filas 10 a 13 en los puntos 1 a 5. Los ojos triangulares abarcan las filas 5 a 7 y 16 a 18 en los puntos 3 a 5. La nariz cubre las filas 11 y 12 en los puntos 6 y 7. Una boca en zigzag va desde la fila 6 a la fila 17 en los puntos 8 y 9." width="480" height="652" loading="lazy" decoding="async" />
@@ -633,7 +633,7 @@ En una pieza de 22 filas, la fila 5 refleja la fila 18 porque 23 menos 5 es 18. 
 
 ### Paso 5: doblar y luego coser un borde corto a la vez
 
-![Fold right side out so the ribs and face stay outside.](../../../assets/articles/pumpkin-step-5.jpg "Ilustración. Fold right side out so the ribs and face stay outside.")
+![Dobla con el derecho hacia fuera para que las costillas y la cara queden por fuera.](../../../assets/articles/pumpkin-step-5.jpg "Ilustración. Dobla con el derecho hacia fuera para que las costillas y la cara queden por fuera.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-wallet-fold.svg" alt="Cose el borde de la base y el borde de la última fila. Los dos bordes se encuentran en la parte superior y permanecen abiertos. Dobla el lado derecho hacia afuera entre las posiciones de puntada 10 y 11." width="480" height="860" loading="lazy" decoding="async" />
@@ -648,7 +648,7 @@ En una pieza de 22 filas, la fila 5 refleja la fila 18 porque 23 menos 5 es 18. 
 
 #### Empareje el borde de la cadena, luego el borde de la última fila.
 
-| Front stitch | Meets this back stitch |
+| Punto delantero | Se une con este punto trasero |
 | --- | --- |
 | 10 | 11 |
 | 9 | 12 |
@@ -666,7 +666,7 @@ En una pieza de 22 filas, la fila 5 refleja la fila 18 porque 23 menos 5 es 18. 
 3. Cose ese borde a través de ambas capas, un par a la vez.
 4. Coja la puntada del borde en la parte superior.
 5. No tire del hilo con fuerza. Una costura apretada hace que una tarjeta se atasque.
-6. Haz los mismos pares en el borde de la última fila, ele otro lado corto.
+6. Haz los mismos pares en el borde de la última fila, el otro lado corto.
 7. Deslice una tarjeta hacia adentro. Debe quedar plana.
 8. Si se pega en una costura, afloje esos puntos.
 
@@ -678,7 +678,7 @@ Diez pares en cada borde corto forman toda la costura. Agregar una puntada a la 
 
 ### Paso 6: el tallo, primero plano y luego enrollado
 
-![The stem is a small green strip, rolled into a short cylinder.](../../../assets/articles/pumpkin-step-6.jpg "Ilustración. The stem is a small green strip, rolled into a short cylinder.")
+![El tallo es una pequeña tira verde enrollada en un cilindro corto.](../../../assets/articles/pumpkin-step-6.jpg "Ilustración. El tallo es una pequeña tira verde enrollada en un cilindro corto.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-wallet-stem-tab.svg" alt="Un tallo de 6 puntos por 3 filas. Enrolle el ancho de seis puntadas para que los dos bordes de tres filas se unan. La dirección de las tres filas es la altura del cilindro. Cose el tallo en posición vertical en el borde trasero sobre la base de la lengüeta. La pestaña se pliega sola sobre la abertura." width="480" height="1480" loading="lazy" decoding="async" />
@@ -700,10 +700,10 @@ Utilice verde.
 3. Lea la dirección de las 3 filas como la altura del cilindro pequeño, aproximadamente 0,6 pulgadas en el indicador de fila de ejemplo.
 4. No ruedes desde un extremo corto. Eso forma un tubo largo y delgado en lugar de un tallo.
 
-| Which way you roll | What becomes the height | What you get |
+| En qué sentido enrollas | Qué se convierte en la altura | Qué obtienes |
 | --- | --- | --- |
-| The 6-stitch width, until the two 3-row edges meet | The 3-row direction, about 0.6 inch | The stem |
-| From a short end | The 6-stitch direction | A long thin tube |
+| El ancho de 6 puntos, hasta que se juntan los dos bordes de 3 filas | El sentido de las 3 filas, unas 0.6 pulgadas | El tallo |
+| Desde un extremo corto | El sentido de los 6 puntos | Un tubo largo y delgado |
 
 <div class="warning">
 
@@ -713,7 +713,7 @@ Un rollo desde el extremo corto envía la longitud de 6 puntadas hacia arriba co
 
 ### Paso 7: la pestaña de la hoja
 
-![The leaf tab is a narrow green strip that ends in a point.](../../../assets/articles/pumpkin-step-7.jpg "Ilustración. The leaf tab is a narrow green strip that ends in a point.")
+![La lengüeta de hoja es una tira verde estrecha que termina en punta.](../../../assets/articles/pumpkin-step-7.jpg "Ilustración. La lengüeta de hoja es una tira verde estrecha que termina en punta.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-step-tab.svg" alt="Haz 4 cadenas para 3 puntos, trabaja las filas 2 a 6 de manera uniforme, luego haz tres puntos bajos juntos en la fila 7." width="480" height="244" loading="lazy" decoding="async" />
@@ -733,11 +733,11 @@ Un rollo desde el extremo corto envía la longitud de 6 puntadas hacia arriba co
 4. Teje un hilo y pasa los cuatro bucles.
 5. Mira la punta. Queda una puntada.
 
-| Count before row 7 | What it does to the tip |
+| Conteo antes de la fila 7 | Qué le hace a la punta |
 | --- | --- |
-| 4 | The turning chain was worked as a stitch. sc3tog will not decrease cleanly, because it needs exactly three loops pulled up. |
-| 3 | The row the decrease expects |
-| 2 | The first or last stitch was skipped. The tab will be too narrow to cover a 3/8 inch snap. |
+| 4 | Se tejió la cadeneta de vuelta como punto. El sc3tog no disminuirá limpiamente, porque necesita exactamente tres lazadas. |
+| 3 | La fila que espera la disminución |
+| 2 | Se saltó el primer o el último punto. La lengüeta quedará demasiado estrecha para tapar un broche de 3/8 de pulgada. |
 
 <div class="tip">
 
@@ -747,7 +747,7 @@ En el calibre de ejemplo, la pestaña mide aproximadamente 0,75 pulgadas de anch
 
 ### Paso 8: coser la pestaña, el broche y luego el tallo
 
-![The stem stands on the back rim. The tab closes over the opening.](../../../assets/articles/pumpkin-step-8.jpg "Ilustración. The stem stands on the back rim. The tab closes over the opening.")
+![El tallo queda de pie en el borde trasero. La lengüeta se cierra sobre la abertura.](../../../assets/articles/pumpkin-step-8.jpg "Ilustración. El tallo queda de pie en el borde trasero. La lengüeta se cierra sobre la abertura.")
 
 <figure class="diagram">
 <img src="/diagrams/pumpkin-step-close.svg" alt="Cose la pestaña dentro del borde trasero, marca el broche con una tarjeta en el interior y luego coloca el vástago sobre la base de la pestaña." width="480" height="322" loading="lazy" decoding="async" />
@@ -790,8 +790,8 @@ Una puntada que atrapa la parte posterior de la bolsa divide el bolsillo. Lo sen
 
 #### Tejer los extremos dentro del bolsillo.
 
-1. Teje los extremos dentro del bolsillo a lo largo de las costuras. Consulte [weaving in ends](/weaving-in-ends-and-blocking/).
-2. Tejer los extremos dentro del bolsillo a lo largo de las costuras. Consulte [weaving in ends](/weaving-in-ends-and-blocking/).
+1. Teje los extremos dentro del bolsillo a lo largo de las costuras. Consulte [esconder las colas](/weaving-in-ends-and-blocking/).
+2. Tejer los extremos dentro del bolsillo a lo largo de las costuras. Consulte [esconder las colas](/weaving-in-ends-and-blocking/).
 
 ## Vástago, pestaña y encaje, en orden
 
@@ -835,11 +835,11 @@ Deje la cola de 10 pulgadas en el tallo hasta que esté cosida. La cola es el hi
 5. En el calibre del ejemplo, la tira mide aproximadamente 0,75 pulgadas de ancho y, en 7 filas, aproximadamente 1,4 pulgadas de largo.
 6. Cuente 3 al final de cada fila par.
 
-| Row count before the tip | Usual cause | What the tab does |
+| Conteo de la fila antes de la punta | Causa habitual | Qué hace la lengüeta |
 | --- | --- | --- |
-| 4 | The turning chain was worked as a stitch | The tip will not decrease cleanly, because sc3tog needs exactly three loops pulled up |
-| 3 | The row the pattern asks for | The tip closes to one stitch |
-| 2 | The first or last stitch was skipped | The tab will be too narrow to cover a 3/8 inch snap |
+| 4 | Se tejió la cadeneta de vuelta como punto | La punta no disminuirá limpiamente, porque el sc3tog necesita exactamente tres lazadas |
+| 3 | La fila que pide el patrón | La punta se cierra en un punto |
+| 2 | Se saltó el primer o el último punto | La lengüeta quedará demasiado estrecha para tapar un broche de 3/8 de pulgada |
 
 #### Cose el borde de la cadena, centrado en el borde que realmente hiciste.
 
@@ -928,7 +928,7 @@ El número de puntadas sigue siendo 20 y el tope de la fila sigue siendo de 4,25
 
 ##Hazlo tuyo
 
-- **Dos naranjas.** Cambia de color cada 2 hileras en la última lazada, como en [changing yarn color](/changing-yarn-color-crochet/). Lleve el color no utilizado hasta el borde, debajo del borde.
+- **Dos naranjas.** Cambia de color cada 2 hileras en la última lazada, como en [cambiar de color de hilo](/changing-yarn-color-crochet/). Lleve el color no utilizado hasta el borde, debajo del borde.
 - **Sin resorte.** Tejer ambos bucles. El calibre de la hilera cambia, así que siga trabajando hasta 4,25 pulgadas.
 - **Un rostro amigable.** Ojos redondos y una sonrisa curva en lugar de triángulos.
 - **Una calabaza blanca o verde.** Mismas cuentas, diferente hilo.
@@ -1002,7 +1002,7 @@ En papel, sí: aproximadamente 3,9 por 2,4 pulgadas en el interior frente a una 
 3. Ambos números provienen del calibre de ejemplo de 16 puntos bajos y 20 filas de 4 pulgadas.
 4. Una muestra de bucle posterior que no coincide con ese calibre cambia el ajuste incluso cuando todavía te detienes en 4,25 pulgadas de ancho, porque la altura la establecen los 20 puntos, no la cinta.
 5. Si esos 20 puntos miden más de 5 pulgadas, la bolsa mide más de 2,5 pulgadas doblada y la tarjeta tiene espacio adicional.
-6. Si miden menos de 5 pulgadas, rehaga el [gauge](/crochet-gauge/) con un gancho más grande antes de bordar.
+6. Si miden menos de 5 pulgadas, rehaga la [muestra de tensión](/crochet-gauge/) con un gancho más grande antes de bordar.
 7. No bajes a 18 puntos para encoger una pieza alta. Ese es un patrón diferente.
 
 <div class="warning">
@@ -1023,7 +1023,7 @@ Las filas adicionales cambian el ancho. No cambian la altura. La altura son los 
 Sí. Es un punto bajo, un pliegue y dos costuras cortas. El bordado es la parte más lenta.
 
 1. La habilidad que normalmente necesita una segunda mirada es el bucle posterior después de un giro, porque la hebra más cercana cambia de manos.
-2. El [abbreviations chart](/crochet-abbreviations-chart/) tiene suficiente vocabulario: cadena, punto bajo, solo bucle posterior y tres puntos bajos juntos para la punta de la lengüeta.
+2. La [tabla de abreviaturas](/crochet-abbreviations-chart/) tiene suficiente vocabulario: cadena, punto bajo, solo bucle posterior y tres puntos bajos juntos para la punta de la lengüeta.
 3. Cuente 20 al final de la fila antes de volver a girar. Ese recuento evita la mayoría de las piezas inclinadas.
 
 ### ¿Necesito el complemento?
@@ -1074,11 +1074,11 @@ Once costillas respaldan un reclamo de 22 filas. No reemplazan la cinta. Si la p
 
 ## Más carteras de Halloween
 
-- [Black cat crochet wallet](/black-cat-crochet-wallet/): un tubo sin costuras con orejas
-- [Ghost crochet wallet](/ghost-crochet-wallet/): paneles con forma y dobladillo festoneado
-- [Witch hat crochet wallet](/witch-hat-crochet-wallet/): dos bolsillos y ojal
-- [Spiderweb crochet wallet](/spiderweb-crochet-wallet/): una red bordada sobre una solapa puntiaguda
+- [Cartera de gato negro a ganchillo](/black-cat-crochet-wallet/): un tubo sin costuras con orejas
+- [Cartera de fantasma a ganchillo](/ghost-crochet-wallet/): paneles con forma y dobladillo festoneado
+- [Cartera de sombrero de bruja a ganchillo](/witch-hat-crochet-wallet/): dos bolsillos y ojal
+- [Cartera de telaraña a ganchillo](/spiderweb-crochet-wallet/): una red bordada sobre una solapa puntiaguda
 
-Para calabazas redondas, consulte [how to crochet a pumpkin](/how-to-crochet-a-pumpkin-step-by-step/). Para una bolsa de calabaza con cremallera, consulte [pumpkin zipper pouch](/how-to-crochet-a-pumpkin-zipper-pouch/).
+Para calabazas redondas, consulte [cómo tejer una calabaza a ganchillo](/how-to-crochet-a-pumpkin-step-by-step/). Para una bolsa de calabaza con cremallera, consulte el [neceser de calabaza con cremallera](/how-to-crochet-a-pumpkin-zipper-pouch/).
 
 La calabaza depende de dos hábitos: bucles posteriores en cada fila y un punto bajo por extremo de fila en los bordes. Trabaja hasta 4,25 pulgadas, borda la cara antes de doblar y deja que el tallo ancle la pestaña.

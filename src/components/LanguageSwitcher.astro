@@ -39,8 +39,13 @@ const isArticle =
   !articleSlug.includes("/") &&
   existsSync(`src/content/posts/${articleSlug}.md`);
 
-const options = LOCALES.filter(
-  (locale) => !isArticle || translationExists(locale, articleSlug),
+/** Legal notices and the 404 page are published in English only. */
+const englishOnly = /^(privacy-eu|privacy-us|404)(\.html)?$/.test(articleSlug);
+
+const options = LOCALES.filter((locale) =>
+  englishOnly
+    ? locale === "en"
+    : !isArticle || translationExists(locale, articleSlug),
 ).map((locale) => ({
   locale,
   short: LOCALE_SHORT[locale],
@@ -53,7 +58,7 @@ const isMenu = variant === "menu";
 ---
 
 {
-  isMenu ? (
+  options.length < 2 ? null : isMenu ? (
     <div class:list={["lang-switcher", className]}>
       <p class="px-1 text-xs font-semibold tracking-wider text-ink-faint uppercase">
         {t(current, "lang.label")}

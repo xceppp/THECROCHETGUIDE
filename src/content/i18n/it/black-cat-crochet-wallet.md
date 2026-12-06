@@ -27,22 +27,16 @@ Le dimensioni e la scheda finiti si adattano qui sono elaborati dal calibro di e
 ## Come siedono i 32 punti
 La tasca è un pezzo di tessuto. Non c'è cucitura laterale da cucire. I bordi laterali sono pieghe in un tubo.
 
-#
-
 ### Che round 1 deve assomigliare
 1. Aprire il giro 1 con le dita, o tenerlo fino a una finestra.
 2. Cerca due corse e due curve strette. Questa è una stretta pista, non una striscia e non una torsione.
 3. Nome delle parti prima di contarle. I rettilinei sono il futuro davanti e dietro. Le curve sono le pieghe laterali future. La catena si nasconde solo lungo un lato lungo.
-
-#
 
 ### Conta le due piste, poi aggiungi
 1. Contare la prima corsa. È il 16 singolo uncinetto lavorato nella catena.
 2. Contare la corsa laterale. È il 16 singolo uncinetto lavorato nei cappi liberi.
 3. Aggiungili. 16 + 16 = 32.
 4. Unire con un punto di slittamento nel primo singolo uncinetto. Lascia quel punto di slittamento dal conto.
-
-#
 
 ### Dove è permesso sedersi
 1. Iniziare l'unione ad un'estremità della catena. Quella fine vuole diventare una piega laterale.
@@ -87,8 +81,6 @@ Traduzione:
 3. Utilizzare uno scatto cucito 3/8 pollici. Uno scatto più grande copre più di fila 8 dei due punti centrali, e le perdite di cucito nelle estremità diminuite.
 4. Saltare uno scatto di prong. Questo modello cucisce attraverso punti che già esistono, e cucisce solo la parete anteriore. Un prong che passa in tasca è l'hardware sbagliato.
 5. Cucire con filo nero. Il filo leggero disegna una linea tratteggiata intorno alla presa.
-
-#
 
 ## Come vedere il punto che stai per contare
 
@@ -161,8 +153,6 @@ Lavorare dall'altra parte di una catena. Dopo l'ultimo punto lungo la parte supe
 
 La tasca è un tubo piatto 16 punti su ogni lato. A 4 punti al pollice, che è largo 4.0 pollici all'esterno. Le due pieghe laterali prendono un po ', quindi l'interno è di circa 3,8 pollici. Una carta ID-1 è larga 3,37 pollici, che lascia circa 0,4 pollici di facilità per alcune carte. Dodici giri a 5 pollici fanno 2.4 pollici fuori, circa 2,3 dentro, quindi una scheda da 2,25 pollici si siede appena sotto il bordo.
 
-#
-
 ### Misurare il centro del cronometro
 1. Pin lo swatch flat, o premere sotto un libro per un minuto. Unico uncinetto riccioli verso il retro ai lati.
 2. Lay il righello sul centro 16 punti. Salta il bordo del getto e salta un lato curled.
@@ -180,8 +170,6 @@ Il modello dice che al calibro di esempio il pattino finito copre circa 1,6 poll
 ## Il modello
 
 ### Passo 1: punti su entrambi i lati di una catena
-#
-
  CEPROT0000 
 
 Usa il nero.
@@ -193,8 +181,6 @@ Usa il nero.
 5. Uncinetto singolo nel ciclo libero di ogni catena all'inizio. Conta 16 da questa parte.
 6. Slip punto nel primo singolo uncinetto del giro.
 7. Contare l'intero giro: 16 + 16 = 32. Trentuno significa che il primo punto inferiore ha saltato una catena. 30-tre significa che la catena saltata accanto all'uncinetto è stato lavorato.
-
-#
 
 #### Le due estremità non sono la stessa catena
 1. Trovare la fine accanto al gancio. E' la catena che hai saltato. È uno dei 17, ed è la curva alla fine del gancio. Non mettere un singolo uncinetto in esso sulla strada attraverso, e non prenderlo sulla strada indietro.
@@ -212,18 +198,12 @@ Traduzione:
 2. Controllare entrambe le estremità. Dovrebbero incontrarsi senza un buco e senza un doppio punto.
 3. Eseguire un dito lungo la piega inferiore. Dovresti sentire una corda all'interno dei punti. Quella corda e' la catena di 17.
 
-#
-
 #### Lasciare la coda dove è
 1. Lasciare la coda di slip-knot appeso alla piega inferiore. Sei centimetri sono sufficienti per tesare più tardi.
 2. Non tagliare ora. Un breve termine in quel punto è dove le carte ruberanno.
 3. Tenere il filato di lavoro sul gancio. Il secondo round inizia nello stesso punto del punto di slittamento del primo round.
 
 ### Fase 2: dodici giri, contati ogni volta
-#
-
-#
-
 Fai questo per il secondo round, quindi la stessa lista per i round 3 a 12. Non girare.
 
 1. Catena 1. Non conta come punto.
@@ -292,8 +272,6 @@ Traduzione:
 
 Fissare e lasciare una coda lunga circa 6 pollici. Piegare la patta sopra l'apertura. Al calibro di esempio copre circa 1,6 pollici del fronte e lascia il terzo inferiore mostra.
 
-#
-
 #### Controlla le righe da 1 a 7 prima della forma
 1. La fila di lavoro 1 con il lato destro del dorso che ti guarda, nei 16 punti di cerchio, quindi girare.
 2. Conte 16 alla fine di ogni fila. La catena 1 non è inclusa.
@@ -328,10 +306,6 @@ Traduzione:
  CEPROT0036 
 
 ### Passo 4: due orecchie, tre righe ciascuna
-#
-
-#
-
 Fare 2 in nero. Lasciare una coda lunga circa 10 pollici all'inizio di ciascuno, per cucire.
 
 1. Catena 6. Uncinetto singolo nella seconda catena dal gancio e in ogni catena attraverso. Gira. Conte 5.
@@ -377,15 +351,11 @@ Traduzione:
 L'altezza al calibro di esempio è di circa 0,6 pollici, che è 3 righe a 5 righe al pollice. Quella figura è aritmetica calibro, la stessa del resto delle dimensioni in questa pagina.
 
 ### Passo 5: chiudere la patta, poi ricamo
-#
-
  CEPROT0004  
 
 1. Chiudi la patta prima del primo ricamo. La riga 1 è ora in alto. Le righe 8 e 9, quelle più strette, sono in fondo alla patta.
 2. Contare attraverso il pattino chiuso dallo stesso bordo ogni volta. Le righe da 1 a 7 hanno 16 punti. La riga 8 ha 14, quindi il suo centro non è lo stesso numero di punto della riga 1.
 3. Dopo il primo occhio, ferma e controlla l'orientamento prima di ripeterlo. Le righe ristrette sono più vicine alla tabella. La piega è più vicina a dove andranno le orecchie.
-
-#
 
 Eyes. Con l'oro, su file 3 e 4, su punti 4 e 5, posare 4 o 5 punti retti fianco a fianco fino a quando non leggono come un ovale. Ripetere sui punti 12 e 13.
 
@@ -418,8 +388,6 @@ Ogni punto passa solo attraverso la patta. Sul lato inferiore, tenere i fili cor
 4. Fermare le estremità esterne vicino al punto 2 e punto 15. Ogni whisker rimane sotto mezzo pollice.
 5. Colpire ogni whisker al suo centro con un breve punto posto su di esso, attraverso il pattino solo.
 
-#
-
 #### Tenere il lato inferiore ordinato dopo ogni forma
 1. Dopo ogni occhio, eseguire la coda d'oro sotto le spalle dei punti appena fatti.
 2. Taglialo breve. Fai lo stesso con il rosa e il bianco.
@@ -428,8 +396,6 @@ Ogni punto passa solo attraverso la patta. Sul lato inferiore, tenere i fili cor
 
 ### Passo 6: orecchie sulla piega
  CEPROT0005  
-
-#
 
 1. Tenere un orecchio dritto. Il suo bordo di fila-1, la base a 5 punti, si trova lungo la parte superiore dove il pattino incontra la parte posteriore.
 2. Contare la piega dallo stesso bordo che hai usato per il viso, con il pattino chiuso. Stitch 1 della piega è lo stesso lato del punto 1 della patta.
@@ -462,8 +428,6 @@ Traduzione:
 4. Se si trova giù sul viso, la base è stata cucita sulla parte anteriore della patta. I whipstitches dovrebbero essere sulla linea di piega, non una riga più bassa.
 
 ### Passo 7: lo scatto
-#
-
  CEPROT0018 
 
 1. Inserire una carta. Una tasca vuota crolla, e la patta raggiunge più in basso di quanto lo farà con una carta all'interno.
@@ -490,10 +454,6 @@ Traduzione:
 3. Se la riga 9 è ripiena sotto lo scatto, il segno è stato fatto con la patta allungata. Segnalo di nuovo con il biglietto.
 
 ### Passo 8: code
-#
-
-#
-
 Indossare le code all'interno del tubo lungo una piega, quindi cambiare direzione una volta, come in   CEPROT0055 .
 
  CEPROT0020 
@@ -507,8 +467,6 @@ Indossare le code all'interno del tubo lungo una piega, quindi cambiare direzion
 4. Infilare le orecchie e aprire la patta fino al momento in cui il whipstitch è permanente. Questo è l'unico momento in cui si può vedere una base che corrode l'apertura.
 5. Segnare lo snap con una carta all'interno e la patta chiusa, dopo che il volto è in posizione, in modo da vedere che il lato inferiore della fila 8 è ancora chiaro di nodi di ricamo.
 6. Le code durano, all'interno del tubo, con un cambio di direzione.
-
-#
 
 #### Se è successo troppo presto
 | Che cosa è già successo | Cosa fare | Cosa non cambia |
