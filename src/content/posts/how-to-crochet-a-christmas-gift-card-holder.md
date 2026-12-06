@@ -1,15 +1,24 @@
 ---
 title: "How to Crochet a Christmas Gift Card Holder"
-description: "A small crochet pocket for one ID-1 gift card, 3.370 by 2.125 inches, folded off center so the card stays easy to pull out. US terms."
+metaTitle: "Crochet Christmas Gift Card Holder | Last-Minute Gift"
+description: "Crochet a Christmas gift card holder for one ID-1 card. Off-center fold so the card pulls out. Fast handmade gift. US terms."
 quickAnswer: "Make a small pocket for one ID-1 card, 3.370 by 2.125 inches, and fold it off center so the card still pulls out."
 pubDate: 2026-09-25
-updatedDate: 2026-10-12
+updatedDate: 2026-12-06
 category: patterns
 level: beginner
 howTo: true
 printable: true
 draft: false
-tags: ["christmas", "gift card", "beginner", "how to"]
+tags:
+  [
+    "christmas",
+    "gift card",
+    "beginner",
+    "how to",
+    "last minute christmas gift",
+    "crochet christmas gifts",
+  ]
 glance:
   time: "One rectangle, an offset fold, two seams"
   size: "For one ID-1 card, 3.370 × 2.125 in"
@@ -18,7 +27,7 @@ glance:
   yardage: "Not weighed. 384 single crochet in the body."
 ---
 
-A gift card in a plain envelope looks like an afterthought. A small crochet pocket gives it a front. It also has to do two practical things: let the card in without bending it, and let the person you give it to get the card back out. The first is about width. The second is about where you fold, and that is the part most card-pocket patterns get wrong.
+A gift card in a plain envelope looks like an afterthought. A small crochet pocket gives it a front. It also has to do two practical things: let the card in without bending it, and let the person you give it to get the card back out. The first is about width. The second is about where you fold, and that is the part most card-pocket patterns get wrong. For last-minute Christmas presents and grandma lists, see [Christmas crochet](/christmas-crochet/), [Christmas gift ideas](/crochet-christmas-gift-ideas/), and [crochet gifts for grandma](/crochet-gifts-for-grandma/). Add a monogram from the [floral crochet alphabet](/floral-crochet-alphabet-a-to-z/) only if the letter stays clear of the card opening.
 
 Most US gift cards follow the ID-1 size used for bank cards: **85.60 × 53.98 mm**, which is **3.370 × 2.125 inches**, under ISO/IEC 7810. Some store cards are smaller. Measure the card you are giving.
 

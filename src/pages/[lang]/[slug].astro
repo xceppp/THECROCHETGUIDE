@@ -14,7 +14,13 @@ import { patternForArticle } from "../../data/premiumPatterns";
 import { getEnglishPosts, getLocalizedPost, listLocalizedPosts, postSlug } from "../../lib/i18nContent";
 import { patternHasImage } from "../../lib/premiumPatternImage";
 import { listingForSlug } from "../../lib/homeProjects";
+import {
+  CHRISTMAS_PILLAR_SLUG,
+  christmasRelatedRank,
+  isChristmasGiftClusterSlug,
+} from "../../lib/christmasSeo";
 import { getArticleHero } from "../../lib/postThumbnails";
+import ChristmasTopicLinks from "../../components/ChristmasTopicLinks.astro";
 import snowmanPromo from "../../assets/articles/snowman-wink-pdf-promo.jpg";
 import floralPromo from "../../assets/articles/floral-crochet-alphabet-a-to-z-pdf-promo.jpg";
 import rosePromo from "../../assets/articles/crochet-rose-bouquet-collection-pdf-promo.jpg";
@@ -179,9 +185,16 @@ const related = entry
   ? localizedPosts
       .filter((item) => item.id !== entry.id)
       .sort((a, b) => {
-        const same = (item: (typeof localizedPosts)[number]) =>
-          item.data.category === entry.data.category ? 0 : 1;
-        return same(a) - same(b) || b.data.pubDate.getTime() - a.data.pubDate.getTime();
+        const rank = (item: (typeof localizedPosts)[number]) =>
+          christmasRelatedRank(
+            slug,
+            postSlug(item, locale),
+            item.data.category === entry.data.category,
+            item.data.pubDate.getTime(),
+          );
+        const left = rank(a);
+        const right = rank(b);
+        return left[0] - right[0] || left[1] - right[1] || left[2] - right[2];
       })
       .slice(0, 3)
   : [];
@@ -268,6 +281,20 @@ const related = entry
             >
               {categoryLabel(locale, entry.data.category)}
             </a>
+            {
+              isChristmasGiftClusterSlug(slug) &&
+                slug !== CHRISTMAS_PILLAR_SLUG && (
+                  <>
+                    <span aria-hidden="true" class="mx-1.5">/</span>
+                    <a
+                      href={localizePath(`/${CHRISTMAS_PILLAR_SLUG}/`, locale)}
+                      class="no-underline hover:text-terracotta-deep"
+                    >
+                      Christmas crochet
+                    </a>
+                  </>
+                )
+            }
           </nav>
 
           <StructuredData post={entry} slug={slug} image={socialImage} locale={locale} />
@@ -318,6 +345,8 @@ const related = entry
               )}
             </div>
           </div>
+
+          <ChristmasTopicLinks slug={slug} locale={locale} />
 
           {thumb && (
             <Image

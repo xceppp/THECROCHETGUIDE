@@ -1,7 +1,7 @@
 ---
 title: "Crochet Christmas Tree Hat (Snowdrift Beanie)"
-metaTitle: "Crochet Christmas Tree Hat Pattern | Adult Beanie"
-description: "Crochet a Christmas tree hat with a ribbed brim, six snowy ruffled tiers, red garland, and green ornaments. Adult medium. US terms."
+metaTitle: "Crochet Christmas Tree Hat Pattern | Festive Gift Beanie"
+description: "Crochet Christmas tree hat pattern: ribbed brim, six snowy tiers, red garland, green ornaments. Adult medium holiday gift. US terms."
 pubDate: 2026-11-26
 category: patterns
 level: intermediate
@@ -18,6 +18,7 @@ tags:
     "winter crochet",
     "crochet hat pattern",
     "christmas crochet",
+    "crochet christmas gifts",
     "intermediate",
   ]
 quickAnswer: "Crochet a white ribbed brim, build a tapered crown with six front-loop ledges, then work a ruffled tree tier into each ledge and trim it with a red garland and green ornaments."
@@ -36,7 +37,7 @@ A crochet Christmas tree hat is a holiday beanie that looks like a snowy tree on
 
 The sizes below are worked out from the written gauge rather than from a finished sample, and the pictures are illustrations. Follow the written stitch counts.
 
-US terms. US half double crochet is UK half treble. Names are in the [abbreviations chart](/crochet-abbreviations-chart/). Related holiday projects include the [snowman wink hat](/snowman-wink-crochet-hat/), [Christmas ornaments](/10-christmas-crochet-ornament-patterns/), and [easy Christmas ornaments](/easy-crochet-christmas-ornaments/).
+US terms. US half double crochet is UK half treble. Names are in the [abbreviations chart](/crochet-abbreviations-chart/). Related holiday projects include the [snowman wink hat](/snowman-wink-crochet-hat/), [Christmas ornaments](/10-christmas-crochet-ornament-patterns/), and [easy Christmas ornaments](/easy-crochet-christmas-ornaments/). For gift planning, see [Christmas crochet](/christmas-crochet/), [crochet gifts for grandma](/crochet-gifts-for-grandma/), and [Christmas gift ideas](/crochet-christmas-gift-ideas/).
 
 ![A white crochet Christmas tree beanie with six snowy ruffled tiers, red garland, and green ornaments](../../assets/articles/crochet-christmas-tree-hat-result.jpg "Illustration. Snowdrift Christmas tree hat with folded white tiers and red trim.")
 

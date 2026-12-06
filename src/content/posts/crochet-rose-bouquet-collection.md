@@ -1,8 +1,9 @@
 ---
 title: "Crochet Rose Bouquet Collection (9 Stem Roses)"
-metaTitle: "Crochet Rose Bouquet Pattern: 9 Stem Roses"
-description: "Crochet flower bouquet with 9 stem roses: petals, sepals, wired leaves, and assembly. Intermediate forever-flower roses. US terms."
+metaTitle: "Crochet Rose Bouquet Pattern | Personalized Forever Flowers"
+description: "Crochet flower bouquet with 9 stem roses for personalized gifts, Mother’s Day, and Christmas. Petals, sepals, wired leaves. US terms."
 pubDate: 2026-11-26
+updatedDate: 2026-12-06
 category: patterns
 level: intermediate
 printable: true
@@ -18,6 +19,8 @@ tags:
     "forever flowers",
     "wired flowers",
     "crochet roses",
+    "personalized crochet gifts",
+    "christmas gifts",
     "intermediate",
   ]
 quickAnswer: "Crochet a rose bouquet by making petals in size groups, adding a sepal and wired leaves, then wrapping each bloom onto a flower rod with green yarn. Nine named stem roses share that method."
@@ -42,7 +45,7 @@ US terms. Starting and turning chains (ch 1, ch 2, or ch 3) do not count as stit
 
 ## Who this crochet flower bouquet is for
 
-Choose this set when you want lasting handmade roses for home décor, wedding accents, Mother’s Day gifts, Valentine’s arrangements, or craft-market stems. It assumes you already know US terms, magic rings, and joined rounds. If you only need a flat sew-on blossom, start with the [simple flower](/how-to-crochet-a-simple-flower/) instead.
+Choose this set when you want lasting handmade roses for home décor, wedding accents, Mother’s Day gifts, Valentine’s arrangements, Christmas presents, or craft-market stems. One stem in her color is a personalized gift; a full set is a longer project. Gift selectors for custom presents and grandmother Christmas lists are in [personalized crochet gift ideas](/personalized-crochet-gift-ideas/) and [crochet gifts for grandma](/crochet-gifts-for-grandma/). It assumes you already know US terms, magic rings, and joined rounds. If you only need a flat sew-on blossom, start with the [simple flower](/how-to-crochet-a-simple-flower/) instead.
 
 ## At a glance: 9 crochet rose patterns
 

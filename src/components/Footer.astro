@@ -9,10 +9,11 @@ import {
 
 interface Props {
   halloween?: boolean;
+  christmas?: boolean;
   locale?: Locale;
 }
 
-const { locale: localeProp } = Astro.props;
+const { christmas = false, locale: localeProp } = Astro.props;
 const locale = localeProp ?? localeFromPath(Astro.url.pathname);
 const year = new Date().getFullYear();
 
@@ -45,6 +46,18 @@ const links = [
                 </a>
               </li>
             ))
+          }
+          {
+            christmas && (
+              <li>
+                <a
+                  href="/christmas/"
+                  class="text-terracotta-deep no-underline hover:underline"
+                >
+                  {t(locale, "nav.christmas")}
+                </a>
+              </li>
+            )
           }
         </ul>
       </div>

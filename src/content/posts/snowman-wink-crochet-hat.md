@@ -1,13 +1,23 @@
 ---
 title: "Snowman Wink Crochet Hat"
-description: "A purple snowman beanie from a flat rectangle: white face band, one wink, a carrot nose, and a pompom. US terms."
+metaTitle: "Snowman Crochet Hat Pattern | Christmas Gift Beanie"
+description: "Snowman wink crochet hat from a flat rectangle: white face band, one wink, carrot nose, pompom. Fun Christmas gift beanie. US terms."
 pubDate: 2026-10-26
+updatedDate: 2026-12-06
 category: patterns
 level: beginner
 printable: true
 howTo: true
 pinned: true
-tags: ["snowman hat", "beanie", "winter", "beginner"]
+tags:
+  [
+    "snowman hat",
+    "beanie",
+    "winter",
+    "beginner",
+    "christmas crochet",
+    "crochet christmas gifts",
+  ]
 quickAnswer: "Chain 42, then 40 half double crochet: 12 white for the face band and 28 purple for the crown. Repeat the back-loop rows to about 46.5–47 cm, seam, gather, and embroider the wink."
 glance:
   time: "About 3–5 hours, including the face and the pompom"
@@ -23,9 +33,9 @@ A winter hat can start as a flat rectangle. This one is purple half double croch
 
 The sizes below are worked out from the written gauge rather than from a finished sample. The lead photo shows the intended look. The step pictures are illustrations.
 
-US terms. US half double crochet is UK half treble. Stitch names are in the [abbreviations chart](/crochet-abbreviations-chart/).
+US terms. US half double crochet is UK half treble. Stitch names are in the [abbreviations chart](/crochet-abbreviations-chart/). If you are making it as a Christmas gift, the [Christmas tree hat](/crochet-christmas-tree-hat/) is its festive sibling, and [crochet gifts for grandma](/crochet-gifts-for-grandma/) and [Christmas crochet](/christmas-crochet/) have more holiday ideas.
 
-![A deep purple crochet beanie with a white snowman face, one wink, an orange nose, and a large lavender pompom on a cream blanket](../../assets/articles/snowman-wink-crochet-hat-result.jpg "The intended hat: deep purple crown, white face band with one wink, and a lavender pompom.")
+![A deep purple crochet beanie with a white snowman face, one wink, an orange nose, and a large lavender pompom on a cream blanket](../../assets/articles/snowman-wink-crochet-hat-result.jpg "Illustration. The intended hat: deep purple crown, white face band with one wink, and a lavender pompom.")
 
 ## What you are making
 

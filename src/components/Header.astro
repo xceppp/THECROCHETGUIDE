@@ -18,10 +18,11 @@ import LanguageSwitcher from "./LanguageSwitcher.astro";
 
 interface Props {
   halloween?: boolean;
+  christmas?: boolean;
   locale?: Locale;
 }
 
-const { halloween = false, locale: localeProp } = Astro.props;
+const { halloween = false, christmas = false, locale: localeProp } = Astro.props;
 const locale = localeProp ?? localeFromPath(Astro.url.pathname);
 
 const path = Astro.url.pathname.endsWith("/")
@@ -34,6 +35,9 @@ const isActive = (href: string) => {
 
 const nav = localizedNav(locale);
 const homeHref = localizePath("/", locale);
+// The Christmas menu exists in English only, so every locale links to it.
+const christmasMenuHref = "/christmas/";
+const christmasLabel = t(locale, "nav.christmas");
 
 /** Subtle seasonal accent on a few browse links — not a nav redesign. */
 const halloweenNavHrefs = new Set([
@@ -111,6 +115,24 @@ const searchIndex = localizedPosts.map((post) => {
                 </a>
               </li>
             ))
+          }
+          {
+            christmas && (
+              <li class="shrink-0">
+                <a
+                  href={christmasMenuHref}
+                  aria-current={isActive(christmasMenuHref) ? "page" : undefined}
+                  class:list={[
+                    "inline-flex items-center gap-1 whitespace-nowrap no-underline transition-colors hover:text-ink",
+                    isActive(christmasMenuHref)
+                      ? "text-ink underline decoration-1 underline-offset-4"
+                      : "font-medium text-terracotta",
+                  ]}
+                >
+                  {christmasLabel}
+                </a>
+              </li>
+            )
           }
         </ul>
       </nav>
@@ -223,6 +245,24 @@ const searchIndex = localizedPosts.map((post) => {
               </a>
             </li>
           ))
+        }
+        {
+          christmas && (
+            <li>
+              <a
+                href={christmasMenuHref}
+                aria-current={isActive(christmasMenuHref) ? "page" : undefined}
+                class:list={[
+                  "block rounded-lg px-4 py-3 no-underline transition-colors hover:bg-paper-deep",
+                  isActive(christmasMenuHref)
+                    ? "bg-paper-deep font-medium text-ink"
+                    : "font-medium text-terracotta",
+                ]}
+              >
+                {christmasLabel}
+              </a>
+            </li>
+          )
         }
       </ul>
 

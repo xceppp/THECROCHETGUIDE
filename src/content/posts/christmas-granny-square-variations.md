@@ -12,7 +12,7 @@ tags:
   ["christmas", "granny square", "colorwork", "blanket", "beginner", "how to"]
 ---
 
-A granny square is the same move over and over: clusters of three double crochets worked into the **gaps**, never into the tops of the stitches. Once that is in your hands, the interesting part is color. Christmas is where those choices go muddy. Four layouts below. None of them changes the stitch. The [Halloween granny squares](/halloween-granny-square-variations/) use this same cluster. Their problem is a candy-corn order and a dark join. This page's problem is red sitting against green.
+A granny square is the same move over and over: clusters of three double crochets worked into the **gaps**, never into the tops of the stitches. Once that is in your hands, the interesting part is color. Christmas is where those choices go muddy. Four layouts below. None of them changes the stitch. The [Halloween granny squares](/halloween-granny-square-variations/) use this same cluster. Their problem is a candy-corn order and a dark join. This page's problem is red sitting against green. For Christmas gift projects that use these colors, see [Christmas crochet](/christmas-crochet/) and [crochet gifts for grandma](/crochet-gifts-for-grandma/).
 
 US terms throughout. The rounds are the standard granny square. The pictures are illustrations of the finished look, so treat the color layouts as a plan you can change to suit your yarn.
 

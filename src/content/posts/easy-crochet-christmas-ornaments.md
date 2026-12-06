@@ -1,18 +1,27 @@
 ---
 title: "15 Easy Crochet Christmas Ornament Ideas"
-description: "Fifteen small Christmas ornament ideas, plus one complete flat star in US terms. Trees and snowflakes link out."
+metaTitle: "Easy Crochet Christmas Ornaments | 15 Gift Ideas"
+description: "15 easy crochet Christmas ornament ideas plus one flat star pattern. Fast holiday gifts and tree décor. US terms."
 quickAnswer: "The flat star is the full pattern. The other shapes are planning ideas, and the hanging loop matters more than the color."
 pubDate: 2026-09-24
-updatedDate: 2026-10-12
+updatedDate: 2026-12-06
 category: patterns
 level: beginner
 howTo: true
 printable: true
 draft: false
-tags: ["christmas", "ornament", "star", "beginner"]
+tags:
+  [
+    "christmas",
+    "ornament",
+    "star",
+    "beginner",
+    "crochet christmas ornaments",
+    "christmas gifts",
+  ]
 ---
 
-A crochet ornament has one job: hang flat enough that it does not curl into a tube by New Year. The hanging loop matters more than the color.
+A crochet ornament has one job: hang flat enough that it does not curl into a tube by New Year. The hanging loop matters more than the color. For gift lists and grandma presents, see [Christmas crochet](/christmas-crochet/) and [crochet gifts for grandma](/crochet-gifts-for-grandma/).
 
 This page lists 15 shapes. The flat star is a full pattern. Two other shapes already have patterns on this site, and those links are the instructions. The rest are ideas for planning yarn and difficulty. They are not stitch-by-stitch tutorials, and the group picture is an illustration of the shapes. For the star that is written out, the hanging loop has to pass over the hook you will actually use. Chain it, slip stitch it to the top, and check the hook before you weave the tail. If the star cups, block it flat before it hangs. A cupped star twists on the tree.
 

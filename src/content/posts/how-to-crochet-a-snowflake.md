@@ -1,9 +1,10 @@
 ---
 title: "How to Crochet a Snowflake (and Make It Stay Flat)"
-description: "Build a six-point crochet snowflake from a center ring, then stiffen and block it so it hangs flat instead of curling into a floppy spiral."
+metaTitle: "How to Crochet a Snowflake | Flat Christmas Ornament"
+description: "How to crochet a six-point snowflake and stiffen it flat for Christmas ornaments and last-minute gifts. US terms."
 quickAnswer: "Crochet three short rounds from a center ring for six points, then stiffen and pin every point so it dries flat."
 pubDate: 2026-09-17
-updatedDate: 2026-10-12
+updatedDate: 2026-12-06
 category: skills
 level: beginner
 howTo: true
@@ -17,6 +18,8 @@ tags:
     "blocking",
     "ornaments",
     "how to",
+    "christmas crochet",
+    "crochet christmas gifts",
   ]
 glance:
   time: "Three rounds, then stiffening and a day to dry"
@@ -26,7 +29,7 @@ glance:
   yardage: "Not weighed. A few yards of thread."
 ---
 
-The crochet part of a snowflake is three short rounds. The part that decides whether it looks like an ornament or a limp doily is the finishing: soaking it in stiffener, pinning every point, and letting it dry hard. This page covers both, and spends more time on the second, because that is where most snowflakes go wrong.
+The crochet part of a snowflake is three short rounds. The part that decides whether it looks like an ornament or a limp doily is the finishing: soaking it in stiffener, pinning every point, and letting it dry hard. This page covers both, and spends more time on the second, because that is where most snowflakes go wrong. For Christmas gift menus, see [Christmas crochet](/christmas-crochet/) and [Christmas gift ideas](/crochet-christmas-gift-ideas/).
 
 The crochet is ordinary [work in the round](/crochet-in-the-round/), with the stitches spread apart on purpose. The finished size depends on your thread and how you block it, so the inch sizes here are a guide rather than a measured result. The pictures are illustrations of the intended shape.
 

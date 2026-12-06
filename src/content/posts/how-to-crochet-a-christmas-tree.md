@@ -1,15 +1,25 @@
 ---
 title: "How to Crochet a Christmas Tree, Step by Step"
-description: "Three crochet Christmas trees: a standing cone worked from the tip down, a flat triangle, and stacked rounds. Every count checked, plus how to make it stand."
+metaTitle: "How to Crochet a Christmas Tree | 3 Gift Builds"
+description: "How to crochet a Christmas tree three ways: standing cone, flat triangle, stacked rounds. Holiday décor and gift builds. US terms."
 pubDate: 2026-09-18
-updatedDate: 2026-10-12
+updatedDate: 2026-12-06
 category: skills
 level: beginner
 howTo: true
 quickAnswer: "A standing crochet tree is a cone worked from the tip down, adding about two stitches a round on average, with a flat weighted base made last. A flat tree is a triangle decreased at both ends of every other row."
 printable: true
 tags:
-  ["christmas", "tree", "amigurumi", "in the round", "beginner", "how to"]
+  [
+    "christmas",
+    "tree",
+    "amigurumi",
+    "in the round",
+    "beginner",
+    "how to",
+    "christmas crochet",
+    "crochet christmas gifts",
+  ]
 glance:
   time: "A 24-round cone, a 14-row triangle, or three circles"
   size: "Depends on yarn, hook, and stuffing"
@@ -22,7 +32,7 @@ A tree for a mantel has to stand. A tree for a garland has to lie flat. This pag
 
 A standing cone is worked from the tip down, so it gets wider as you go, and its flat base is made last. Some patterns start at the base and increase upward, which makes a cup that is widest at the top.
 
-US terms. [Abbreviations](/crochet-abbreviations-chart/). The pictures are illustrations of the finished tree, which has not been made up in yarn here, so no finished size is given.
+US terms. [Abbreviations](/crochet-abbreviations-chart/). The pictures are illustrations of the finished tree, which has not been made up in yarn here, so no finished size is given. Gift menus that include trees are on [Christmas crochet](/christmas-crochet/) and [Christmas gift ideas](/crochet-christmas-gift-ideas/). A hanging spiral version is the [spiral Christmas tree ornament](/crochet-spiral-christmas-tree-ornament/).
 
 ![A finished green crochet Christmas tree standing on a wooden table](../../assets/articles/how-to-crochet-a-christmas-tree-result.jpg "Illustration. The intended look.")
 

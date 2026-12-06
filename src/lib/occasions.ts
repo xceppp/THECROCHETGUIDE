@@ -224,18 +224,18 @@ export const OCCASIONS: Occasion[] = [
     priority: 90,
     contentTag: "christmas",
     eyebrow: "Christmas season",
-    headline: "Christmas crochet, explained slowly",
+    headline: "Christmas crochet gifts, finished on time",
     blurb:
-      "Start with a flat snowflake, then trees, gnomes, and Santa — with the stiffening and yarn choices that decide whether the piece looks finished.",
+      "Grandma gifts, personalized monograms, ornaments, and festive hats — pick by the days you have left, not by the prettiest photo.",
     primaryCta: {
-      label: "Crochet a snowflake",
-      href: "/how-to-crochet-a-snowflake/",
+      label: "Christmas menu",
+      href: "/christmas/",
     },
     secondaryCta: {
-      label: "More Christmas tutorials",
+      label: "Browse tutorials",
       href: "/tutorials/",
     },
-    calendarNote: "Ornaments, gnomes, and trees",
+    calendarNote: "Gifts, monograms, ornaments, hats",
   },
   {
     id: "newyear",

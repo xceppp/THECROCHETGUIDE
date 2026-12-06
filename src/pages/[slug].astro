@@ -16,9 +16,15 @@ import ForcedEtsyGate from "../components/ForcedEtsyGate.astro";
 import { patternForArticle } from "../data/premiumPatterns";
 import { patternHasImage } from "../lib/premiumPatternImage";
 import { listingForSlug } from "../lib/homeProjects";
+import {
+  CHRISTMAS_PILLAR_SLUG,
+  christmasRelatedRank,
+  isChristmasGiftClusterSlug,
+} from "../lib/christmasSeo";
 import { Image } from "astro:assets";
 import { getArticleHero } from "../lib/postThumbnails";
 import ArticleShare from "../components/ArticleShare.astro";
+import ChristmasTopicLinks from "../components/ChristmasTopicLinks.astro";
 import snowmanPromo from "../assets/articles/snowman-wink-pdf-promo.jpg";
 import floralPromo from "../assets/articles/floral-crochet-alphabet-a-to-z-pdf-promo.jpg";
 import rosePromo from "../assets/articles/crochet-rose-bouquet-collection-pdf-promo.jpg";
@@ -86,12 +92,16 @@ const allPosts = await getCollection("posts", ({ data }) => !data.draft);
 const related = allPosts
   .filter((entry) => entry.id !== post.id)
   .sort((a, b) => {
-    const sameCategory = (entry: CollectionEntry<"posts">) =>
-      entry.data.category === post.data.category ? 0 : 1;
-    return (
-      sameCategory(a) - sameCategory(b) ||
-      b.data.pubDate.getTime() - a.data.pubDate.getTime()
-    );
+    const rank = (entry: CollectionEntry<"posts">) =>
+      christmasRelatedRank(
+        post.id,
+        entry.id,
+        entry.data.category === post.data.category,
+        entry.data.pubDate.getTime(),
+      );
+    const left = rank(a);
+    const right = rank(b);
+    return left[0] - right[0] || left[1] - right[1] || left[2] - right[2];
   })
   .slice(0, 3);
 
@@ -199,6 +209,20 @@ const forcedEtsy = (() => {
         href={`/${category.slug}/`}
         class="no-underline hover:text-terracotta-deep">{category.label}</a
       >
+      {
+        isChristmasGiftClusterSlug(post.id) &&
+          post.id !== CHRISTMAS_PILLAR_SLUG && (
+            <>
+              <span aria-hidden="true" class="mx-1.5">/</span>
+              <a
+                href={`/${CHRISTMAS_PILLAR_SLUG}/`}
+                class="no-underline hover:text-terracotta-deep"
+              >
+                Christmas crochet
+              </a>
+            </>
+          )
+      }
     </nav>
 
     {
@@ -287,6 +311,8 @@ const forcedEtsy = (() => {
         }
       </div>
     </div>
+
+    <ChristmasTopicLinks slug={post.id} />
 
     {
       thumb && (

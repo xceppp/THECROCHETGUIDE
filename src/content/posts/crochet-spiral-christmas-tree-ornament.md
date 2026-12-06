@@ -1,12 +1,22 @@
 ---
 title: "Crochet Spiral Christmas Tree Ornament"
-description: "A hanging spiral tree: red strip, green edge, five-point star, and a small bell. Counts, shaping, and assembly in US terms."
+metaTitle: "Crochet Spiral Christmas Tree Ornament | Gift Décor"
+description: "Crochet spiral Christmas tree ornament: red strip, green edge, star, and bell. Fast holiday gift décor. US terms."
 pubDate: 2026-10-25
+updatedDate: 2026-12-06
 category: patterns
 level: beginner
 printable: true
 howTo: true
-tags: ["christmas", "ornament", "spiral tree", "star"]
+tags:
+  [
+    "christmas",
+    "ornament",
+    "spiral tree",
+    "star",
+    "christmas crochet",
+    "crochet christmas gifts",
+  ]
 quickAnswer: "One red strip edged in green, wound smaller toward the top on a center cord, plus a five-point star and a small bell."
 glance:
   time: "About 1.5–3 hours to make"
@@ -22,7 +32,7 @@ glance:
 
 > **Pattern design note:** A photograph can show the silhouette and the colors. It cannot show the stitch, the row count, or the yarn. This tutorial is an independently written pattern for that look: a red strip, a green edge, an open spiral, an ivory star, and a bell. It is not a transcription of an unseen original. Make a short [swatch](/crochet-gauge/) before you commit to the full length.
 
-The sizes below are worked out from gauge rather than from a finished sample, and the pictures are illustrations.
+The sizes below are worked out from gauge rather than from a finished sample, and the pictures are illustrations. More Christmas ornaments and gift lists: [Christmas crochet](/christmas-crochet/), [10 Christmas ornament patterns](/10-christmas-crochet-ornament-patterns/), and [easy Christmas ornaments](/easy-crochet-christmas-ornaments/).
 
 ## 1. What you will make
 

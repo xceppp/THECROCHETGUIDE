@@ -1,11 +1,22 @@
 ---
 title: "10 Christmas Crochet Ornament Patterns"
-description: "Ten mini ornaments: gingerbread, tree, snowman, reindeer, Santa, candy cane, stocking, gift, angel, and snowflake."
+metaTitle: "10 Christmas Crochet Ornament Patterns | Mini Gift Set"
+description: "10 Christmas crochet ornament patterns: gingerbread, tree, snowman, reindeer, Santa, and more. Mini holiday gift set. US terms."
 pubDate: 2026-10-26
+updatedDate: 2026-12-06
 category: patterns
 level: beginner
 printable: true
-tags: ["christmas", "ornaments", "mini", "holiday"]
+featured: true
+tags:
+  [
+    "christmas",
+    "ornaments",
+    "mini",
+    "holiday",
+    "crochet christmas ornaments",
+    "christmas gifts",
+  ]
 quickAnswer: "Ten small Christmas ornaments in US stitches: gingerbread, tree, snowman, reindeer, Santa, candy cane, stocking, gift, angel, and snowflake. Sizes depend on your yarn and hook."
 glance:
   time: "Several relaxed sessions for the full set"
@@ -16,7 +27,7 @@ premiumPdf:
   etsyUrl: "https://crochetexplainedart.etsy.com/listing/4603437262/10-christmas-crochet-ornament-patterns"
 ---
 
-You will make a gingerbread man, Christmas tree, snowman, reindeer, Santa face, candy cane, mini stocking, wrapped present, angel, and snowflake. Hang them on a tree, tie one to a gift, or make a set.
+You will make a gingerbread man, Christmas tree, snowman, reindeer, Santa face, candy cane, mini stocking, wrapped present, angel, and snowflake. Hang them on a tree, tie one to a gift, or make a set. Broader Christmas gift lists are on [Christmas crochet](/christmas-crochet/) and [crochet Christmas gift ideas](/crochet-christmas-gift-ideas/).
 
 **What to expect:** These are compact original mini-patterns, in US stitch terminology. Each ornament has materials, a construction method, the stitches, finishing, and a checkpoint. They are home projects, not copies of a photographed sample. Your result will vary with yarn, gauge, and how firmly you stuff or sew the pieces.
 

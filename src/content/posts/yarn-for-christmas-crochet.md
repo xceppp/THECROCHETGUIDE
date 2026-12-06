@@ -1,16 +1,26 @@
 ---
 title: "Yarn for Christmas Crochet: Sparkle, Thread and What Actually Works"
-description: "Which yarn to use for ornaments, gnomes and snowflakes, why metallic yarn is harder than it looks, and the one safety point nobody mentions about candles."
+metaTitle: "Best Yarn for Christmas Crochet | Ornaments & Gifts"
+description: "Best yarn for Christmas crochet gifts and ornaments: acrylic, cotton, thread, and when metallic yarn actually works. Candle safety note."
 pubDate: 2026-09-16
-updatedDate: 2026-10-12
+updatedDate: 2026-12-06
 category: gear
 level: beginner
 quickAnswer: "Use worsted acrylic for stuffed Christmas pieces, and cotton or crochet thread when the piece has to hold a blocked shape. Keep metallic yarn as a short accent. Do not put any crochet piece next to a lit candle."
 tags:
-  ["christmas", "yarn", "buying guide", "metallic yarn", "cotton", "ornaments"]
+  [
+    "christmas",
+    "yarn",
+    "buying guide",
+    "metallic yarn",
+    "cotton",
+    "ornaments",
+    "christmas crochet",
+    "crochet christmas gifts",
+  ]
 ---
 
-Christmas crochet is mostly small: ornaments, gnomes, snowflakes, coasters, a garland. Drape stops mattering. Stitch definition matters more, and two questions decide the yarn: whether the piece must hold a blocked shape, and whether it will sit near a candle.
+Christmas crochet is mostly small: ornaments, gnomes, snowflakes, coasters, a garland. Drape stops mattering. Stitch definition matters more, and two questions decide the yarn: whether the piece must hold a blocked shape, and whether it will sit near a candle. For which gift to make first, start at [Christmas crochet](/christmas-crochet/).
 
 **Worsted acrylic for anything stuffed, cotton or thread for anything that must hold a shape, and sparkle as an accent rather than the main yarn.**
 

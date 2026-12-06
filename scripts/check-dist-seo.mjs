@@ -42,7 +42,7 @@ for (const f of readdirSync("src/content/posts").filter((f) => f.endsWith(".md")
     if (!String(post.dateModified).startsWith(upd ?? pub)) problems.push(`${slug}: dateModified ${post.dateModified} vs ${upd ?? pub}`);
   }
   for (const m of html.matchAll(/<img\b[^>]*>/g)) if (!/\salt="[^"]+"/.test(m[0]) && !/aria-hidden="true"|class="pin-source"/.test(m[0])) problems.push(`${slug}: img without alt ${m[0].slice(0, 80)}`);
-  if (/hreflang="(?:es|fr|it)"/.test(html)) {
+  if (/<link\b[^>]*rel="alternate"[^>]*hreflang="(?:es|fr|it)"/.test(html)) {
     problems.push(`${slug}: hreflang points at a noindex locale`);
   }
   const day = String(upd ?? pub ?? "").slice(0, 10);

@@ -3,6 +3,12 @@ import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 import { readdirSync, readFileSync } from "node:fs";
 import { publishedArticleSlugs } from "./src/data/premiumPatterns.ts";
+import {
+  CHRISTMAS_GIFT_CLUSTER,
+  CHRISTMAS_SITEMAP_PRIORITY,
+} from "./src/lib/christmasSeo.ts";
+
+const christmasClusterSet = new Set(CHRISTMAS_GIFT_CLUSTER);
 
 /**
  * Article slug -> last real modification day, for sitemap `lastmod`. Pages
@@ -332,7 +338,8 @@ export default defineConfig({
         // /tools/ is the local image queue, which is noindex. The public
         // calculators are not under that path.
         if (path.includes("/tools/")) return false;
-        return !["/cookie-settings/", "/privacy-eu/", "/privacy-us/"].some(
+        // /christmas/ is a noindex menu; /christmas-crochet/ is the page that ranks.
+        return !["/cookie-settings/", "/privacy-eu/", "/privacy-us/", "/christmas/"].some(
           (blocked) => path.includes(blocked),
         );
       },
@@ -343,6 +350,15 @@ export default defineConfig({
         const day = articleLastmod[slug]?.slice(0, 10);
         if (day && /^\d{4}-\d{2}-\d{2}$/.test(day)) {
           item.lastmod = new Date(`${day}T00:00:00Z`).toISOString();
+        }
+        // Christmas gift cluster gets crawl priority while the holiday window
+        // is the live content focus on the site.
+        if (CHRISTMAS_SITEMAP_PRIORITY.has(slug)) {
+          item.priority = CHRISTMAS_SITEMAP_PRIORITY.get(slug);
+          item.changefreq = "weekly";
+        } else if (christmasClusterSet.has(slug)) {
+          item.priority = 0.8;
+          item.changefreq = "weekly";
         }
         return item;
       },
